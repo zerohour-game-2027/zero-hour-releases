@@ -1,24 +1,24 @@
 {
- "version_name": "0.16",
- "version_code": 17,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.16/ZeroHour-v0.16.apk",
- "sha256": "0ee6cd03bcebb663fa6ea0d23c32190619db8b0c2ecccf9fb16cc49af3783639",
- "size_bytes": 28745087,
+ "version_name": "0.17",
+ "version_code": 18,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.17/ZeroHour-v0.17.apk",
+ "sha256": "e79c1475d903263aeea418fcab1093771f0de015a7e7a21d5eab878506f8cb0f",
+ "size_bytes": 28749183,
  "notes_ar": [
   "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)",
-  "أزرار اللعب اتصممت من جديد: دوائر بحواف ذهبية وأيقونات بدل الكلام، وزر تصويب جديد",
-  "شاشة الذخيرة والصحة جديدة: عدّاد رصاص وشريط صحة مقسّم",
-  "السلاح بقى ظاهر في نص الشاشة بعيد عن الأزرار، والمنظار أصغر",
-  "إضاءة أقوى تباين: شمس دافية وظلال أغمق وسماء أعمق"
+  "المسدس والرشاش والشوزن بقوا بنفس مستوى البندقية: إيدين بجوانتي، ارتداد، وميض، وتصويب",
+  "ذراع بكُم وجوانتي وأصابع ماسكة المقدّمة، وشكل البندقية بقى أوضح وأنعم الحواف",
+  "الأهرامات بقت مبنية من طوب بطبقات وفيها وش مضلل",
+  "رسالة \"تعمير\" بقت في نص الشاشة بعيد عن عدّاد الذخيرة"
  ],
  "notes_en": [
   "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)",
-  "Touch controls redesigned: round gold-rimmed buttons with icons instead of words, plus a new AIM button",
-  "New ammo and health panel: bullet pips and a segmented health bar",
-  "The rifle now sits in the middle of the screen clear of the buttons, with a smaller scope",
-  "Stronger lighting contrast: warm sun, darker shadows, deeper sky"
+  "Pistol, SMG and shotgun now use the same first-person rig as the rifle: gloved hands, recoil, muzzle flash, aiming",
+  "Arm with a tapered sleeve and gloved fingers wrapped on the handguard; rifle with bevelled parts and a clearer outline",
+  "Pyramids are built from block courses with a shaded side",
+  "The reloading message is now centre screen, clear of the ammo panel"
  ],
- "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nأزرار اللعب اتصممت من جديد: دوائر بحواف ذهبية وأيقونات بدل الكلام، وزر تصويب جديد\nشاشة الذخيرة والصحة جديدة: عدّاد رصاص وشريط صحة مقسّم\nالسلاح بقى ظاهر في نص الشاشة بعيد عن الأزرار، والمنظار أصغر\nإضاءة أقوى تباين: شمس دافية وظلال أغمق وسماء أعمق",
- "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nTouch controls redesigned: round gold-rimmed buttons with icons instead of words, plus a new AIM button\nNew ammo and health panel: bullet pips and a segmented health bar\nThe rifle now sits in the middle of the screen clear of the buttons, with a smaller scope\nStronger lighting contrast: warm sun, darker shadows, deeper sky",
- "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nTouch controls redesigned: round gold-rimmed buttons with icons instead of words, plus a new AIM button\nNew ammo and health panel: bullet pips and a segmented health bar\nThe rifle now sits in the middle of the screen clear of the buttons, with a smaller scope\nStronger lighting contrast: warm sun, darker shadows, deeper sky"
+ "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nالمسدس والرشاش والشوزن بقوا بنفس مستوى البندقية: إيدين بجوانتي، ارتداد، وميض، وتصويب\nذراع بكُم وجوانتي وأصابع ماسكة المقدّمة، وشكل البندقية بقى أوضح وأنعم الحواف\nالأهرامات بقت مبنية من طوب بطبقات وفيها وش مضلل\nرسالة \"تعمير\" بقت في نص الشاشة بعيد عن عدّاد الذخيرة",
+ "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nPistol, SMG and shotgun now use the same first-person rig as the rifle: gloved hands, recoil, muzzle flash, aiming\nArm with a tapered sleeve and gloved fingers wrapped on the handguard; rifle with bevelled parts and a clearer outline\nPyramids are built from block courses with a shaded side\nThe reloading message is now centre screen, clear of the ammo panel",
+ "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nPistol, SMG and shotgun now use the same first-person rig as the rifle: gloved hands, recoil, muzzle flash, aiming\nArm with a tapered sleeve and gloved fingers wrapped on the handguard; rifle with bevelled parts and a clearer outline\nPyramids are built from block courses with a shaded side\nThe reloading message is now centre screen, clear of the ammo panel"
 }
