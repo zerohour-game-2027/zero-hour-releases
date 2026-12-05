@@ -1,20 +1,24 @@
 {
- "version_name": "0.18",
- "version_code": 19,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.18/ZeroHour-v0.18.apk",
- "sha256": "d06295e2f9b1d0fdd4517100e3e61c2d2ca009b80903936c9dbfa13ef334cfa5",
- "size_bytes": 28753279,
+ "version_name": "0.19",
+ "version_code": 20,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.19/ZeroHour-v0.19.apk",
+ "sha256": "e998edbdf4b9865fbcb9c6c8c7b5ff6d60a8f656adf5922d9195f61061fd9f81",
+ "size_bytes": 28757375,
  "notes_ar": [
   "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)",
-  "المسدس اتعمل من جديد: سلايد بتحزيز وإطار ومقبض وجوانتي أصغر، وفي التصويب بتشوف السلايد والنشان بدل الجوانتي",
-  "القناص بقى بتصميمنا: منظار كبير، ماسورة تقيلة، وعند التصويب شاشة منظار بخطوط تصويب"
+  "المسدس اتعاد تركيبه: الشكل بقى مسدس واضح، والإيدين ماسكة صح، ومنظر التصويب بقى فيه الزنادة والعلامات قدامك",
+  "الشوزن اتعاد ضبطه: بقى زي أخو البندقية، مش تجربة لوحدها، ووضع التصويب بقى على الماسورة مش على الأخشاب",
+  "أزرار اللمس بقت بتستجيب: لما تضغط الزرار بيفتح لونه ويلمع ويصغر شوية، وده بيوريك إن الضغطة وصلت",
+  "القناص: لما تصوّب بتشوف سكوب كامل (إطار أسود ودائرة وعلامة حمرا في النص) والسلاح بيختفي"
  ],
  "notes_en": [
   "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)",
-  "Pistol rebuilt: serrated slide, frame, grip panels, smaller gloves, and a clear sight picture (slide and 3-dot sights) when aiming",
-  "Sniper now our own model: big scope, heavy barrel, and a scope view with a reticle when aiming"
+  "Pistol rebuilt: it reads as a pistol now, the hands hold it properly, and the aim view shows the slide and the sights",
+  "Shotgun reworked: it looks like the rifle's little brother instead of a separate experiment, and aiming looks down the barrel instead of the stock",
+  "Touch buttons now react while held: the fill warms, the border brightens, the button shrinks slightly, so you can see the press landed",
+  "Sniper: aiming shows a full scope (black surround, circular lens, red centre dot) and the gun hides"
  ],
- "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nالمسدس اتعمل من جديد: سلايد بتحزيز وإطار ومقبض وجوانتي أصغر، وفي التصويب بتشوف السلايد والنشان بدل الجوانتي\nالقناص بقى بتصميمنا: منظار كبير، ماسورة تقيلة، وعند التصويب شاشة منظار بخطوط تصويب",
- "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nPistol rebuilt: serrated slide, frame, grip panels, smaller gloves, and a clear sight picture (slide and 3-dot sights) when aiming\nSniper now our own model: big scope, heavy barrel, and a scope view with a reticle when aiming",
- "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nPistol rebuilt: serrated slide, frame, grip panels, smaller gloves, and a clear sight picture (slide and 3-dot sights) when aiming\nSniper now our own model: big scope, heavy barrel, and a scope view with a reticle when aiming"
+ "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nالمسدس اتعاد تركيبه: الشكل بقى مسدس واضح، والإيدين ماسكة صح، ومنظر التصويب بقى فيه الزنادة والعلامات قدامك\nالشوزن اتعاد ضبطه: بقى زي أخو البندقية، مش تجربة لوحدها، ووضع التصويب بقى على الماسورة مش على الأخشاب\nأزرار اللمس بقت بتستجيب: لما تضغط الزرار بيفتح لونه ويلمع ويصغر شوية، وده بيوريك إن الضغطة وصلت\nالقناص: لما تصوّب بتشوف سكوب كامل (إطار أسود ودائرة وعلامة حمرا في النص) والسلاح بيختفي",
+ "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nPistol rebuilt: it reads as a pistol now, the hands hold it properly, and the aim view shows the slide and the sights\nShotgun reworked: it looks like the rifle's little brother instead of a separate experiment, and aiming looks down the barrel instead of the stock\nTouch buttons now react while held: the fill warms, the border brightens, the button shrinks slightly, so you can see the press landed\nSniper: aiming shows a full scope (black surround, circular lens, red centre dot) and the gun hides",
+ "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nPistol rebuilt: it reads as a pistol now, the hands hold it properly, and the aim view shows the slide and the sights\nShotgun reworked: it looks like the rifle's little brother instead of a separate experiment, and aiming looks down the barrel instead of the stock\nTouch buttons now react while held: the fill warms, the border brightens, the button shrinks slightly, so you can see the press landed\nSniper: aiming shows a full scope (black surround, circular lens, red centre dot) and the gun hides"
 }
