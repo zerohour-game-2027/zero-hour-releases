@@ -1,22 +1,24 @@
 {
- "version_name": "0.15",
- "version_code": 16,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.15/ZeroHour-v0.15.apk",
- "sha256": "9e17a4ee6f88b2b60c39319e891c31ac40970bc43acb5cbf1e13395a878c3732",
- "size_bytes": 28736762,
+ "version_name": "0.16",
+ "version_code": 17,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.16/ZeroHour-v0.16.apk",
+ "sha256": "0ee6cd03bcebb663fa6ea0d23c32190619db8b0c2ecccf9fb16cc49af3783639",
+ "size_bytes": 28745087,
  "notes_ar": [
   "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)",
-  "بندقية جديدة بتصميمنا في أول شخص: إيدين بجوانتي، ارتداد، وميض فوهة، تغيير خزنة، وتصويب بمنظار (زر الماوس اليمين على الكمبيوتر)",
-  "إضاءة جديدة للخريطة: شمس أقرب للغروب، ظلال أنعم، ضباب بعيد وألوان أدفأ",
-  "اللعبة بتبدأ بالبندقية الجديدة (باقي الأسلحة لسه القديمة)"
+  "أزرار اللعب اتصممت من جديد: دوائر بحواف ذهبية وأيقونات بدل الكلام، وزر تصويب جديد",
+  "شاشة الذخيرة والصحة جديدة: عدّاد رصاص وشريط صحة مقسّم",
+  "السلاح بقى ظاهر في نص الشاشة بعيد عن الأزرار، والمنظار أصغر",
+  "إضاءة أقوى تباين: شمس دافية وظلال أغمق وسماء أعمق"
  ],
  "notes_en": [
   "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)",
-  "New original rifle in first person: gloved hands, recoil, muzzle flash, magazine reload, red-dot aim (right mouse button on desktop)",
-  "New map lighting: lower warm sun, softer shadows, distance haze, warmer colour grade",
-  "The match now starts with the new rifle (other weapons are still the old models)"
+  "Touch controls redesigned: round gold-rimmed buttons with icons instead of words, plus a new AIM button",
+  "New ammo and health panel: bullet pips and a segmented health bar",
+  "The rifle now sits in the middle of the screen clear of the buttons, with a smaller scope",
+  "Stronger lighting contrast: warm sun, darker shadows, deeper sky"
  ],
- "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nبندقية جديدة بتصميمنا في أول شخص: إيدين بجوانتي، ارتداد، وميض فوهة، تغيير خزنة، وتصويب بمنظار (زر الماوس اليمين على الكمبيوتر)\nإضاءة جديدة للخريطة: شمس أقرب للغروب، ظلال أنعم، ضباب بعيد وألوان أدفأ\nاللعبة بتبدأ بالبندقية الجديدة (باقي الأسلحة لسه القديمة)",
- "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nNew original rifle in first person: gloved hands, recoil, muzzle flash, magazine reload, red-dot aim (right mouse button on desktop)\nNew map lighting: lower warm sun, softer shadows, distance haze, warmer colour grade\nThe match now starts with the new rifle (other weapons are still the old models)",
- "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nNew original rifle in first person: gloved hands, recoil, muzzle flash, magazine reload, red-dot aim (right mouse button on desktop)\nNew map lighting: lower warm sun, softer shadows, distance haze, warmer colour grade\nThe match now starts with the new rifle (other weapons are still the old models)"
+ "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nأزرار اللعب اتصممت من جديد: دوائر بحواف ذهبية وأيقونات بدل الكلام، وزر تصويب جديد\nشاشة الذخيرة والصحة جديدة: عدّاد رصاص وشريط صحة مقسّم\nالسلاح بقى ظاهر في نص الشاشة بعيد عن الأزرار، والمنظار أصغر\nإضاءة أقوى تباين: شمس دافية وظلال أغمق وسماء أعمق",
+ "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nTouch controls redesigned: round gold-rimmed buttons with icons instead of words, plus a new AIM button\nNew ammo and health panel: bullet pips and a segmented health bar\nThe rifle now sits in the middle of the screen clear of the buttons, with a smaller scope\nStronger lighting contrast: warm sun, darker shadows, deeper sky",
+ "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nTouch controls redesigned: round gold-rimmed buttons with icons instead of words, plus a new AIM button\nNew ammo and health panel: bullet pips and a segmented health bar\nThe rifle now sits in the middle of the screen clear of the buttons, with a smaller scope\nStronger lighting contrast: warm sun, darker shadows, deeper sky"
 }
