@@ -1,18 +1,22 @@
 {
- "version_name": "0.14",
- "version_code": 15,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.14/ZeroHour-v0.14.apk",
- "sha256": "44624a71cfc2f56e90f28742fba518dead03c5abc8024405ac4e9895047468bb",
- "size_bytes": 28723983,
+ "version_name": "0.15",
+ "version_code": 16,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.15/ZeroHour-v0.15.apk",
+ "sha256": "9e17a4ee6f88b2b60c39319e891c31ac40970bc43acb5cbf1e13395a878c3732",
+ "size_bytes": 28736762,
  "notes_ar": [
   "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)",
-  "زر التحقق من التحديث بقى صغير وهادي في آخر شاشة الدخول"
+  "بندقية جديدة بتصميمنا في أول شخص: إيدين بجوانتي، ارتداد، وميض فوهة، تغيير خزنة، وتصويب بمنظار (زر الماوس اليمين على الكمبيوتر)",
+  "إضاءة جديدة للخريطة: شمس أقرب للغروب، ظلال أنعم، ضباب بعيد وألوان أدفأ",
+  "اللعبة بتبدأ بالبندقية الجديدة (باقي الأسلحة لسه القديمة)"
  ],
  "notes_en": [
   "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)",
-  "The check for updates button is now small and quiet at the bottom of the login screen"
+  "New original rifle in first person: gloved hands, recoil, muzzle flash, magazine reload, red-dot aim (right mouse button on desktop)",
+  "New map lighting: lower warm sun, softer shadows, distance haze, warmer colour grade",
+  "The match now starts with the new rifle (other weapons are still the old models)"
  ],
- "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nزر التحقق من التحديث بقى صغير وهادي في آخر شاشة الدخول",
- "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nThe check for updates button is now small and quiet at the bottom of the login screen",
- "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nThe check for updates button is now small and quiet at the bottom of the login screen"
+ "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nبندقية جديدة بتصميمنا في أول شخص: إيدين بجوانتي، ارتداد، وميض فوهة، تغيير خزنة، وتصويب بمنظار (زر الماوس اليمين على الكمبيوتر)\nإضاءة جديدة للخريطة: شمس أقرب للغروب، ظلال أنعم، ضباب بعيد وألوان أدفأ\nاللعبة بتبدأ بالبندقية الجديدة (باقي الأسلحة لسه القديمة)",
+ "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nNew original rifle in first person: gloved hands, recoil, muzzle flash, magazine reload, red-dot aim (right mouse button on desktop)\nNew map lighting: lower warm sun, softer shadows, distance haze, warmer colour grade\nThe match now starts with the new rifle (other weapons are still the old models)",
+ "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nNew original rifle in first person: gloved hands, recoil, muzzle flash, magazine reload, red-dot aim (right mouse button on desktop)\nNew map lighting: lower warm sun, softer shadows, distance haze, warmer colour grade\nThe match now starts with the new rifle (other weapons are still the old models)"
 }
