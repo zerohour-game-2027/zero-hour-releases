@@ -5,14 +5,16 @@
  "sha256": "3695aefbe7f19191708969f259b3dc5ab34702beb7c3d7c6d0d73669e13dc262",
  "size_bytes": 28723983,
  "notes_ar": [
+  "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)",
   "الشخصيات بتتحرك بجد دلوقتي: وقفة، جري بحركة حقيقية للرجلين والدراعات",
   "اللاعب والبوتات كلهم بنفس نظام الحركة الجديد"
  ],
  "notes_en": [
+  "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)",
   "Characters now move for real: idle stance and running with proper leg and arm motion",
   "Player and bots all use the new animation system"
  ],
- "changelog_ar": "الشخصيات بتتحرك بجد دلوقتي: وقفة، جري بحركة حقيقية للرجلين والدراعات\nاللاعب والبوتات كلهم بنفس نظام الحركة الجديد",
- "changelog_en": "Characters now move for real: idle stance and running with proper leg and arm motion\nPlayer and bots all use the new animation system",
- "changelog": "Characters now move for real: idle stance and running with proper leg and arm motion\nPlayer and bots all use the new animation system"
+ "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nالشخصيات بتتحرك بجد دلوقتي: وقفة، جري بحركة حقيقية للرجلين والدراعات\nاللاعب والبوتات كلهم بنفس نظام الحركة الجديد",
+ "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nCharacters now move for real: idle stance and running with proper leg and arm motion\nPlayer and bots all use the new animation system",
+ "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nCharacters now move for real: idle stance and running with proper leg and arm motion\nPlayer and bots all use the new animation system"
 }
