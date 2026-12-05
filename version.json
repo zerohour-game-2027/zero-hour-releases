@@ -1,20 +1,24 @@
 {
- "version_name": "0.11",
- "version_code": 12,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.11/ZeroHour-v0.11.apk",
- "sha256": "3695aefbe7f19191708969f259b3dc5ab34702beb7c3d7c6d0d73669e13dc262",
+ "version_name": "0.12",
+ "version_code": 13,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.12/ZeroHour-v0.12.apk",
+ "sha256": "4ad1e0a9c1985c0bc6553996aebc74ac8437ef396d22c58c46bae404ce5cd1dd",
  "size_bytes": 28723983,
  "notes_ar": [
   "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)",
-  "الشخصيات بتتحرك بجد دلوقتي: وقفة، جري بحركة حقيقية للرجلين والدراعات",
-  "اللاعب والبوتات كلهم بنفس نظام الحركة الجديد"
+  "التحديثات بقت بتتشيك كل ما ترجع للعبة وكل نص ساعة، ومش بتسكت لو فيه مشكلة",
+  "زر جديد في الإعدادات: التحقق من التحديث، بيقولك النتيجة دايماً",
+  "الشخصيات بتتحرك: جري ووقفة وقفز وانحناء، وزر انحناء جديد",
+  "تسجيل الخروج بتأكيد قبل الخروج"
  ],
  "notes_en": [
   "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)",
-  "Characters now move for real: idle stance and running with proper leg and arm motion",
-  "Player and bots all use the new animation system"
+  "Updates are now checked whenever you return to the game and every 30 minutes, and never fail silently",
+  "New Settings button: Check for updates, it always tells you the result",
+  "Characters move: run, idle, jump, crouch, plus a new crouch button",
+  "Sign out asks for confirmation"
  ],
- "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nالشخصيات بتتحرك بجد دلوقتي: وقفة، جري بحركة حقيقية للرجلين والدراعات\nاللاعب والبوتات كلهم بنفس نظام الحركة الجديد",
- "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nCharacters now move for real: idle stance and running with proper leg and arm motion\nPlayer and bots all use the new animation system",
- "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nCharacters now move for real: idle stance and running with proper leg and arm motion\nPlayer and bots all use the new animation system"
+ "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nالتحديثات بقت بتتشيك كل ما ترجع للعبة وكل نص ساعة، ومش بتسكت لو فيه مشكلة\nزر جديد في الإعدادات: التحقق من التحديث، بيقولك النتيجة دايماً\nالشخصيات بتتحرك: جري ووقفة وقفز وانحناء، وزر انحناء جديد\nتسجيل الخروج بتأكيد قبل الخروج",
+ "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nUpdates are now checked whenever you return to the game and every 30 minutes, and never fail silently\nNew Settings button: Check for updates, it always tells you the result\nCharacters move: run, idle, jump, crouch, plus a new crouch button\nSign out asks for confirmation",
+ "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nUpdates are now checked whenever you return to the game and every 30 minutes, and never fail silently\nNew Settings button: Check for updates, it always tells you the result\nCharacters move: run, idle, jump, crouch, plus a new crouch button\nSign out asks for confirmation"
 }
