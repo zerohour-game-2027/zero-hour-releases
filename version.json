@@ -1,22 +1,18 @@
 {
- "version_name": "0.10",
- "version_code": 11,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.10/ZeroHour-v0.10.apk",
- "sha256": "aa2900ed90f97f3e7d34444442e424a94bdf33c24a69f04f70d34310ae4540f1",
+ "version_name": "0.11",
+ "version_code": 12,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.11/ZeroHour-v0.11.apk",
+ "sha256": "3695aefbe7f19191708969f259b3dc5ab34702beb7c3d7c6d0d73669e13dc262",
  "size_bytes": 28723983,
  "notes_ar": [
-  "تحديث التحديث نفسه: شاشة التحديث جوه اللعبة بقت بتعرض الملاحظات وتنزّل النسخة وتتأكد منها",
-  "تسجيل الخروج دلوقتي بيطلب تأكيد قبل ما يخرجك ويرجعك لشاشة الدخول",
-  "مباراة 5 ضد 5 ضد بوتات على الخريطة المصرية: أسلحة وذخيرة وقنابل وجدول نقاط",
-  "تحريك الشخصية (مشي وجري وانحناء وجلوس) اتجرب داخلياً وجاي في الإصدارات الجاية"
+  "الشخصيات بتتحرك بجد دلوقتي: وقفة، جري بحركة حقيقية للرجلين والدراعات",
+  "اللاعب والبوتات كلهم بنفس نظام الحركة الجديد"
  ],
  "notes_en": [
-  "In-game updater now shows the notes, downloads the build and verifies it",
-  "Sign out now asks for confirmation, then returns to the login screen",
-  "5v5 match against bots on the Egyptian map: weapons, ammo, grenades, scoreboard",
-  "Character animation (walk, run, crouch, sit) tested internally, coming in later builds"
+  "Characters now move for real: idle stance and running with proper leg and arm motion",
+  "Player and bots all use the new animation system"
  ],
- "changelog_ar": "تحديث التحديث نفسه: شاشة التحديث جوه اللعبة بقت بتعرض الملاحظات وتنزّل النسخة وتتأكد منها\nتسجيل الخروج دلوقتي بيطلب تأكيد قبل ما يخرجك ويرجعك لشاشة الدخول\nمباراة 5 ضد 5 ضد بوتات على الخريطة المصرية: أسلحة وذخيرة وقنابل وجدول نقاط\nتحريك الشخصية (مشي وجري وانحناء وجلوس) اتجرب داخلياً وجاي في الإصدارات الجاية",
- "changelog_en": "In-game updater now shows the notes, downloads the build and verifies it\nSign out now asks for confirmation, then returns to the login screen\n5v5 match against bots on the Egyptian map: weapons, ammo, grenades, scoreboard\nCharacter animation (walk, run, crouch, sit) tested internally, coming in later builds",
- "changelog": "In-game updater now shows the notes, downloads the build and verifies it\nSign out now asks for confirmation, then returns to the login screen\n5v5 match against bots on the Egyptian map: weapons, ammo, grenades, scoreboard\nCharacter animation (walk, run, crouch, sit) tested internally, coming in later builds"
+ "changelog_ar": "الشخصيات بتتحرك بجد دلوقتي: وقفة، جري بحركة حقيقية للرجلين والدراعات\nاللاعب والبوتات كلهم بنفس نظام الحركة الجديد",
+ "changelog_en": "Characters now move for real: idle stance and running with proper leg and arm motion\nPlayer and bots all use the new animation system",
+ "changelog": "Characters now move for real: idle stance and running with proper leg and arm motion\nPlayer and bots all use the new animation system"
 }
