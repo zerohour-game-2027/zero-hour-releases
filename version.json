@@ -1,24 +1,18 @@
 {
- "version_name": "0.13",
- "version_code": 14,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.13/ZeroHour-v0.13.apk",
- "sha256": "5411526fc36f6d945dde440e38be68cfae2b5d9b9843c496d925392837efc8b3",
+ "version_name": "0.14",
+ "version_code": 15,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.14/ZeroHour-v0.14.apk",
+ "sha256": "44624a71cfc2f56e90f28742fba518dead03c5abc8024405ac4e9895047468bb",
  "size_bytes": 28723983,
  "notes_ar": [
   "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)",
-  "نافذة التحديث بقت فوق كل الشاشات ومفيش حاجة تقدر تخفيها",
-  "زر التحقق من التحديث موجود في شاشة الدخول وفي الإعدادات، وبيقولك النتيجة دايماً",
-  "التحديثات بتتشيك كل ما ترجع للعبة وكل نص ساعة",
-  "الشخصيات بتتحرك: جري ووقفة وقفز وانحناء، وزر انحناء جديد"
+  "زر التحقق من التحديث بقى صغير وهادي في آخر شاشة الدخول"
  ],
  "notes_en": [
   "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)",
-  "The update card now sits above every screen so nothing can hide it",
-  "Check for updates button on the login screen and in Settings, always shows the result",
-  "Updates are checked whenever you return to the game and every 30 minutes",
-  "Characters move: run, idle, jump, crouch, plus a new crouch button"
+  "The check for updates button is now small and quiet at the bottom of the login screen"
  ],
- "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nنافذة التحديث بقت فوق كل الشاشات ومفيش حاجة تقدر تخفيها\nزر التحقق من التحديث موجود في شاشة الدخول وفي الإعدادات، وبيقولك النتيجة دايماً\nالتحديثات بتتشيك كل ما ترجع للعبة وكل نص ساعة\nالشخصيات بتتحرك: جري ووقفة وقفز وانحناء، وزر انحناء جديد",
- "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nThe update card now sits above every screen so nothing can hide it\nCheck for updates button on the login screen and in Settings, always shows the result\nUpdates are checked whenever you return to the game and every 30 minutes\nCharacters move: run, idle, jump, crouch, plus a new crouch button",
- "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nThe update card now sits above every screen so nothing can hide it\nCheck for updates button on the login screen and in Settings, always shows the result\nUpdates are checked whenever you return to the game and every 30 minutes\nCharacters move: run, idle, jump, crouch, plus a new crouch button"
+ "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nزر التحقق من التحديث بقى صغير وهادي في آخر شاشة الدخول",
+ "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nThe check for updates button is now small and quiet at the bottom of the login screen",
+ "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nThe check for updates button is now small and quiet at the bottom of the login screen"
 }
