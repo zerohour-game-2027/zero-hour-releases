@@ -1,24 +1,20 @@
 {
- "version_name": "0.17",
- "version_code": 18,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.17/ZeroHour-v0.17.apk",
- "sha256": "e79c1475d903263aeea418fcab1093771f0de015a7e7a21d5eab878506f8cb0f",
- "size_bytes": 28749183,
+ "version_name": "0.18",
+ "version_code": 19,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.18/ZeroHour-v0.18.apk",
+ "sha256": "d06295e2f9b1d0fdd4517100e3e61c2d2ca009b80903936c9dbfa13ef334cfa5",
+ "size_bytes": 28753279,
  "notes_ar": [
   "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)",
-  "المسدس والرشاش والشوزن بقوا بنفس مستوى البندقية: إيدين بجوانتي، ارتداد، وميض، وتصويب",
-  "ذراع بكُم وجوانتي وأصابع ماسكة المقدّمة، وشكل البندقية بقى أوضح وأنعم الحواف",
-  "الأهرامات بقت مبنية من طوب بطبقات وفيها وش مضلل",
-  "رسالة \"تعمير\" بقت في نص الشاشة بعيد عن عدّاد الذخيرة"
+  "المسدس اتعمل من جديد: سلايد بتحزيز وإطار ومقبض وجوانتي أصغر، وفي التصويب بتشوف السلايد والنشان بدل الجوانتي",
+  "القناص بقى بتصميمنا: منظار كبير، ماسورة تقيلة، وعند التصويب شاشة منظار بخطوط تصويب"
  ],
  "notes_en": [
   "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)",
-  "Pistol, SMG and shotgun now use the same first-person rig as the rifle: gloved hands, recoil, muzzle flash, aiming",
-  "Arm with a tapered sleeve and gloved fingers wrapped on the handguard; rifle with bevelled parts and a clearer outline",
-  "Pyramids are built from block courses with a shaded side",
-  "The reloading message is now centre screen, clear of the ammo panel"
+  "Pistol rebuilt: serrated slide, frame, grip panels, smaller gloves, and a clear sight picture (slide and 3-dot sights) when aiming",
+  "Sniper now our own model: big scope, heavy barrel, and a scope view with a reticle when aiming"
  ],
- "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nالمسدس والرشاش والشوزن بقوا بنفس مستوى البندقية: إيدين بجوانتي، ارتداد، وميض، وتصويب\nذراع بكُم وجوانتي وأصابع ماسكة المقدّمة، وشكل البندقية بقى أوضح وأنعم الحواف\nالأهرامات بقت مبنية من طوب بطبقات وفيها وش مضلل\nرسالة \"تعمير\" بقت في نص الشاشة بعيد عن عدّاد الذخيرة",
- "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nPistol, SMG and shotgun now use the same first-person rig as the rifle: gloved hands, recoil, muzzle flash, aiming\nArm with a tapered sleeve and gloved fingers wrapped on the handguard; rifle with bevelled parts and a clearer outline\nPyramids are built from block courses with a shaded side\nThe reloading message is now centre screen, clear of the ammo panel",
- "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nPistol, SMG and shotgun now use the same first-person rig as the rifle: gloved hands, recoil, muzzle flash, aiming\nArm with a tapered sleeve and gloved fingers wrapped on the handguard; rifle with bevelled parts and a clearer outline\nPyramids are built from block courses with a shaded side\nThe reloading message is now centre screen, clear of the ammo panel"
+ "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nالمسدس اتعمل من جديد: سلايد بتحزيز وإطار ومقبض وجوانتي أصغر، وفي التصويب بتشوف السلايد والنشان بدل الجوانتي\nالقناص بقى بتصميمنا: منظار كبير، ماسورة تقيلة، وعند التصويب شاشة منظار بخطوط تصويب",
+ "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nPistol rebuilt: serrated slide, frame, grip panels, smaller gloves, and a clear sight picture (slide and 3-dot sights) when aiming\nSniper now our own model: big scope, heavy barrel, and a scope view with a reticle when aiming",
+ "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nPistol rebuilt: serrated slide, frame, grip panels, smaller gloves, and a clear sight picture (slide and 3-dot sights) when aiming\nSniper now our own model: big scope, heavy barrel, and a scope view with a reticle when aiming"
 }
