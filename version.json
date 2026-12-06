@@ -1,20 +1,18 @@
 {
- "version_name": "0.31",
- "version_code": 32,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.31/ZeroHour-v0.31.apk",
- "sha256": "9d0b8f1876e9e24bfa9e0c9c4df3c760c1dab50a28195a214d5fab9b38615fee",
+ "version_name": "0.32",
+ "version_code": 33,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.32/ZeroHour-v0.32.apk",
+ "sha256": "2a8a477c575fa72fcec04e7dfc631c414392febacffeac4a054b9f64580a540b",
  "size_bytes": 28018283,
  "notes_ar": [
-  "لو التطبيق عندك متسطب، امسحه ونزّل النسخة الجديدة عشان التحديث يشتغل",
-  "أسلحة البوتات بقت معدنية غامقة ومتمسكة في الإيد صح",
-  "صفحة الأحداث فيها آخر التحديثات"
+  "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة",
+  "الجندي في اللوبي بقى واقف عدل وإيديه على نفس المستوى"
  ],
  "notes_en": [
-  "If the app is already installed, remove it and install the new build so the updater works",
-  "Bot rifles now read as dark metal and sit properly in the hands",
-  "Events list is up to date"
+  "If the app is already installed, remove it and install the new build",
+  "The lobby soldier stands upright now, both arms hanging level"
  ],
- "changelog_ar": "لو التطبيق عندك متسطب، امسحه ونزّل النسخة الجديدة عشان التحديث يشتغل\nأسلحة البوتات بقت معدنية غامقة ومتمسكة في الإيد صح\nصفحة الأحداث فيها آخر التحديثات",
- "changelog_en": "If the app is already installed, remove it and install the new build so the updater works\nBot rifles now read as dark metal and sit properly in the hands\nEvents list is up to date",
- "changelog": "If the app is already installed, remove it and install the new build so the updater works\nBot rifles now read as dark metal and sit properly in the hands\nEvents list is up to date"
+ "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nالجندي في اللوبي بقى واقف عدل وإيديه على نفس المستوى",
+ "changelog_en": "If the app is already installed, remove it and install the new build\nThe lobby soldier stands upright now, both arms hanging level",
+ "changelog": "If the app is already installed, remove it and install the new build\nThe lobby soldier stands upright now, both arms hanging level"
 }
