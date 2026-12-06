@@ -1,20 +1,20 @@
 {
- "version_name": "0.44",
- "version_code": 45,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.44/ZeroHour-v0.44.apk",
- "sha256": "5e71cef3419ff8154652ce028ff58fe0ec3d12cb820e5cc06cd6ec2dc96498fc",
- "size_bytes": 28379721,
- "notes_ar": [
-  "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-  "• أزرار شاشة النتيجة بقت شغالة: العب تاني بيعيد الماتش، والقائمة بترجعك للوبي.",
-  "• زرار الرجوع في الموبايل بقى بيرجعك للوبي بعد ما الماتش يخلص."
- ],
- "notes_en": [
-  "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-  "• The results screen buttons work now: Rematch restarts the match, Menu returns you to the lobby.",
-  "• The phone back button now returns to the lobby once a match is over."
- ],
- "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• أزرار شاشة النتيجة بقت شغالة: العب تاني بيعيد الماتش، والقائمة بترجعك للوبي.\n• زرار الرجوع في الموبايل بقى بيرجعك للوبي بعد ما الماتش يخلص.",
- "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• The results screen buttons work now: Rematch restarts the match, Menu returns you to the lobby.\n• The phone back button now returns to the lobby once a match is over.",
- "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• The results screen buttons work now: Rematch restarts the match, Menu returns you to the lobby.\n• The phone back button now returns to the lobby once a match is over."
+  "version_name": "v0.44",
+  "version_code": 45,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.44/ZeroHour-v0.44.apk",
+  "sha256": "5e71cef3419ff8154652ce028ff58fe0ec3d12cb820e5cc06cd6ec2dc96498fc",
+  "size_bytes": 28379721,
+  "notes_ar": [
+    "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
+    "• أزرار شاشة النتيجة بقت شغالة: العب تاني بيعيد الماتش، والقائمة بترجعك للوبي.",
+    "• زرار الرجوع في الموبايل بقى بيرجعك للوبي بعد ما الماتش يخلص."
+  ],
+  "notes_en": [
+    "• If you are installing over an older copy, uninstall the game first, then install fresh.",
+    "• The results screen buttons work now: Rematch restarts the match, Menu returns you to the lobby.",
+    "• The phone back button now returns to the lobby once a match is over."
+  ],
+  "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• أزرار شاشة النتيجة بقت شغالة: العب تاني بيعيد الماتش، والقائمة بترجعك للوبي.\n• زرار الرجوع في الموبايل بقى بيرجعك للوبي بعد ما الماتش يخلص.",
+  "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• The results screen buttons work now: Rematch restarts the match, Menu returns you to the lobby.\n• The phone back button now returns to the lobby once a match is over.",
+  "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• The results screen buttons work now: Rematch restarts the match, Menu returns you to the lobby.\n• The phone back button now returns to the lobby once a match is over."
 }
