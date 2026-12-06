@@ -1,20 +1,20 @@
 {
- "version_name": "v0.55",
- "version_code": 56,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.55/ZeroHour-v0.55.apk",
- "sha256": "790a539e58bb415caf9a487bff5fc1e3ec3b5928be33eb6babd3e80af7fc921f",
+ "version_name": "0.56",
+ "version_code": 57,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.56/ZeroHour-v0.56.apk",
+ "sha256": "36579be43d64fdb1cd305ca9c5009e45d447abb70d4bdfd668388cfecb4c21d1",
  "size_bytes": 28392152,
  "notes_ar": [
   "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-  "• أسماء اللاعبين فوق راس الجندي بقت أعلى شوية وبقت تختفي لما العدو يقرب منك أكتر من 10 متر، عشان متبقاش في وشك في الخناقة القريبة.",
-  "• اسم السلاح في لوحة الذخيرة بقى جوه اللوحة وبقى واضح، وبندقية الآلي بقت مكتوبة «رشاش آلي»."
+  "• في الإعدادات بقى فيه «تقرير الجهاز»: بيوريك رقم البناء، وموديل الموبايل، وإصدار أندرويد، ومقاس الشاشة، وكرت الرسوم، والرام. لو حصلت أي مشكلة، افتحه واقرأ اللي فيه.",
+  "• وفي الإعدادات كمان «معدل الإطارات»: لما تشغّله بيوريك الـ FPS الحالي، وأقل 1% في آخر 10 ثواني، وعدد الرسمات في الفريم. مقفول افتراضياً، ولما يكون مقفول مش بياخد أي فريمات."
  ],
  "notes_en": [
   "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-  "• Player names now sit higher above the soldier and fade out when an enemy is closer than 10 metres, so they stop sitting in your face in a close fight.",
-  "• The weapon name in the ammo panel now sits inside the panel and reads clearly; the rifle class is named رشاش آلي."
+  "• Settings now has THIS PHONE: the build number, phone model, Android version, screen size, GPU and RAM. If anything goes wrong, open it and read us what it says.",
+  "• Settings also has FRAME RATE: turn it on to see current FPS, the 1% low over the last 10 seconds, and draw calls per frame. Off by default, and it costs nothing while it is off."
  ],
- "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• أسماء اللاعبين فوق راس الجندي بقت أعلى شوية وبقت تختفي لما العدو يقرب منك أكتر من 10 متر، عشان متبقاش في وشك في الخناقة القريبة.\n• اسم السلاح في لوحة الذخيرة بقى جوه اللوحة وبقى واضح، وبندقية الآلي بقت مكتوبة «رشاش آلي».",
- "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Player names now sit higher above the soldier and fade out when an enemy is closer than 10 metres, so they stop sitting in your face in a close fight.\n• The weapon name in the ammo panel now sits inside the panel and reads clearly; the rifle class is named رشاش آلي.",
- "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Player names now sit higher above the soldier and fade out when an enemy is closer than 10 metres, so they stop sitting in your face in a close fight.\n• The weapon name in the ammo panel now sits inside the panel and reads clearly; the rifle class is named رشاش آلي."
+ "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• في الإعدادات بقى فيه «تقرير الجهاز»: بيوريك رقم البناء، وموديل الموبايل، وإصدار أندرويد، ومقاس الشاشة، وكرت الرسوم، والرام. لو حصلت أي مشكلة، افتحه واقرأ اللي فيه.\n• وفي الإعدادات كمان «معدل الإطارات»: لما تشغّله بيوريك الـ FPS الحالي، وأقل 1% في آخر 10 ثواني، وعدد الرسمات في الفريم. مقفول افتراضياً، ولما يكون مقفول مش بياخد أي فريمات.",
+ "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Settings now has THIS PHONE: the build number, phone model, Android version, screen size, GPU and RAM. If anything goes wrong, open it and read us what it says.\n• Settings also has FRAME RATE: turn it on to see current FPS, the 1% low over the last 10 seconds, and draw calls per frame. Off by default, and it costs nothing while it is off.",
+ "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Settings now has THIS PHONE: the build number, phone model, Android version, screen size, GPU and RAM. If anything goes wrong, open it and read us what it says.\n• Settings also has FRAME RATE: turn it on to see current FPS, the 1% low over the last 10 seconds, and draw calls per frame. Off by default, and it costs nothing while it is off."
 }
