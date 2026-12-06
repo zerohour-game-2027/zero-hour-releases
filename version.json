@@ -1,22 +1,18 @@
 {
- "version_name": "0.24",
- "version_code": 25,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.24/ZeroHour-v0.24.apk",
- "sha256": "369662e26c226938b09cceb068de460eaf6790883c172215bd55b597554be802",
- "size_bytes": 28046603,
+ "version_name": "0.25",
+ "version_code": 26,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.25/ZeroHour-v0.25.apk",
+ "sha256": "c38ddbf52cb6a1e9c462b9865102204963ebe61c6b521f4f74c32c49d267099c",
+ "size_bytes": 28058891,
  "notes_ar": [
   "لو عندك النسخة القديمة: شيل التطبيق القديم الأول ثم نزّل النسخة الجديدة من اللينك.",
-  "اللوبي بقى فيه جندي واقف قدام الكروت، وشكله من قدام واضح: النظارة والقناع والفست والبنادق.",
-  "صور كروت الأطوار وخانات الخرايط بقت من خرائط اللعبة نفسها.",
-  "إصلاحات في الإضاءة والظل على الشخصيات."
+  "صورة كارت Battle Royale بقت منظر أنضف من الخريطة."
  ],
  "notes_en": [
   "If you are coming from an older build: uninstall the old app first, then install this one from the link.",
-  "New lobby with the soldier standing in front of the mode cards, front view clearly readable: goggles, mask, vest and rifle.",
-  "Mode card art and map thumbnails are now stills from our own maps.",
-  "Lighting and shadow fixes on characters."
+  "Cleaner view for the Battle Royale card."
  ],
- "changelog_ar": "لو عندك النسخة القديمة: شيل التطبيق القديم الأول ثم نزّل النسخة الجديدة من اللينك.\nاللوبي بقى فيه جندي واقف قدام الكروت، وشكله من قدام واضح: النظارة والقناع والفست والبنادق.\nصور كروت الأطوار وخانات الخرايط بقت من خرائط اللعبة نفسها.\nإصلاحات في الإضاءة والظل على الشخصيات.",
- "changelog_en": "If you are coming from an older build: uninstall the old app first, then install this one from the link.\nNew lobby with the soldier standing in front of the mode cards, front view clearly readable: goggles, mask, vest and rifle.\nMode card art and map thumbnails are now stills from our own maps.\nLighting and shadow fixes on characters.",
- "changelog": "If you are coming from an older build: uninstall the old app first, then install this one from the link.\nNew lobby with the soldier standing in front of the mode cards, front view clearly readable: goggles, mask, vest and rifle.\nMode card art and map thumbnails are now stills from our own maps.\nLighting and shadow fixes on characters."
+ "changelog_ar": "لو عندك النسخة القديمة: شيل التطبيق القديم الأول ثم نزّل النسخة الجديدة من اللينك.\nصورة كارت Battle Royale بقت منظر أنضف من الخريطة.",
+ "changelog_en": "If you are coming from an older build: uninstall the old app first, then install this one from the link.\nCleaner view for the Battle Royale card.",
+ "changelog": "If you are coming from an older build: uninstall the old app first, then install this one from the link.\nCleaner view for the Battle Royale card."
 }
