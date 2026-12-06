@@ -1,18 +1,20 @@
 {
- "version_name": "0.32",
- "version_code": 33,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.32/ZeroHour-v0.32.apk",
- "sha256": "2a8a477c575fa72fcec04e7dfc631c414392febacffeac4a054b9f64580a540b",
- "size_bytes": 28018283,
+ "version_name": "0.33",
+ "version_code": 34,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.33/ZeroHour-v0.33.apk",
+ "sha256": "d3aed071fe9fe1fd8fbdd330b9057735355a8699d3e07ebd421e71f380ac7fb1",
+ "size_bytes": 28022379,
  "notes_ar": [
   "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة",
-  "الجندي في اللوبي بقى واقف عدل وإيديه على نفس المستوى"
+  "بحيرة الواحة بقت حوض حجر والمية أغمق",
+  "الحجر والأعمدة المكسورة بقت أهدى في اللون"
  ],
  "notes_en": [
   "If the app is already installed, remove it and install the new build",
-  "The lobby soldier stands upright now, both arms hanging level"
+  "The oasis pool is a stone basin now, with darker water",
+  "Broken stone and walls sit darker in the sand"
  ],
- "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nالجندي في اللوبي بقى واقف عدل وإيديه على نفس المستوى",
- "changelog_en": "If the app is already installed, remove it and install the new build\nThe lobby soldier stands upright now, both arms hanging level",
- "changelog": "If the app is already installed, remove it and install the new build\nThe lobby soldier stands upright now, both arms hanging level"
+ "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nبحيرة الواحة بقت حوض حجر والمية أغمق\nالحجر والأعمدة المكسورة بقت أهدى في اللون",
+ "changelog_en": "If the app is already installed, remove it and install the new build\nThe oasis pool is a stone basin now, with darker water\nBroken stone and walls sit darker in the sand",
+ "changelog": "If the app is already installed, remove it and install the new build\nThe oasis pool is a stone basin now, with darker water\nBroken stone and walls sit darker in the sand"
 }
