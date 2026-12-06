@@ -1,18 +1,18 @@
 {
- "version_name": "0.48",
- "version_code": 49,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.48/ZeroHour-v0.48.apk",
- "sha256": "787f7af186c0f39b0687edf6934863405979f72a0b09903f6f7834db07548bed",
- "size_bytes": 28379721,
- "notes_ar": [
-  "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-  "• الماتش بقى تلات دقايق بدل خمسة، عشان آخر دقيقة تبقى ليها معنى والنتيجة تكون قريبة."
- ],
- "notes_en": [
-  "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-  "• Matches are three minutes now instead of five, so the last minute is close and actually decides something."
- ],
- "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• الماتش بقى تلات دقايق بدل خمسة، عشان آخر دقيقة تبقى ليها معنى والنتيجة تكون قريبة.",
- "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Matches are three minutes now instead of five, so the last minute is close and actually decides something.",
- "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Matches are three minutes now instead of five, so the last minute is close and actually decides something."
+  "version_name": "v0.48",
+  "version_code": 49,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.48/ZeroHour-v0.48.apk",
+  "sha256": "787f7af186c0f39b0687edf6934863405979f72a0b09903f6f7834db07548bed",
+  "size_bytes": 28379721,
+  "notes_ar": [
+    "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
+    "• الماتش بقى تلات دقايق بدل خمسة، عشان آخر دقيقة تبقى ليها معنى والنتيجة تكون قريبة."
+  ],
+  "notes_en": [
+    "• If you are installing over an older copy, uninstall the game first, then install fresh.",
+    "• Matches are three minutes now instead of five, so the last minute is close and actually decides something."
+  ],
+  "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• الماتش بقى تلات دقايق بدل خمسة، عشان آخر دقيقة تبقى ليها معنى والنتيجة تكون قريبة.",
+  "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Matches are three minutes now instead of five, so the last minute is close and actually decides something.",
+  "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Matches are three minutes now instead of five, so the last minute is close and actually decides something."
 }
