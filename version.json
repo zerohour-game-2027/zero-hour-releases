@@ -1,17 +1,17 @@
 {
-  "version_name": "v1.46",
-  "version_code": 97,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.46/ZeroHour-v1.46.apk",
-  "sha256": "2e97362f62524cbae3d23e857780c0931ae7c2db2ca08152a98ab92739ba0c47",
-  "size_bytes": 29692578,
+  "version_name": "v1.48",
+  "version_code": 98,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.48/ZeroHour-v1.48.apk",
+  "sha256": "124c97c9fa29890391e6374d2353a19cd148915e723fb4f6d3b105e2621e7f82",
+  "size_bytes": 30036844,
   "notes_ar": [
-    "لوحة اسم الجندي مش هتقع تحت أزرار التحكم: لو مكانها بيتقاطع مع أي زر أو بلاطة في الشاشة بتتشال، فمش هتلاقي اسم مقطوع ورا دايرة السهم",
-    "عنوان اللوبي بقى «أرينا» بدل ما يكرر مقاس الفريق اللي مكتوب تحته",
+    "الخط العربي اتظبط: اللعبة بقت بتحمّل خط Cairo جوه التطبيق بدل ما تعتمد على خط النظام، فمفيش حروف بتتبلع ولا نقط بتتحرك — «الرئيسية» و«التجهيز» و«مساعد أول» و«ضيف» كلهم بيترسموا صح",
+    "صندوق لوحة الاسم بقى بعرض النص الحقيقي بدل تقدير ثابت، فالاسم الطويل برضه بيتشال لو لمس أي زر",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "A soldier's nameplate never lands under a HUD control: if its box crosses a button or a panel on screen the plate is dropped, so no name is chopped behind the swap circle",
-    "The lobby heading is just «ARENA» instead of repeating the team size printed below it",
+    "Arabic now renders with the Cairo font bundled inside the app instead of the system fallback, so no letters are swallowed and no dots move — «الرئيسية», «التجهيز», «مساعد أول» and «ضيف» all draw correctly",
+    "The nameplate box now uses the real width of the name instead of a fixed guess, so a long name is still dropped when it touches a HUD control",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
