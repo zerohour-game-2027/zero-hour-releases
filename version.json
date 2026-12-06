@@ -1,21 +1,17 @@
 {
-  "version_name": "v1.14",
-  "version_code": 89,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.14/ZeroHour-v1.14.apk",
-  "sha256": "49db1a7afccab7662e8187d3adc79e77f0339bb0ad0f61ca6269b3762f8117ca",
+  "version_name": "v1.18",
+  "version_code": 90,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.18/ZeroHour-v1.18.apk",
+  "sha256": "dcd18e37e3b20330719c12c89537f6c96c22248b00519a84acfa748f54da7404",
   "size_bytes": 29672098,
   "notes_ar": [
-    "هوية مصرية: كل مستوى بقى ليه رتبة مصرية، من جندي لعقيد، وبتشوفها في اللوبي مكان الرقم",
-    "لما تترقى، كارت نهاية الماتش بيقولك رتبتك الجديدة",
-    "اسم اللعبة بالعربي «ساعة الصفر» بقى تحت اللوجو في اللوبي",
-    "الرشاش الثقيل بيستخدم تسجيل صوت الرشاش الآلي، ومكتوب في قائمة الحقوق",
+    "ظبطنا سلم الرتب: شاويش اتشالت لأنها نفس رقيب أول، وبقى فيه مساعد ومساعد أول بين رقيب أول وملازم",
+    "الرتبة بقت ظاهرة على كارت نهاية الماتش جنب المستوى، مش بس وقت الترقية",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Egyptian identity: every level now has an Egyptian rank, from soldier to colonel, shown in the lobby where the bare number used to be",
-    "On promotion, the end card tells you your new rank",
-    "The Arabic name, ساعة الصفر, now sits under the logo in the lobby",
-    "The LMG uses the rifle's sound recording, and the credits list now says so",
+    "Rank ladder fixed: شاويش removed because it is the same rank as رقيب أول, and مساعد and مساعد أول now sit between رقيب أول and ملازم",
+    "The rank now shows on the end card next to the level, not only on a promotion",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
