@@ -1,17 +1,17 @@
 {
-  "version_name": "v0.79",
-  "version_code": 80,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.79/ZeroHour-v0.79.apk",
-  "sha256": "697754966bf2e06f7395c75fa7430f7f580248a6999d7a91463729b4c4fb68ab",
-  "size_bytes": 29631003,
+  "version_name": "v0.82",
+  "version_code": 81,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.82/ZeroHour-v0.82.apk",
+  "sha256": "eb884112c9b92b28287b58a16495428f4cae593415286a0a49e463c3fa0c198f",
+  "size_bytes": 29655579,
   "notes_ar": [
-    "سطر الإصدار في نافذة التحديث بقى بحرف v واحد بدل حرفين",
-    "بعد ما التحميل يخلص، النافذة بتقول «اكتمل التحميل» بدل ما تعرض مسار ملف",
+    "خريطة جديدة: خان الخليلي، أزقة ضيقة ومحلات وأماكن تستخبى وراها",
+    "كارت الخريطة الجديدة في اللوبي بصورة حقيقية من الخان، وكارت الجيزة سماؤه أهدى",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "The version line on the update card shows a single v on each side",
-    "When the download finishes the card says \"Download complete\" instead of showing a file path",
+    "New map: Khan el-Khalili, tight lanes, shopfronts and cover to fight behind",
+    "Lobby map cards: real render of the bazaar, softer sky on the Giza card",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
