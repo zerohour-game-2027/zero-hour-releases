@@ -1,17 +1,15 @@
 {
- "version_name": "v0.64",
- "version_code": 65,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.64/ZeroHour-v0.64.apk",
- "sha256": "3caff70d68a40b36f83a9c2d5db84079c0870691905c3951ae1a54a69ade1f3f",
+ "version_name": "v0.65",
+ "version_code": 66,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.65/ZeroHour-v0.65.apk",
+ "sha256": "84b027aa5102da1b06e9766e09a160d301655e1f416064f8cfbfc46abee3c63f",
  "size_bytes": 29610376,
  "notes_ar": [
-  "لما تموت، السلاح بينزل من إيدك والكاميرا بتميل، وبعد الرجوع كل حاجة ترجع زي ما كانت.",
-  "بترجع بقنابلك كمان، مش الرصاص بس.",
-  "الدخول كزائر بقى يوصل للعبة، كان بيفضل واقف على شاشة التسجيل."
+  "اختيار الخرائط بقى كارت واحد اسمه الساحة، بدل 3 كروت كلها كانت بتفتح نفس المكان.",
+  "ميل الكاميرا وقت الموت بقى أقل، بتحس إنك وقعت مش إن الموبايل وقع."
  ],
  "notes_en": [
-  "When you die the weapon drops out of view and the camera slumps; the respawn puts both back.",
-  "You come back with your grenades as well, not just a full magazine.",
-  "Continue as guest now reaches the game; it used to stay stuck on the sign-in screen."
+  "The map picker is one card named ARENA instead of three that all opened the same place.",
+  "The camera tilt on death is smaller now; it reads as you going down, not the phone."
  ]
 }
