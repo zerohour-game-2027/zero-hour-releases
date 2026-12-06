@@ -1,24 +1,26 @@
 {
- "version_name": "0.26",
- "version_code": 27,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.26/ZeroHour-v0.26.apk",
- "sha256": "95fbbdd39fb2bf7b59df3fc1f43fed30e17e90dcd7306a40f32b2745cfe8a026",
+ "version_name": "0.27",
+ "version_code": 28,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.27/ZeroHour-v0.27.apk",
+ "sha256": "8d0bc8975e004b5b32540dd5cd16b8c6d3633ea900c9d304c3b45e25cf931dcd",
  "size_bytes": 28062987,
  "notes_ar": [
-  "لو عندك النسخة القديمة: شيل التطبيق القديم الأول ثم نزّل النسخة الجديدة من اللينك.",
-  "التجهيز بقى شغال: اختار سلاحك الأساسي (بندقية، رشاش، شوزن، قناص) وبينزل معاك في الماتش.",
-  "المهام بقى فيها عدّاد حقيقي: قتلات وماتشات وانتصارات، وبيتحفظ.",
-  "الأحداث فيها أخبار اللعبة.",
-  "نظّفنا الخريطة من الصخور والأعمدة اللي كانت بتبقى لازقة في الكاميرا أول الماتش."
+  "v0.27:",
+  "- شريط الاختبار اللي كان فوق في كل الشاشات اتشال خلاص، والاسم الافتراضي بقى \"لاعب\".",
+  "- رقم النسخة تحت بقى بيتقري من البرنامج نفسه، فمش هيتأخر عن التحديث تاني.",
+  "- كارت BATTLE ROYALE اتشال من اللوبي لحد ما الوضع يبقى جاهز نلعب بيه فعلاً.",
+  "- عدّاد المهام بقى صح: 0 / 10 و 0 / 5 و 0 / 3.",
+  "- أعمدة المعبد بقت حجر واحد فاتح مش شرايط متناوبة."
  ],
  "notes_en": [
-  "If you are coming from an older build: uninstall the old app first, then install this one from the link.",
-  "Loadout works: pick your primary weapon (rifle, SMG, shotgun, sniper) and it starts the match with you.",
-  "Missions now track real numbers: kills, matches and wins, saved between sessions.",
-  "Events shows the game's news.",
-  "Cleaned the map: no more rocks and columns stuck against the camera at match start."
+  "v0.27:",
+  "- The test bar that showed on every screen is gone; default player name is now \"Player\".",
+  "- The version label under the lobby now reads from the build itself, so it can't drift again.",
+  "- The BATTLE ROYALE card is removed from the lobby until the mode is actually playable.",
+  "- Mission counters now read current / target: 0 / 10, 0 / 5, 0 / 3.",
+  "- Temple colonnade is one stone tone now, no alternating stripes."
  ],
- "changelog_ar": "لو عندك النسخة القديمة: شيل التطبيق القديم الأول ثم نزّل النسخة الجديدة من اللينك.\nالتجهيز بقى شغال: اختار سلاحك الأساسي (بندقية، رشاش، شوزن، قناص) وبينزل معاك في الماتش.\nالمهام بقى فيها عدّاد حقيقي: قتلات وماتشات وانتصارات، وبيتحفظ.\nالأحداث فيها أخبار اللعبة.\nنظّفنا الخريطة من الصخور والأعمدة اللي كانت بتبقى لازقة في الكاميرا أول الماتش.",
- "changelog_en": "If you are coming from an older build: uninstall the old app first, then install this one from the link.\nLoadout works: pick your primary weapon (rifle, SMG, shotgun, sniper) and it starts the match with you.\nMissions now track real numbers: kills, matches and wins, saved between sessions.\nEvents shows the game's news.\nCleaned the map: no more rocks and columns stuck against the camera at match start.",
- "changelog": "If you are coming from an older build: uninstall the old app first, then install this one from the link.\nLoadout works: pick your primary weapon (rifle, SMG, shotgun, sniper) and it starts the match with you.\nMissions now track real numbers: kills, matches and wins, saved between sessions.\nEvents shows the game's news.\nCleaned the map: no more rocks and columns stuck against the camera at match start."
+ "changelog_ar": "v0.27:\n- شريط الاختبار اللي كان فوق في كل الشاشات اتشال خلاص، والاسم الافتراضي بقى \"لاعب\".\n- رقم النسخة تحت بقى بيتقري من البرنامج نفسه، فمش هيتأخر عن التحديث تاني.\n- كارت BATTLE ROYALE اتشال من اللوبي لحد ما الوضع يبقى جاهز نلعب بيه فعلاً.\n- عدّاد المهام بقى صح: 0 / 10 و 0 / 5 و 0 / 3.\n- أعمدة المعبد بقت حجر واحد فاتح مش شرايط متناوبة.",
+ "changelog_en": "v0.27:\n- The test bar that showed on every screen is gone; default player name is now \"Player\".\n- The version label under the lobby now reads from the build itself, so it can't drift again.\n- The BATTLE ROYALE card is removed from the lobby until the mode is actually playable.\n- Mission counters now read current / target: 0 / 10, 0 / 5, 0 / 3.\n- Temple colonnade is one stone tone now, no alternating stripes.",
+ "changelog": "v0.27:\n- The test bar that showed on every screen is gone; default player name is now \"Player\".\n- The version label under the lobby now reads from the build itself, so it can't drift again.\n- The BATTLE ROYALE card is removed from the lobby until the mode is actually playable.\n- Mission counters now read current / target: 0 / 10, 0 / 5, 0 / 3.\n- Temple colonnade is one stone tone now, no alternating stripes."
 }
