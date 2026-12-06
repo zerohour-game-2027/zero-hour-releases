@@ -1,26 +1,22 @@
 {
- "version_name": "0.27",
- "version_code": 28,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.27/ZeroHour-v0.27.apk",
- "sha256": "8d0bc8975e004b5b32540dd5cd16b8c6d3633ea900c9d304c3b45e25cf931dcd",
- "size_bytes": 28062987,
+ "version_name": "0.28",
+ "version_code": 29,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.28/ZeroHour-v0.28.apk",
+ "sha256": "f730326cab35452891666ab597cca152ac743bad70cf115491be8c30cdc0353e",
+ "size_bytes": 28014187,
  "notes_ar": [
-  "v0.27:",
-  "- شريط الاختبار اللي كان فوق في كل الشاشات اتشال خلاص، والاسم الافتراضي بقى \"لاعب\".",
-  "- رقم النسخة تحت بقى بيتقري من البرنامج نفسه، فمش هيتأخر عن التحديث تاني.",
-  "- كارت BATTLE ROYALE اتشال من اللوبي لحد ما الوضع يبقى جاهز نلعب بيه فعلاً.",
-  "- عدّاد المهام بقى صح: 0 / 10 و 0 / 5 و 0 / 3.",
-  "- أعمدة المعبد بقت حجر واحد فاتح مش شرايط متناوبة."
+  "v0.28:",
+  "- كارت ARENA بقى أكبر وصور الخرايط التلاتة بقت واضحة وتقدر تختار منها بسهولة.",
+  "- صورة الحساب فوق بقت نضيفة من غير الخلفية الرمادية، وشكلها بقى داخل الكادر مظبوط.",
+  "- اللوبي اتظبط بعد ما كارت BATTLE ROYALE اتشال، مفيش فراغ في النص."
  ],
  "notes_en": [
-  "v0.27:",
-  "- The test bar that showed on every screen is gone; default player name is now \"Player\".",
-  "- The version label under the lobby now reads from the build itself, so it can't drift again.",
-  "- The BATTLE ROYALE card is removed from the lobby until the mode is actually playable.",
-  "- Mission counters now read current / target: 0 / 10, 0 / 5, 0 / 3.",
-  "- Temple colonnade is one stone tone now, no alternating stripes."
+  "v0.28:",
+  "- The ARENA card is bigger and the three map thumbnails are large enough to read and pick from.",
+  "- The profile picture is cut out cleanly now, no grey box behind the head.",
+  "- Lobby spacing tidied after the BATTLE ROYALE card came out; no empty gap left behind."
  ],
- "changelog_ar": "v0.27:\n- شريط الاختبار اللي كان فوق في كل الشاشات اتشال خلاص، والاسم الافتراضي بقى \"لاعب\".\n- رقم النسخة تحت بقى بيتقري من البرنامج نفسه، فمش هيتأخر عن التحديث تاني.\n- كارت BATTLE ROYALE اتشال من اللوبي لحد ما الوضع يبقى جاهز نلعب بيه فعلاً.\n- عدّاد المهام بقى صح: 0 / 10 و 0 / 5 و 0 / 3.\n- أعمدة المعبد بقت حجر واحد فاتح مش شرايط متناوبة.",
- "changelog_en": "v0.27:\n- The test bar that showed on every screen is gone; default player name is now \"Player\".\n- The version label under the lobby now reads from the build itself, so it can't drift again.\n- The BATTLE ROYALE card is removed from the lobby until the mode is actually playable.\n- Mission counters now read current / target: 0 / 10, 0 / 5, 0 / 3.\n- Temple colonnade is one stone tone now, no alternating stripes.",
- "changelog": "v0.27:\n- The test bar that showed on every screen is gone; default player name is now \"Player\".\n- The version label under the lobby now reads from the build itself, so it can't drift again.\n- The BATTLE ROYALE card is removed from the lobby until the mode is actually playable.\n- Mission counters now read current / target: 0 / 10, 0 / 5, 0 / 3.\n- Temple colonnade is one stone tone now, no alternating stripes."
+ "changelog_ar": "v0.28:\n- كارت ARENA بقى أكبر وصور الخرايط التلاتة بقت واضحة وتقدر تختار منها بسهولة.\n- صورة الحساب فوق بقت نضيفة من غير الخلفية الرمادية، وشكلها بقى داخل الكادر مظبوط.\n- اللوبي اتظبط بعد ما كارت BATTLE ROYALE اتشال، مفيش فراغ في النص.",
+ "changelog_en": "v0.28:\n- The ARENA card is bigger and the three map thumbnails are large enough to read and pick from.\n- The profile picture is cut out cleanly now, no grey box behind the head.\n- Lobby spacing tidied after the BATTLE ROYALE card came out; no empty gap left behind.",
+ "changelog": "v0.28:\n- The ARENA card is bigger and the three map thumbnails are large enough to read and pick from.\n- The profile picture is cut out cleanly now, no grey box behind the head.\n- Lobby spacing tidied after the BATTLE ROYALE card came out; no empty gap left behind."
 }
