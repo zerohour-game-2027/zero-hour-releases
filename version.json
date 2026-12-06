@@ -1,15 +1,15 @@
 {
- "version_name": "v0.66",
- "version_code": 67,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.66/ZeroHour-v0.66.apk",
- "sha256": "96064c984b09e5ce670347efc0008b4a8fe7aee61054f76f938a8c448432cdd7",
- "size_bytes": 29614619,
+ "version_name": "v0.67",
+ "version_code": 68,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.67/ZeroHour-v0.67.apk",
+ "sha256": "8f8dc6563a78bc38a1cd100cad17b2c5718f2208ab4cccb4691c0254ad947534",
+ "size_bytes": 29618715,
  "notes_ar": [
-  "سجل القتل في الماتش بقى 4 سطور بدل 5، فمبقاش يغطي على زرار القفز.",
-  "انفجار القنبلة بقى شعلة نار بشرر وغبار، بدل كورة صفرا سادة."
+  "شريط الصحة بقى ينقص أول ما تاخد ضربة. قبل كده كان ساعات يفضل مليان لحد ما تضرب نار.",
+  "انفجار القنبلة بقى أصغر وأنضف، ومبقاش يغطي نص الشاشة لما تنفجر قريب منك."
  ],
  "notes_en": [
-  "The kill feed keeps 4 lines instead of 5, so it no longer lands on the jump button's label.",
-  "Grenade blasts now flash, burn out and kick up dust instead of one flat yellow ball."
+  "The health bar now drops on the hit you take; it could stay full until you fired or reloaded.",
+  "Grenade blasts are smaller and cleaner up close instead of covering half the screen."
  ]
 }
