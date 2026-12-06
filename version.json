@@ -1,20 +1,20 @@
 {
- "version_name": "v0.56",
- "version_code": 57,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.56/ZeroHour-v0.56.apk",
- "sha256": "36579be43d64fdb1cd305ca9c5009e45d447abb70d4bdfd668388cfecb4c21d1",
+ "version_name": "0.57",
+ "version_code": 58,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.57/ZeroHour-v0.57.apk",
+ "sha256": "26739edc0db723bfe79c04349107ba8979d5198f1703f3c0de5dcf1c91cab7d0",
  "size_bytes": 28392152,
  "notes_ar": [
   "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-  "• في الإعدادات بقى فيه «تقرير الجهاز»: بيوريك رقم البناء، وموديل الموبايل، وإصدار أندرويد، ومقاس الشاشة، وكرت الرسوم، والرام. لو حصلت أي مشكلة، افتحه واقرأ اللي فيه.",
-  "• وفي الإعدادات كمان «معدل الإطارات»: لما تشغّله بيوريك الـ FPS الحالي، وأقل 1% في آخر 10 ثواني، وعدد الرسمات في الفريم. مقفول افتراضياً، ولما يكون مقفول مش بياخد أي فريمات."
+  "• صفحة «تقرير الجهاز» اتظبطت: أسماء الحقول عربية واضحة (الإصدار، الجهاز، أندرويد، الشاشة، كرت الشاشة، الرام، الوضع)، والقيم بقت في عمود لوحدها عشان مفيش حاجة تدخل في حاجة.",
+  "• رقم الإصدار في الصفحة بقى هو نفسه رقم البناء اللي في اللوبي بالظبط."
  ],
  "notes_en": [
   "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-  "• Settings now has THIS PHONE: the build number, phone model, Android version, screen size, GPU and RAM. If anything goes wrong, open it and read us what it says.",
-  "• Settings also has FRAME RATE: turn it on to see current FPS, the 1% low over the last 10 seconds, and draw calls per frame. Off by default, and it costs nothing while it is off."
+  "• THIS PHONE cleaned up: field names read properly in Arabic, and values sit in their own column so nothing runs into anything else.",
+  "• The build number on that screen is the same one the lobby chip shows."
  ],
- "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• في الإعدادات بقى فيه «تقرير الجهاز»: بيوريك رقم البناء، وموديل الموبايل، وإصدار أندرويد، ومقاس الشاشة، وكرت الرسوم، والرام. لو حصلت أي مشكلة، افتحه واقرأ اللي فيه.\n• وفي الإعدادات كمان «معدل الإطارات»: لما تشغّله بيوريك الـ FPS الحالي، وأقل 1% في آخر 10 ثواني، وعدد الرسمات في الفريم. مقفول افتراضياً، ولما يكون مقفول مش بياخد أي فريمات.",
- "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Settings now has THIS PHONE: the build number, phone model, Android version, screen size, GPU and RAM. If anything goes wrong, open it and read us what it says.\n• Settings also has FRAME RATE: turn it on to see current FPS, the 1% low over the last 10 seconds, and draw calls per frame. Off by default, and it costs nothing while it is off.",
- "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Settings now has THIS PHONE: the build number, phone model, Android version, screen size, GPU and RAM. If anything goes wrong, open it and read us what it says.\n• Settings also has FRAME RATE: turn it on to see current FPS, the 1% low over the last 10 seconds, and draw calls per frame. Off by default, and it costs nothing while it is off."
+ "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• صفحة «تقرير الجهاز» اتظبطت: أسماء الحقول عربية واضحة (الإصدار، الجهاز، أندرويد، الشاشة، كرت الشاشة، الرام، الوضع)، والقيم بقت في عمود لوحدها عشان مفيش حاجة تدخل في حاجة.\n• رقم الإصدار في الصفحة بقى هو نفسه رقم البناء اللي في اللوبي بالظبط.",
+ "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• THIS PHONE cleaned up: field names read properly in Arabic, and values sit in their own column so nothing runs into anything else.\n• The build number on that screen is the same one the lobby chip shows.",
+ "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• THIS PHONE cleaned up: field names read properly in Arabic, and values sit in their own column so nothing runs into anything else.\n• The build number on that screen is the same one the lobby chip shows."
 }
