@@ -1,19 +1,17 @@
 {
-  "version_name": "v0.90",
-  "version_code": 83,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.90/ZeroHour-v0.90.apk",
-  "sha256": "6084cc9052190ef8919a6dabfd8dbcf244f9ad96f0f70ca5a22588ba50b0be47",
+  "version_name": "v0.92",
+  "version_code": 84,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.92/ZeroHour-v0.92.apk",
+  "sha256": "cc270262a08b346afa75c085381bb697e1874f2e8fbd01f7b7a89a2e8adaf8fd",
   "size_bytes": 29659675,
   "notes_ar": [
-    "البوتات بقت تلات مستويات: مبتدئ ومتوسط ومحترف، والمحترف بيرجع لورا لما يتصاب",
-    "اختار الصعوبة من اللوبي: سهل أو عادي أو صعب، واللعبة بتفتكر اختيارك",
-    "الهدف بقى ظاهر فوق جنب الوقت وانت بتلعب",
+    "البوتات بقت بتشتغل كفريق: بتدور على ساتر لما تتصاب",
+    "فيه بوتات بتلف من الجنب بدل ما تمشي في نص الشارع، وبيكملوا على العدو المصاب مع بعض",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Bots now come in three tiers: rookie, regular and veteran; veterans fall back when hurt",
-    "Pick difficulty in the lobby: easy, normal or hard, remembered next time",
-    "The kill target now shows under the clock during a match",
+    "Bots now work as a team: they take cover when hit",
+    "Some flank wide instead of walking straight down the lane, and they finish a hurt enemy together",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
