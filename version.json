@@ -1,23 +1,23 @@
 {
- "version_name": "v0.59",
- "version_code": 60,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.59/ZeroHour-v0.59.apk",
- "sha256": "294a7ffb5247831d5f248287bde40b967fa7b9eff86d6d5902c9005435b5fb4a",
- "size_bytes": 27269895,
+ "version_name": "v0.60",
+ "version_code": 61,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.60/ZeroHour-v0.60.apk",
+ "sha256": "1b7cf7318bb193b39c1fc167f6e80a300df68839653e1d432ab4d06188b85ac0",
+ "size_bytes": 29597802,
  "notes_ar": [
-  "التحديث بيتثبت من جوه اللعبة فوق النسخة القديمة، مش محتاج تمسح حاجة.",
-  "الشريط الأبيض اللي كان واقف في نص الطريق اتشال.",
-  "لما تتضرب، الحمرة بقت على الأطراف بس والنص بيفضل واضح.",
-  "أول ثانيتين في الماتش مفيش ضرر عليك، والبوتات بتضرب عادي.",
-  "علامة العدو بقت سهم برتقالي فوق دماغه بدل الكورة.",
-  "اللف بقى أسرع، والتصويب أبطأ من اللف العادي، وفيه إعداد بطيء دقيق."
+  "صوت كل سلاح بقى تسجيله الحقيقي، مش صوت واحد متكرر على كل الأسلحة.",
+  "ضرب البوتات وخطواتهم بقت جاية من مكانهم، تسمعها يمين وشمال.",
+  "أصوات الضربة والموت والانفجار بقت تسجيلات حقيقية.",
+  "العد التنازلي قبل الماتش بقى 3-2-1 ويلا، والوقت بيقف لحد ما يخلص.",
+  "فيه ريح خفيفة في الخلفية بتحس بيها في الساحة.",
+  "كل الأصوات في اللعبة ليها مصدر وترخيص مكتوب جوه اللعبة."
  ],
  "notes_en": [
-  "Updates install from inside the game over your current copy. Nothing to delete.",
-  "The white bar standing in the middle of the lane is gone.",
-  "Taking a hit now reddens the edges of the screen only; the middle stays clear.",
-  "No damage in the first two seconds of a match; the bots still fire.",
-  "Enemies are marked with an orange chevron above the head instead of a ball.",
-  "Looking is faster, aiming turns slower than hip fire, and there is a slow precision setting."
+  "Every weapon now has its own recorded sound instead of one shared shot.",
+  "Bot fire and footsteps come from where they are, so you hear them left and right.",
+  "Hits, death and the grenade blast are real recordings now.",
+  "The pre-match countdown counts 3-2-1 then GO, and the clock waits for it.",
+  "A light wind sits under the match.",
+  "Every sound in the game has its source and licence written inside it."
  ]
 }
