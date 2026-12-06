@@ -1,20 +1,20 @@
 {
- "version_name": "0.46",
- "version_code": 47,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.46/ZeroHour-v0.46.apk",
- "sha256": "89898d747ce3fac138ec8a00b42287f2aa6bfd19833953d7f9304109dbba4be7",
- "size_bytes": 28379721,
- "notes_ar": [
-  "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-  "• شاشة النتيجة بقت تقول \"قتلاتك\" و\"موتك\" بدل \"قتلى\".",
-  "• اللاعب بقى بيبدأ قريب من خط النار، فالأعداء بيوصلوله بدل ما يقف يتفرج."
- ],
- "notes_en": [
-  "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-  "• The results screen now says \"your kills\" and \"your deaths\" instead of the wrong kill label.",
-  "• You now start close to the contact line, so enemies actually reach you instead of you watching the fight from behind."
- ],
- "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• شاشة النتيجة بقت تقول \"قتلاتك\" و\"موتك\" بدل \"قتلى\".\n• اللاعب بقى بيبدأ قريب من خط النار، فالأعداء بيوصلوله بدل ما يقف يتفرج.",
- "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• The results screen now says \"your kills\" and \"your deaths\" instead of the wrong kill label.\n• You now start close to the contact line, so enemies actually reach you instead of you watching the fight from behind.",
- "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• The results screen now says \"your kills\" and \"your deaths\" instead of the wrong kill label.\n• You now start close to the contact line, so enemies actually reach you instead of you watching the fight from behind."
+  "version_name": "v0.46",
+  "version_code": 47,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.46/ZeroHour-v0.46.apk",
+  "sha256": "89898d747ce3fac138ec8a00b42287f2aa6bfd19833953d7f9304109dbba4be7",
+  "size_bytes": 28379721,
+  "notes_ar": [
+    "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
+    "• شاشة النتيجة بقت تقول \"قتلاتك\" و\"موتك\" بدل \"قتلى\".",
+    "• اللاعب بقى بيبدأ قريب من خط النار، فالأعداء بيوصلوله بدل ما يقف يتفرج."
+  ],
+  "notes_en": [
+    "• If you are installing over an older copy, uninstall the game first, then install fresh.",
+    "• The results screen now says \"your kills\" and \"your deaths\" instead of the wrong kill label.",
+    "• You now start close to the contact line, so enemies actually reach you instead of you watching the fight from behind."
+  ],
+  "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• شاشة النتيجة بقت تقول \"قتلاتك\" و\"موتك\" بدل \"قتلى\".\n• اللاعب بقى بيبدأ قريب من خط النار، فالأعداء بيوصلوله بدل ما يقف يتفرج.",
+  "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• The results screen now says \"your kills\" and \"your deaths\" instead of the wrong kill label.\n• You now start close to the contact line, so enemies actually reach you instead of you watching the fight from behind.",
+  "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• The results screen now says \"your kills\" and \"your deaths\" instead of the wrong kill label.\n• You now start close to the contact line, so enemies actually reach you instead of you watching the fight from behind."
 }
