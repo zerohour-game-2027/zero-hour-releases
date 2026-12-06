@@ -1,18 +1,22 @@
 {
- "version_name": "0.40",
- "version_code": 41,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.40/ZeroHour-v0.40.apk",
- "sha256": "6c86a2bd8db3623092ed063cff9eba339fbed14a938a3a78092a937eaec37047",
- "size_bytes": 28022379,
+ "version_name": "0.41",
+ "version_code": 42,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.41/ZeroHour-v0.41.apk",
+ "sha256": "5302da68a7e0cb3cfea4cbe1b71f8ab2423135f9e75603269668957861de4cd5",
+ "size_bytes": 28465737,
  "notes_ar": [
   "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة",
-  "قائمة الإعدادات بقت تفتح تحت زرار الترس مش على الناحية التانية"
+  "صوت: طلقات البوتات، انفجار القنابل، الإصابة والموت، ريح في الخريطة، وأزرار اللوبي بقت بتصوّت",
+  "زر إيقاف مؤقت: استكمال أو خروج للقائمة، وزرار الرجوع في الموبايل بيفتح الإيقاف",
+  "أسماء البوتات البعيدة بقت تختفي بدل ما تتلخبط فوق بعض"
  ],
  "notes_en": [
   "If the app is already installed, uninstall it, then install this build",
-  "Settings menu now opens under the gear button instead of the far side of the screen"
+  "Sound: bot gunfire, grenade blasts, getting hit and dying, desert wind, and lobby button clicks",
+  "Pause button with resume or quit to lobby; the phone back button opens pause",
+  "Distant bot name tags fade out instead of stacking into an unreadable mess"
  ],
- "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nقائمة الإعدادات بقت تفتح تحت زرار الترس مش على الناحية التانية",
- "changelog_en": "If the app is already installed, uninstall it, then install this build\nSettings menu now opens under the gear button instead of the far side of the screen",
- "changelog": "If the app is already installed, uninstall it, then install this build\nSettings menu now opens under the gear button instead of the far side of the screen"
+ "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nصوت: طلقات البوتات، انفجار القنابل، الإصابة والموت، ريح في الخريطة، وأزرار اللوبي بقت بتصوّت\nزر إيقاف مؤقت: استكمال أو خروج للقائمة، وزرار الرجوع في الموبايل بيفتح الإيقاف\nأسماء البوتات البعيدة بقت تختفي بدل ما تتلخبط فوق بعض",
+ "changelog_en": "If the app is already installed, uninstall it, then install this build\nSound: bot gunfire, grenade blasts, getting hit and dying, desert wind, and lobby button clicks\nPause button with resume or quit to lobby; the phone back button opens pause\nDistant bot name tags fade out instead of stacking into an unreadable mess",
+ "changelog": "If the app is already installed, uninstall it, then install this build\nSound: bot gunfire, grenade blasts, getting hit and dying, desert wind, and lobby button clicks\nPause button with resume or quit to lobby; the phone back button opens pause\nDistant bot name tags fade out instead of stacking into an unreadable mess"
 }
