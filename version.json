@@ -1,18 +1,18 @@
 {
- "version_name": "0.38",
- "version_code": 39,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.38/ZeroHour-v0.38.apk",
- "sha256": "a40e3c573111de6f2f009428bfb45d482ca080107faf2fdaafc07bdb985454fb",
+ "version_name": "0.39",
+ "version_code": 40,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.39/ZeroHour-v0.39.apk",
+ "sha256": "f3665d8293994c46ca835db382b384c4bbff7309c0ec77a94e26e0550ac2fc1c",
  "size_bytes": 28022379,
  "notes_ar": [
   "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة",
-  "التطبيق بقى يشوف التحديث الجديد على طول بدل ما يستنى دقايق"
+  "تصحيح: شلت سطر غلط من قائمة الأحداث"
  ],
  "notes_en": [
   "If the app is already installed, uninstall it, then install this build",
-  "The app now picks up a new update immediately instead of waiting a few minutes"
+  "Correction: removed a wrong line from the events list"
  ],
- "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nالتطبيق بقى يشوف التحديث الجديد على طول بدل ما يستنى دقايق",
- "changelog_en": "If the app is already installed, uninstall it, then install this build\nThe app now picks up a new update immediately instead of waiting a few minutes",
- "changelog": "If the app is already installed, uninstall it, then install this build\nThe app now picks up a new update immediately instead of waiting a few minutes"
+ "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nتصحيح: شلت سطر غلط من قائمة الأحداث",
+ "changelog_en": "If the app is already installed, uninstall it, then install this build\nCorrection: removed a wrong line from the events list",
+ "changelog": "If the app is already installed, uninstall it, then install this build\nCorrection: removed a wrong line from the events list"
 }
