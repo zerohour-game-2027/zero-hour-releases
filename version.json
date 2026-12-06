@@ -1,18 +1,18 @@
 {
- "version_name": "0.37",
- "version_code": 38,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.37/ZeroHour-v0.37.apk",
- "sha256": "b368dd8d4d2b965d0b0aca00a687584bfba36fa6dc19122bf805d0a6e6540cc4",
+ "version_name": "0.38",
+ "version_code": 39,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.38/ZeroHour-v0.38.apk",
+ "sha256": "a40e3c573111de6f2f009428bfb45d482ca080107faf2fdaafc07bdb985454fb",
  "size_bytes": 28022379,
  "notes_ar": [
   "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة",
-  "نافذة التحديث بقت متوازنة: الملاحظات في النص مش فوق"
+  "التطبيق بقى يشوف التحديث الجديد على طول بدل ما يستنى دقايق"
  ],
  "notes_en": [
   "If the app is already installed, uninstall it, then install this build",
-  "Update dialog is balanced: notes are centred instead of leaving dead space"
+  "The app now picks up a new update immediately instead of waiting a few minutes"
  ],
- "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nنافذة التحديث بقت متوازنة: الملاحظات في النص مش فوق",
- "changelog_en": "If the app is already installed, uninstall it, then install this build\nUpdate dialog is balanced: notes are centred instead of leaving dead space",
- "changelog": "If the app is already installed, uninstall it, then install this build\nUpdate dialog is balanced: notes are centred instead of leaving dead space"
+ "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nالتطبيق بقى يشوف التحديث الجديد على طول بدل ما يستنى دقايق",
+ "changelog_en": "If the app is already installed, uninstall it, then install this build\nThe app now picks up a new update immediately instead of waiting a few minutes",
+ "changelog": "If the app is already installed, uninstall it, then install this build\nThe app now picks up a new update immediately instead of waiting a few minutes"
 }
