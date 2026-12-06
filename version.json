@@ -1,20 +1,20 @@
 {
-  "version_name": "v0.51",
-  "version_code": 52,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.51/ZeroHour-v0.51.apk",
-  "sha256": "183ab9414cd36e2f13f1370781f187cce37aad10be904b1e1c26c708163e95d4",
-  "size_bytes": 28388056,
-  "notes_ar": [
-    "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-    "• في الإعدادات بقى فيه حساسية التصويب (بطيئة / عادية / سريعة) ومساعدة التصويب (مقفولة / خفيفة / متوسطة / قوية).",
-    "• مساعدة التصويب الافتراضية متوسطة: بتشد إيدك ناحية العدو لو كان قريب منك في مجال ضيق."
-  ],
-  "notes_en": [
-    "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-    "• Settings now has aim sensitivity (slow / normal / fast) and aim assist (off / light / medium / strong).",
-    "• Aim assist defaults to medium: it pulls your aim toward an enemy only when he is close to your crosshair."
-  ],
-  "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• في الإعدادات بقى فيه حساسية التصويب (بطيئة / عادية / سريعة) ومساعدة التصويب (مقفولة / خفيفة / متوسطة / قوية).\n• مساعدة التصويب الافتراضية متوسطة: بتشد إيدك ناحية العدو لو كان قريب منك في مجال ضيق.",
-  "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Settings now has aim sensitivity (slow / normal / fast) and aim assist (off / light / medium / strong).\n• Aim assist defaults to medium: it pulls your aim toward an enemy only when he is close to your crosshair.",
-  "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Settings now has aim sensitivity (slow / normal / fast) and aim assist (off / light / medium / strong).\n• Aim assist defaults to medium: it pulls your aim toward an enemy only when he is close to your crosshair."
+ "version_name": "0.52",
+ "version_code": 53,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.52/ZeroHour-v0.52.apk",
+ "sha256": "a739b8473fba2ac0394797b408af29041d75cd6a0dab132a6c596a4786e853ba",
+ "size_bytes": 28388056,
+ "notes_ar": [
+  "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
+  "• تصحيح العربية في اللوبي والإعدادات: زرار اللغة بقى مكتوب عليه «العربية / English»، وعدّادات العملة بقت مسمّاة «ذهب» و«نقاط».",
+  "• كبّرنا خط أزرار القائمة والإعدادات عشان النقط والحروف تبان صح على الموبايل، وصلّحنا غلطة إملائية في سجل التحديثات."
+ ],
+ "notes_en": [
+  "• If you are installing over an older copy, uninstall the game first, then install fresh.",
+  "• Arabic pass on the lobby and settings: the language button now reads العربية / English, and the currency counters are labelled GOLD and PTS.",
+  "• Larger type on menu and settings buttons so dots and letters read correctly on a phone, plus a spelling fix in the changelog."
+ ],
+ "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• تصحيح العربية في اللوبي والإعدادات: زرار اللغة بقى مكتوب عليه «العربية / English»، وعدّادات العملة بقت مسمّاة «ذهب» و«نقاط».\n• كبّرنا خط أزرار القائمة والإعدادات عشان النقط والحروف تبان صح على الموبايل، وصلّحنا غلطة إملائية في سجل التحديثات.",
+ "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Arabic pass on the lobby and settings: the language button now reads العربية / English, and the currency counters are labelled GOLD and PTS.\n• Larger type on menu and settings buttons so dots and letters read correctly on a phone, plus a spelling fix in the changelog.",
+ "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Arabic pass on the lobby and settings: the language button now reads العربية / English, and the currency counters are labelled GOLD and PTS.\n• Larger type on menu and settings buttons so dots and letters read correctly on a phone, plus a spelling fix in the changelog."
 }
