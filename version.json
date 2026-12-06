@@ -1,21 +1,19 @@
 {
-  "version_name": "v1.30",
-  "version_code": 93,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.30/ZeroHour-v1.30.apk",
-  "sha256": "d8297c6b3d66f57564181b8dc950bca8836b69c5e9c395b2a3126333b4d333fd",
+  "version_name": "v1.34",
+  "version_code": 94,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.34/ZeroHour-v1.34.apk",
+  "sha256": "1b64dfe37739be1b398c76b84d1a08889200df10dd12faf9b32e9e6a75eeaecf",
   "size_bytes": 29684386,
   "notes_ar": [
-    "القلعة اتظبطت: الأرضية أغمق، وبلوكات التغطية بقى ليها لون مختلف عشان تفرقها بنظرة، والشمس اتهدّت فمش حارقة",
-    "المنارة بقت برج لوحده جانب الجامع بقاعدة وشرفة، مش ماسورة طالعة من القبة، وكروت الخرايط أسماءها مش لازقة في الحد",
-    "أسماء اللاعبين على الجنود بتختفي لما يكون ورا حيطة، ومفيش اسمين متشابهين في نفس الماتش",
-    "شريط الصحة بيتعبى من اليمين، والنتيجة بقت «إنت كام — الخصم كام»، واسمك ورتبتك ظاهرين طول الماتش وعلى كارت النهاية",
+    "كارت النهاية بقى يقول «مهمة مكتملة: قتلات» بدل كلمتين ملزوقين",
+    "التغذية بقت على خلفية غامقة تتقرأ على أي حيطة أو سما",
+    "شريط التقدم في اللوبي مش بيعرض رقم مستوى جاي وانت خلاص في مشير",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "The Citadel is fixed: darker floor, cover blocks in their own colour so cover reads at a glance, and the sun pulled back",
-    "The minaret is its own tower beside the mosque with a base and a balcony, not a pipe through the dome, and card labels sit clear of the border",
-    "Nameplates hide when the man is behind a wall, and no two soldiers in a match share a name",
-    "The health bar fills from the right, the score names both sides, and your name and rank show all match and on the end card",
+    "The end card names the mission as a phrase instead of two words dropped together",
+    "The kill feed sits on a dark backing so it reads over any wall or sky",
+    "The lobby no longer shows a next-level number once you are at the top rank",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
