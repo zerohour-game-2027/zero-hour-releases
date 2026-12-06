@@ -1,15 +1,15 @@
 {
- "version_name": "v0.67",
- "version_code": 68,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.67/ZeroHour-v0.67.apk",
- "sha256": "8f8dc6563a78bc38a1cd100cad17b2c5718f2208ab4cccb4691c0254ad947534",
- "size_bytes": 29618715,
+ "version_name": "v0.68",
+ "version_code": 69,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.68/ZeroHour-v0.68.apk",
+ "sha256": "67db5b390b45e17cd01d19e501ef1656974d5a063909b2043baaa7e2ccae0f9e",
+ "size_bytes": 29631003,
  "notes_ar": [
-  "شريط الصحة بقى ينقص أول ما تاخد ضربة. قبل كده كان ساعات يفضل مليان لحد ما تضرب نار.",
-  "انفجار القنبلة بقى أصغر وأنضف، ومبقاش يغطي نص الشاشة لما تنفجر قريب منك."
+  "شريط الصحة خرج من صندوق الذخيرة وبقى لوحده بعلامة صليب، فمبقاش يتلخبط مع عدد الرصاص.",
+  "حلقة الانفجار بقت رفيعة وسريعة، مش دايرة كبيرة مرسومة على الرمل."
  ],
  "notes_en": [
-  "The health bar now drops on the hit you take; it could stay full until you fired or reloaded.",
-  "Grenade blasts are smaller and cleaner up close instead of covering half the screen."
+  "The health bar has its own plate with a cross, so it no longer reads as ammunition.",
+  "The blast's ground ring is thin and gone in a blink instead of a big circle painted on the sand."
  ]
 }
