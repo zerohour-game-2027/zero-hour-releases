@@ -1,15 +1,17 @@
 {
- "version_name": "v0.63",
- "version_code": 64,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.63/ZeroHour-v0.63.apk",
- "sha256": "7bdeaee6588789efbb3a54000c0d468904db2a493483897c98bf2acf46d5c433",
- "size_bytes": 29606137,
+ "version_name": "v0.64",
+ "version_code": 65,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.64/ZeroHour-v0.64.apk",
+ "sha256": "3caff70d68a40b36f83a9c2d5db84079c0870691905c3951ae1a54a69ade1f3f",
+ "size_bytes": 29610376,
  "notes_ar": [
-  "سجل القتل بقى تحت أزرار الشمال العليا، مش تحتها، فبقى مقروء.",
-  "اتظبطت شاشة نهاية الماتش وأسماء البوتات اللي بتصغر مع البعد (كانت في 0.62 كمان)."
+  "لما تموت، السلاح بينزل من إيدك والكاميرا بتميل، وبعد الرجوع كل حاجة ترجع زي ما كانت.",
+  "بترجع بقنابلك كمان، مش الرصاص بس.",
+  "الدخول كزائر بقى يوصل للعبة، كان بيفضل واقف على شاشة التسجيل."
  ],
  "notes_en": [
-  "The kill feed now sits below the top-left buttons instead of underneath them, so it reads.",
-  "End screen and distance-scaled bot name tags are in, as in 0.62."
+  "When you die the weapon drops out of view and the camera slumps; the respawn puts both back.",
+  "You come back with your grenades as well, not just a full magazine.",
+  "Continue as guest now reaches the game; it used to stay stuck on the sign-in screen."
  ]
 }
