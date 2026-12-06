@@ -1,19 +1,21 @@
 {
-  "version_name": "v1.06",
-  "version_code": 88,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.06/ZeroHour-v1.06.apk",
-  "sha256": "5a053bd733f8c611c1901cae9e052c30fc62c49716ad882ba0e41faccc737a5e",
+  "version_name": "v1.14",
+  "version_code": 89,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.14/ZeroHour-v1.14.apk",
+  "sha256": "49db1a7afccab7662e8187d3adc79e77f0339bb0ad0f61ca6269b3762f8117ca",
   "size_bytes": 29672098,
   "notes_ar": [
-    "سلاح جديد: رشاش ثقيل، مخزن 60 طلقة، ارتداد أقوى من الرشاش الآلي، وتبديل أبطأ",
-    "مجسم السلاح متعمل جوه اللعبة نفسها، مش موديل مشترى",
-    "تقدر تختاره من شاشة التجهيز، وفي الماتش زرار 5",
+    "هوية مصرية: كل مستوى بقى ليه رتبة مصرية، من جندي لعقيد، وبتشوفها في اللوبي مكان الرقم",
+    "لما تترقى، كارت نهاية الماتش بيقولك رتبتك الجديدة",
+    "اسم اللعبة بالعربي «ساعة الصفر» بقى تحت اللوجو في اللوبي",
+    "الرشاش الثقيل بيستخدم تسجيل صوت الرشاش الآلي، ومكتوب في قائمة الحقوق",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "New weapon: an LMG with a 60-round drum, heavier recoil than the rifle, and a slower swap",
-    "Its model is built inside the game itself, not a bought asset",
-    "Pick it in the loadout screen; in a match it is slot 5",
+    "Egyptian identity: every level now has an Egyptian rank, from soldier to colonel, shown in the lobby where the bare number used to be",
+    "On promotion, the end card tells you your new rank",
+    "The Arabic name, ساعة الصفر, now sits under the logo in the lobby",
+    "The LMG uses the rifle's sound recording, and the credits list now says so",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
