@@ -1,19 +1,21 @@
 {
-  "version_name": "v1.34",
-  "version_code": 94,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.34/ZeroHour-v1.34.apk",
-  "sha256": "1b64dfe37739be1b398c76b84d1a08889200df10dd12faf9b32e9e6a75eeaecf",
-  "size_bytes": 29684386,
+  "version_name": "v1.38",
+  "version_code": 95,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.38/ZeroHour-v1.38.apk",
+  "sha256": "8381b022f186be48f551da1af88eeebcafa6c25eb8f2173f2acdb1d685da63e0",
+  "size_bytes": 29688482,
   "notes_ar": [
-    "كارت النهاية بقى يقول «مهمة مكتملة: قتلات» بدل كلمتين ملزوقين",
-    "التغذية بقت على خلفية غامقة تتقرأ على أي حيطة أو سما",
-    "شريط التقدم في اللوبي مش بيعرض رقم مستوى جاي وانت خلاص في مشير",
+    "سطر المهمة بقى جملة فيها الرقم: «مهمة مكتملة: 25 قتلات في ماتش واحد»، ولو خلصت أكتر من مرحلة في ماتش واحد بيظهر أعلى مرحلة مرة واحدة",
+    "صناديق أسماء الجنود بتختفي لو ورا حيطة أو بعيدة، ولو اتنين واقفين جنب بعض بيظهر أقربهم بس",
+    "البوتات بتلف حوالين العوائق بدل ما تزنق فيها",
+    "المستوى بيتوقف عند مشير بدل ما يطلع مستوى من غير رتبة",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "The end card names the mission as a phrase instead of two words dropped together",
-    "The kill feed sits on a dark backing so it reads over any wall or sky",
-    "The lobby no longer shows a next-level number once you are at the top rank",
+    "The mission line is a sentence with the number in it, and a match that clears several tiers shows the highest one once",
+    "Nameplates hide behind walls and at long range, and only the nearer plate shows when two men stand together",
+    "Bots steer around obstacles instead of jamming against them",
+    "The level stops at the top rank instead of going past it",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
