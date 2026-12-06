@@ -1,20 +1,20 @@
 {
- "version_name": "v0.54",
- "version_code": 55,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.54/ZeroHour-v0.54.apk",
- "sha256": "7dd0169d0c6027750016cd9a28d21bc1eee778a4be0c05f3226af248320beb7f",
+ "version_name": "0.55",
+ "version_code": 56,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.55/ZeroHour-v0.55.apk",
+ "sha256": "790a539e58bb415caf9a487bff5fc1e3ec3b5928be33eb6babd3e80af7fc921f",
  "size_bytes": 28392152,
  "notes_ar": [
   "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-  "• كل الأرقام في اللعبة بقت بالأرقام اللاتينية (1 2 3) زي الخرايط والعدادات، وشارة الساحة بقت «أرينا 5 ضد 5».",
-  "• رقم الإصدار اللي تحت في اللوبي بقى بيوري النسخة والكود مع بعض (v0.54 (55))، عشان تعرف بالظبط انت على أي بناء."
+  "• أسماء اللاعبين فوق راس الجندي بقت أعلى شوية وبقت تختفي لما العدو يقرب منك أكتر من 10 متر، عشان متبقاش في وشك في الخناقة القريبة.",
+  "• اسم السلاح في لوحة الذخيرة بقى جوه اللوحة وبقى واضح، وبندقية الآلي بقت مكتوبة «رشاش آلي»."
  ],
  "notes_en": [
   "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-  "• All numbers in the game now use Latin digits (1 2 3), matching the maps and counters; the arena badge reads أرينا 5 ضد 5.",
-  "• The version chip on the lobby now shows both the version and the build code (v0.54 (55)), so it always tells you exactly which build you are on."
+  "• Player names now sit higher above the soldier and fade out when an enemy is closer than 10 metres, so they stop sitting in your face in a close fight.",
+  "• The weapon name in the ammo panel now sits inside the panel and reads clearly; the rifle class is named رشاش آلي."
  ],
- "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• كل الأرقام في اللعبة بقت بالأرقام اللاتينية (1 2 3) زي الخرايط والعدادات، وشارة الساحة بقت «أرينا 5 ضد 5».\n• رقم الإصدار اللي تحت في اللوبي بقى بيوري النسخة والكود مع بعض (v0.54 (55))، عشان تعرف بالظبط انت على أي بناء.",
- "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• All numbers in the game now use Latin digits (1 2 3), matching the maps and counters; the arena badge reads أرينا 5 ضد 5.\n• The version chip on the lobby now shows both the version and the build code (v0.54 (55)), so it always tells you exactly which build you are on.",
- "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• All numbers in the game now use Latin digits (1 2 3), matching the maps and counters; the arena badge reads أرينا 5 ضد 5.\n• The version chip on the lobby now shows both the version and the build code (v0.54 (55)), so it always tells you exactly which build you are on."
+ "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• أسماء اللاعبين فوق راس الجندي بقت أعلى شوية وبقت تختفي لما العدو يقرب منك أكتر من 10 متر، عشان متبقاش في وشك في الخناقة القريبة.\n• اسم السلاح في لوحة الذخيرة بقى جوه اللوحة وبقى واضح، وبندقية الآلي بقت مكتوبة «رشاش آلي».",
+ "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Player names now sit higher above the soldier and fade out when an enemy is closer than 10 metres, so they stop sitting in your face in a close fight.\n• The weapon name in the ammo panel now sits inside the panel and reads clearly; the rifle class is named رشاش آلي.",
+ "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Player names now sit higher above the soldier and fade out when an enemy is closer than 10 metres, so they stop sitting in your face in a close fight.\n• The weapon name in the ammo panel now sits inside the panel and reads clearly; the rifle class is named رشاش آلي."
 }
