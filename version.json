@@ -1,28 +1,22 @@
 {
- "version_name": "0.23",
- "version_code": 24,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.23/ZeroHour-v0.23.apk",
- "sha256": "6a9421f9ccfe40ee878051c952a752385e89b48e5c403d606a0e006e28f5536b",
- "size_bytes": 27763004,
+ "version_name": "0.24",
+ "version_code": 25,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.24/ZeroHour-v0.24.apk",
+ "sha256": "369662e26c226938b09cceb068de460eaf6790883c172215bd55b597554be802",
+ "size_bytes": 28046603,
  "notes_ar": [
-  "شاشة الفوز بقت نضيفة: مفيش أزرار ولا أسماء ولا عداد ذخيرة، بس النتيجة وزرارين.",
-  "اختيار الشخصيات اتشال خلاص، والصور اللي كانت فيه خرجت من اللعبة.",
-  "صور البروفايل وكروت الأطوار خرجت، ومكانها بقى لون بسيط.",
-  "زرار باتل رويال بقى \"قريباً\" بدل زرارين ملهمش معنى.",
-  "الجندي في اللوبي بقى واقف قدامك وبيبص على الكاميرا.",
-  "العدو بقى بيقتلك في حوالي ١٠ ثواني بدل ٤، ودقته بتقل مع المسافة.",
-  "لو التطبيق عندك من نسخة أقدم، امسحه ونزّل النسخة دي من جديد."
+  "لو عندك النسخة القديمة: شيل التطبيق القديم الأول ثم نزّل النسخة الجديدة من اللينك.",
+  "اللوبي بقى فيه جندي واقف قدام الكروت، وشكله من قدام واضح: النظارة والقناع والفست والبنادق.",
+  "صور كروت الأطوار وخانات الخرايط بقت من خرائط اللعبة نفسها.",
+  "إصلاحات في الإضاءة والظل على الشخصيات."
  ],
  "notes_en": [
-  "The victory screen is clean: no buttons, no name tags, no ammo bar, just the score and two buttons.",
-  "Character select is gone, and the photos that were in it are out of the game.",
-  "The profile photo and the mode card art are out, replaced with plain panels.",
-  "Battle Royale now shows one \"coming soon\" button instead of two meaningless ones.",
-  "The lobby soldier now stands facing the camera.",
-  "Bots take about ten seconds to kill a player standing in the open instead of four, and their accuracy drops with range.",
-  "If you have an older version installed, uninstall it and install this build fresh."
+  "If you are coming from an older build: uninstall the old app first, then install this one from the link.",
+  "New lobby with the soldier standing in front of the mode cards, front view clearly readable: goggles, mask, vest and rifle.",
+  "Mode card art and map thumbnails are now stills from our own maps.",
+  "Lighting and shadow fixes on characters."
  ],
- "changelog_ar": "شاشة الفوز بقت نضيفة: مفيش أزرار ولا أسماء ولا عداد ذخيرة، بس النتيجة وزرارين.\nاختيار الشخصيات اتشال خلاص، والصور اللي كانت فيه خرجت من اللعبة.\nصور البروفايل وكروت الأطوار خرجت، ومكانها بقى لون بسيط.\nزرار باتل رويال بقى \"قريباً\" بدل زرارين ملهمش معنى.\nالجندي في اللوبي بقى واقف قدامك وبيبص على الكاميرا.\nالعدو بقى بيقتلك في حوالي ١٠ ثواني بدل ٤، ودقته بتقل مع المسافة.\nلو التطبيق عندك من نسخة أقدم، امسحه ونزّل النسخة دي من جديد.",
- "changelog_en": "The victory screen is clean: no buttons, no name tags, no ammo bar, just the score and two buttons.\nCharacter select is gone, and the photos that were in it are out of the game.\nThe profile photo and the mode card art are out, replaced with plain panels.\nBattle Royale now shows one \"coming soon\" button instead of two meaningless ones.\nThe lobby soldier now stands facing the camera.\nBots take about ten seconds to kill a player standing in the open instead of four, and their accuracy drops with range.\nIf you have an older version installed, uninstall it and install this build fresh.",
- "changelog": "The victory screen is clean: no buttons, no name tags, no ammo bar, just the score and two buttons.\nCharacter select is gone, and the photos that were in it are out of the game.\nThe profile photo and the mode card art are out, replaced with plain panels.\nBattle Royale now shows one \"coming soon\" button instead of two meaningless ones.\nThe lobby soldier now stands facing the camera.\nBots take about ten seconds to kill a player standing in the open instead of four, and their accuracy drops with range.\nIf you have an older version installed, uninstall it and install this build fresh."
+ "changelog_ar": "لو عندك النسخة القديمة: شيل التطبيق القديم الأول ثم نزّل النسخة الجديدة من اللينك.\nاللوبي بقى فيه جندي واقف قدام الكروت، وشكله من قدام واضح: النظارة والقناع والفست والبنادق.\nصور كروت الأطوار وخانات الخرايط بقت من خرائط اللعبة نفسها.\nإصلاحات في الإضاءة والظل على الشخصيات.",
+ "changelog_en": "If you are coming from an older build: uninstall the old app first, then install this one from the link.\nNew lobby with the soldier standing in front of the mode cards, front view clearly readable: goggles, mask, vest and rifle.\nMode card art and map thumbnails are now stills from our own maps.\nLighting and shadow fixes on characters.",
+ "changelog": "If you are coming from an older build: uninstall the old app first, then install this one from the link.\nNew lobby with the soldier standing in front of the mode cards, front view clearly readable: goggles, mask, vest and rifle.\nMode card art and map thumbnails are now stills from our own maps.\nLighting and shadow fixes on characters."
 }
