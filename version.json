@@ -1,19 +1,15 @@
 {
- "version_name": "v0.62",
- "version_code": 63,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.62/ZeroHour-v0.62.apk",
- "sha256": "0ce775e592774b46013b924bf3be9bab0a6898fef1fe0df3f335d9edc3d53486",
- "size_bytes": 29601898,
+ "version_name": "v0.63",
+ "version_code": 64,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.63/ZeroHour-v0.63.apk",
+ "sha256": "7bdeaee6588789efbb3a54000c0d468904db2a493483897c98bf2acf46d5c433",
+ "size_bytes": 29606137,
  "notes_ar": [
-  "شاشة نهاية الماتش بقت أكبر وبتاخد نص الشاشة، والنتيجة باينة من أول نظرة.",
-  "قتلاتك ووفياتك بقوا بحجم تقراهم من بعيد، وزرار العب تاني بقى أوضح زرار في الشاشة.",
-  "أسماء البوتات بقت تصغر مع البعد، فمش بتغطي اللعب ولا بتزاحم الشيفرون.",
-  "البندقية مش بتفضل مرفوعة قدام شاشة النتيجة."
+  "سجل القتل بقى تحت أزرار الشمال العليا، مش تحتها، فبقى مقروء.",
+  "اتظبطت شاشة نهاية الماتش وأسماء البوتات اللي بتصغر مع البعد (كانت في 0.62 كمان)."
  ],
  "notes_en": [
-  "The end-of-match screen is bigger and owns the screen, with the result read at a glance.",
-  "Kills and deaths are large enough to read at arm's length, and Rematch is the clear main button.",
-  "Bot name tags now shrink with distance, so they stop competing with the chevron.",
-  "Your weapon no longer hangs in front of the results card."
+  "The kill feed now sits below the top-left buttons instead of underneath them, so it reads.",
+  "End screen and distance-scaled bot name tags are in, as in 0.62."
  ]
 }
