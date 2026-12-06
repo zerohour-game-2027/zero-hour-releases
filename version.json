@@ -1,21 +1,17 @@
 {
-  "version_name": "v1.42",
-  "version_code": 96,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.42/ZeroHour-v1.42.apk",
-  "sha256": "530c84ca468ae9df155c1771b312fb4050059ef762fd8f69c6edf1703c23984e",
-  "size_bytes": 29688482,
+  "version_name": "v1.46",
+  "version_code": 97,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.46/ZeroHour-v1.46.apk",
+  "sha256": "2e97362f62524cbae3d23e857780c0931ae7c2db2ca08152a98ab92739ba0c47",
+  "size_bytes": 29692578,
   "notes_ar": [
-    "السكور بقى موديل واحد: السطر اللي فوق وكارت النهاية بيقولوا نفس الكلام — «فريقك 24 — الخصم 21»",
-    "سطر الهدف بقى سطر واحد بأعلى مهمة خلصتها، بنفس الرقم ونفس الصياغة في العربي والإنجليزي",
-    "السلم بقى طلعة طويلة: مشير لسه عند 17، وآخر درجة بتحتاج حوالي 9,040 نقطة",
-    "التغذية لما مفيش سطور مش بتسيب ولا أثر على الشاشة",
+    "لوحة اسم الجندي مش هتقع تحت أزرار التحكم: لو مكانها بيتقاطع مع أي زر أو بلاطة في الشاشة بتتشال، فمش هتلاقي اسم مقطوع ورا دايرة السهم",
+    "عنوان اللوبي بقى «أرينا» بدل ما يكرر مقاس الفريق اللي مكتوب تحته",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "One score model: the line at the top and the end card say the same thing — \"Your team 24 - 21 Enemy\"",
-    "The mission line is one line, the highest mission you finished, with the same number and same wording in both languages",
-    "The ladder is a long climb: the top rank is still 17, and the last step asks for about 9,040 XP",
-    "The kill feed leaves no trace on screen when there is nothing to show",
+    "A soldier's nameplate never lands under a HUD control: if its box crosses a button or a panel on screen the plate is dropped, so no name is chopped behind the swap circle",
+    "The lobby heading is just «ARENA» instead of repeating the team size printed below it",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
