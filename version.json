@@ -1,17 +1,19 @@
 {
-  "version_name": "v0.94",
-  "version_code": 85,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.94/ZeroHour-v0.94.apk",
-  "sha256": "832f3f09adae0e53601cc52d07074bdb5eb931e89fb502d45dea3fbc12fd14b8",
-  "size_bytes": 29663771,
+  "version_name": "v0.98",
+  "version_code": 86,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.98/ZeroHour-v0.98.apk",
+  "sha256": "f4741ac9623df0fe4de17acf0485e1bd6ecc2c3d19bc1cbdb0d1250a8d414488",
+  "size_bytes": 29668002,
   "notes_ar": [
-    "مستويات ونقاط خبرة: كل ماتش بيديك نقاط على قتلاتك والفوز، وبتطلع مستوى",
-    "المستوى والنقاط ظاهرين في اللوبي، وكارت نهاية الماتش بيقولك كسبت كام ولو طلعت مستوى",
+    "المهام بقت بمراحل: 5 مهام، وكل مهمة ليها أكتر من مرحلة",
+    "لما تخلص مهمة بتاخد نقاط خبرة، والمرحلة اللي بعدها بتطلب أكتر",
+    "كارت نهاية الماتش بيقولك أنهي مهمة خلصت وكسبت منها كام",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Levels and XP: every match earns XP for kills and winning, and you level up",
-    "Level and XP show in the lobby, and the end card shows what you earned and any level up",
+    "Missions now run in tiers: five missions, each with more than one stage",
+    "Finishing a mission pays XP, and the next stage asks for more",
+    "The end card names the mission you finished and what it paid",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
