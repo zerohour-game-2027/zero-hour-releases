@@ -1,17 +1,19 @@
 {
-  "version_name": "v1.48",
-  "version_code": 98,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.48/ZeroHour-v1.48.apk",
-  "sha256": "124c97c9fa29890391e6374d2353a19cd148915e723fb4f6d3b105e2621e7f82",
-  "size_bytes": 30036844,
+  "version_name": "v1.49",
+  "version_code": 99,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.49/ZeroHour-v1.49.apk",
+  "sha256": "aef988bb09b544b6d5e73f61cf3a7b3d351ef0f5f39937dc1f19f75092a64db9",
+  "size_bytes": 30040940,
   "notes_ar": [
-    "الخط العربي اتظبط: اللعبة بقت بتحمّل خط Cairo جوه التطبيق بدل ما تعتمد على خط النظام، فمفيش حروف بتتبلع ولا نقط بتتحرك — «الرئيسية» و«التجهيز» و«مساعد أول» و«ضيف» كلهم بيترسموا صح",
-    "صندوق لوحة الاسم بقى بعرض النص الحقيقي بدل تقدير ثابت، فالاسم الطويل برضه بيتشال لو لمس أي زر",
+    "مستواك رجع يبان في اللوبي جنب اسمك ورتبتك — كان الليبل موجود في الكود بس مش متضاف للصندوق فمكانه فاضي",
+    "لوحة اسمك إنت مش بتترسم فوق شاشتك خالص، فمش هتلاقي اسمك مغطي زر، وصندوق اللوحة بقى بيحسب حدود الحرف (outline) جواه",
+    "النتيجة بالإنجليزي بقت «Your team 24 — Enemy 21» زي العربي بالظبط",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Arabic now renders with the Cairo font bundled inside the app instead of the system fallback, so no letters are swallowed and no dots move — «الرئيسية», «التجهيز», «مساعد أول» and «ضيف» all draw correctly",
-    "The nameplate box now uses the real width of the name instead of a fixed guess, so a long name is still dropped when it touches a HUD control",
+    "Your level is back in the lobby next to your name and rank — the label existed in code but was never added to its box, so the slot was empty",
+    "Your own nameplate is no longer drawn over your own screen, so it can never cover a button, and the plate box now includes the glyph outline",
+    "The English score line now reads «Your team 24 — Enemy 21» exactly like the Arabic one",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
