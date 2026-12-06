@@ -1,17 +1,17 @@
 {
-  "version_name": "v0.92",
-  "version_code": 84,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.92/ZeroHour-v0.92.apk",
-  "sha256": "cc270262a08b346afa75c085381bb697e1874f2e8fbd01f7b7a89a2e8adaf8fd",
-  "size_bytes": 29659675,
+  "version_name": "v0.94",
+  "version_code": 85,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.94/ZeroHour-v0.94.apk",
+  "sha256": "832f3f09adae0e53601cc52d07074bdb5eb931e89fb502d45dea3fbc12fd14b8",
+  "size_bytes": 29663771,
   "notes_ar": [
-    "البوتات بقت بتشتغل كفريق: بتدور على ساتر لما تتصاب",
-    "فيه بوتات بتلف من الجنب بدل ما تمشي في نص الشارع، وبيكملوا على العدو المصاب مع بعض",
+    "مستويات ونقاط خبرة: كل ماتش بيديك نقاط على قتلاتك والفوز، وبتطلع مستوى",
+    "المستوى والنقاط ظاهرين في اللوبي، وكارت نهاية الماتش بيقولك كسبت كام ولو طلعت مستوى",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Bots now work as a team: they take cover when hit",
-    "Some flank wide instead of walking straight down the lane, and they finish a hurt enemy together",
+    "Levels and XP: every match earns XP for kills and winning, and you level up",
+    "Level and XP show in the lobby, and the end card shows what you earned and any level up",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
