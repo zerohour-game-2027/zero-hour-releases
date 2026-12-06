@@ -1,18 +1,18 @@
 {
- "version_name": "0.49",
- "version_code": 50,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.49/ZeroHour-v0.49.apk",
- "sha256": "5bd62ccaeb5d5ab7095873f88d2c5bcd56ecc072b518ee7ed5aeff0d3413a7db",
- "size_bytes": 28383817,
- "notes_ar": [
-  "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-  "• الجُنود بقوا أخف على الجهاز بكتير: كل جندي بقى بيتـرسم بأجزاء أقل، يعني اللعبة المفروض تجري أسرع وقت المعركة."
- ],
- "notes_en": [
-  "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-  "• Soldiers are much cheaper to draw now: each one is submitted to the phone in far fewer pieces, so the game should hold its frame rate better during a fight."
- ],
- "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• الجُنود بقوا أخف على الجهاز بكتير: كل جندي بقى بيتـرسم بأجزاء أقل، يعني اللعبة المفروض تجري أسرع وقت المعركة.",
- "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Soldiers are much cheaper to draw now: each one is submitted to the phone in far fewer pieces, so the game should hold its frame rate better during a fight.",
- "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Soldiers are much cheaper to draw now: each one is submitted to the phone in far fewer pieces, so the game should hold its frame rate better during a fight."
+  "version_name": "v0.49",
+  "version_code": 50,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.49/ZeroHour-v0.49.apk",
+  "sha256": "5bd62ccaeb5d5ab7095873f88d2c5bcd56ecc072b518ee7ed5aeff0d3413a7db",
+  "size_bytes": 28383817,
+  "notes_ar": [
+    "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
+    "• الجُنود بقوا أخف على الجهاز بكتير: كل جندي بقى بيتـرسم بأجزاء أقل، يعني اللعبة المفروض تجري أسرع وقت المعركة."
+  ],
+  "notes_en": [
+    "• If you are installing over an older copy, uninstall the game first, then install fresh.",
+    "• Soldiers are much cheaper to draw now: each one is submitted to the phone in far fewer pieces, so the game should hold its frame rate better during a fight."
+  ],
+  "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• الجُنود بقوا أخف على الجهاز بكتير: كل جندي بقى بيتـرسم بأجزاء أقل، يعني اللعبة المفروض تجري أسرع وقت المعركة.",
+  "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Soldiers are much cheaper to draw now: each one is submitted to the phone in far fewer pieces, so the game should hold its frame rate better during a fight.",
+  "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Soldiers are much cheaper to draw now: each one is submitted to the phone in far fewer pieces, so the game should hold its frame rate better during a fight."
 }
