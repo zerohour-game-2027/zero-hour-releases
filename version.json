@@ -1,18 +1,18 @@
 {
- "version_name": "0.35",
- "version_code": 36,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.35/ZeroHour-v0.35.apk",
- "sha256": "33ee22332038426d3f183d7278891101b4904c2366a32732b29a3fd8030bfbef",
+ "version_name": "0.36",
+ "version_code": 37,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.36/ZeroHour-v0.36.apk",
+ "sha256": "a118dd13a781bc24395ae1f6edef300d626383c375f425e400f91675fdc42aa1",
  "size_bytes": 28022379,
  "notes_ar": [
   "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة",
-  "قائمة الأحداث بقت بتتحرك وزر الرجوع ثابت في مكانه"
+  "شاشة نهاية الماتش بقت كارت نتيجة منسق بزراير واضحة"
  ],
  "notes_en": [
   "If the app is already installed, remove it and install the new build",
-  "The events list scrolls now and the BACK button stays in place"
+  "The match-over screen is a styled result card with clear buttons now"
  ],
- "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nقائمة الأحداث بقت بتتحرك وزر الرجوع ثابت في مكانه",
- "changelog_en": "If the app is already installed, remove it and install the new build\nThe events list scrolls now and the BACK button stays in place",
- "changelog": "If the app is already installed, remove it and install the new build\nThe events list scrolls now and the BACK button stays in place"
+ "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nشاشة نهاية الماتش بقت كارت نتيجة منسق بزراير واضحة",
+ "changelog_en": "If the app is already installed, remove it and install the new build\nThe match-over screen is a styled result card with clear buttons now",
+ "changelog": "If the app is already installed, remove it and install the new build\nThe match-over screen is a styled result card with clear buttons now"
 }
