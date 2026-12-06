@@ -1,21 +1,19 @@
 {
-  "version_name": "v1.02",
-  "version_code": 87,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.02/ZeroHour-v1.02.apk",
-  "sha256": "4d065fddcaf95804ff9a53eb84561befed87e653af496abe11385cfcb7bd00f9",
+  "version_name": "v1.06",
+  "version_code": 88,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.06/ZeroHour-v1.06.apk",
+  "sha256": "5a053bd733f8c611c1901cae9e052c30fc62c49716ad882ba0e41faccc737a5e",
   "size_bytes": 29672098,
   "notes_ar": [
-    "كل سلاح بقى ليه طعمه: الضربة بترفع الماسورة، ولو ضربت كتير الهدف بيفلت من النشان، والمسورة بتهدى لوحدها لما تبطل ضرب",
-    "التصويب بيضيّق النشان، والجري والوقوف في الهوا بيوسّعوه، والقرفصاء بتظبطه",
-    "الضرر بيقل مع المسافة، وكل سلاح ليه مضاعف هيدشوت مختلف ونبرة تبديل",
-    "شاشة المهام بقت أنضف: الرقم ظاهر في العداد بس",
+    "سلاح جديد: رشاش ثقيل، مخزن 60 طلقة، ارتداد أقوى من الرشاش الآلي، وتبديل أبطأ",
+    "مجسم السلاح متعمل جوه اللعبة نفسها، مش موديل مشترى",
+    "تقدر تختاره من شاشة التجهيز، وفي الماتش زرار 5",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Every gun feels different now: shots lift the view and drift off target if you keep firing, and the view settles back when you stop",
-    "Aiming tightens the cone, running and being airborne widen it, crouching tightens it",
-    "Damage drops with distance, and each gun has its own headshot multiplier and swap time",
-    "Missions screen reads cleaner: the target number sits in the counter only",
+    "New weapon: an LMG with a 60-round drum, heavier recoil than the rifle, and a slower swap",
+    "Its model is built inside the game itself, not a bought asset",
+    "Pick it in the loadout screen; in a match it is slot 5",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
