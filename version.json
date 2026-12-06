@@ -1,20 +1,18 @@
 {
- "version_name": "v0.52",
- "version_code": 53,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.52/ZeroHour-v0.52.apk",
- "sha256": "a739b8473fba2ac0394797b408af29041d75cd6a0dab132a6c596a4786e853ba",
- "size_bytes": 28388056,
+ "version_name": "0.53",
+ "version_code": 54,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.53/ZeroHour-v0.53.apk",
+ "sha256": "8a9cfa66f6dd30b3e428b5e7b39a7a22d650863ab446da47c7a4f12c9f0c4a23",
+ "size_bytes": 28392152,
  "notes_ar": [
   "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-  "• تصحيح العربية في اللوبي والإعدادات: زرار اللغة بقى مكتوب عليه «العربية / English»، وعدّادات العملة بقت مسمّاة «ذهب» و«نقاط».",
-  "• كبّرنا خط أزرار القائمة والإعدادات عشان النقط والحروف تبان صح على الموبايل، وصلّحنا غلطة إملائية في سجل التحديثات."
+  "• كارت الساحة في اللوبي اتظبط: شارة «أرينا ٥ ضد ٥» بقت جوه الكارت، وخريطات الخرايط التلاتة بقت كلها ظاهرة جنب بعض بدل ما كانت بتطلع بره الكارت."
  ],
  "notes_en": [
   "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-  "• Arabic pass on the lobby and settings: the language button now reads العربية / English, and the currency counters are labelled GOLD and PTS.",
-  "• Larger type on menu and settings buttons so dots and letters read correctly on a phone, plus a spelling fix in the changelog."
+  "• The arena card on the lobby is fixed: the \"أرينا ٥ ضد ٥\" badge now sits inside the card, and all three map thumbnails show side by side instead of spilling past the card edge."
  ],
- "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• تصحيح العربية في اللوبي والإعدادات: زرار اللغة بقى مكتوب عليه «العربية / English»، وعدّادات العملة بقت مسمّاة «ذهب» و«نقاط».\n• كبّرنا خط أزرار القائمة والإعدادات عشان النقط والحروف تبان صح على الموبايل، وصلّحنا غلطة إملائية في سجل التحديثات.",
- "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Arabic pass on the lobby and settings: the language button now reads العربية / English, and the currency counters are labelled GOLD and PTS.\n• Larger type on menu and settings buttons so dots and letters read correctly on a phone, plus a spelling fix in the changelog.",
- "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Arabic pass on the lobby and settings: the language button now reads العربية / English, and the currency counters are labelled GOLD and PTS.\n• Larger type on menu and settings buttons so dots and letters read correctly on a phone, plus a spelling fix in the changelog."
+ "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• كارت الساحة في اللوبي اتظبط: شارة «أرينا ٥ ضد ٥» بقت جوه الكارت، وخريطات الخرايط التلاتة بقت كلها ظاهرة جنب بعض بدل ما كانت بتطلع بره الكارت.",
+ "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• The arena card on the lobby is fixed: the \"أرينا ٥ ضد ٥\" badge now sits inside the card, and all three map thumbnails show side by side instead of spilling past the card edge.",
+ "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• The arena card on the lobby is fixed: the \"أرينا ٥ ضد ٥\" badge now sits inside the card, and all three map thumbnails show side by side instead of spilling past the card edge."
 }
