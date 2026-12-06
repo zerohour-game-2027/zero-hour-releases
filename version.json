@@ -1,19 +1,21 @@
 {
-  "version_name": "v0.98",
-  "version_code": 86,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.98/ZeroHour-v0.98.apk",
-  "sha256": "f4741ac9623df0fe4de17acf0485e1bd6ecc2c3d19bc1cbdb0d1250a8d414488",
-  "size_bytes": 29668002,
+  "version_name": "v1.02",
+  "version_code": 87,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.02/ZeroHour-v1.02.apk",
+  "sha256": "4d065fddcaf95804ff9a53eb84561befed87e653af496abe11385cfcb7bd00f9",
+  "size_bytes": 29672098,
   "notes_ar": [
-    "المهام بقت بمراحل: 5 مهام، وكل مهمة ليها أكتر من مرحلة",
-    "لما تخلص مهمة بتاخد نقاط خبرة، والمرحلة اللي بعدها بتطلب أكتر",
-    "كارت نهاية الماتش بيقولك أنهي مهمة خلصت وكسبت منها كام",
+    "كل سلاح بقى ليه طعمه: الضربة بترفع الماسورة، ولو ضربت كتير الهدف بيفلت من النشان، والمسورة بتهدى لوحدها لما تبطل ضرب",
+    "التصويب بيضيّق النشان، والجري والوقوف في الهوا بيوسّعوه، والقرفصاء بتظبطه",
+    "الضرر بيقل مع المسافة، وكل سلاح ليه مضاعف هيدشوت مختلف ونبرة تبديل",
+    "شاشة المهام بقت أنضف: الرقم ظاهر في العداد بس",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Missions now run in tiers: five missions, each with more than one stage",
-    "Finishing a mission pays XP, and the next stage asks for more",
-    "The end card names the mission you finished and what it paid",
+    "Every gun feels different now: shots lift the view and drift off target if you keep firing, and the view settles back when you stop",
+    "Aiming tightens the cone, running and being airborne widen it, crouching tightens it",
+    "Damage drops with distance, and each gun has its own headshot multiplier and swap time",
+    "Missions screen reads cleaner: the target number sits in the counter only",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
