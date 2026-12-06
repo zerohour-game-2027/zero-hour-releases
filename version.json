@@ -1,22 +1,18 @@
 {
- "version_name": "0.29",
- "version_code": 30,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.29/ZeroHour-v0.29.apk",
- "sha256": "38413a7da4e19bcc6b3ee773a4604054dee58d5c276624886f8d181f12275bf0",
+ "version_name": "0.30",
+ "version_code": 31,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.30/ZeroHour-v0.30.apk",
+ "sha256": "2bd628a4fae20ab39fdfd8423f02536063592d180931f05fd8cdcb87a40ab889",
  "size_bytes": 28018283,
  "notes_ar": [
   "لو التحديث مش راضي ينزل، امسح النسخة القديمة من اللعبة ونزّل النسخة دي من الأول.",
-  "- اسم السلاح في الشاشة تحت مابقاش راكب على شريط الصحة.",
-  "- المسلة اللي جانبك في بداية الماتش بقت عامود حجر مدرّج بدل ما كانت صندوق طايح.",
-  "- العدو بقى ماسك سلاحه بإيديه مش معلّق في صدره."
+  "- أعمدة المعبد بقت عامود واحد متصل، والحلقة اللي بين كل جزء بقت خط رفيع بدل ما كانت حلقات فاتحة وغامقة."
  ],
  "notes_en": [
   "If the update will not install, delete the old copy of the game and install this one fresh.",
-  "- The weapon name no longer sits on top of the health bar.",
-  "- The obelisk beside the spawn is a tapered stone monument instead of a plain box.",
-  "- Bots hold their rifles in their hands instead of a gun hanging on the chest."
+  "- The temple columns read as one continuous shaft, with the drum seams reduced to a faint groove instead of light and dark rings."
  ],
- "changelog_ar": "لو التحديث مش راضي ينزل، امسح النسخة القديمة من اللعبة ونزّل النسخة دي من الأول.\n- اسم السلاح في الشاشة تحت مابقاش راكب على شريط الصحة.\n- المسلة اللي جانبك في بداية الماتش بقت عامود حجر مدرّج بدل ما كانت صندوق طايح.\n- العدو بقى ماسك سلاحه بإيديه مش معلّق في صدره.",
- "changelog_en": "If the update will not install, delete the old copy of the game and install this one fresh.\n- The weapon name no longer sits on top of the health bar.\n- The obelisk beside the spawn is a tapered stone monument instead of a plain box.\n- Bots hold their rifles in their hands instead of a gun hanging on the chest.",
- "changelog": "If the update will not install, delete the old copy of the game and install this one fresh.\n- The weapon name no longer sits on top of the health bar.\n- The obelisk beside the spawn is a tapered stone monument instead of a plain box.\n- Bots hold their rifles in their hands instead of a gun hanging on the chest."
+ "changelog_ar": "لو التحديث مش راضي ينزل، امسح النسخة القديمة من اللعبة ونزّل النسخة دي من الأول.\n- أعمدة المعبد بقت عامود واحد متصل، والحلقة اللي بين كل جزء بقت خط رفيع بدل ما كانت حلقات فاتحة وغامقة.",
+ "changelog_en": "If the update will not install, delete the old copy of the game and install this one fresh.\n- The temple columns read as one continuous shaft, with the drum seams reduced to a faint groove instead of light and dark rings.",
+ "changelog": "If the update will not install, delete the old copy of the game and install this one fresh.\n- The temple columns read as one continuous shaft, with the drum seams reduced to a faint groove instead of light and dark rings."
 }
