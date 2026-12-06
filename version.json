@@ -1,21 +1,21 @@
 {
-  "version_name": "v1.26",
-  "version_code": 92,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.26/ZeroHour-v1.26.apk",
-  "sha256": "f5adc4e703d7875e049f7f9e3e00343891c0e9c9255f73f4be1ab858404c4bcc",
+  "version_name": "v1.30",
+  "version_code": 93,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.30/ZeroHour-v1.30.apk",
+  "sha256": "d8297c6b3d66f57564181b8dc950bca8836b69c5e9c395b2a3126333b4d333fd",
   "size_bytes": 29684386,
   "notes_ar": [
-    "خريطة ثالثة: القلعة، حوش جوّه سور بأبراج وأربع أركان، بوابة مقوسة، جامع بقبة ومنارة، رواق ومية في النص",
-    "شريط الذهب بقى أيقونة ورقم بدل كلمة «ذهب»",
-    "المستويات بقت أسرع في الأول: الترقية الأولى على 40 XP بدل ما كانت أبعد",
-    "سلم الرتب كمل لآخره: عقيد، عميد، لواء، فريق، فريق أول، مشير",
+    "القلعة اتظبطت: الأرضية أغمق، وبلوكات التغطية بقى ليها لون مختلف عشان تفرقها بنظرة، والشمس اتهدّت فمش حارقة",
+    "المنارة بقت برج لوحده جانب الجامع بقاعدة وشرفة، مش ماسورة طالعة من القبة، وكروت الخرايط أسماءها مش لازقة في الحد",
+    "أسماء اللاعبين على الجنود بتختفي لما يكون ورا حيطة، ومفيش اسمين متشابهين في نفس الماتش",
+    "شريط الصحة بيتعبى من اليمين، والنتيجة بقت «إنت كام — الخصم كام»، واسمك ورتبتك ظاهرين طول الماتش وعلى كارت النهاية",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Third map: the Citadel. A walled courtyard with corner towers, an arched gate, a domed mosque with a minaret, an arcade and a fountain",
-    "The gold readout is now an icon and a number instead of the word",
-    "Early levels come faster: the first promotion is at 40 XP",
-    "The rank ladder runs to the end: colonel, brigadier, major general, general, field marshal",
+    "The Citadel is fixed: darker floor, cover blocks in their own colour so cover reads at a glance, and the sun pulled back",
+    "The minaret is its own tower beside the mosque with a base and a balcony, not a pipe through the dome, and card labels sit clear of the border",
+    "Nameplates hide when the man is behind a wall, and no two soldiers in a match share a name",
+    "The health bar fills from the right, the score names both sides, and your name and rank show all match and on the end card",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
