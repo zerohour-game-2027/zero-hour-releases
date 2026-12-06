@@ -1,18 +1,18 @@
 {
- "version_name": "0.36",
- "version_code": 37,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.36/ZeroHour-v0.36.apk",
- "sha256": "a118dd13a781bc24395ae1f6edef300d626383c375f425e400f91675fdc42aa1",
+ "version_name": "0.37",
+ "version_code": 38,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.37/ZeroHour-v0.37.apk",
+ "sha256": "b368dd8d4d2b965d0b0aca00a687584bfba36fa6dc19122bf805d0a6e6540cc4",
  "size_bytes": 28022379,
  "notes_ar": [
   "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة",
-  "شاشة نهاية الماتش بقت كارت نتيجة منسق بزراير واضحة"
+  "نافذة التحديث بقت متوازنة: الملاحظات في النص مش فوق"
  ],
  "notes_en": [
-  "If the app is already installed, remove it and install the new build",
-  "The match-over screen is a styled result card with clear buttons now"
+  "If the app is already installed, uninstall it, then install this build",
+  "Update dialog is balanced: notes are centred instead of leaving dead space"
  ],
- "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nشاشة نهاية الماتش بقت كارت نتيجة منسق بزراير واضحة",
- "changelog_en": "If the app is already installed, remove it and install the new build\nThe match-over screen is a styled result card with clear buttons now",
- "changelog": "If the app is already installed, remove it and install the new build\nThe match-over screen is a styled result card with clear buttons now"
+ "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nنافذة التحديث بقت متوازنة: الملاحظات في النص مش فوق",
+ "changelog_en": "If the app is already installed, uninstall it, then install this build\nUpdate dialog is balanced: notes are centred instead of leaving dead space",
+ "changelog": "If the app is already installed, uninstall it, then install this build\nUpdate dialog is balanced: notes are centred instead of leaving dead space"
 }
