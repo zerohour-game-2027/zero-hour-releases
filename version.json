@@ -1,17 +1,19 @@
 {
-  "version_name": "v1.18",
-  "version_code": 90,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.18/ZeroHour-v1.18.apk",
-  "sha256": "dcd18e37e3b20330719c12c89537f6c96c22248b00519a84acfa748f54da7404",
-  "size_bytes": 29672098,
+  "version_name": "v1.22",
+  "version_code": 91,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.22/ZeroHour-v1.22.apk",
+  "sha256": "edacbedf5653b8419a9a4cbf6a053741bc57383a7fee50868cb87dcc254753df",
+  "size_bytes": 29676194,
   "notes_ar": [
-    "ظبطنا سلم الرتب: شاويش اتشالت لأنها نفس رقيب أول، وبقى فيه مساعد ومساعد أول بين رقيب أول وملازم",
-    "الرتبة بقت ظاهرة على كارت نهاية الماتش جنب المستوى، مش بس وقت الترقية",
+    "سلم الرتب كمل لآخره: عقيد، عميد، لواء، فريق، فريق أول، مشير",
+    "النتيجة بقت مكتوبة بالاسم: إنت كام والخصم كام، مش رقمين جنب بعض",
+    "الرتبة بقت قبل المستوى على كارت النهاية",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Rank ladder fixed: شاويش removed because it is the same rank as رقيب أول, and مساعد and مساعد أول now sit between رقيب أول and ملازم",
-    "The rank now shows on the end card next to the level, not only on a promotion",
+    "The rank ladder now runs to the end: colonel, brigadier, major general, general, field marshal",
+    "The score line names both sides instead of two bare numbers",
+    "The rank now comes before the level on the end card",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
