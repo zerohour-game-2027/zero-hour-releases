@@ -1,22 +1,20 @@
 {
- "version_name": "0.41",
- "version_code": 42,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.41/ZeroHour-v0.41.apk",
- "sha256": "5302da68a7e0cb3cfea4cbe1b71f8ab2423135f9e75603269668957861de4cd5",
+ "version_name": "0.42",
+ "version_code": 43,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.42/ZeroHour-v0.42.apk",
+ "sha256": "470e95e1c56a5d9aa81014e3ff424abb5a4c3fabf85d5d4c88fedc349acbe820",
  "size_bytes": 28465737,
  "notes_ar": [
   "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة",
-  "صوت: طلقات البوتات، انفجار القنابل، الإصابة والموت، ريح في الخريطة، وأزرار اللوبي بقت بتصوّت",
-  "زر إيقاف مؤقت: استكمال أو خروج للقائمة، وزرار الرجوع في الموبايل بيفتح الإيقاف",
-  "أسماء البوتات البعيدة بقت تختفي بدل ما تتلخبط فوق بعض"
+  "أسلحة إيدك بقت شكلها سلاح فعلاً: البندقية والرشاش والشوزن والقناصة، كل واحد ليه شكل مختلف",
+  "الإيد بقت ماسكة السلاح، ومش دراع جرن بيتقم في الماسورة"
  ],
  "notes_en": [
   "If the app is already installed, uninstall it, then install this build",
-  "Sound: bot gunfire, grenade blasts, getting hit and dying, desert wind, and lobby button clicks",
-  "Pause button with resume or quit to lobby; the phone back button opens pause",
-  "Distant bot name tags fade out instead of stacking into an unreadable mess"
+  "First-person weapons read as weapons now: rifle, SMG, shotgun and sniper each have their own shape",
+  "Hands grip the weapon instead of a bare arm butting into it"
  ],
- "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nصوت: طلقات البوتات، انفجار القنابل، الإصابة والموت، ريح في الخريطة، وأزرار اللوبي بقت بتصوّت\nزر إيقاف مؤقت: استكمال أو خروج للقائمة، وزرار الرجوع في الموبايل بيفتح الإيقاف\nأسماء البوتات البعيدة بقت تختفي بدل ما تتلخبط فوق بعض",
- "changelog_en": "If the app is already installed, uninstall it, then install this build\nSound: bot gunfire, grenade blasts, getting hit and dying, desert wind, and lobby button clicks\nPause button with resume or quit to lobby; the phone back button opens pause\nDistant bot name tags fade out instead of stacking into an unreadable mess",
- "changelog": "If the app is already installed, uninstall it, then install this build\nSound: bot gunfire, grenade blasts, getting hit and dying, desert wind, and lobby button clicks\nPause button with resume or quit to lobby; the phone back button opens pause\nDistant bot name tags fade out instead of stacking into an unreadable mess"
+ "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nأسلحة إيدك بقت شكلها سلاح فعلاً: البندقية والرشاش والشوزن والقناصة، كل واحد ليه شكل مختلف\nالإيد بقت ماسكة السلاح، ومش دراع جرن بيتقم في الماسورة",
+ "changelog_en": "If the app is already installed, uninstall it, then install this build\nFirst-person weapons read as weapons now: rifle, SMG, shotgun and sniper each have their own shape\nHands grip the weapon instead of a bare arm butting into it",
+ "changelog": "If the app is already installed, uninstall it, then install this build\nFirst-person weapons read as weapons now: rifle, SMG, shotgun and sniper each have their own shape\nHands grip the weapon instead of a bare arm butting into it"
 }
