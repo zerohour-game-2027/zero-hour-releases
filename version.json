@@ -1,18 +1,24 @@
 {
- "version_name": "0.25",
- "version_code": 26,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.25/ZeroHour-v0.25.apk",
- "sha256": "c38ddbf52cb6a1e9c462b9865102204963ebe61c6b521f4f74c32c49d267099c",
- "size_bytes": 28058891,
+ "version_name": "0.26",
+ "version_code": 27,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.26/ZeroHour-v0.26.apk",
+ "sha256": "95fbbdd39fb2bf7b59df3fc1f43fed30e17e90dcd7306a40f32b2745cfe8a026",
+ "size_bytes": 28062987,
  "notes_ar": [
   "لو عندك النسخة القديمة: شيل التطبيق القديم الأول ثم نزّل النسخة الجديدة من اللينك.",
-  "صورة كارت Battle Royale بقت منظر أنضف من الخريطة."
+  "التجهيز بقى شغال: اختار سلاحك الأساسي (بندقية، رشاش، شوزن، قناص) وبينزل معاك في الماتش.",
+  "المهام بقى فيها عدّاد حقيقي: قتلات وماتشات وانتصارات، وبيتحفظ.",
+  "الأحداث فيها أخبار اللعبة.",
+  "نظّفنا الخريطة من الصخور والأعمدة اللي كانت بتبقى لازقة في الكاميرا أول الماتش."
  ],
  "notes_en": [
   "If you are coming from an older build: uninstall the old app first, then install this one from the link.",
-  "Cleaner view for the Battle Royale card."
+  "Loadout works: pick your primary weapon (rifle, SMG, shotgun, sniper) and it starts the match with you.",
+  "Missions now track real numbers: kills, matches and wins, saved between sessions.",
+  "Events shows the game's news.",
+  "Cleaned the map: no more rocks and columns stuck against the camera at match start."
  ],
- "changelog_ar": "لو عندك النسخة القديمة: شيل التطبيق القديم الأول ثم نزّل النسخة الجديدة من اللينك.\nصورة كارت Battle Royale بقت منظر أنضف من الخريطة.",
- "changelog_en": "If you are coming from an older build: uninstall the old app first, then install this one from the link.\nCleaner view for the Battle Royale card.",
- "changelog": "If you are coming from an older build: uninstall the old app first, then install this one from the link.\nCleaner view for the Battle Royale card."
+ "changelog_ar": "لو عندك النسخة القديمة: شيل التطبيق القديم الأول ثم نزّل النسخة الجديدة من اللينك.\nالتجهيز بقى شغال: اختار سلاحك الأساسي (بندقية، رشاش، شوزن، قناص) وبينزل معاك في الماتش.\nالمهام بقى فيها عدّاد حقيقي: قتلات وماتشات وانتصارات، وبيتحفظ.\nالأحداث فيها أخبار اللعبة.\nنظّفنا الخريطة من الصخور والأعمدة اللي كانت بتبقى لازقة في الكاميرا أول الماتش.",
+ "changelog_en": "If you are coming from an older build: uninstall the old app first, then install this one from the link.\nLoadout works: pick your primary weapon (rifle, SMG, shotgun, sniper) and it starts the match with you.\nMissions now track real numbers: kills, matches and wins, saved between sessions.\nEvents shows the game's news.\nCleaned the map: no more rocks and columns stuck against the camera at match start.",
+ "changelog": "If you are coming from an older build: uninstall the old app first, then install this one from the link.\nLoadout works: pick your primary weapon (rifle, SMG, shotgun, sniper) and it starts the match with you.\nMissions now track real numbers: kills, matches and wins, saved between sessions.\nEvents shows the game's news.\nCleaned the map: no more rocks and columns stuck against the camera at match start."
 }
