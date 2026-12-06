@@ -1,22 +1,28 @@
 {
- "version_name": "0.22",
- "version_code": 23,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.22/ZeroHour-v0.22.apk",
- "sha256": "20d699817859401bcab4eef0777b26df3065fee40a0292084aabee9a38cdcfb1",
- "size_bytes": 27997839,
+ "version_name": "0.23",
+ "version_code": 24,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.23/ZeroHour-v0.23.apk",
+ "sha256": "6a9421f9ccfe40ee878051c952a752385e89b48e5c403d606a0e006e28f5536b",
+ "size_bytes": 27763004,
  "notes_ar": [
-  "الكف الشمال بقى ماسك ماسورة البندقية بجد، مش حاطط عليها.",
-  "قنداخة البندقية مبقتش باينة تحت الحزام.",
-  "أسماء اللاعبين بقت صغيرة وثابتة، ومبقتش تتلخبط مع النتيجة والوقت.",
+  "شاشة الفوز بقت نضيفة: مفيش أزرار ولا أسماء ولا عداد ذخيرة، بس النتيجة وزرارين.",
+  "اختيار الشخصيات اتشال خلاص، والصور اللي كانت فيه خرجت من اللعبة.",
+  "صور البروفايل وكروت الأطوار خرجت، ومكانها بقى لون بسيط.",
+  "زرار باتل رويال بقى \"قريباً\" بدل زرارين ملهمش معنى.",
+  "الجندي في اللوبي بقى واقف قدامك وبيبص على الكاميرا.",
+  "العدو بقى بيقتلك في حوالي ١٠ ثواني بدل ٤، ودقته بتقل مع المسافة.",
   "لو التطبيق عندك من نسخة أقدم، امسحه ونزّل النسخة دي من جديد."
  ],
  "notes_en": [
-  "The left glove now closes on the rifle's handguard instead of resting on top of it.",
-  "The rifle's stock no longer pokes out below the belt.",
-  "Name tags are a fixed small size and no longer collide with the score and timer.",
+  "The victory screen is clean: no buttons, no name tags, no ammo bar, just the score and two buttons.",
+  "Character select is gone, and the photos that were in it are out of the game.",
+  "The profile photo and the mode card art are out, replaced with plain panels.",
+  "Battle Royale now shows one \"coming soon\" button instead of two meaningless ones.",
+  "The lobby soldier now stands facing the camera.",
+  "Bots take about ten seconds to kill a player standing in the open instead of four, and their accuracy drops with range.",
   "If you have an older version installed, uninstall it and install this build fresh."
  ],
- "changelog_ar": "الكف الشمال بقى ماسك ماسورة البندقية بجد، مش حاطط عليها.\nقنداخة البندقية مبقتش باينة تحت الحزام.\nأسماء اللاعبين بقت صغيرة وثابتة، ومبقتش تتلخبط مع النتيجة والوقت.\nلو التطبيق عندك من نسخة أقدم، امسحه ونزّل النسخة دي من جديد.",
- "changelog_en": "The left glove now closes on the rifle's handguard instead of resting on top of it.\nThe rifle's stock no longer pokes out below the belt.\nName tags are a fixed small size and no longer collide with the score and timer.\nIf you have an older version installed, uninstall it and install this build fresh.",
- "changelog": "The left glove now closes on the rifle's handguard instead of resting on top of it.\nThe rifle's stock no longer pokes out below the belt.\nName tags are a fixed small size and no longer collide with the score and timer.\nIf you have an older version installed, uninstall it and install this build fresh."
+ "changelog_ar": "شاشة الفوز بقت نضيفة: مفيش أزرار ولا أسماء ولا عداد ذخيرة، بس النتيجة وزرارين.\nاختيار الشخصيات اتشال خلاص، والصور اللي كانت فيه خرجت من اللعبة.\nصور البروفايل وكروت الأطوار خرجت، ومكانها بقى لون بسيط.\nزرار باتل رويال بقى \"قريباً\" بدل زرارين ملهمش معنى.\nالجندي في اللوبي بقى واقف قدامك وبيبص على الكاميرا.\nالعدو بقى بيقتلك في حوالي ١٠ ثواني بدل ٤، ودقته بتقل مع المسافة.\nلو التطبيق عندك من نسخة أقدم، امسحه ونزّل النسخة دي من جديد.",
+ "changelog_en": "The victory screen is clean: no buttons, no name tags, no ammo bar, just the score and two buttons.\nCharacter select is gone, and the photos that were in it are out of the game.\nThe profile photo and the mode card art are out, replaced with plain panels.\nBattle Royale now shows one \"coming soon\" button instead of two meaningless ones.\nThe lobby soldier now stands facing the camera.\nBots take about ten seconds to kill a player standing in the open instead of four, and their accuracy drops with range.\nIf you have an older version installed, uninstall it and install this build fresh.",
+ "changelog": "The victory screen is clean: no buttons, no name tags, no ammo bar, just the score and two buttons.\nCharacter select is gone, and the photos that were in it are out of the game.\nThe profile photo and the mode card art are out, replaced with plain panels.\nBattle Royale now shows one \"coming soon\" button instead of two meaningless ones.\nThe lobby soldier now stands facing the camera.\nBots take about ten seconds to kill a player standing in the open instead of four, and their accuracy drops with range.\nIf you have an older version installed, uninstall it and install this build fresh."
 }
