@@ -1,19 +1,17 @@
 {
-  "version_name": "v1.50",
-  "version_code": 100,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.50/ZeroHour-v1.50.apk",
-  "sha256": "2f8c7f509d30a74e57743c44dd4e3c91d2a3c68a570d990964c709ce87d165a1",
+  "version_name": "v1.51",
+  "version_code": 101,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.51/ZeroHour-v1.51.apk",
+  "sha256": "5ff2d4cea658d47a2a263dd3f58c3c1f6241d7c14ee414dc71e14f2d272cc5cf",
   "size_bytes": 30040940,
   "notes_ar": [
-    "توليفات الماتش اتظبطت: 10 قتلات في دقيقتين (الافتراضي)، 15 قتلة في 3 دقايق، 25 قتلة في 5 دقايق",
-    "اختيار 40 قتلة اتشال، لأن مفيش وقت في الاختيارات كان بيوصل للرقم ده فالماتش كان بيخلص بالوقت مش بالقتلات",
-    "الافتراضي بقى ماتش قصير سريع (10 قتلات / دقيقتين) — لو عايز ماتش أطول اختار 25 قتلة مع 5 دقايق",
+    "لافتات أسماء الجنود بقت ممر واحد بيقرر كل اللوحات في الشاشة: الأقرب ليك هو اللي بيفضل",
+    "أي لوحة صندوقها بيتقاطع مع لوحة اتقبلت قبله بتتشال، وبحد أقصى 3 لوحات في الفريم — فمش هتشوف اسمين فوق بعض في نص الشاشة",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Match setups now line up: 10 kills / 2 min (the default), 15 / 3 min, 25 / 5 min",
-    "The 40-kill option is gone, because no time choice could reach it so those matches ended on the clock instead of on kills",
-    "The default is now a short fast match (10 kills / 2 min) — pick 25 kills with 5 min if you want a longer one",
+    "Soldier nameplates now go through one pass that decides every plate on screen: the nearest one wins",
+    "Any plate whose box crosses one already accepted is dropped, and never more than 3 plates at a time — so two names no longer stack in the middle of the screen",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
