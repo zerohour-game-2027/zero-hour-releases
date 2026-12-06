@@ -1,20 +1,18 @@
 {
-  "version_name": "v0.47",
-  "version_code": 48,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.47/ZeroHour-v0.47.apk",
-  "sha256": "d9b213e067440ffb06eada9655b1b742df80fb0a15054acb6d2671c868c66897",
-  "size_bytes": 28379721,
-  "notes_ar": [
-    "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-    "• الأعداء بقوا بيبدأوا أقرب، والخناقة بتبدأ في أول عشر ثواني بدل نص دقيقة.",
-    "• شاشة النتيجة: النتيجة في سطر لوحدها، وقتلاتك وموتك تحتها."
-  ],
-  "notes_en": [
-    "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-    "• Enemies now start closer, so the fight reaches you in the first ten seconds instead of the first half minute.",
-    "• Results screen: the score sits on its own line with your kills and deaths underneath it."
-  ],
-  "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• الأعداء بقوا بيبدأوا أقرب، والخناقة بتبدأ في أول عشر ثواني بدل نص دقيقة.\n• شاشة النتيجة: النتيجة في سطر لوحدها، وقتلاتك وموتك تحتها.",
-  "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Enemies now start closer, so the fight reaches you in the first ten seconds instead of the first half minute.\n• Results screen: the score sits on its own line with your kills and deaths underneath it.",
-  "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Enemies now start closer, so the fight reaches you in the first ten seconds instead of the first half minute.\n• Results screen: the score sits on its own line with your kills and deaths underneath it."
+ "version_name": "0.48",
+ "version_code": 49,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.48/ZeroHour-v0.48.apk",
+ "sha256": "787f7af186c0f39b0687edf6934863405979f72a0b09903f6f7834db07548bed",
+ "size_bytes": 28379721,
+ "notes_ar": [
+  "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
+  "• الماتش بقى تلات دقايق بدل خمسة، عشان آخر دقيقة تبقى ليها معنى والنتيجة تكون قريبة."
+ ],
+ "notes_en": [
+  "• If you are installing over an older copy, uninstall the game first, then install fresh.",
+  "• Matches are three minutes now instead of five, so the last minute is close and actually decides something."
+ ],
+ "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• الماتش بقى تلات دقايق بدل خمسة، عشان آخر دقيقة تبقى ليها معنى والنتيجة تكون قريبة.",
+ "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Matches are three minutes now instead of five, so the last minute is close and actually decides something.",
+ "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Matches are three minutes now instead of five, so the last minute is close and actually decides something."
 }
