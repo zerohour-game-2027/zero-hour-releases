@@ -1,23 +1,15 @@
 {
- "version_name": "v0.60",
- "version_code": 61,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.60/ZeroHour-v0.60.apk",
- "sha256": "1b7cf7318bb193b39c1fc167f6e80a300df68839653e1d432ab4d06188b85ac0",
+ "version_name": "v0.61",
+ "version_code": 62,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.61/ZeroHour-v0.61.apk",
+ "sha256": "6458d0a4929b5b97cf810f80f072fedf2dde1e1e0eb2c474e645190113f074d6",
  "size_bytes": 29597802,
  "notes_ar": [
-  "صوت كل سلاح بقى تسجيله الحقيقي، مش صوت واحد متكرر على كل الأسلحة.",
-  "ضرب البوتات وخطواتهم بقت جاية من مكانهم، تسمعها يمين وشمال.",
-  "أصوات الضربة والموت والانفجار بقت تسجيلات حقيقية.",
-  "العد التنازلي قبل الماتش بقى 3-2-1 ويلا، والوقت بيقف لحد ما يخلص.",
-  "فيه ريح خفيفة في الخلفية بتحس بيها في الساحة.",
-  "كل الأصوات في اللعبة ليها مصدر وترخيص مكتوب جوه اللعبة."
+  "العد التنازلي بقى فوق ناحية الشمال، ومش بيغطي وسط الشاشة ولا علامة التصويب.",
+  "الرشاش الآلي بقى في الركن اليمين تحت، والطريق اللي قدامك بقى مكشوف."
  ],
  "notes_en": [
-  "Every weapon now has its own recorded sound instead of one shared shot.",
-  "Bot fire and footsteps come from where they are, so you hear them left and right.",
-  "Hits, death and the grenade blast are real recordings now.",
-  "The pre-match countdown counts 3-2-1 then GO, and the clock waits for it.",
-  "A light wind sits under the match.",
-  "Every sound in the game has its source and licence written inside it."
+  "The countdown now sits up and to the left, off the centre and off the crosshair.",
+  "The rifle now sits in the lower right, so the lane ahead stays open."
  ]
 }
