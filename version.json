@@ -1,20 +1,21 @@
 {
- "version_name": "v0.57",
- "version_code": 58,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.57/ZeroHour-v0.57.apk",
- "sha256": "26739edc0db723bfe79c04349107ba8979d5198f1703f3c0de5dcf1c91cab7d0",
- "size_bytes": 28392152,
+ "version_name": "v0.58",
+ "version_code": 59,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.58/ZeroHour-v0.58.apk",
+ "sha256": "7f4f6b44955985391184181fbe836bcedb5a7035c6323f58701d1677a21a99aa",
+ "size_bytes": 27265799,
  "notes_ar": [
-  "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-  "• صفحة «تقرير الجهاز» اتظبطت: أسماء الحقول عربية واضحة (الإصدار، الجهاز، أندرويد، الشاشة، كرت الشاشة، الرام، الوضع)، والقيم بقت في عمود لوحدها عشان مفيش حاجة تدخل في حاجة.",
-  "• رقم الإصدار في الصفحة بقى هو نفسه رقم البناء اللي في اللوبي بالظبط."
+  "التحديث بيتثبت فوق النسخة القديمة من غير ما تمسح حاجة.",
+  "علامة التصويب بقت في نص الشاشة: بتضيق لما تصوّب، وبتتفتح لما تضرب.",
+  "التصويب بقى مزبوط على المنظار في كل الأسلحة الخمسة.",
+  "أسماء الأزرار خرجت بره الأيقونات وبقت واضحة.",
+  "كلمة «تعمير» اتغيرت لـ«تلقيم»."
  ],
  "notes_en": [
-  "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-  "• THIS PHONE cleaned up: field names read properly in Arabic, and values sit in their own column so nothing runs into anything else.",
-  "• The build number on that screen is the same one the lobby chip shows."
- ],
- "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• صفحة «تقرير الجهاز» اتظبطت: أسماء الحقول عربية واضحة (الإصدار، الجهاز، أندرويد، الشاشة، كرت الشاشة، الرام، الوضع)، والقيم بقت في عمود لوحدها عشان مفيش حاجة تدخل في حاجة.\n• رقم الإصدار في الصفحة بقى هو نفسه رقم البناء اللي في اللوبي بالظبط.",
- "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• THIS PHONE cleaned up: field names read properly in Arabic, and values sit in their own column so nothing runs into anything else.\n• The build number on that screen is the same one the lobby chip shows.",
- "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• THIS PHONE cleaned up: field names read properly in Arabic, and values sit in their own column so nothing runs into anything else.\n• The build number on that screen is the same one the lobby chip shows."
+  "Updates install over your current copy. Nothing to delete.",
+  "Crosshair at the centre of the screen: it tightens when you aim and opens when you fire.",
+  "All five weapons now line up with the crosshair when you aim.",
+  "Button names sit outside the icons and read clearly.",
+  "Reload is now called تلقيم."
+ ]
 }
