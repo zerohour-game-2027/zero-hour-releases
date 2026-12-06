@@ -1,26 +1,26 @@
 {
- "version_name": "0.43",
- "version_code": 44,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.43/ZeroHour-v0.43.apk",
- "sha256": "48ec207ee30cbf25843b78b1db21909519d66a13603985e534f0d4ecf1025784",
- "size_bytes": 28379721,
- "notes_ar": [
-  "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-  "• يد الجندي بقت أوضح: صباع الزناد منفصل عن باقي الصوابع.",
-  "• الجندي بقى شايل بندقية معمولة من الصفر بدل المسدس القديم، والبرميل والمخزن بيبانوا من بعيد.",
-  "• إضاءة تعبئة خفيفة على الأعداء، عشان الجسم يبان ضد الأرض في الضلمة.",
-  "• الأرض رجعت لها حبيبات رمل بدل اللون السادة.",
-  "• تفاصيل على الكم: أساور وطيّات قماش بدل ما كان أنبوبة سادة."
- ],
- "notes_en": [
-  "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-  "• Soldier's hand reads better: trigger finger is separate from the rest.",
-  "• Soldiers now carry a rifle built from scratch instead of the old pistol; barrel and magazine read at range.",
-  "• A light fill light on enemies so the body separates from the ground in shadow.",
-  "• Ground has sand grain again instead of a flat colour.",
-  "• Sleeve detail: cuffs and fabric folds instead of a plain tube."
- ],
- "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• يد الجندي بقت أوضح: صباع الزناد منفصل عن باقي الصوابع.\n• الجندي بقى شايل بندقية معمولة من الصفر بدل المسدس القديم، والبرميل والمخزن بيبانوا من بعيد.\n• إضاءة تعبئة خفيفة على الأعداء، عشان الجسم يبان ضد الأرض في الضلمة.\n• الأرض رجعت لها حبيبات رمل بدل اللون السادة.\n• تفاصيل على الكم: أساور وطيّات قماش بدل ما كان أنبوبة سادة.",
- "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Soldier's hand reads better: trigger finger is separate from the rest.\n• Soldiers now carry a rifle built from scratch instead of the old pistol; barrel and magazine read at range.\n• A light fill light on enemies so the body separates from the ground in shadow.\n• Ground has sand grain again instead of a flat colour.\n• Sleeve detail: cuffs and fabric folds instead of a plain tube.",
- "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Soldier's hand reads better: trigger finger is separate from the rest.\n• Soldiers now carry a rifle built from scratch instead of the old pistol; barrel and magazine read at range.\n• A light fill light on enemies so the body separates from the ground in shadow.\n• Ground has sand grain again instead of a flat colour.\n• Sleeve detail: cuffs and fabric folds instead of a plain tube."
+  "version_name": "v0.43",
+  "version_code": 44,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.43/ZeroHour-v0.43.apk",
+  "sha256": "48ec207ee30cbf25843b78b1db21909519d66a13603985e534f0d4ecf1025784",
+  "size_bytes": 28379721,
+  "notes_ar": [
+    "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
+    "• يد الجندي بقت أوضح: صباع الزناد منفصل عن باقي الصوابع.",
+    "• الجندي بقى شايل بندقية معمولة من الصفر بدل المسدس القديم، والبرميل والمخزن بيبانوا من بعيد.",
+    "• إضاءة تعبئة خفيفة على الأعداء، عشان الجسم يبان ضد الأرض في الضلمة.",
+    "• الأرض رجعت لها حبيبات رمل بدل اللون السادة.",
+    "• تفاصيل على الكم: أساور وطيّات قماش بدل ما كان أنبوبة سادة."
+  ],
+  "notes_en": [
+    "• If you are installing over an older copy, uninstall the game first, then install fresh.",
+    "• Soldier's hand reads better: trigger finger is separate from the rest.",
+    "• Soldiers now carry a rifle built from scratch instead of the old pistol; barrel and magazine read at range.",
+    "• A light fill light on enemies so the body separates from the ground in shadow.",
+    "• Ground has sand grain again instead of a flat colour.",
+    "• Sleeve detail: cuffs and fabric folds instead of a plain tube."
+  ],
+  "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• يد الجندي بقت أوضح: صباع الزناد منفصل عن باقي الصوابع.\n• الجندي بقى شايل بندقية معمولة من الصفر بدل المسدس القديم، والبرميل والمخزن بيبانوا من بعيد.\n• إضاءة تعبئة خفيفة على الأعداء، عشان الجسم يبان ضد الأرض في الضلمة.\n• الأرض رجعت لها حبيبات رمل بدل اللون السادة.\n• تفاصيل على الكم: أساور وطيّات قماش بدل ما كان أنبوبة سادة.",
+  "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Soldier's hand reads better: trigger finger is separate from the rest.\n• Soldiers now carry a rifle built from scratch instead of the old pistol; barrel and magazine read at range.\n• A light fill light on enemies so the body separates from the ground in shadow.\n• Ground has sand grain again instead of a flat colour.\n• Sleeve detail: cuffs and fabric folds instead of a plain tube.",
+  "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Soldier's hand reads better: trigger finger is separate from the rest.\n• Soldiers now carry a rifle built from scratch instead of the old pistol; barrel and magazine read at range.\n• A light fill light on enemies so the body separates from the ground in shadow.\n• Ground has sand grain again instead of a flat colour.\n• Sleeve detail: cuffs and fabric folds instead of a plain tube."
 }
