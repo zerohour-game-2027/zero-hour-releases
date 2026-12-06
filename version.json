@@ -1,18 +1,20 @@
 {
-  "version_name": "v0.50",
-  "version_code": 51,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.50/ZeroHour-v0.50.apk",
-  "sha256": "6c375fdff8a2afc5c39335270695a45ae76d3e6e6a59948b5d31dfe9522ad6f7",
-  "size_bytes": 28383817,
-  "notes_ar": [
-    "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
-    "• الجُنود البعيدين بقوا بيتـرسموا بتفاصيل أقل من مسافة ١٤ متر، والفرق مش باين بالعين، بس اللعبة بقت أخف."
-  ],
-  "notes_en": [
-    "• If you are installing over an older copy, uninstall the game first, then install fresh.",
-    "• Distant soldiers now draw with less detail past 14 metres; you cannot tell the difference by eye, but the game is lighter to run."
-  ],
-  "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• الجُنود البعيدين بقوا بيتـرسموا بتفاصيل أقل من مسافة ١٤ متر، والفرق مش باين بالعين، بس اللعبة بقت أخف.",
-  "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Distant soldiers now draw with less detail past 14 metres; you cannot tell the difference by eye, but the game is lighter to run.",
-  "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Distant soldiers now draw with less detail past 14 metres; you cannot tell the difference by eye, but the game is lighter to run."
+ "version_name": "0.51",
+ "version_code": 52,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.51/ZeroHour-v0.51.apk",
+ "sha256": "183ab9414cd36e2f13f1370781f187cce37aad10be904b1e1c26c708163e95d4",
+ "size_bytes": 28388056,
+ "notes_ar": [
+  "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.",
+  "• في الإعدادات بقى فيه حساسية التصويب (بطيئة / عادية / سريعة) ومساعدة التصويب (مقفولة / خفيفة / متوسطة / قوية).",
+  "• مساعدة التصويب الافتراضية متوسطة: بتشد إيدك ناحية العدو لو كان قريب منك في مجال ضيق."
+ ],
+ "notes_en": [
+  "• If you are installing over an older copy, uninstall the game first, then install fresh.",
+  "• Settings now has aim sensitivity (slow / normal / fast) and aim assist (off / light / medium / strong).",
+  "• Aim assist defaults to medium: it pulls your aim toward an enemy only when he is close to your crosshair."
+ ],
+ "changelog_ar": "• لو بتثبت فوق نسخة قديمة، امسح اللعبة الأول ثم ثبّت من جديد.\n• في الإعدادات بقى فيه حساسية التصويب (بطيئة / عادية / سريعة) ومساعدة التصويب (مقفولة / خفيفة / متوسطة / قوية).\n• مساعدة التصويب الافتراضية متوسطة: بتشد إيدك ناحية العدو لو كان قريب منك في مجال ضيق.",
+ "changelog_en": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Settings now has aim sensitivity (slow / normal / fast) and aim assist (off / light / medium / strong).\n• Aim assist defaults to medium: it pulls your aim toward an enemy only when he is close to your crosshair.",
+ "changelog": "• If you are installing over an older copy, uninstall the game first, then install fresh.\n• Settings now has aim sensitivity (slow / normal / fast) and aim assist (off / light / medium / strong).\n• Aim assist defaults to medium: it pulls your aim toward an enemy only when he is close to your crosshair."
 }
