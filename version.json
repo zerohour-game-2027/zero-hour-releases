@@ -1,18 +1,20 @@
 {
- "version_name": "0.30",
- "version_code": 31,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.30/ZeroHour-v0.30.apk",
- "sha256": "2bd628a4fae20ab39fdfd8423f02536063592d180931f05fd8cdcb87a40ab889",
+ "version_name": "0.31",
+ "version_code": 32,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.31/ZeroHour-v0.31.apk",
+ "sha256": "9d0b8f1876e9e24bfa9e0c9c4df3c760c1dab50a28195a214d5fab9b38615fee",
  "size_bytes": 28018283,
  "notes_ar": [
-  "لو التحديث مش راضي ينزل، امسح النسخة القديمة من اللعبة ونزّل النسخة دي من الأول.",
-  "- أعمدة المعبد بقت عامود واحد متصل، والحلقة اللي بين كل جزء بقت خط رفيع بدل ما كانت حلقات فاتحة وغامقة."
+  "لو التطبيق عندك متسطب، امسحه ونزّل النسخة الجديدة عشان التحديث يشتغل",
+  "أسلحة البوتات بقت معدنية غامقة ومتمسكة في الإيد صح",
+  "صفحة الأحداث فيها آخر التحديثات"
  ],
  "notes_en": [
-  "If the update will not install, delete the old copy of the game and install this one fresh.",
-  "- The temple columns read as one continuous shaft, with the drum seams reduced to a faint groove instead of light and dark rings."
+  "If the app is already installed, remove it and install the new build so the updater works",
+  "Bot rifles now read as dark metal and sit properly in the hands",
+  "Events list is up to date"
  ],
- "changelog_ar": "لو التحديث مش راضي ينزل، امسح النسخة القديمة من اللعبة ونزّل النسخة دي من الأول.\n- أعمدة المعبد بقت عامود واحد متصل، والحلقة اللي بين كل جزء بقت خط رفيع بدل ما كانت حلقات فاتحة وغامقة.",
- "changelog_en": "If the update will not install, delete the old copy of the game and install this one fresh.\n- The temple columns read as one continuous shaft, with the drum seams reduced to a faint groove instead of light and dark rings.",
- "changelog": "If the update will not install, delete the old copy of the game and install this one fresh.\n- The temple columns read as one continuous shaft, with the drum seams reduced to a faint groove instead of light and dark rings."
+ "changelog_ar": "لو التطبيق عندك متسطب، امسحه ونزّل النسخة الجديدة عشان التحديث يشتغل\nأسلحة البوتات بقت معدنية غامقة ومتمسكة في الإيد صح\nصفحة الأحداث فيها آخر التحديثات",
+ "changelog_en": "If the app is already installed, remove it and install the new build so the updater works\nBot rifles now read as dark metal and sit properly in the hands\nEvents list is up to date",
+ "changelog": "If the app is already installed, remove it and install the new build so the updater works\nBot rifles now read as dark metal and sit properly in the hands\nEvents list is up to date"
 }
