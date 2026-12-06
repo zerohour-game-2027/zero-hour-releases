@@ -1,19 +1,17 @@
 {
- "version_name": "v0.78",
- "version_code": 79,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.78/ZeroHour-v0.78.apk",
- "sha256": "275925a85a701474130d88d11765fbdc64e35df14de6c9127cf36bab96f33c96",
- "size_bytes": 29631003,
- "notes_ar": [
-  "سجل القتل بقى مكتوب بكلام: «أنت قتلت ياسين» و«ياسين قتلك»، بدل الرمز اللي كان بيتقلب.",
-  "شريط الصحة بقى لوحده بعلامة صليب، وبينقص أول ما تاخد ضربة.",
-  "انفجار القنبلة بقى شعلة نار بشرر وغبار بدل كورة صفرا سادة.",
-  "سجل القتل بياخد 4 سطور بس، فمبقاش يركب على زرار القفز."
- ],
- "notes_en": [
-  "The kill feed is written in words, You killed Yassin and Yassin killed you, instead of a symbol that could flip.",
-  "Health has its own plate with a cross, and it drops on the hit you take.",
-  "Grenade blasts flash and burn with fire and dust instead of one flat yellow ball.",
-  "The kill feed keeps 4 lines, so it no longer lands on the jump button."
- ]
+  "version_name": "v0.79",
+  "version_code": 80,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.79/ZeroHour-v0.79.apk",
+  "sha256": "697754966bf2e06f7395c75fa7430f7f580248a6999d7a91463729b4c4fb68ab",
+  "size_bytes": 29631003,
+  "notes_ar": [
+    "سطر الإصدار في نافذة التحديث بقى بحرف v واحد بدل حرفين",
+    "بعد ما التحميل يخلص، النافذة بتقول «اكتمل التحميل» بدل ما تعرض مسار ملف",
+    "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
+  ],
+  "notes_en": [
+    "The version line on the update card shows a single v on each side",
+    "When the download finishes the card says \"Download complete\" instead of showing a file path",
+    "Same signing key as before, so the update installs over the old version without uninstalling"
+  ]
 }
