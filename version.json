@@ -1,15 +1,15 @@
 {
- "version_name": "v0.65",
- "version_code": 66,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.65/ZeroHour-v0.65.apk",
- "sha256": "84b027aa5102da1b06e9766e09a160d301655e1f416064f8cfbfc46abee3c63f",
- "size_bytes": 29610376,
+ "version_name": "v0.66",
+ "version_code": 67,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.66/ZeroHour-v0.66.apk",
+ "sha256": "96064c984b09e5ce670347efc0008b4a8fe7aee61054f76f938a8c448432cdd7",
+ "size_bytes": 29614619,
  "notes_ar": [
-  "اختيار الخرائط بقى كارت واحد اسمه الساحة، بدل 3 كروت كلها كانت بتفتح نفس المكان.",
-  "ميل الكاميرا وقت الموت بقى أقل، بتحس إنك وقعت مش إن الموبايل وقع."
+  "سجل القتل في الماتش بقى 4 سطور بدل 5، فمبقاش يغطي على زرار القفز.",
+  "انفجار القنبلة بقى شعلة نار بشرر وغبار، بدل كورة صفرا سادة."
  ],
  "notes_en": [
-  "The map picker is one card named ARENA instead of three that all opened the same place.",
-  "The camera tilt on death is smaller now; it reads as you going down, not the phone."
+  "The kill feed keeps 4 lines instead of 5, so it no longer lands on the jump button's label.",
+  "Grenade blasts now flash, burn out and kick up dust instead of one flat yellow ball."
  ]
 }
