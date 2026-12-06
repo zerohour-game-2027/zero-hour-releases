@@ -1,17 +1,19 @@
 {
-  "version_name": "v0.86",
-  "version_code": 82,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.86/ZeroHour-v0.86.apk",
-  "sha256": "ff7453921a11d4cf13ea4c54048adbc82da5457fe6e4934fdb1f1f667670fb62",
-  "size_bytes": 29655579,
+  "version_name": "v0.90",
+  "version_code": 83,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.90/ZeroHour-v0.90.apk",
+  "sha256": "6084cc9052190ef8919a6dabfd8dbcf244f9ad96f0f70ca5a22588ba50b0be47",
+  "size_bytes": 29659675,
   "notes_ar": [
-    "إعداد الماتش في اللوبي: 5 ضد 5 أو 3 ضد 3 أو 1 ضد 1",
-    "اختار عدد القتلات للفوز (10 أو 25 أو 40) ووقت الماتش (2 أو 3 أو 5 دقايق)، واللعبة بتفتكر اختيارك",
+    "البوتات بقت تلات مستويات: مبتدئ ومتوسط ومحترف، والمحترف بيرجع لورا لما يتصاب",
+    "اختار الصعوبة من اللوبي: سهل أو عادي أو صعب، واللعبة بتفتكر اختيارك",
+    "الهدف بقى ظاهر فوق جنب الوقت وانت بتلعب",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Match setup in the lobby: 5v5, 3v3 or 1v1",
-    "Pick kills to win (10, 25 or 40) and match time (2, 3 or 5 minutes), remembered next time",
+    "Bots now come in three tiers: rookie, regular and veteran; veterans fall back when hurt",
+    "Pick difficulty in the lobby: easy, normal or hard, remembered next time",
+    "The kill target now shows under the clock during a match",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
