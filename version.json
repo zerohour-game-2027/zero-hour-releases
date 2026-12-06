@@ -1,20 +1,18 @@
 {
- "version_name": "0.33",
- "version_code": 34,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.33/ZeroHour-v0.33.apk",
- "sha256": "d3aed071fe9fe1fd8fbdd330b9057735355a8699d3e07ebd421e71f380ac7fb1",
+ "version_name": "0.34",
+ "version_code": 35,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.34/ZeroHour-v0.34.apk",
+ "sha256": "fbcc244d33ae41ad0b449998ca859d3044dac49aa58ecf15fcc3851a1f97a4b8",
  "size_bytes": 28022379,
  "notes_ar": [
   "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة",
-  "بحيرة الواحة بقت حوض حجر والمية أغمق",
-  "الحجر والأعمدة المكسورة بقت أهدى في اللون"
+  "أسماء اللاعبين بقت واضحة على الرمل"
  ],
  "notes_en": [
   "If the app is already installed, remove it and install the new build",
-  "The oasis pool is a stone basin now, with darker water",
-  "Broken stone and walls sit darker in the sand"
+  "Player names now read clearly against the sand and sky"
  ],
- "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nبحيرة الواحة بقت حوض حجر والمية أغمق\nالحجر والأعمدة المكسورة بقت أهدى في اللون",
- "changelog_en": "If the app is already installed, remove it and install the new build\nThe oasis pool is a stone basin now, with darker water\nBroken stone and walls sit darker in the sand",
- "changelog": "If the app is already installed, remove it and install the new build\nThe oasis pool is a stone basin now, with darker water\nBroken stone and walls sit darker in the sand"
+ "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nأسماء اللاعبين بقت واضحة على الرمل",
+ "changelog_en": "If the app is already installed, remove it and install the new build\nPlayer names now read clearly against the sand and sky",
+ "changelog": "If the app is already installed, remove it and install the new build\nPlayer names now read clearly against the sand and sky"
 }
