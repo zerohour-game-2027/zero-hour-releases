@@ -1,26 +1,22 @@
 {
- "version_name": "0.21",
- "version_code": 22,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.21/ZeroHour-v0.21.apk",
- "sha256": "d4ec579a04d301c70591921c2ff060283810334768ea123efa5b07e8102fa91c",
+ "version_name": "0.22",
+ "version_code": 23,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.22/ZeroHour-v0.22.apk",
+ "sha256": "20d699817859401bcab4eef0777b26df3065fee40a0292084aabee9a38cdcfb1",
  "size_bytes": 27997839,
  "notes_ar": [
-  "لو التطبيق عندك من نسخة أقدم، امسحه من الجهاز ونزّل النسخة دي من جديد.",
-  "جندي جديد كامل: وش بحجاب ونظارة وكمامة، وسترة، والبندقية على صدره.",
-  "شاشة اللوبي بقى ليها خلفية ثلاثية الأبعاد.",
-  "أصوات للسلاح وإعادة التحميل والخطوات.",
-  "أيقونة تطبيق جديدة.",
-  "المشية اتظبطت، مفيش انزلاق في القدم."
+  "الكف الشمال بقى ماسك ماسورة البندقية بجد، مش حاطط عليها.",
+  "قنداخة البندقية مبقتش باينة تحت الحزام.",
+  "أسماء اللاعبين بقت صغيرة وثابتة، ومبقتش تتلخبط مع النتيجة والوقت.",
+  "لو التطبيق عندك من نسخة أقدم، امسحه ونزّل النسخة دي من جديد."
  ],
  "notes_en": [
-  "If you have an older version installed, uninstall it and install this build fresh.",
-  "New soldier: face with goggles and mask, vest, rifle carried across the chest.",
-  "The lobby now has a 3D backdrop.",
-  "Sound for the weapon, reload and footsteps.",
-  "New app icon.",
-  "Walk cycle fixed, feet no longer slide."
+  "The left glove now closes on the rifle's handguard instead of resting on top of it.",
+  "The rifle's stock no longer pokes out below the belt.",
+  "Name tags are a fixed small size and no longer collide with the score and timer.",
+  "If you have an older version installed, uninstall it and install this build fresh."
  ],
- "changelog_ar": "لو التطبيق عندك من نسخة أقدم، امسحه من الجهاز ونزّل النسخة دي من جديد.\nجندي جديد كامل: وش بحجاب ونظارة وكمامة، وسترة، والبندقية على صدره.\nشاشة اللوبي بقى ليها خلفية ثلاثية الأبعاد.\nأصوات للسلاح وإعادة التحميل والخطوات.\nأيقونة تطبيق جديدة.\nالمشية اتظبطت، مفيش انزلاق في القدم.",
- "changelog_en": "If you have an older version installed, uninstall it and install this build fresh.\nNew soldier: face with goggles and mask, vest, rifle carried across the chest.\nThe lobby now has a 3D backdrop.\nSound for the weapon, reload and footsteps.\nNew app icon.\nWalk cycle fixed, feet no longer slide.",
- "changelog": "If you have an older version installed, uninstall it and install this build fresh.\nNew soldier: face with goggles and mask, vest, rifle carried across the chest.\nThe lobby now has a 3D backdrop.\nSound for the weapon, reload and footsteps.\nNew app icon.\nWalk cycle fixed, feet no longer slide."
+ "changelog_ar": "الكف الشمال بقى ماسك ماسورة البندقية بجد، مش حاطط عليها.\nقنداخة البندقية مبقتش باينة تحت الحزام.\nأسماء اللاعبين بقت صغيرة وثابتة، ومبقتش تتلخبط مع النتيجة والوقت.\nلو التطبيق عندك من نسخة أقدم، امسحه ونزّل النسخة دي من جديد.",
+ "changelog_en": "The left glove now closes on the rifle's handguard instead of resting on top of it.\nThe rifle's stock no longer pokes out below the belt.\nName tags are a fixed small size and no longer collide with the score and timer.\nIf you have an older version installed, uninstall it and install this build fresh.",
+ "changelog": "The left glove now closes on the rifle's handguard instead of resting on top of it.\nThe rifle's stock no longer pokes out below the belt.\nName tags are a fixed small size and no longer collide with the score and timer.\nIf you have an older version installed, uninstall it and install this build fresh."
 }
