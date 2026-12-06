@@ -1,18 +1,18 @@
 {
- "version_name": "0.34",
- "version_code": 35,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.34/ZeroHour-v0.34.apk",
- "sha256": "fbcc244d33ae41ad0b449998ca859d3044dac49aa58ecf15fcc3851a1f97a4b8",
+ "version_name": "0.35",
+ "version_code": 36,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.35/ZeroHour-v0.35.apk",
+ "sha256": "33ee22332038426d3f183d7278891101b4904c2366a32732b29a3fd8030bfbef",
  "size_bytes": 28022379,
  "notes_ar": [
   "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة",
-  "أسماء اللاعبين بقت واضحة على الرمل"
+  "قائمة الأحداث بقت بتتحرك وزر الرجوع ثابت في مكانه"
  ],
  "notes_en": [
   "If the app is already installed, remove it and install the new build",
-  "Player names now read clearly against the sand and sky"
+  "The events list scrolls now and the BACK button stays in place"
  ],
- "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nأسماء اللاعبين بقت واضحة على الرمل",
- "changelog_en": "If the app is already installed, remove it and install the new build\nPlayer names now read clearly against the sand and sky",
- "changelog": "If the app is already installed, remove it and install the new build\nPlayer names now read clearly against the sand and sky"
+ "changelog_ar": "لو التطبيق متسطب عندك، امسحه ونزّل النسخة الجديدة\nقائمة الأحداث بقت بتتحرك وزر الرجوع ثابت في مكانه",
+ "changelog_en": "If the app is already installed, remove it and install the new build\nThe events list scrolls now and the BACK button stays in place",
+ "changelog": "If the app is already installed, remove it and install the new build\nThe events list scrolls now and the BACK button stays in place"
 }
