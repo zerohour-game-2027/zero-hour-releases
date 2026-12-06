@@ -1,24 +1,24 @@
 {
- "version_name": "0.19",
- "version_code": 20,
- "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.19/ZeroHour-v0.19.apk",
- "sha256": "e998edbdf4b9865fbcb9c6c8c7b5ff6d60a8f656adf5922d9195f61061fd9f81",
- "size_bytes": 28757375,
+ "version_name": "0.20",
+ "version_code": 21,
+ "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v0.20/ZeroHour-v0.20.apk",
+ "sha256": "610a227a5eb4ece9bd4a281d55edb2229b07a7cf76501bc9d642bcb0d43989e0",
+ "size_bytes": 28769945,
  "notes_ar": [
   "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)",
-  "المسدس اتعاد تركيبه: الشكل بقى مسدس واضح، والإيدين ماسكة صح، ومنظر التصويب بقى فيه الزنادة والعلامات قدامك",
-  "الشوزن اتعاد ضبطه: بقى زي أخو البندقية، مش تجربة لوحدها، ووضع التصويب بقى على الماسورة مش على الأخشاب",
-  "أزرار اللمس بقت بتستجيب: لما تضغط الزرار بيفتح لونه ويلمع ويصغر شوية، وده بيوريك إن الضغطة وصلت",
-  "القناص: لما تصوّب بتشوف سكوب كامل (إطار أسود ودائرة وعلامة حمرا في النص) والسلاح بيختفي"
+  "الخريطة بقت أعمق: الشمس بقت واطية والظل طويل، والضباب بيلوّن الأفق، فالصورة بقى فيها قدام ووسط وخلف",
+  "السما بقت متدرجة من الأزرق الغامق لفوق للون الدافي عند الأفق، والرمل مش لون واحد بقى فيه بقع فاتحة وغامقة",
+  "الجنود بقوا عساكر: خوذة ونظارة وسترة وجيوب وشنطة وجزم، ومشيهم واقفين بقى طبيعي",
+  "البندقية بقت ماسكة قدام، والزي بقى غامق مش لامع في الشمس"
  ],
  "notes_en": [
   "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)",
-  "Pistol rebuilt: it reads as a pistol now, the hands hold it properly, and the aim view shows the slide and the sights",
-  "Shotgun reworked: it looks like the rifle's little brother instead of a separate experiment, and aiming looks down the barrel instead of the stock",
-  "Touch buttons now react while held: the fill warms, the border brightens, the button shrinks slightly, so you can see the press landed",
-  "Sniper: aiming shows a full scope (black surround, circular lens, red centre dot) and the gun hides"
+  "The map has depth now: low sun with long shadows and haze that colours the horizon, so a frame has a foreground, a middle and a back",
+  "The sky runs from deep blue to a warm band at the horizon, and the sand has light and dark patches instead of one flat orange",
+  "The bots are soldiers now: helmet, goggles, vest with pouches, pack and boots, and they walk properly",
+  "The rifle is held forward and the uniform is darker so it does not glow in the sun"
  ],
- "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nالمسدس اتعاد تركيبه: الشكل بقى مسدس واضح، والإيدين ماسكة صح، ومنظر التصويب بقى فيه الزنادة والعلامات قدامك\nالشوزن اتعاد ضبطه: بقى زي أخو البندقية، مش تجربة لوحدها، ووضع التصويب بقى على الماسورة مش على الأخشاب\nأزرار اللمس بقت بتستجيب: لما تضغط الزرار بيفتح لونه ويلمع ويصغر شوية، وده بيوريك إن الضغطة وصلت\nالقناص: لما تصوّب بتشوف سكوب كامل (إطار أسود ودائرة وعلامة حمرا في النص) والسلاح بيختفي",
- "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nPistol rebuilt: it reads as a pistol now, the hands hold it properly, and the aim view shows the slide and the sights\nShotgun reworked: it looks like the rifle's little brother instead of a separate experiment, and aiming looks down the barrel instead of the stock\nTouch buttons now react while held: the fill warms, the border brightens, the button shrinks slightly, so you can see the press landed\nSniper: aiming shows a full scope (black surround, circular lens, red centre dot) and the gun hides",
- "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nPistol rebuilt: it reads as a pistol now, the hands hold it properly, and the aim view shows the slide and the sights\nShotgun reworked: it looks like the rifle's little brother instead of a separate experiment, and aiming looks down the barrel instead of the stock\nTouch buttons now react while held: the fill warms, the border brightens, the button shrinks slightly, so you can see the press landed\nSniper: aiming shows a full scope (black surround, circular lens, red centre dot) and the gun hides"
+ "changelog_ar": "مهم: لو أندرويد قال إن التطبيق لم يُثبَّت، امسح نسخة اللعبة القديمة من الموبايل وثبّت الجديدة مرة واحدة فقط (حسابك محفوظ على السيرفر)\nالخريطة بقت أعمق: الشمس بقت واطية والظل طويل، والضباب بيلوّن الأفق، فالصورة بقى فيها قدام ووسط وخلف\nالسما بقت متدرجة من الأزرق الغامق لفوق للون الدافي عند الأفق، والرمل مش لون واحد بقى فيه بقع فاتحة وغامقة\nالجنود بقوا عساكر: خوذة ونظارة وسترة وجيوب وشنطة وجزم، ومشيهم واقفين بقى طبيعي\nالبندقية بقت ماسكة قدام، والزي بقى غامق مش لامع في الشمس",
+ "changelog_en": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nThe map has depth now: low sun with long shadows and haze that colours the horizon, so a frame has a foreground, a middle and a back\nThe sky runs from deep blue to a warm band at the horizon, and the sand has light and dark patches instead of one flat orange\nThe bots are soldiers now: helmet, goggles, vest with pouches, pack and boots, and they walk properly\nThe rifle is held forward and the uniform is darker so it does not glow in the sun",
+ "changelog": "Important: if Android says the app was not installed, delete the old Zero Hour once and install the new one (your account is saved on the server)\nThe map has depth now: low sun with long shadows and haze that colours the horizon, so a frame has a foreground, a middle and a back\nThe sky runs from deep blue to a warm band at the horizon, and the sand has light and dark patches instead of one flat orange\nThe bots are soldiers now: helmet, goggles, vest with pouches, pack and boots, and they walk properly\nThe rifle is held forward and the uniform is darker so it does not glow in the sun"
 }
