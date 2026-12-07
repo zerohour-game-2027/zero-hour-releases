@@ -1,20 +1,20 @@
 {
-  "version_name": "v2.20",
-  "version_code": 220,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.20/ZeroHour-v2.20.apk",
-  "sha256": "8520e425e6b20edfe1a104e033d3c54ccf63ec6e4bd9a3801ad84e56a4a9ad04",
-  "size_bytes": 32532075,
+  "version_name": "v2.30",
+  "version_code": 230,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.30/ZeroHour-v2.30.apk",
+  "sha256": "4da3bab7861142f8d34a8bfa6a3c3bc83a05811adb73d9ec35f54647e0b640fd",
+  "size_bytes": 32536171,
   "notes_ar": [
-    "القطع بقت بتنزل في الصناديق: منظار، كاتم، قبضة، ومخزن كبير",
-    "القطعة بتتركب على السلاح اللي في إيدك على طول وبتغير أرقامه بجد: المنظار بيقلل الانتشار، والكاتم بيقلل الارتداد، والقبضة بتقلل الاتنين، والمخزن الكبير بيزود الطلقات",
-    "زرار الشنطة بيفتح لوحة بتوريك سلاحينك، واللي مركب على كل واحد، والقطع الاحتياطية",
-    "وفيه كل اللي نزل قبل كده: باتل رويال، والصناديق بالنُدرة، وشريط السلاحين، ووميض الضرر"
+    "باتل رويال بقت تبدأ في الهوا: الطيارة بتعدي على الخريطة على ارتفاع 85 متر، وتقفز منها بمزاجك",
+    "السقوط الحر بسرعة لحد 58 متر في الثانية، والبراشوت بيفتح لوحده على ارتفاع 26 متر ويهدي النزول",
+    "بعد ما تنزل بتكمل عادي بالسلاح اللي نزلت بيه، وتلاقي الصناديق مستنياك",
+    "وفيه كل اللي نزل قبل كده: القطع والشنطة، والصناديق بالنُدرة، وشريط السلاحين، ووميض الضرر"
   ],
   "notes_en": [
-    "Attachments now drop in the crates: scope, suppressor, grip and extended magazine",
-    "A part fits straight onto the weapon in your hands and really changes its numbers: scope tightens spread, suppressor cuts recoil, grip cuts both, extended mag adds rounds",
-    "The bag key opens a panel showing both weapons, what is fitted to each, and your spare parts",
-    "And everything from before: Battle Royale, loot with rarity, the two-slot strip, the damage flare"
+    "Battle Royale now starts in the air: the plane crosses the map at 85 m and you jump when you choose",
+    "Free-fall reaches 58 m/s, and the parachute opens by itself at 26 m and slows the descent",
+    "Once you land you play on with the weapon you dropped with, and the crates are waiting",
+    "And everything from before: attachments and the bag, loot with rarity, the two-slot strip, the damage flare"
   ],
   "size": 32439659,
   "notes": {
