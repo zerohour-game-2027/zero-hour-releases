@@ -1,21 +1,21 @@
 {
-  "version_name": "v1.72",
-  "version_code": 122,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.72/ZeroHour-v1.72.apk",
-  "sha256": "6c9efda516cdb1fe147bf91158d631269a6232589460a78f02932c4fd9d85928",
+  "version_name": "v1.73",
+  "version_code": 123,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.73/ZeroHour-v1.73.apk",
+  "sha256": "1d0702ee65c51053fa8e564fbbd762f2fa559fb03ceeac56a090d1d97d3ad044",
   "size_bytes": 32480392,
   "notes_ar": [
-    "لو اللعبة قفلت لوحدها، أول ما تفتحها تاني بتوصلنا رسالة باللي كانت بتعمله آخر حاجة، مش هيفضل معانا «قفلت» وخلاص",
-    "الرسالة بتقولنا آخر خطوة كانت بتحصل، مش سبب الوقفة بالظبط",
-    "بتروح لسيرفر اللعبة في جدول محدش غيرنا يقدر يقراه، وفيها نوع الموبايل والنسخة ومدة اللعب وآخر الخطوات، ومفيش أي حاجة انت كتبتها",
-    "لو انت قفلتها من الشاشة الرئيسية بعد ما وقفتها، بتتسجل إنها وقفت مش إنها وقعت",
+    "السماء مبقتش فيها خط باين بين اللونين",
+    "البعيد بقى بيتلاشى في الشبورة، فالحاجات اللي بعيد بقت ورا اللي قريب مش فوقه",
+    "الحجر والرملة والعمود كل واحد بقى بيلقط النور بطريقة مختلفة، بدل لون واحد ناشف في كل حاجة",
+    "العمود شلنا منه الإضاءة الوهمية اللي كانت بتخليه يبان بلاستيك",
     "نفس مفتاح التوقيع، والتحديث بيتثبت فوق القديم، بس لسه متجربش على جهاز حقيقي"
   ],
   "notes_en": [
-    "If the game closes on its own, the next time you open it a short report reaches us about the last thing it was doing, instead of nothing but 'it closed'",
-    "The report says what it was doing, not exactly why it stopped",
-    "It goes to the game's own server, into a table only we can read, and carries the phone model, the version, how long the session lasted and the last few steps, never anything you typed",
-    "Closing it yourself from the home screen after pausing it is recorded as closed, not as a crash",
+    "The sky no longer shows a band where one colour meets the other",
+    "Distance fades into haze now, so far buildings sit behind the near ones instead of on top of them",
+    "Stone, sand and the columns each answer the light differently, instead of one flat colour everywhere",
+    "The columns lost the fake glow that made them look like plastic",
     "Same signing key, the update installs over the old one, but that is still untried on a real device"
   ]
 }
