@@ -1,15 +1,19 @@
 {
-  "version_name": "v1.53",
-  "version_code": 103,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.53/ZeroHour-v1.53.apk",
-  "sha256": "0b025b152da3c99e089afd4aa1fe47e087fa5afe0bfb16913bfac7fc681e94dc",
-  "size_bytes": 30057324,
+  "version_name": "v1.54",
+  "version_code": 104,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.54/ZeroHour-v1.54.apk",
+  "sha256": "797d82c925e91efa18cf38d297a9ee437582e903f9fde86a0efcb81ee7823abc",
+  "size_bytes": 31091006,
   "notes_ar": [
-    "الدخان بقى بيعمي البوتات فعلاً: اللي واقف جوه الدخان مش بيشوف ومش بيتشاف، مش بس الشاشة اللي بتتغطى",
+    "الجنود بقوا موديلات حقيقية بدل الصناديق: مشي وجري وموت بأنيميشن جاهز، والسلاح في إيدهم",
+    "لون الفريق بقى طبقة فوق الموديل، فالفريقين بيتقرأوا فورًا مهما كانت ملابس الجندي",
+    "اللعبة بقت أخف: الرسم على ماب القلعة نزل من 1047 لـ743 نداء مع نفس الظل",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Smoke now really blinds the bots: anyone standing inside it cannot see and cannot be seen, not just a covered screen",
+    "Soldiers are real models instead of boxes: walk, run and death animations, and the weapon in their hands",
+    "Team colour is now a layer over the model, so both teams read instantly whatever the soldier is wearing",
+    "Lighter to draw: the Citadel map went from 1,047 draw calls to 743 with the same shadows",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
