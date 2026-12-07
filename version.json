@@ -1,20 +1,18 @@
 {
-  "version_name": "v2.90",
-  "version_code": 290,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.90/ZeroHour-v2.90.apk",
-  "sha256": "346d6e6b6ca5ffbc1b85a647390b67fed5d623c02919aae466886f5c4d1da57f",
-  "size_bytes": 32594207,
+  "version_name": "v3.00",
+  "version_code": 300,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.00/ZeroHour-v3.00.apk",
+  "sha256": "9faaea1789352bfb51ef7a7f9718cbea4001161f2695b6bafcd5f71aeba8b5f6",
+  "size_bytes": 32598303,
   "notes_ar": [
-    "الجثة بقت تقع بأنيميشن موت حقيقي من الموديل نفسه بدل ما الجسم يلف ويتقلب في تلت ثانية",
-    "الاسم والشيفرون بيختفوا أول ما الواحد يموت، مش بيفضلوا معلقين في الهوا فوق الجثة",
-    "اللي بيرجع تاني بعد الموت بيقف ويجري طبيعي، مش بيفضل واقع مكانه",
-    "وفيه كل اللي نزل قبل كده: خريطة سقارة، والخرايط الأربعة، والأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
+    "البوت اللي بياخد فلاش بيترنّح فعلاً: كان التوقف مجرد عداد بيوقفه عن الضرب والجسم بيكمل جري كأن مافيش حاجة",
+    "الرنّة بتيجي من أنيميشن الاستقبال الموجود في الموديل نفسه",
+    "وفيه كل اللي نزل قبل كده: أنيميشن الموت، وخريطة سقارة، والخرايط الأربعة، والأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
   ],
   "notes_en": [
-    "A dead body now plays the model's own Death clip instead of the body tipping over on a third-of-a-second tween",
-    "The name tag and the chevron disappear the moment a soldier dies instead of hanging in the air over the corpse",
-    "A soldier who comes back after a death stands up and runs again instead of staying where he fell",
-    "And everything from before: the Saqqara map, the four maps, the six outfits, the plane and parachute, crates and attachments, the zone"
+    "A bot caught by the flash now actually staggers: the stun used to be only a timer that stopped it shooting while the body kept running through the blast",
+    "The stagger is the model's own hit-receive clip",
+    "And everything from before: the death animation, the Saqqara map, the four maps, the six outfits, the plane and parachute, crates and attachments, the zone"
   ],
   "size": 32439659,
   "notes": {
