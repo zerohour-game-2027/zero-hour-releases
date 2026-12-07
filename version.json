@@ -1,19 +1,21 @@
 {
-  "version_name": "v1.68",
-  "version_code": 118,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.68/ZeroHour-v1.68.apk",
-  "sha256": "f0da803db6109b59e5918cac362e506eabc9931d0073f509aad1bd19cdb98dc2",
+  "version_name": "v1.69",
+  "version_code": 119,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.69/ZeroHour-v1.69.apk",
+  "sha256": "f23907b5bec8c50ffc818d4999e37a77b9c56599955f26069cb49355cc9314e8",
   "size_bytes": 32471912,
   "notes_ar": [
-    "الساعة اللي فوق بقت بتقرأ وقت الماتش نفسه من أول ثانية، مش رقم ثابت",
-    "قبل كده أي ماتش أقصر من خمس دقايق كان بيفتح والساعة مكتوب عليها 5:00 لحد ما العد التنازلي يخلص، وبعدين تنط للوقت الحقيقي",
-    "مفيش ساعة تانية في اللعبة: المشكلة كانت إن الساعة بتترسم قبل ما إعدادات الماتش تتقرأ",
+    "كلمة المرور بقت بتتراجع وقت إنشاء الحساب: لازم 8 أحرف على الأقل، ومش من أشهر كلمات المرور",
+    "وبتتشيك كمان على تسريبات البيانات المعروفة من غير ما كلمة المرور تسيب التليفون: بيتبعت أول 5 حروف من بصمتها بس",
+    "لو كلمة المرور ظهرت في تسريب، الحساب مش بيتعمل وبتظهر رسالة تقول كده",
+    "لو النت قطع وقت التشييك، الحساب بيكمل عادي؛ الفحص الإضافي مش هيقفل التسجيل",
     "نفس مفتاح التوقيع، والتحديث بيتثبت فوق القديم، بس لسه متجربش على جهاز حقيقي"
   ],
   "notes_en": [
-    "The clock at the top now reads the match's own length from the first second instead of a fixed number",
-    "Before this, any match shorter than five minutes opened showing 5:00 until the countdown ended, then jumped to the real time",
-    "There is no second clock in the game: the label was painted before the match settings were read",
+    "Passwords are checked when the account is created: at least 8 characters, and not one of the well-known ones",
+    "They are also checked against known data leaks without the password leaving the phone: only the first five characters of its hash are sent",
+    "If the password has appeared in a leak, the account is not created and a message says why",
+    "If the check cannot reach the network, signup still goes through: the extra check never blocks signup",
     "Same signing key, the update installs over the old one, but that is still untried on a real device"
   ]
 }
