@@ -1,24 +1,26 @@
 {
-  "version_name": "v2.60",
-  "version_code": 260,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.60/ZeroHour-v2.60.apk",
-  "sha256": "851c2b77f02899ab6de06c7e2afbe6285e0da4788ed46e89ed58cf7dface7c87",
-  "size_bytes": 32552921,
+  "version_name": "v2.70",
+  "version_code": 270,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.70/ZeroHour-v2.70.apk",
+  "sha256": "fbe338a1a13dcc61c448ca30be7597bd41d917f41b4e6dafb3a6f7f68986ae29",
+  "size_bytes": 32557148,
   "notes_ar": [
-    "ست أطقم جديدة تختار منها من شاشة التجوير: تلاتة للبنت (ظل الجيزة، نجمة المدرج، نسيم الصعيد) وتلاتة للولد (ليلة القاهرة، رقم عشرة، حارس الرمال)",
-    "الطقم اللي تختاره بيتحفظ، وبتلبسه في الماتش الجاي",
-    "شاشة التجوير بقت بتستوعب صفوفها كلها جوه الشاشة، مفيش حاجة بتتقص من تحت",
-    "دواير الزون بقت محسوبة على مقاس الخريطة، فكل تقفيلة بتحصل في وقتها بدل ما الماتش يطول",
-    "BR دلوقتي 8 لاعبين على الخريطة الحالية، والخريطة الكبيرة اللي بترجع 24 جاية بعد كده",
-    "وفيه كل اللي نزل قبل كده: المناطق والطيارة والصناديق والقطع ودواير الزون"
+    "الخريطة بقت 340 متر بدل 120: خمس مناطق بأسماء (الأهرامات، جرن النخل، السوق، الكثبان، الآبار) متوزعة على الخريطة كلها، وفي كل واحدة حوش بسور وليه فتحة من كل ناحية، وبيت مسقوف بتدخل جواه وتتحامى فيه، وحتة عالية جواه",
+    "BR رجع 24 لاعب تاني على الخريطة الكبيرة",
+    "دواير الزون بقت محسوبة على مقاس الخريطة الجديدة، فكل تقفيلة بتحصل في وقتها",
+    "الغطا بقى مجموعات في الأرض اللي بين المناطق، مش حتة واحدة كل عشرين متر",
+    "الصناديق بقت 96 على الخريطة كلها بدل 16",
+    "البوتات مابقتش ترجع تاني لنفس نقطة الطريق اللي سابتها، وده كان بيخليها تلف في مكانها",
+    "وفيه كل اللي نزل قبل كده: الأطقم الستة، والطيارة والقفزة، والصناديق والقطع، ودواير الزون"
   ],
   "notes_en": [
-    "Six new outfits to choose from in the loadout screen: three for the girl (Giza's Shadow, Arena Star, Upper Egypt Breeze) and three for the boy (Cairo Night, Number Ten, Guard of the Sands)",
-    "The outfit you pick is saved and worn from the next match on",
-    "The loadout screen now fits all its rows on the display, nothing is cut off at the bottom",
-    "The zone circles are now worked out from the map size, so each close lands when it should instead of dragging the match out",
-    "Battle Royale runs 8 players on the current map; the bigger map that brings 24 back comes next",
-    "And everything from before: the named places, the plane and parachute, crates and attachments, the zone circles"
+    "The map is 340 m across instead of 120: five named places (the Pyramids, the Palm Grove, the Market, the Dunes, the Wells) spread over the whole map, each with a walled compound that has a gap on every side, a roofed hall you can walk into and fight inside, and height inside it",
+    "Battle Royale is back to 24 players on the bigger map",
+    "The zone circles are worked out from the new map size, so each close lands when it should",
+    "Cover now comes in clusters in the ground between the places instead of one prop every twenty metres",
+    "96 crates across the map instead of 16",
+    "Bots no longer walk back to the waypoint they just left, which had them circling in place",
+    "And everything from before: the six outfits, the plane and parachute, crates and attachments, the zone circles"
   ],
   "size": 32439659,
   "notes": {
