@@ -1,19 +1,17 @@
 {
-  "version_name": "v1.57",
-  "version_code": 107,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.57/ZeroHour-v1.57.apk",
-  "sha256": "794db7e9909040bb42cac3921954ccd789b017dbedfae8fa92f908fc9904cbcd",
-  "size_bytes": 31097954,
+  "version_name": "v1.58",
+  "version_code": 108,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.58/ZeroHour-v1.58.apk",
+  "sha256": "d6bd84c7659210674fdb1b03772c4f2fdf80219c07568e02cfbd59fb69c8141c",
+  "size_bytes": 31188462,
   "notes_ar": [
-    "البندقية بقت في إيد الجندي فعلاً ومسنودة على صدره، مش معلّقة جنبه، والجيوب لسه على صدره",
-    "رقم النسخة اللي تحت في الكورنر بقى صح: كان بيعرض رقم قديم (105) وانت على نسخة أحدث، وده اللي كان هيخليك تفتكر التحديث مانزلش",
-    "شكل البندقية اتظبط: الماسورة بقت أرفع والمخزن أنحف فبقت تبان سلاح مش لوح صناديق",
+    "شاشة اختيار الشخصية بقت شغالة: بتفتح من الزرار، وفيها كرتين للولد والبنت بصورهم، والاختيار بيتسجل ويرجع للوبي",
+    "لما تختار شخصية اللعبة بتفتكرها في المرة الجاية، وزر التأكيد مش بيقفل غير لما يكون في اختيار",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "The rifle is now actually in the soldier's hand and braced across his chest instead of floating beside him, with the chest pouches kept",
-    "The version number in the corner is correct now: it was showing an old number (105) while running a newer build, which would have made the update look like it never landed",
-    "The rifle silhouette is fixed: slimmer barrel and thinner stock, so it reads as a weapon rather than a plank of boxes",
+    "The character chooser works now: it opens from the button, shows a boy card and a girl card with their portraits, and the pick is applied and carried back to the lobby",
+    "The game remembers your pick next time, and the confirm button stays disabled until something is selected",
     "Same signing key, so the update installs over the old version without uninstalling"
   ]
 }
