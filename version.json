@@ -1,20 +1,20 @@
 {
-  "version_name": "v2.10",
-  "version_code": 210,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.10/ZeroHour-v2.10.apk",
-  "sha256": "bf21eb4fcfbb0010028eb81c543f7b1facc0370c271940601843c3cead59a95f",
-  "size_bytes": 32527979,
+  "version_name": "v2.20",
+  "version_code": 220,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.20/ZeroHour-v2.20.apk",
+  "sha256": "8520e425e6b20edfe1a104e033d3c54ccf63ec6e4bd9a3801ad84e56a4a9ad04",
+  "size_bytes": 32532075,
   "notes_ar": [
-    "الصناديق بقت نازلة في الماتش كله: 16 صندوق في باتل رويال و9 في الأرينا، وكل صندوق فيه سلاح بنُدرة",
-    "النُدرة خمس درجات: عادي، نادر، نادر جداً، ملحمي، أسطوري، وكل درجة بتزود ضرر السلاح لحد 32%",
-    "الصندوق بيروح للسلاح اللي مش في إيدك، وبيتملي المخزن، وبتتبدل عليه على طول، وبيطلعلك سطر باللي أخدته",
-    "وفيه كل اللي نزل قبل كده: بطاقة باتل رويال، وشريط السلاحين، ووميض الضرر، وشاشة البداية"
+    "القطع بقت بتنزل في الصناديق: منظار، كاتم، قبضة، ومخزن كبير",
+    "القطعة بتتركب على السلاح اللي في إيدك على طول وبتغير أرقامه بجد: المنظار بيقلل الانتشار، والكاتم بيقلل الارتداد، والقبضة بتقلل الاتنين، والمخزن الكبير بيزود الطلقات",
+    "زرار الشنطة بيفتح لوحة بتوريك سلاحينك، واللي مركب على كل واحد، والقطع الاحتياطية",
+    "وفيه كل اللي نزل قبل كده: باتل رويال، والصناديق بالنُدرة، وشريط السلاحين، ووميض الضرر"
   ],
   "notes_en": [
-    "Crates now drop in every match: 16 in Battle Royale and 9 in the arena modes, each holding a weapon at a rolled rarity",
-    "Five rarities: common, uncommon, rare, epic, legendary, each raising that weapon's damage by up to 32%",
-    "A crate goes into the weapon not in your hands, fills its magazine, swaps you onto it, and tells you what you took",
-    "And everything from before: the Battle Royale card, the two-slot strip, the damage flare, the opening screen"
+    "Attachments now drop in the crates: scope, suppressor, grip and extended magazine",
+    "A part fits straight onto the weapon in your hands and really changes its numbers: scope tightens spread, suppressor cuts recoil, grip cuts both, extended mag adds rounds",
+    "The bag key opens a panel showing both weapons, what is fitted to each, and your spare parts",
+    "And everything from before: Battle Royale, loot with rarity, the two-slot strip, the damage flare"
   ],
   "size": 32439659,
   "notes": {
