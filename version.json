@@ -1,27 +1,21 @@
 {
-  "version_name": "v1.64",
-  "version_code": 114,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.64/ZeroHour-v1.64.apk",
-  "sha256": "6ba09c8c32224b59cf592792660257f5c2b37d594f5a8eda8883ed8236ad18b2",
-  "size_bytes": 31500698,
+  "version_name": "v1.65",
+  "version_code": 115,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.65/ZeroHour-v1.65.apk",
+  "sha256": "8a642ec6fc974cbfb83ed196a2fabff3953c0a59f33911f5f26271870e189fbd",
+  "size_bytes": 32463593,
   "notes_ar": [
-    "شاشة نهاية الماتش: مين كسب والسكور، وقتلاتك ووفياتك ودقتك في سطر واحد، وزرار العب تاني والقائمة",
-    "نهاية الوقت بقت بتنتهي فعلاً بنفس الشاشة زي نهاية الهدف، وفي حالة التعادل الشاشة بتقول تعادل",
-    "الدقة بقت محسوبة من طلقاتك الحقيقية: الإصابات على الطلقات، وبتظهر جنب القتلات والوفيات",
-    "سطر المهمة بقى أكبر وأوضح، وكلمة «مهمة مكتملة» بتظهر كاملة",
-    "سطر الترقية بقى فيه رتبتك الجديدة ومستواك الجديد مع النقاط اللي كسبتها",
-    "صوت خطوات الأعداء بقى مسموع ومن مكانه، وبيخف لما يكون بينكم حيطة، وسرعة الخطوة بتتبع سرعة جري البوت",
-    "الصوت مبقاش بيتقطع: مشغل الصوت المكاني اتوسّع من 10 لـ24، فطلقة مش بتقطع خطوة",
-    "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
+    "موسيقى في المنيو والماتش: تراك واحد بيلف، ومكتوب في CREDITS.md مصدره ورخصته (CC0)",
+    "التراك ملف واحد assets/music/theme.ogg، يتغير من غير ما نلمس الكود",
+    "صوت الموسيقى واطي تحت صوت النار والخطوات، مش فوقهم",
+    "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة",
+    "ملاحظة مفتوحة للاختبار الكامل: ميزان الصوت متقاس بالأرقام بس، لسه محدش سمعه بأذنه"
   ],
   "notes_en": [
-    "End-of-match screen: who won and the score, your kills, deaths and accuracy on one row, and replay and menu buttons",
-    "The clock ending now ends the match on the same screen as the target ending, including a draw card",
-    "Accuracy is computed from your real shots: hits over shots, next to kills and deaths",
-    "The mission line is bigger and reads «مهمة مكتملة» in full",
-    "The level-up line carries your new rank and new level with the XP you earned",
-    "Enemy footsteps are audible and come from where the bot is, quieter through a wall, and paced by how fast he is actually running",
-    "Sound no longer cuts out: the positional player pool went from 10 to 24, so a gunshot cannot be cut by a footstep",
-    "Same signing key, so the update installs over the old version without uninstalling"
+    "Music in the menu and the match: one looping track, with its source and licence written in CREDITS.md (CC0)",
+    "The track is a single file, assets/music/theme.ogg, replaceable without touching code",
+    "The music sits under the guns and the footsteps, never over them",
+    "Same signing key, so the update installs over the old version without uninstalling",
+    "Open item for the full test: the audio mix is measured in numbers only, nobody has judged it by ear yet"
   ]
 }
