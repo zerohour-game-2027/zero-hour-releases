@@ -1,20 +1,24 @@
 {
-  "version_name": "v1.83",
-  "version_code": 133,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.83/ZeroHour-v1.83.apk",
-  "sha256": "50229456895545c8b34450849d4aee36b6aed57ab1447b3f7b3bb4bb580870dd",
-  "size_bytes": 32511595,
+  "version_name": "v1.94",
+  "version_code": 144,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.94/ZeroHour-v1.94.apk",
+  "sha256": "4b8b8431610f392c95cfe2a4acdd32877dbbe836f81153b69d77d1a4135e2649",
+  "size_bytes": 32523883,
   "notes_ar": [
-    "الهرم الكبير كان قافل نص الملعب والبوتات بتتزنق فيه، شيلناه بره الملعب",
-    "حيطة الزي بقت متدرجة من فوق لتحت، وفيها شريط غامق عند الأرض",
-    "دائرة الزي والعد التنازلي بقوا ظاهرين فوق الشاشة",
-    "الأعداء بقوا بيفتحوا النار بدري ومش بيتجمعوا في حتة واحدة"
+    "شاشة البداية بتفتح على اللعبة على طول، والشعار بيظهر ويختفي لوحده",
+    "مدى الاشتباك بقى واحد في كل الأوضاع: كل سلاح بيفتح النار على مسافته، واللي بيضربوك بيقدروا يردوا عليك لحد 60 متر لمدة 6 ثواني",
+    "أرقام الضرر بتطلع فوق اللي بتضربه، ذهبي على لوحة غامقة عشان تبان على الرملة والسماء",
+    "لما حد بيضربك، بيطلع وميض أحمر من ناحية الضربة على طرف الشاشة",
+    "شريط السلاحين تحت: الأساسي والمسدس، واللي في إيدك بيتنور",
+    "سطور المنطقة والمسافة بقت بتتقرا صح بالعربي"
   ],
   "notes_en": [
-    "The big pyramid was blocking half the field and wedging bots in it, moved outside the play area",
-    "The zone wall now has a gradient from top to bottom with a dark band at its foot",
-    "The zone circle and its countdown now show at the top of the screen",
-    "Bots open fire earlier and no longer bunch up in one spot"
+    "The opening screen goes straight into the game; the logo shows and clears itself",
+    "One engagement range for every mode: each weapon opens fire at its own range, and a player who has been hit can answer back out to 60 m for 6 seconds",
+    "Damage numbers appear over whoever you hit, gold on a dark plate so they read against sand and sky",
+    "When you are hit, a red flare appears on the screen edge on the side the shot came from",
+    "A two-slot weapon strip at the bottom: primary and sidearm, with the one in hand lit",
+    "The zone and distance lines now read correctly in Arabic"
   ],
   "size": 32439659,
   "notes": {
