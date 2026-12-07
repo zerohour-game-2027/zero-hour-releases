@@ -1,17 +1,19 @@
 {
-  "version_name": "v1.70",
-  "version_code": 120,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.70/ZeroHour-v1.70.apk",
-  "sha256": "7dcf3349095b47380fb0d0184aac71d43a17397e3e2155259475a2dd33809517",
-  "size_bytes": 32476296,
+  "version_name": "v1.71",
+  "version_code": 121,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.71/ZeroHour-v1.71.apk",
+  "sha256": "230e857402591da10cf1f19c9ecb2c43c7544405edf41e2e73d7b0b867a61028",
+  "size_bytes": 32476159,
   "notes_ar": [
-    "رسالة الخطأ في شاشة الدخول بقت على خلفية غامقة وبخط أكبر: قبل كده كانت بتتقري بصعوبة على السما الفاتحة",
-    "إصلاح كراش محتمل في اللوبي: الشخصية كانت بتتحاول تتقرأ بعد ما تتمسح، وده يحصل وقت تغيير الشخصية أو الخريطة",
+    "الدخول باسم المستخدم بقى بيمر على سيرفر اللعبة: التطبيق مبقتش بتستلم الإيميل خالص ولا تقدر تطلبه",
+    "الاسم الغلط وكلمة المرور الغلط بيرجعوا نفس الرسالة، فمحدش يقدر يعرف من بره مين عنده حساب",
+    "التسجيل بالإيميل زي ما هو، والدخول بالإيميل زي ما هو",
     "نفس مفتاح التوقيع، والتحديث بيتثبت فوق القديم، بس لسه متجربش على جهاز حقيقي"
   ],
   "notes_en": [
-    "The error message on the sign-in screen now sits on a dark panel in a bigger face; before this it was hard to read against the bright sky",
-    "A possible crash in the lobby is fixed: the character was being read after it had been removed, which happens on a character or map change",
+    "Logging in with a username now goes through the game's own server: the app is never handed the email address and cannot ask for it",
+    "An unknown username and a wrong password give the same answer, so nobody outside can tell who has an account",
+    "Signing up with an email and logging in with an email work exactly as before",
     "Same signing key, the update installs over the old one, but that is still untried on a real device"
   ]
 }
