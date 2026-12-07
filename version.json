@@ -1,17 +1,19 @@
 {
-  "version_name": "v1.51",
-  "version_code": 101,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.51/ZeroHour-v1.51.apk",
-  "sha256": "5ff2d4cea658d47a2a263dd3f58c3c1f6241d7c14ee414dc71e14f2d272cc5cf",
-  "size_bytes": 30040940,
+  "version_name": "v1.52",
+  "version_code": 102,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.52/ZeroHour-v1.52.apk",
+  "sha256": "09e6eb4ba3d3fd94da43bbbda246c6ddcbcf125c43c5a8e2f52616b356c53e77",
+  "size_bytes": 30057324,
   "notes_ar": [
-    "لافتات أسماء الجنود بقت ممر واحد بيقرر كل اللوحات في الشاشة: الأقرب ليك هو اللي بيفضل",
-    "أي لوحة صندوقها بيتقاطع مع لوحة اتقبلت قبله بتتشال، وبحد أقصى 3 لوحات في الفريم — فمش هتشوف اسمين فوق بعض في نص الشاشة",
+    "التوليفات على معدل القتل الحقيقي: 10 قتلات في 3 دقايق (الافتراضي)، 15 قتلة في 5 دقايق — و25 اتشال لأن مفيش وقت كان بيوصله",
+    "القنابل بقت تلات أنواع: انفجارية، دخان بيقفل الرؤية على الطرفين، وصاعقة بوميض واحد قصير — وزر تحت زر القنبلة بيلف بينهم",
+    "اللعبة بقت أخف: ميشات الماب اندمجت والظل مداه أقصر، والبوتات بقت بتمشي في مسارات بدل ما تخبط في الحيطة",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Soldier nameplates now go through one pass that decides every plate on screen: the nearest one wins",
-    "Any plate whose box crosses one already accepted is dropped, and never more than 3 plates at a time — so two names no longer stack in the middle of the screen",
+    "Match setups now follow the measured kill rate: 10 kills in 3 minutes (the default), 15 in 5 — the 25-kill option is gone because no time limit could reach it",
+    "Grenades come in three kinds: frag, smoke that blocks sight for both sides, and a flash with one short white-out — a button under the grenade switches between them",
+    "The game is lighter: map meshes are merged and shadows cover less ground, and bots walk routes instead of jamming against walls",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
