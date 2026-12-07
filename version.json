@@ -1,20 +1,20 @@
 {
-  "version_name": "v2.40",
-  "version_code": 240,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.40/ZeroHour-v2.40.apk",
-  "sha256": "f9e036a8f4894ede8e1ce51f8d81e01c3ce30696d755a3b6ef6a8d23b5d9160e",
-  "size_bytes": 32540267,
+  "version_name": "v2.50",
+  "version_code": 250,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.50/ZeroHour-v2.50.apk",
+  "sha256": "56fac95f46350db03311ce6f0d53fa9da09f009e52a4129b2ad777f4aaa16901",
+  "size_bytes": 32544363,
   "notes_ar": [
-    "خريطة صغيرة في الركن بتوريك مكانك واتجاهك، والزون، والطيارة وهي في الهوا",
-    "خمس مناطق بأسماء على خريطة الجيزة: الأهرامات، جرن النخل، السوق، الكثبان، الآبار، واسم المنطقة اللي انت فيها بيظهر تحت",
-    "النزول بقى واضح: ارتفاعك بالمتر تحت الكاميرا، واسم المنطقة اللي بتحط عليها",
-    "وفيه كل اللي نزل قبل كده: الطيارة والقفزة والبراشوت، والصناديق بالنُدرة، والقطع والشنطة"
+    "الدائرة الجاية بقت بتبان: شريط أبيض على الأرض ودائرة بيضا على الخريطة، فبتعرف هتبقى جوه ولا بره لما الزون يقفل",
+    "الصندوق بينزل بعد أول تقفيلة للزون، وجواه سلاح أسطوري، ومتعلم على الخريطة بمربع أحمر",
+    "لما يفضل اتنين في الماتش بتطلعلك كلمة على النص: فاضل اتنين · شد حيلك",
+    "وفيه كل اللي نزل قبل كده: الخريطة والمناطق، والطيارة والقفزة والبراشوت، والصناديق والقطع"
   ],
   "notes_en": [
-    "A small map in the corner showing where you are, which way you face, the zone, and the plane while it is in the air",
-    "Five named places on Giza - Pyramids, Palm Grove, The Market, The Dunes, The Wells - with the name of the one you are in shown underneath",
-    "The descent reads clearly now: your altitude in metres, and the name of the place you are steering for",
-    "And everything from before: the plane, the jump and the parachute, loot with rarity, attachments and the bag"
+    "The next circle now shows: a white band on the ground and a white ring on the map, so you know which side of the wall you will be on when it closes",
+    "An airdrop lands after the first zone closes, holding a legendary weapon, marked on the map with a red square",
+    "When two players are left the middle of the screen says: two left, hold on",
+    "And everything from before: the map and named places, the plane and parachute, crates and attachments"
   ],
   "size": 32439659,
   "notes": {
