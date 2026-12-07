@@ -1,17 +1,19 @@
 {
-  "version_name": "v1.77",
-  "version_code": 127,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.77/ZeroHour-v1.77.apk",
-  "sha256": "220f01d8a665de77a771f4f513a9779d3b2e2f1cf25e4f1e767a61231c13fce1",
-  "size_bytes": 32488811,
+  "version_name": "v1.78",
+  "version_code": 128,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.78/ZeroHour-v1.78.apk",
+  "sha256": "19616bdbd32022d21852b0828777c809a55cfc77707ae5e00ecd4ad77a26cec5",
+  "size_bytes": 32492907,
   "notes_ar": [
-    "الرملة والحجر والسما بقوا تلات ألوان مختلفة بدل ما كانوا لون برتقالي واحد، والصورة بقت أعمق",
-    "الشمس بقت باينة في السما، والهرم بقى ليه وش مضوّي ووش في الضل بدل ما كان مسطح",
+    "بقى فيه زرار تبدّل بيه بين المنظور الأول والمنظور الثالث، واللعبة بتفتكر اختيارك في المرة الجاية",
+    "في المنظور الثالث الكاميرا بتقرّب لو فيه حيطة ورا اللاعب بدل ما تدخل جوه الحيطة",
+    "البندقية في المنظور الثالث بقت مركّبة في إيد اللاعب وبقت باينة صح بدل ما كانت مدفونة في جسمه",
     "نفس مفتاح التوقيع، والتحديث بيتثبت فوق القديم، بس لسه متجربش على جهاز حقيقي"
   ],
   "notes_en": [
-    "Sand, stone and sky are three different colours now instead of one orange, and the frame has real depth",
-    "The sun is visible in the sky, and the pyramid has a lit face and a shaded face instead of reading flat",
+    "A button switches between first person and third person, and the game remembers your choice next time",
+    "In third person the camera pulls in when there is a wall behind the player instead of ending up inside it",
+    "In third person the rifle now sits in the soldier's hand and reads properly instead of being buried in his body",
     "Same signing key, the update installs over the old one, but that is still untried on a real device"
   ]
 }
