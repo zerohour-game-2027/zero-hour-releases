@@ -1,27 +1,25 @@
 {
-  "version_name": "v1.62",
-  "version_code": 112,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.62/ZeroHour-v1.62.apk",
-  "sha256": "254de6a643468fa32d3d1ff77c329f35fd17b8e7b879950eba3b198c631612b7",
-  "size_bytes": 31488410,
+  "version_name": "v1.63",
+  "version_code": 113,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.63/ZeroHour-v1.63.apk",
+  "sha256": "8fd97f0c5b98326c6a58d1e3460eaf81ee8c4d567433303ee97b40425b9f11be",
+  "size_bytes": 31496602,
   "notes_ar": [
-    "البوتات بقت بتستخدم السواتر: بتجري ورا حيطة أو عمود وتقعد وراه، ولما تتضرب بتغيّر مكانها بدل ما تفضل واقفة في النص",
-    "البوت لما بيبقى تعبان بينسحب من الضرب بدل ما يكمل لحد الموت، فالمواجهة بقت متقطعة زي ألعاب الشوتر الحقيقية",
-    "مش هينفع البوت يضربك من ورا حيطة: كل طلقة لازم تكون شايفاك، وانت كمان لما تقعد ورا ساتر مش هتتكشف من فوقه",
-    "القرفصاء بقت بتحميك فعلاً: طولك بيقل وحجمك اللي بيتضرب بيصغر، والسواتر الواطية بتخبيك وانت قاعد",
-    "الخريطة فيها سواتر جديدة: حوائط 1.3 متر تقعد وراها وحوائط 2.1 متر في الممرات اللي بتحصل فيها المواجهات",
-    "وقت الماتش 5 دقايق والهدف 40 قتلة، ومكان واحد بس هو اللي بيحددهم",
-    "البوت بيضرب رشقات زي البندقية بدل طلقة كل ثانية، ومعدل القتل بقى زي ألعاب الشوتر",
+    "البوتات بقت بتاخد ساتر: بتجري ورا حيطة أو عمود وتقف وراه، ولما تتضرب بتغيّر مكانها",
+    "مش هينفع البوت يضربك من ورا حيطة: كل طلقة لازم تكون شايفاك، ولو انت ورا ساتر مش هتتكشف",
+    "البوت التعبان بينسحب من الضرب بدل ما يكمل لحد الموت، فالمواجهة بقت متقطعة زي العاب الشوتر",
+    "البوت بيدخل ويطلع من الساتر: يخبي شوية، يطلع يضرب، يرجع يخبي",
+    "الخريطة فيها سواتر جديدة: حوائط واطية وحوائط متوسطة في الممرات اللي بتحصل فيها المواجهات",
+    "علامة العدو بقت باينة على الرملة وفي الضل، وبتنزل لمستوى الراس لما يقرب منك",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Bots use cover now: they break for a wall or a column and hold behind it, and shift position when they take fire instead of standing in the open",
+    "Bots take cover: they break for a wall or a column and hold behind it, and move when they take fire",
+    "Bots can no longer shoot you through cover: every shot has to see a body point, and a player behind cover is not exposed",
     "A hurt bot breaks off instead of trading until it dies, so contact is intermittent the way a shooter should feel",
-    "Bots can no longer shoot you through a wall: every shot has to see a body point, and a crouched player behind cover is not exposed from above",
-    "Crouching actually protects you: your capsule shrinks, your hit volume drops, and low cover hides you while you are down",
-    "New cover on the map: 1.3 m walls you crouch behind and 2.1 m walls along the lanes where fights happen",
-    "Match is 5:00 with a 40 kill target, and one file owns both numbers",
-    "Bots fire in bursts at rifle cadence instead of one round a second, and the pace of a fight now matches a shooter",
+    "Bots peek: hide, step out and fire, hide again, instead of freezing behind the wall",
+    "New cover on the map: low and mid-height walls along the lanes where fights happen",
+    "The enemy marker holds against sand and shadow, and drops to head height as he closes in",
     "Same signing key, so the update installs over the old version without uninstalling"
   ]
 }
