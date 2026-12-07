@@ -1,19 +1,21 @@
 {
-  "version_name": "v1.59",
-  "version_code": 109,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.59/ZeroHour-v1.59.apk",
-  "sha256": "e38e592dd9098247916b53bbdbcb5f3e4eb0374ebf1db318500e8a90b106e193",
-  "size_bytes": 31430478,
+  "version_name": "v1.60",
+  "version_code": 110,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.60/ZeroHour-v1.60.apk",
+  "sha256": "15464a1909e79c5728ef689f8891b9f4a20938ac8a395601292dddc0422c0963",
+  "size_bytes": 31463246,
   "notes_ar": [
-    "كرت الولد في شاشة اختيار الشخصية بقى له وش زي كرت البنت بالظبط: نفس الإضاءة ونفس التقريب ونفس الحجم",
-    "صور الكروت بقت مالية الكرت من فوق لتحت بدل ما كان فيها فراغ كبير فوق وتحت",
-    "الاختيار نفسه زي ما هو: بتدوس على الكرت وبيتسجل ويرجع للوبي، واللعبة بتفتكره المرة الجاية",
+    "اللعبة بقت متظبطة على مقاس موبايل بالعرض (2340×1080) بدل 1280×720، يعني كل شاشة بتتحسب على المقاس الحقيقي اللي بتظهر عليه",
+    "شاشة اختيار الشخصية اتعملت من جديد: الكروت بقت كبيرة وعلى قد الشاشة، وزر التأكيد بعرض الشاشة، مفيش هوامش فاضية على الجنبين",
+    "العنوان بقى لوحده فوق ومش فوقه لوجو اللعبة خلاص",
+    "صور الكرتين اتظبطت: نفس الإضاءة ونفس التقريب ونفس الحجم، والراس كاملة جوه الكرت",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "The boy card in the character chooser now has a face like the girl card: same light, same zoom, same size",
-    "The card art fills each card instead of leaving a large empty band above and below the figure",
-    "Picking works as before: tap a card, it is applied and carried back to the lobby, and the game remembers it next launch",
+    "The game now lays out at a landscape phone size (2340x1080) instead of 1280x720, so every screen is designed at the size it actually appears on",
+    "The character chooser is rebuilt: big cards that grow with the screen, a confirm button sized off the screen width, and no dead margins at the sides",
+    "The title sits on its own at the top instead of colliding with the game logo",
+    "Both card images are matched: same light, same zoom, same size, with the whole head inside the card",
     "Same signing key, so the update installs over the old version without uninstalling"
   ]
 }
