@@ -1,22 +1,20 @@
 {
-  "version_name": "v1.82",
-  "version_code": 132,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.82/ZeroHour-v1.82.apk",
-  "sha256": "df76e6b8aff3a2569957b6d324726048aa5dcc89a20e35ac041e5986e45d6977",
-  "size_bytes": 32495211,
+  "version_name": "v1.83",
+  "version_code": 133,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.83/ZeroHour-v1.83.apk",
+  "sha256": "50229456895545c8b34450849d4aee36b6aed57ab1447b3f7b3bb4bb580870dd",
+  "size_bytes": 32511595,
   "notes_ar": [
-    "الزي الأسطوري: بدلة سوداء، قناع داكن، وخوذة بلمسة ذهبية",
-    "خمس درجات للزي بتفتح بالقتلات، ودوس على العينة تلبسها",
-    "أول ما تفتح درجة جديدة اللعبة بتلبسك أحسن درجة عندك، وبعدها إنت اللي بتختار",
-    "البندقية بقت بتتوجه ناحية اللي إنت باصص له، واللاعب بيمسكها تحت عند جنبه وهو واقف، وبيرفعها لما يضرب",
-    "إصلاح وضع السلاح في إيد اللاعب وفي إيد الأعداء"
+    "الهرم الكبير كان قافل نص الملعب والبوتات بتتزنق فيه، شيلناه بره الملعب",
+    "حيطة الزي بقت متدرجة من فوق لتحت، وفيها شريط غامق عند الأرض",
+    "دائرة الزي والعد التنازلي بقوا ظاهرين فوق الشاشة",
+    "الأعداء بقوا بيفتحوا النار بدري ومش بيتجمعوا في حتة واحدة"
   ],
   "notes_en": [
-    "Legendary outfit: black suit, dark visor, gold-helmet accent",
-    "Five outfit tiers unlocked by kills, tap a swatch to wear it",
-    "The first time you unlock a tier the game wears your best one for you, after that you choose",
-    "The rifle now points where you face and the player carries it low at his hip, raising it when he fires",
-    "Fixed the weapon sitting off the hand for the player and for bots"
+    "The big pyramid was blocking half the field and wedging bots in it, moved outside the play area",
+    "The zone wall now has a gradient from top to bottom with a dark band at its foot",
+    "The zone circle and its countdown now show at the top of the screen",
+    "Bots open fire earlier and no longer bunch up in one spot"
   ],
   "size": 32439659,
   "notes": {
