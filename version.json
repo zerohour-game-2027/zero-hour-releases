@@ -1,17 +1,17 @@
 {
-  "version_name": "v1.55",
-  "version_code": 105,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.55/ZeroHour-v1.55.apk",
-  "sha256": "8d3d4265f598327bafaaf2167e8b5e8f579c7eb0bd411f0309eb5a8b7024f277",
-  "size_bytes": 31084622,
+  "version_name": "v1.56",
+  "version_code": 106,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.56/ZeroHour-v1.56.apk",
+  "sha256": "3228c48a682b783453411077c1ad3bf6bb74e404c8539bfb600c13ffc24bcdd5",
+  "size_bytes": 31097954,
   "notes_ar": [
-    "مجسم الجندي في اللوبي بقى بيقابلك بوشه بدل ضهره، والإضاءة اتظبطت فبقى شكله صلب وواضح بدل ما كان باهت",
-    "صورة الجندي في الهيدر وشاشة الشخصية بقت من نفس المجسم الجديد بدل صورة الجندي القديم المكوّب من صناديق",
+    "الجندي في اللوبي بقى شايل البندقية على صدره وبقى له جيوب على صدره، فالوش والضهر بقوا مختلفين وانت واقف بعيد",
+    "وقفته في اللوبي بقت وقفة حمل السلاح بإيديه الاتنين بدل ما كانت دراعاته سايبة على جنبه",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "The lobby soldier now faces you instead of showing his back, and the lobby lighting no longer washes him out",
-    "The header and character-screen portrait now come from the new soldier model instead of the old box-soldier art",
-    "Same signing key as before, so the update installs over the old version without uninstalling"
+    "The lobby soldier now carries a rifle across his chest with pouches on the front, so his front and back look different from across the room",
+    "His lobby stance is now the two-handed weapon idle instead of arms hanging at his sides",
+    "Same signing key, so the update installs over the old version without uninstalling"
   ]
 }
