@@ -1,15 +1,17 @@
 {
-  "version_name": "v1.76",
-  "version_code": 126,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.76/ZeroHour-v1.76.apk",
-  "sha256": "2484d627e7b223927da45a453622fc20f779685c9cbf3ff154117295de598ec3",
-  "size_bytes": 32488668,
+  "version_name": "v1.77",
+  "version_code": 127,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.77/ZeroHour-v1.77.apk",
+  "sha256": "220f01d8a665de77a771f4f513a9779d3b2e2f1cf25e4f1e767a61231c13fce1",
+  "size_bytes": 32488811,
   "notes_ar": [
-    "أعمدة الجيزة بقت بحواف مشطوفة بدل الحواف الحادة، والضوء بقى بيمسك فيها أنعم",
+    "الرملة والحجر والسما بقوا تلات ألوان مختلفة بدل ما كانوا لون برتقالي واحد، والصورة بقت أعمق",
+    "الشمس بقت باينة في السما، والهرم بقى ليه وش مضوّي ووش في الضل بدل ما كان مسطح",
     "نفس مفتاح التوقيع، والتحديث بيتثبت فوق القديم، بس لسه متجربش على جهاز حقيقي"
   ],
   "notes_en": [
-    "The giza pillars now have chamfered corners instead of hard edges, so the light catches them softly",
+    "Sand, stone and sky are three different colours now instead of one orange, and the frame has real depth",
+    "The sun is visible in the sky, and the pyramid has a lit face and a shaded face instead of reading flat",
     "Same signing key, the update installs over the old one, but that is still untried on a real device"
   ]
 }
