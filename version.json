@@ -1,20 +1,20 @@
 {
-  "version_name": "v2.30",
-  "version_code": 230,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.30/ZeroHour-v2.30.apk",
-  "sha256": "4da3bab7861142f8d34a8bfa6a3c3bc83a05811adb73d9ec35f54647e0b640fd",
-  "size_bytes": 32536171,
+  "version_name": "v2.40",
+  "version_code": 240,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.40/ZeroHour-v2.40.apk",
+  "sha256": "f9e036a8f4894ede8e1ce51f8d81e01c3ce30696d755a3b6ef6a8d23b5d9160e",
+  "size_bytes": 32540267,
   "notes_ar": [
-    "باتل رويال بقت تبدأ في الهوا: الطيارة بتعدي على الخريطة على ارتفاع 85 متر، وتقفز منها بمزاجك",
-    "السقوط الحر بسرعة لحد 58 متر في الثانية، والبراشوت بيفتح لوحده على ارتفاع 26 متر ويهدي النزول",
-    "بعد ما تنزل بتكمل عادي بالسلاح اللي نزلت بيه، وتلاقي الصناديق مستنياك",
-    "وفيه كل اللي نزل قبل كده: القطع والشنطة، والصناديق بالنُدرة، وشريط السلاحين، ووميض الضرر"
+    "خريطة صغيرة في الركن بتوريك مكانك واتجاهك، والزون، والطيارة وهي في الهوا",
+    "خمس مناطق بأسماء على خريطة الجيزة: الأهرامات، جرن النخل، السوق، الكثبان، الآبار، واسم المنطقة اللي انت فيها بيظهر تحت",
+    "النزول بقى واضح: ارتفاعك بالسنتيمتر تحت الكاميرا، واسم المنطقة اللي بتحط عليها",
+    "وفيه كل اللي نزل قبل كده: الطيارة والقفزة والبراشوت، والصناديق بالنُدرة، والقطع والشنطة"
   ],
   "notes_en": [
-    "Battle Royale now starts in the air: the plane crosses the map at 85 m and you jump when you choose",
-    "Free-fall reaches 58 m/s, and the parachute opens by itself at 26 m and slows the descent",
-    "Once you land you play on with the weapon you dropped with, and the crates are waiting",
-    "And everything from before: attachments and the bag, loot with rarity, the two-slot strip, the damage flare"
+    "A small map in the corner showing where you are, which way you face, the zone, and the plane while it is in the air",
+    "Five named places on Giza - Pyramids, Palm Grove, The Market, The Dunes, The Wells - with the name of the one you are in shown underneath",
+    "The descent reads clearly now: your altitude, and the name of the place you are steering for",
+    "And everything from before: the plane, the jump and the parachute, loot with rarity, attachments and the bag"
   ],
   "size": 32439659,
   "notes": {
