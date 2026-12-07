@@ -1,19 +1,19 @@
 {
-  "version_name": "v1.80",
-  "version_code": 130,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.80/ZeroHour-v1.80.apk",
-  "sha256": "2725de2ab5d2f5138094f914f69bdca7ab989b6f2e5130ac526222931f6c77c3",
-  "size_bytes": 32497003,
+  "version_name": "v1.79",
+  "version_code": 129,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.79/ZeroHour-v1.79.apk",
+  "sha256": "d911c09734877658f249b7dc5647b3756e2ecb35cb9682628174e880c307166c",
+  "size_bytes": 32492907,
   "notes_ar": [
-    "اللاعب بقى ينزل قرفصاء بجد: الجسم بيتطبق والكاميرا بتنزل معاه، مش بس صندوق الضرب اللي بيصغر",
-    "صندوق الضرب بقى على قد الجسم بالظبط، واقف وقرفصاء، فمش هتتضرب وانت مستخبي ولا هتفلت وانت واقف",
-    "صلّحنا الجزء الفاتح اللي كان باين عند فوهة البندقية التقيلة",
+    "سلاحين جداد: بندقية تقيلة بتخلّص الخصم في تلات طلقات على مسافة بعيدة، وشوزن أوتوماتيك بتضرب تاني بسرعة",
+    "البوتات بقت بتلعب حسب سلاحها: اللي معاه شوزن بيقرّب منك، والقناص بيفضل بعيد",
+    "السلاحين زادوا في شاشة التجهيز اللي بتختار منها سلاح بداية الماتش",
     "نفس مفتاح التوقيع، والتحديث بيتثبت فوق القديم، بس لسه متجربش على جهاز حقيقي"
   ],
   "notes_en": [
-    "The player really crouches now: the body folds and the camera drops with it, not just the hit box shrinking",
-    "The hit box now matches the body standing and crouched, so you are not shot while behind cover and not safe while standing in the open",
-    "Fixed the pale block that showed at the heavy rifle's muzzle",
+    "Two new weapons: a heavy rifle that drops a target in three shots at long range, and an auto shotgun that fires again fast",
+    "Bots now play to their weapon: a shotgun bot closes on you, a sniper keeps his distance",
+    "Both weapons are in the loadout screen where you pick your starting weapon",
     "Same signing key, the update installs over the old one, but that is still untried on a real device"
   ]
 }
