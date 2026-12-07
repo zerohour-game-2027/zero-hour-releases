@@ -1,30 +1,20 @@
 {
-  "version_name": "v2.80",
-  "version_code": 280,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.80/ZeroHour-v2.80.apk",
-  "sha256": "eed7cc98a4d691af5a24c2cea8e70c7cc187b5492fd46b1ab18cfa7ae54c998c",
+  "version_name": "v2.90",
+  "version_code": 290,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.90/ZeroHour-v2.90.apk",
+  "sha256": "346d6e6b6ca5ffbc1b85a647390b67fed5d623c02919aae466886f5c4d1da57f",
   "size_bytes": 32594207,
   "notes_ar": [
-    "خريطة سقارة نزلت: 340 متر زي الجيزة، بس دي جبانة مش هضبة — هرم سقارة المدرّج جوه حوش بسور، وميدان مصاطب، وقرية العمال، وحفرة الحفر، وحوض النخل",
-    "الهرم المدرّج ست درجات، والحوش اللي حواليه سور عالي بفتحة من الناحيتين تدخل وتتحامى جواه",
-    "ميدان المصاطب ست قبور طويلة، واحدة منهم مهدودة، وبتتحامى ورا كل واحدة",
-    "قرية العمال تسع بيوت مسقوفة، كل بيت ليه باب تدخل منه، وطرق بينها",
-    "الحفرة حوش عالي بسور وأعمدة وحجر، وحوض النخل فيه مية ونخل حواليه",
-    "الأرض اللي بين المناطق مليانة حواجز وحجر ونخل، مش فاضية",
-    "سقارة بقت كارت رابع في اللوبي جنب الجيزة والخليلي والقلعة",
-    "BR 24 لاعب على سقارة زي الجيزة، والصناديق 96، ودواير الزون محسوبة على مقاس الخريطة",
-    "وفيه كل اللي نزل قبل كده: الأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
+    "الجثة بقت تقع بأنيميشن موت حقيقي من الموديل نفسه بدل ما الجسم يلف ويتقلب في تلت ثانية",
+    "الاسم والشيفرون بيختفوا أول ما الواحد يموت، مش بيفضلوا معلقين في الهوا فوق الجثة",
+    "اللي بيرجع تاني بعد الموت بيقف ويجري طبيعي، مش بيفضل واقع مكانه",
+    "وفيه كل اللي نزل قبل كده: خريطة سقارة، والخرايط الأربعة، والأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
   ],
   "notes_en": [
-    "The Saqqara map is live: 340 m across like Giza, but it is a necropolis rather than a plateau - the step pyramid inside its walled court, a field of long tombs, a workers' village, an excavation yard and a palm basin",
-    "The step pyramid has six tiers, and the court around it has a high wall with a gap on two sides you can walk in through and fight behind",
-    "The tomb field is six long mastabas, one of them collapsed, each one cover",
-    "The workers' village is nine roofed houses, each with a doorway you can walk in through, with lanes between them",
-    "The excavation is a high-walled yard with columns and stone, and the palm basin has water with palms around it",
-    "The ground between the places is filled with walls, stone and palms instead of open sand",
-    "Saqqara is a fourth card in the lobby next to Giza, Khan and the Citadel",
-    "Battle Royale is 24 players on Saqqara like Giza, 96 crates, and the zone circles are worked out from the map size",
-    "And everything from before: the six outfits, the plane and parachute, crates and attachments, the zone"
+    "A dead body now plays the model's own Death clip instead of the body tipping over on a third-of-a-second tween",
+    "The name tag and the chevron disappear the moment a soldier dies instead of hanging in the air over the corpse",
+    "A soldier who comes back after a death stands up and runs again instead of staying where he fell",
+    "And everything from before: the Saqqara map, the four maps, the six outfits, the plane and parachute, crates and attachments, the zone"
   ],
   "size": 32439659,
   "notes": {
