@@ -1,22 +1,20 @@
 {
-  "version_name": "v2.00",
-  "version_code": 200,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.00/ZeroHour-v2.00.apk",
-  "sha256": "b75782968ab8b08e39380d7bd6b2dfbf092a7fa5288523221ef44abc1597cbeb",
-  "size_bytes": 32523883,
+  "version_name": "v2.10",
+  "version_code": 210,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.10/ZeroHour-v2.10.apk",
+  "sha256": "bf21eb4fcfbb0010028eb81c543f7b1facc0370c271940601843c3cead59a95f",
+  "size_bytes": 32527979,
   "notes_ar": [
-    "بطاقة باتل رويال بقت بتفتح ماتش بجد: 24 لاعب، خريطة مفتوحة، والزون بيقفل عليهم",
-    "زر العب في بطاقة الأرينا لسه بيفتح 5 ضد 5 زي ما كان",
-    "شريط السلاحين تحت: الأساسي والمسدس، واللي في إيدك بيتنور بحدود دهبي",
-    "وميض الضرر بقى تدريج ناعم من طرف الشاشة بدل مستطيل أحمر",
-    "وفيه كل اللي نزل في 1.94: شاشة البداية، ومدى الاشتباك، وأرقام الضرر، وسطور عربي مظبوطة"
+    "الصناديق بقت نازلة في الماتش كله: 16 صندوق في باتل رويال و9 في الأرينا، وكل صندوق فيه سلاح بنُدرة",
+    "النُدرة خمس درجات: عادي، نادر، نادر جداً، ملحمي، أسطوري، وكل درجة بتزود ضرر السلاح لحد 32%",
+    "الصندوق بيروح للسلاح اللي مش في إيدك، وبيتملي المخزن، وبتتبدل عليه على طول، وبيطلعلك سطر باللي أخدته",
+    "وفيه كل اللي نزل قبل كده: بطاقة باتل رويال، وشريط السلاحين، ووميض الضرر، وشاشة البداية"
   ],
   "notes_en": [
-    "The Battle Royale card now starts a real BR match: 24 players, open map, zone closing in",
-    "The Play button in the arena card still starts 5v5, as before",
-    "A two-slot weapon strip at the bottom: primary and sidearm, with the one in hand lit in gold",
-    "The damage flare is now a soft gradient from the screen edge instead of a red rectangle",
-    "And everything from 1.94: the opening screen, one engagement range, damage numbers, and clean Arabic lines"
+    "Crates now drop in every match: 16 in Battle Royale and 9 in the arena modes, each holding a weapon at a rolled rarity",
+    "Five rarities: common, uncommon, rare, epic, legendary, each raising that weapon's damage by up to 32%",
+    "A crate goes into the weapon not in your hands, fills its magazine, swaps you onto it, and tells you what you took",
+    "And everything from before: the Battle Royale card, the two-slot strip, the damage flare, the opening screen"
   ],
   "size": 32439659,
   "notes": {
