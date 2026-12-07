@@ -1,15 +1,15 @@
 {
-  "version_name": "v1.75",
-  "version_code": 125,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.75/ZeroHour-v1.75.apk",
-  "sha256": "3c7b382a3dbeb55d9f7288d06dbe94710650073b0275223c72e99fca2ce121c9",
-  "size_bytes": 32484572,
+  "version_name": "v1.76",
+  "version_code": 126,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.76/ZeroHour-v1.76.apk",
+  "sha256": "2484d627e7b223927da45a453622fc20f779685c9cbf3ff154117295de598ec3",
+  "size_bytes": 32488668,
   "notes_ar": [
-    "الأرض مبقتش مربعات متكررة: الرملة بقت سطح واحد متصل زي اللي بتشوفه في الصحرا",
+    "أعمدة الجيزة بقت بحواف مشطوفة بدل الحواف الحادة، والضوء بقى بيمسك فيها أنعم",
     "نفس مفتاح التوقيع، والتحديث بيتثبت فوق القديم، بس لسه متجربش على جهاز حقيقي"
   ],
   "notes_en": [
-    "The ground is no longer a repeating grid of squares; the sand reads as one continuous surface",
+    "The giza pillars now have chamfered corners instead of hard edges, so the light catches them softly",
     "Same signing key, the update installs over the old one, but that is still untried on a real device"
   ]
 }
