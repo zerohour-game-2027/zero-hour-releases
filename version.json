@@ -1,19 +1,15 @@
 {
-  "version_name": "v1.52",
-  "version_code": 102,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.52/ZeroHour-v1.52.apk",
-  "sha256": "09e6eb4ba3d3fd94da43bbbda246c6ddcbcf125c43c5a8e2f52616b356c53e77",
+  "version_name": "v1.53",
+  "version_code": 103,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.53/ZeroHour-v1.53.apk",
+  "sha256": "0b025b152da3c99e089afd4aa1fe47e087fa5afe0bfb16913bfac7fc681e94dc",
   "size_bytes": 30057324,
   "notes_ar": [
-    "التوليفات على معدل القتل الحقيقي: 10 قتلات في 3 دقايق (الافتراضي)، 15 قتلة في 5 دقايق — و25 اتشال لأن مفيش وقت كان بيوصله",
-    "القنابل بقت تلات أنواع: انفجارية، دخان بيقفل الرؤية على الطرفين، وصاعقة بوميض واحد قصير — وزر تحت زر القنبلة بيلف بينهم",
-    "اللعبة بقت أخف: ميشات الماب اندمجت والظل مداه أقصر، والبوتات بقت بتمشي في مسارات بدل ما تخبط في الحيطة",
+    "الدخان بقى بيعمي البوتات فعلاً: اللي واقف جوه الدخان مش بيشوف ومش بيتشاف، مش بس الشاشة اللي بتتغطى",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "Match setups now follow the measured kill rate: 10 kills in 3 minutes (the default), 15 in 5 — the 25-kill option is gone because no time limit could reach it",
-    "Grenades come in three kinds: frag, smoke that blocks sight for both sides, and a flash with one short white-out — a button under the grenade switches between them",
-    "The game is lighter: map meshes are merged and shadows cover less ground, and bots walk routes instead of jamming against walls",
+    "Smoke now really blinds the bots: anyone standing inside it cannot see and cannot be seen, not just a covered screen",
     "Same signing key as before, so the update installs over the old version without uninstalling"
   ]
 }
