@@ -1,19 +1,21 @@
 {
-  "version_name": "v1.71",
-  "version_code": 121,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.71/ZeroHour-v1.71.apk",
-  "sha256": "230e857402591da10cf1f19c9ecb2c43c7544405edf41e2e73d7b0b867a61028",
-  "size_bytes": 32476159,
+  "version_name": "v1.72",
+  "version_code": 122,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.72/ZeroHour-v1.72.apk",
+  "sha256": "6c9efda516cdb1fe147bf91158d631269a6232589460a78f02932c4fd9d85928",
+  "size_bytes": 32480392,
   "notes_ar": [
-    "الدخول باسم المستخدم بقى بيمر على سيرفر اللعبة: التطبيق مبقتش بتستلم الإيميل خالص ولا تقدر تطلبه",
-    "الاسم الغلط وكلمة المرور الغلط بيرجعوا نفس الرسالة، فمحدش يقدر يعرف من بره مين عنده حساب",
-    "التسجيل بالإيميل زي ما هو، والدخول بالإيميل زي ما هو",
+    "لو اللعبة قفلت لوحدها، أول ما تفتحها تاني بتوصلنا رسالة باللي كانت بتعمله آخر حاجة، مش هيفضل معانا «قفلت» وخلاص",
+    "الرسالة بتقولنا آخر خطوة كانت بتحصل، مش سبب الوقفة بالظبط",
+    "بتروح لسيرفر اللعبة في جدول محدش غيرنا يقدر يقراه، وفيها نوع الموبايل والنسخة ومدة اللعب وآخر الخطوات، ومفيش أي حاجة انت كتبتها",
+    "لو انت قفلتها من الشاشة الرئيسية بعد ما وقفتها، بتتسجل إنها وقفت مش إنها وقعت",
     "نفس مفتاح التوقيع، والتحديث بيتثبت فوق القديم، بس لسه متجربش على جهاز حقيقي"
   ],
   "notes_en": [
-    "Logging in with a username now goes through the game's own server: the app is never handed the email address and cannot ask for it",
-    "An unknown username and a wrong password give the same answer, so nobody outside can tell who has an account",
-    "Signing up with an email and logging in with an email work exactly as before",
+    "If the game closes on its own, the next time you open it a short report reaches us about the last thing it was doing, instead of nothing but 'it closed'",
+    "The report says what it was doing, not exactly why it stopped",
+    "It goes to the game's own server, into a table only we can read, and carries the phone model, the version, how long the session lasted and the last few steps, never anything you typed",
+    "Closing it yourself from the home screen after pausing it is recorded as closed, not as a crash",
     "Same signing key, the update installs over the old one, but that is still untried on a real device"
   ]
 }
