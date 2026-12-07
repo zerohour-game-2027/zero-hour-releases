@@ -1,8 +1,8 @@
 {
-  "version_name": "v1.79",
-  "version_code": 129,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.79/ZeroHour-v1.79.apk",
-  "sha256": "d911c09734877658f249b7dc5647b3756e2ecb35cb9682628174e880c307166c",
+  "version_name": "v1.81",
+  "version_code": 131,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.81/ZeroHour-v1.81.apk",
+  "sha256": "be5dc96fe2e1fab9233c1647da974c34e0249829c2f076396d080b2194640713",
   "size_bytes": 32492907,
   "notes_ar": [
     "سلاحين جداد: بندقية تقيلة بتخلّص الخصم في تلات طلقات على مسافة بعيدة، وشوزن أوتوماتيك بتضرب تاني بسرعة",
@@ -15,5 +15,10 @@
     "Bots now play to their weapon: a shotgun bot closes on you, a sniper keeps his distance",
     "Both weapons are in the loadout screen where you pick your starting weapon",
     "Same signing key, the update installs over the old one, but that is still untried on a real device"
-  ]
+  ],
+  "size": 32439659,
+  "notes": {
+    "ar": "وضعية الانخفاض صحيحة الآن: الفخذ للأمام والساق تحت الجسم والقدمين على الأرض، والبدن مايل قليلًا للأمام، والبندقية مرفوعة عند الكتف. إصلاح خامات السلاح، وتصحيح ارتفاع الكبسولة واقفًا ومنخفضًا، وضبط القدمين على الأرض واقفًا.",
+    "en": "Crouch pose rebuilt so the body drops as one piece, rifle shouldered; material fix, corrected collision capsules (1.80 standing, 1.34 crouched), feet planted, standing trim."
+  }
 }
