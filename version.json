@@ -1,21 +1,21 @@
 {
-  "version_name": "v1.65",
-  "version_code": 115,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.65/ZeroHour-v1.65.apk",
-  "sha256": "8a642ec6fc974cbfb83ed196a2fabff3953c0a59f33911f5f26271870e189fbd",
-  "size_bytes": 32463593,
+  "version_name": "v1.66",
+  "version_code": 116,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.66/ZeroHour-v1.66.apk",
+  "sha256": "e4ee1ecc0cbe7ca83b07853b17209d7d5ba8b6f015f51ae466b24aa8abe5de4f",
+  "size_bytes": 32467816,
   "notes_ar": [
-    "موسيقى في المنيو والماتش: تراك واحد بيلف، ومكتوب في CREDITS.md مصدره ورخصته (CC0)",
-    "التراك ملف واحد assets/music/theme.ogg، يتغير من غير ما نلمس الكود",
-    "صوت الموسيقى واطي تحت صوت النار والخطوات، مش فوقهم",
-    "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة",
-    "ملاحظة مفتوحة للاختبار الكامل: ميزان الصوت متقاس بالأرقام بس، لسه محدش سمعه بأذنه"
+    "اللعبة بتحمي الـframe rate بنفسها: لو الإطار بقى بطيء لمدة ثانيتين على التوالي، الجودة بتنزل درجة لوحدها",
+    "درجات التنزيل بالترتيب: دقة الرسم 85%، بعدين 70%، بعدين الظل بيطفي، بعدين 60% والجزيئات بتقل",
+    "الجودة بتنزل بس، مش بتطلع وتنزل في وسط المعركة، ولو في تعليق لحظي مش بتتحسب",
+    "ملاحظة للاختبار: التحديث بيتثبت فوق النسخة القديمة بنفس مفتاح التوقيع، بس ده لسه متجربش على جهاز حقيقي",
+    "ملاحظة مفتوحة: ميزان الصوت متقاس بالأرقام بس، لسه محدش سمعه بأذنه"
   ],
   "notes_en": [
-    "Music in the menu and the match: one looping track, with its source and licence written in CREDITS.md (CC0)",
-    "The track is a single file, assets/music/theme.ogg, replaceable without touching code",
-    "The music sits under the guns and the footsteps, never over them",
-    "Same signing key, so the update installs over the old version without uninstalling",
-    "Open item for the full test: the audio mix is measured in numbers only, nobody has judged it by ear yet"
+    "The game protects its own frame rate: if frames stay slow for two windows in a row, quality steps down on its own",
+    "The steps in order: render scale 85%, then 70%, then shadows off, then 60% with fewer particles",
+    "Quality only steps down, it never bounces back and forth mid-fight, and a one-off stall does not count",
+    "Note for the test: the update installs over the old version with the same signing key, but that has not been tried on a real device yet",
+    "Open item: the audio mix is measured in numbers only, nobody has judged it by ear yet"
   ]
 }
