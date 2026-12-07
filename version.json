@@ -1,20 +1,24 @@
 {
-  "version_name": "v2.50",
-  "version_code": 250,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.50/ZeroHour-v2.50.apk",
-  "sha256": "56fac95f46350db03311ce6f0d53fa9da09f009e52a4129b2ad777f4aaa16901",
-  "size_bytes": 32544363,
+  "version_name": "v2.60",
+  "version_code": 260,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v2.60/ZeroHour-v2.60.apk",
+  "sha256": "851c2b77f02899ab6de06c7e2afbe6285e0da4788ed46e89ed58cf7dface7c87",
+  "size_bytes": 32552921,
   "notes_ar": [
-    "الدائرة الجاية بقت بتبان: شريط أبيض على الأرض ودائرة بيضا على الخريطة، فبتعرف هتبقى جوه ولا بره لما الزون يقفل",
-    "الصندوق بينزل بعد أول تقفيلة للزون، وجواه سلاح أسطوري، ومتعلم على الخريطة بمربع أحمر",
-    "لما يفضل اتنين في الماتش بتطلعلك كلمة على النص: فاضل اتنين · شد حيلك",
-    "وفيه كل اللي نزل قبل كده: الخريطة والمناطق، والطيارة والقفزة والبراشوت، والصناديق والقطع"
+    "ست أطقم جديدة تختار منها من شاشة التجوير: تلاتة للبنت (ظل الجيزة، نجمة المدرج، نسيم الصعيد) وتلاتة للولد (ليلة القاهرة، رقم عشرة، حارس الرمال)",
+    "الطقم اللي تختاره بيتحفظ، وبتلبسه في الماتش الجاي",
+    "شاشة التجوير بقت بتستوعب صفوفها كلها جوه الشاشة، مفيش حاجة بتتقص من تحت",
+    "دواير الزون بقت محسوبة على مقاس الخريطة، فكل تقفيلة بتحصل في وقتها بدل ما الماتش يطول",
+    "BR دلوقتي 8 لاعبين على الخريطة الحالية، والخريطة الكبيرة اللي بترجع 24 جاية بعد كده",
+    "وفيه كل اللي نزل قبل كده: المناطق والطيارة والصناديق والقطع ودواير الزون"
   ],
   "notes_en": [
-    "The next circle now shows: a white band on the ground and a white ring on the map, so you know which side of the wall you will be on when it closes",
-    "An airdrop lands after the first zone closes, holding a legendary weapon, marked on the map with a red square",
-    "When two players are left the middle of the screen says: two left, hold on",
-    "And everything from before: the map and named places, the plane and parachute, crates and attachments"
+    "Six new outfits to choose from in the loadout screen: three for the girl (Giza's Shadow, Arena Star, Upper Egypt Breeze) and three for the boy (Cairo Night, Number Ten, Guard of the Sands)",
+    "The outfit you pick is saved and worn from the next match on",
+    "The loadout screen now fits all its rows on the display, nothing is cut off at the bottom",
+    "The zone circles are now worked out from the map size, so each close lands when it should instead of dragging the match out",
+    "Battle Royale runs 8 players on the current map; the bigger map that brings 24 back comes next",
+    "And everything from before: the named places, the plane and parachute, crates and attachments, the zone circles"
   ],
   "size": 32439659,
   "notes": {
