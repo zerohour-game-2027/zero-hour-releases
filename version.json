@@ -1,21 +1,17 @@
 {
-  "version_name": "v1.69",
-  "version_code": 119,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.69/ZeroHour-v1.69.apk",
-  "sha256": "f23907b5bec8c50ffc818d4999e37a77b9c56599955f26069cb49355cc9314e8",
-  "size_bytes": 32471912,
+  "version_name": "v1.70",
+  "version_code": 120,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.70/ZeroHour-v1.70.apk",
+  "sha256": "7dcf3349095b47380fb0d0184aac71d43a17397e3e2155259475a2dd33809517",
+  "size_bytes": 32476296,
   "notes_ar": [
-    "كلمة المرور بقت بتتراجع وقت إنشاء الحساب: لازم 8 أحرف على الأقل، ومش من أشهر كلمات المرور",
-    "وبتتشيك كمان على تسريبات البيانات المعروفة من غير ما كلمة المرور تسيب التليفون: بيتبعت أول 5 حروف من بصمتها بس",
-    "لو كلمة المرور ظهرت في تسريب، الحساب مش بيتعمل وبتظهر رسالة تقول كده",
-    "لو النت قطع وقت التشييك، الحساب بيكمل عادي؛ الفحص الإضافي مش هيقفل التسجيل",
+    "رسالة الخطأ في شاشة الدخول بقت على خلفية غامقة وبخط أكبر: قبل كده كانت بتتقري بصعوبة على السما الفاتحة",
+    "إصلاح كراش محتمل في اللوبي: الشخصية كانت بتتحاول تتقرأ بعد ما تتمسح، وده يحصل وقت تغيير الشخصية أو الخريطة",
     "نفس مفتاح التوقيع، والتحديث بيتثبت فوق القديم، بس لسه متجربش على جهاز حقيقي"
   ],
   "notes_en": [
-    "Passwords are checked when the account is created: at least 8 characters, and not one of the well-known ones",
-    "They are also checked against known data leaks without the password leaving the phone: only the first five characters of its hash are sent",
-    "If the password has appeared in a leak, the account is not created and a message says why",
-    "If the check cannot reach the network, signup still goes through: the extra check never blocks signup",
+    "The error message on the sign-in screen now sits on a dark panel in a bigger face; before this it was hard to read against the bright sky",
+    "A possible crash in the lobby is fixed: the character was being read after it had been removed, which happens on a character or map change",
     "Same signing key, the update installs over the old one, but that is still untried on a real device"
   ]
 }
