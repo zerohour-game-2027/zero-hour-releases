@@ -1,20 +1,22 @@
 {
-  "version_name": "v1.81",
-  "version_code": 131,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.81/ZeroHour-v1.81.apk",
-  "sha256": "be5dc96fe2e1fab9233c1647da974c34e0249829c2f076396d080b2194640713",
-  "size_bytes": 32492907,
+  "version_name": "v1.82",
+  "version_code": 132,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.82/ZeroHour-v1.82.apk",
+  "sha256": "df76e6b8aff3a2569957b6d324726048aa5dcc89a20e35ac041e5986e45d6977",
+  "size_bytes": 32495211,
   "notes_ar": [
-    "سلاحين جداد: بندقية تقيلة بتخلّص الخصم في تلات طلقات على مسافة بعيدة، وشوزن أوتوماتيك بتضرب تاني بسرعة",
-    "البوتات بقت بتلعب حسب سلاحها: اللي معاه شوزن بيقرّب منك، والقناص بيفضل بعيد",
-    "السلاحين زادوا في شاشة التجهيز اللي بتختار منها سلاح بداية الماتش",
-    "نفس مفتاح التوقيع، والتحديث بيتثبت فوق القديم، بس لسه متجربش على جهاز حقيقي"
+    "الزي الأسطوري: بدلة سوداء، قناع داكن، وخوذة بلمسة ذهبية",
+    "خمس درجات للزي بتفتح بالقتلات، ودوس على العينة تلبسها",
+    "أول ما تفتح درجة جديدة اللعبة بتلبسك أحسن درجة عندك، وبعدها إنت اللي بتختار",
+    "البندقية بقت بتتوجه ناحية اللي إنت باصص له، واللاعب بيمسكها تحت عند جنبه وهو واقف، وبيرفعها لما يضرب",
+    "إصلاح وضع السلاح في إيد اللاعب وفي إيد الأعداء"
   ],
   "notes_en": [
-    "Two new weapons: a heavy rifle that drops a target in three shots at long range, and an auto shotgun that fires again fast",
-    "Bots now play to their weapon: a shotgun bot closes on you, a sniper keeps his distance",
-    "Both weapons are in the loadout screen where you pick your starting weapon",
-    "Same signing key, the update installs over the old one, but that is still untried on a real device"
+    "Legendary outfit: black suit, dark visor, gold-helmet accent",
+    "Five outfit tiers unlocked by kills, tap a swatch to wear it",
+    "The first time you unlock a tier the game wears your best one for you, after that you choose",
+    "The rifle now points where you face and the player carries it low at his hip, raising it when he fires",
+    "Fixed the weapon sitting off the hand for the player and for bots"
   ],
   "size": 32439659,
   "notes": {
