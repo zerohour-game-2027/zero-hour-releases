@@ -1,17 +1,19 @@
 {
-  "version_name": "v1.58",
-  "version_code": 108,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.58/ZeroHour-v1.58.apk",
-  "sha256": "d6bd84c7659210674fdb1b03772c4f2fdf80219c07568e02cfbd59fb69c8141c",
-  "size_bytes": 31188462,
+  "version_name": "v1.59",
+  "version_code": 109,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v1.59/ZeroHour-v1.59.apk",
+  "sha256": "e38e592dd9098247916b53bbdbcb5f3e4eb0374ebf1db318500e8a90b106e193",
+  "size_bytes": 31430478,
   "notes_ar": [
-    "شاشة اختيار الشخصية بقت شغالة: بتفتح من الزرار، وفيها كرتين للولد والبنت بصورهم، والاختيار بيتسجل ويرجع للوبي",
-    "لما تختار شخصية اللعبة بتفتكرها في المرة الجاية، وزر التأكيد مش بيقفل غير لما يكون في اختيار",
+    "كرت الولد في شاشة اختيار الشخصية بقى له وش زي كرت البنت بالظبط: نفس الإضاءة ونفس التقريب ونفس الحجم",
+    "صور الكروت بقت مالية الكرت من فوق لتحت بدل ما كان فيها فراغ كبير فوق وتحت",
+    "الاختيار نفسه زي ما هو: بتدوس على الكرت وبيتسجل ويرجع للوبي، واللعبة بتفتكره المرة الجاية",
     "نفس مفتاح التوقيع، فالتحديث بيتثبت فوق النسخة القديمة من غير مسح اللعبة"
   ],
   "notes_en": [
-    "The character chooser works now: it opens from the button, shows a boy card and a girl card with their portraits, and the pick is applied and carried back to the lobby",
-    "The game remembers your pick next time, and the confirm button stays disabled until something is selected",
+    "The boy card in the character chooser now has a face like the girl card: same light, same zoom, same size",
+    "The card art fills each card instead of leaving a large empty band above and below the figure",
+    "Picking works as before: tap a card, it is applied and carried back to the lobby, and the game remembers it next launch",
     "Same signing key, so the update installs over the old version without uninstalling"
   ]
 }
