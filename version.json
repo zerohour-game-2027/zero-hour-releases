@@ -1,22 +1,22 @@
 {
-  "version_name": "v5.07",
-  "version_code": 507,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.07/ZeroHour-v5.07.apk",
-  "sha256": "832258f6bb43c37ef62a50aef23625034cbf216536222f9c1d31d7292d1cd75b",
-  "size_bytes": 33049277,
+  "version_name": "v5.08",
+  "version_code": 508,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.08/ZeroHour-v5.08.apk",
+  "sha256": "1461b832934f942dbd86beac680efc0eef63a5e99f7da174ea93c32a40625d14",
+  "size_bytes": 33053373,
   "notes_ar": [
-    "الجندي في اللوبي وصورة العتاد بقوا شايلين السلاح اللي إنت مختاره فعلاً، مش بندقية واحدة لكل الأسلحة — القناص بيبان قناص والشوزن بيبان شوزن",
-    "صورة العتاد بتتغير مع السلاح اللي بتختاره، وبتتظبط على الشخصية الصح",
-    "وفيه اللي نزل قبل كده: صورة الشخصية جانب لوحة العتاد، ميل الجسم مع تغيير المخزن، والطيارة وشاشة التحديث ومكان الظهور في السوق"
+    "الجندي في صفحة العتاد بقى لابس البدلة اللي إنت واصلها فعلاً وبنفس ألوان الماتش، مش الموديل الأبيض اللي كان بيطلع قبل كده",
+    "السلاح في إيده زي الماتش بالظبط، والكاميرا بقت جانبية شوية فتقدر تشوف شكل السلاح وطوله قبل ما تختاره",
+    "وفيه اللي نزل قبل كده: تغيير المخزن بحركة وميل الجسم، وصورة الشخصية جانب اللوحة، والطيارة وشاشة التحديث ومكان الظهور في السوق"
   ],
   "notes_en": [
-    "The soldier in the lobby and in the loadout preview carry the weapon you actually picked, not one rifle for every weapon: the sniper reads as a sniper and the shotgun as a shotgun",
-    "The preview follows the weapon you pick, and it shows the right character",
-    "And what came before: the character beside the loadout panel, the lean that goes with a reload, the plane, the update card and the Market spawn"
+    "The soldier on the loadout page wears the outfit you actually earned, in the same colours the match uses, not the bare white model it used to show",
+    "The weapon sits in his hand the way it does in a match, and the camera now sits off to the side so you can see the weapon's shape and length before you pick it",
+    "And what came before: the reload motion and the lean that goes with it, the character beside the panel, the plane, the update card and the Market spawn"
   ],
-  "size": 33049277,
+  "size": 33053373,
   "notes": {
-    "ar": "الجندي في اللوبي وصورة العتاد بقوا شايلين السلاح اللي إنت مختاره فعلاً، مش بندقية واحدة لكل الأسلحة — القناص بيبان قناص والشوزن بيبان شوزن",
-    "en": "The soldier in the lobby and in the loadout preview carry the weapon you actually picked, not one rifle for every weapon: the sniper reads as a sniper and the shotgun as a shotgun"
+    "ar": "الجندي في صفحة العتاد بقى لابس البدلة اللي إنت واصلها فعلاً وبنفس ألوان الماتش، مش الموديل الأبيض اللي كان بيطلع قبل كده",
+    "en": "The soldier on the loadout page wears the outfit you actually earned, in the same colours the match uses, not the bare white model it used to show"
   }
 }
