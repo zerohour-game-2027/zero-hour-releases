@@ -1,24 +1,26 @@
 {
-  "version_name": "v4.90",
-  "version_code": 490,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.90/ZeroHour-v4.90.apk",
-  "sha256": "b1af9f41359ba52eaebeb737d66c86d12d11faf94725068f5f8097d8aef22cac",
-  "size_bytes": 32971453,
+  "version_name": "v5.00",
+  "version_code": 500,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.00/ZeroHour-v5.00.apk",
+  "sha256": "e97b939380e458e9642aa96ff67bcd65e6af0296c382a2cf68f905665eba1324",
+  "size_bytes": 32991933,
   "notes_ar": [
-    "الرمل بقى شكله رمل من فوق: فيه درجات ولون وتضاريس، مش بقعة فاتحة واحدة",
-    "الأهرامات بقت باينة كأشكال لوحدها على الرمل، والشريط الأبيض اللي كان على الأفق اتشال",
-    "الضباب خف واللون بتاعه بقى لون رمل، فالبعد بقى بيتقرأ كعمق مش كشاشة بيضا",
-    "رمل خان كان فاتح أكتر من اللازم من فوق، فغمقته شوية، وعلى الأرض لسه فاتح ومش مضر",
-    "اتأكدت بنفسي: صوّرت نفس المكان من نفس الكاميرا قبل وبعد، على جيزة وخان وسقارة، وكمان من على الأرض",
-    "وفيه كل اللي نزل قبل كده: شاشة الموت واسم السلاح اللي قتلك، علامة الموت على الخريطة، الشنطة بقت شغالة باللمس، زرار الصوت، القطع على السلاح، سجل القتل تحت الخريطة، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
+    "السلاح اللي في إيد اللاعب وعلى كل بوت بقى بيوريك القطع اللي عليه: موسّع على الفوهة، منظار على القضيب، مسكة تحت الماسورة، ومخزن أكبر",
+    "القطعة اللي تلتقطها بقت تبان على سلاحك في إيدك وعلى السلاح اللي في العالم، مش على السلاح اللي قدام عينك بس",
+    "البوتات شايلة قطع برضه: موسّع الفوهة لكلهم، والمسكة على الأسلحة اللي ليها حاضن، والمنظار للقناص، والمخزن الكبير للرشاش الثقيل والخفيف",
+    "المسدس مش بياخد مسكة تحت الماسورة، لأنها كانت بتطلع صندوق معلق في الهوا",
+    "السلاح اللي في إيدك مش بيبان وانت نازل من الطيارة، ويرجع أول ما تنزل",
+    "اتأكدت بنفسي: صوّرت سلاح بوت عن قرب وسلاح اللاعب عن قرب ومسدس وقناصة، والقطع راكبة على السلاح",
+    "وفيه كل اللي نزل قبل كده: الرمل بقى شكله رمل من فوق، شاشة الموت واسم السلاح اللي قتلك، علامة الموت على الخريطة، الشنطة باللمس، زرار الصوت، سجل القتل، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
   ],
   "notes_en": [
-    "The sand reads as sand from above now: it has tone, patches and dune-scale form instead of one pale sheet",
-    "The pyramids read as distinct shapes against it, and the white band that sat on the horizon is gone",
-    "The haze is thinner and its colour is sand now, so distance reads as depth instead of a white screen",
-    "Khan sand was too pale from above, so I brought it down; at ground level it is still light and fine",
-    "I checked it myself: same camera position before and after, on Giza, Khan and Saqqara, plus ground level",
-    "And everything from before: the death screen with the weapon that killed you, the death marker on the map, the touch bag, the sound button, parts on the weapon, the kill feed under the minimap, the missions screen, the end-of-match note, and the Events screen"
+    "The weapon in your hands and on every bot now shows the parts it carries: a muzzle device, an optic on the rail, a foregrip under the handguard, and an extended magazine",
+    "A part you pick up now shows on the weapon in your hands and on the weapon in the world, not only on the one in front of the camera",
+    "Bots carry parts too: the muzzle device on all of them, the foregrip only on weapons with a handguard, the optic on the sniper, the extended magazine on the heavy and light machine guns",
+    "A pistol gets no foregrip, because it read as a box hanging off the barrel",
+    "The weapon in your hands stays out of sight while you drop from the plane, and comes back the moment you land",
+    "I checked it myself: a bot weapon close up, the player weapon close up, a pistol and a sniper, and the parts sit on the weapon",
+    "And everything from before: the sand reads as sand from above, the death screen with the weapon that killed you, the death marker on the map, the touch bag, the sound button, the kill feed, the missions screen, the end-of-match note, and the Events screen"
   ],
   "size": 32439659,
   "notes": {
