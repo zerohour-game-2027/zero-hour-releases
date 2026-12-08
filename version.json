@@ -1,35 +1,39 @@
 {
-  "version_name": "v5.35",
-  "version_code": 535,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.35.apk",
-  "sha256": "8c51cbd184625a6dd7321f068e8aac47d19da4b694fc70b7ee09aaf738afd179",
-  "size_bytes": 33600066,
-  "size": 33600066,
+  "version_name": "v5.36",
+  "version_code": 536,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.36.apk",
+  "sha256": "c6a6f7bc04cea36f174e4540b84ac76d5b07e67b474f387f203ef007149e7655",
+  "size_bytes": 33604162,
+  "size": 33604162,
   "notes_ar": [
-    "إيدك بقت ماسكة السلاح بجد: الكف اليمين على المقبض والكف الشمال على الأخمص، بدل ما كانت القبضة معلقة تحت السلاح ومقلوبة",
-    "اتظبط في كل الأسلحة السبعة اللي بتختار منها، والمسدس زي ما هو",
-    "من البيلد اللي قبله: الكاميرا بتهتز مع كل طلقة، وفي إعداد يقفلها",
-    "مفيش أي تغيير في اللعب أو الضرر"
+    "إيدك بقت ماسكة السلاح صح: الصوابع بتلف على الأخمص والمقبض بدل ما كانت الكف محطوطة فوقه",
+    "القفاز بقى لونه أفتح شوية عشان الإيد تبان على السلاح الغامق، من غير ما يبقى شكله مادة تانية",
+    "حجم الإيد بقى على قد كل سلاح: القناصة أصغر، الرشاش الكبير أكبر",
+    "ضربة السلاح مع الطلقة ونور الفوهة: اتقاسوا واتأكدوا شغالين، ومفيش تغيير فيهم",
+    "من البيلد اللي قبله: الكاميرا بتهتز مع كل طلقة، وفي إعداد يقفلها"
   ],
   "notes_en": [
-    "Your hands now actually hold the weapon: the right hand on the pistol grip and the left on the handguard, instead of a fist hanging under the receiver turned the wrong way",
-    "Checked on all seven weapons you can pick, the sidearm is untouched",
-    "Carried from the last build: the camera shakes on every shot, with a setting to turn it off",
-    "No gameplay or damage change"
+    "Your hands now hold the weapon properly: the fingers wrap around the handguard and the grip instead of the palm lying on top of them",
+    "The glove is a little lighter so the hand shows against the dark weapon, without reading as a different material",
+    "Hand size now follows each weapon: smaller on the sniper, larger on the LMG",
+    "The shot kick and the muzzle light were measured and are working; nothing about them changed",
+    "Carried from the last build: the camera shakes on every shot, with a setting to turn it off"
   ],
   "notes": {
     "ar": [
-      "إيدك بقت ماسكة السلاح بجد: الكف اليمين على المقبض والكف الشمال على الأخمص، بدل ما كانت القبضة معلقة تحت السلاح ومقلوبة",
-      "اتظبط في كل الأسلحة السبعة اللي بتختار منها، والمسدس زي ما هو",
-      "من البيلد اللي قبله: الكاميرا بتهتز مع كل طلقة، وفي إعداد يقفلها",
-      "مفيش أي تغيير في اللعب أو الضرر"
+      "إيدك بقت ماسكة السلاح صح: الصوابع بتلف على الأخمص والمقبض بدل ما كانت الكف محطوطة فوقه",
+      "القفاز بقى لونه أفتح شوية عشان الإيد تبان على السلاح الغامق، من غير ما يبقى شكله مادة تانية",
+      "حجم الإيد بقى على قد كل سلاح: القناصة أصغر، الرشاش الكبير أكبر",
+      "ضربة السلاح مع الطلقة ونور الفوهة: اتقاسوا واتأكدوا شغالين، ومفيش تغيير فيهم",
+      "من البيلد اللي قبله: الكاميرا بتهتز مع كل طلقة، وفي إعداد يقفلها"
     ],
     "en": [
-      "Your hands now actually hold the weapon: the right hand on the pistol grip and the left on the handguard, instead of a fist hanging under the receiver turned the wrong way",
-      "Checked on all seven weapons you can pick, the sidearm is untouched",
-      "Carried from the last build: the camera shakes on every shot, with a setting to turn it off",
-      "No gameplay or damage change"
+      "Your hands now hold the weapon properly: the fingers wrap around the handguard and the grip instead of the palm lying on top of them",
+      "The glove is a little lighter so the hand shows against the dark weapon, without reading as a different material",
+      "Hand size now follows each weapon: smaller on the sniper, larger on the LMG",
+      "The shot kick and the muzzle light were measured and are working; nothing about them changed",
+      "Carried from the last build: the camera shakes on every shot, with a setting to turn it off"
     ]
   },
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.35/ZeroHour-v5.35.apk"
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.36/ZeroHour-v5.36.apk"
 }
