@@ -1,20 +1,20 @@
 {
-  "version_name": "v3.80",
-  "version_code": 380,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.80/ZeroHour-v3.80.apk",
-  "sha256": "dd5730bfd96e707b0ae71c4709a8bd9d2fc4c30dc52090ab4340627695ae496b",
+  "version_name": "v3.90",
+  "version_code": 390,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.90/ZeroHour-v3.90.apk",
+  "sha256": "064dd935004545b52fc0bae03a1a6c1405fbebf78fdd92626c6989cb8fd96f4d",
   "size_bytes": 32959165,
   "notes_ar": [
-    "الشجر والحجر والحيطان في الخرايط بقوا بيتجمعوا في قطعة واحدة لكل منطقة، فاللعبة بقت بتبعت للموبايل أوامر رسم أقل في كل فريم",
-    "على الخريطة الكبيرة الرسم نزل من حوالي 1185 أمر لـ 909 في نفس المشهد، والشكل زي ما هو",
-    "اتأكدت من الشكل على الخريطتين: نفس النخل والحجر والحيطان والضل، مفيش حاجة اختفت ولا اتقلبت شفافة",
-    "وفيه كل اللي نزل قبل كده: نغمة آخر الماتش، شاشة الأحداث اللي بتفتح، صوت الخطوة، تحذير الدايرة ودقة القلب، الأنيميشن كله، وخريطة سقارة"
+    "الحجر والحيطة اللي بنفس اللون بقوا بيتعاملوا كحاجة واحدة في الرسم، فالخرايط بقت بتبعت أوامر رسم أقل تاني",
+    "على الخريطة الكبيرة الرسم نزل من حوالي 730 أمر لـ 655 في نفس المشهد، والشكل زي ما هو",
+    "اتأكدت من الخريطة بعد التغيير: نفس الحيطان والحجر والنخل والضل، مفيش لون اتغير ولا حاجة بانت غلط",
+    "وفيه كل اللي نزل قبل كده: نغمة آخر الماتش، شاشة الأحداث، صوت الخطوة، تحذير الدايرة ودقة القلب، الأنيميشن كله، وخريطة سقارة"
   ],
   "notes_en": [
-    "Trees, rocks and walls on the maps are now gathered into one piece per area, so the game sends the phone fewer drawing commands every frame",
-    "On the big map that went from about 1185 commands to 909 in the same scene, with the look unchanged",
-    "I checked the look on both maps: same palms, rock and walls, same shadows, nothing vanished and nothing turned see-through",
-    "And everything from before: the end-of-match note, the Events screen that opens, footsteps, the circle warning and the heartbeat, the whole animation set, and the Saqqara map"
+    "Stone and walls that share a colour are now drawn as one thing, so the maps send even fewer drawing commands",
+    "On the big map that went from about 730 commands to 655 in the same scene, with the look unchanged",
+    "I checked the map after the change: same walls, stone, palms and shadows, no colour shifted and nothing looked wrong",
+    "And everything from before: the end-of-match note, the Events screen, footsteps, the circle warning and the heartbeat, the whole animation set, and the Saqqara map"
   ],
   "size": 32439659,
   "notes": {
