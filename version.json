@@ -1,20 +1,20 @@
 {
-  "version_name": "v3.50",
-  "version_code": 350,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.50/ZeroHour-v3.50.apk",
-  "sha256": "519c98776a967ca44e2bb01fa8071f27da67388694803cda7629747c9e601a0f",
-  "size_bytes": 32602399,
+  "version_name": "v3.60",
+  "version_code": 360,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.60/ZeroHour-v3.60.apk",
+  "sha256": "a36c4e2f70e64c490ce88d3fba62b91793b2b7646c81223567b38741d708f7ea",
+  "size_bytes": 32618783,
   "notes_ar": [
-    "صوت الخطوة بقى بيفرّق بين الرمل والسطح المبني: وانت واقف على صندوق أو حيطة أو سطح الصوت أعلى وأحدّ من الرمل",
-    "حِدّة الصوت بقت بتتبع سرعتك، فمش نفس النغمة بتتكرر على نفس الإيقاع",
-    "البوتات كمان صوت خطوتها بيتبع نفس القاعدة، فتقدر تسمع الفرق بين واحد جاي على الرمل وواحد فوق حيطة",
-    "وفيه كل اللي نزل قبل كده: تحذير الدايرة ودقة القلب، وصوت النزلة والبرشوت، وأنيميشن الموت والرنّة والتعمير والتصويب، وخريطة سقارة، والخرايط الأربعة، والأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
+    "شاشة الأحداث بقت بتفتح فعلاً: القايمة كانت موجودة جوه اللعبة بس الصندوق كان بيطلع فاضي ومفيش ولا سطر باين",
+    "كل تحديث بقى سطر بيلف لوحده جوه الشاشة، ورقم النسخة جنبه على الشمال",
+    "والقايمة بتتزحلق، فتقدر تقرا كل اللي نزل من أول نسخة لحد آخر واحدة",
+    "وفيه كل اللي نزل قبل كده: صوت الخطوة اللي بيفرّق بين الرمل والمبني، وتحذير الدايرة ودقة القلب، وصوت النزلة، وأنيميشن الموت والرنّة والتعمير والتصويب، وخريطة سقارة، والخرايط الأربعة"
   ],
   "notes_en": [
-    "A footstep now tells sand from a built surface: standing on a crate, a wall top or a roof sounds harder and louder than sand",
-    "The pitch follows your speed, so the same step does not repeat on the same note",
-    "Bot footsteps follow the same rule, so you can hear the difference between someone coming across the sand and someone up on a wall",
-    "And everything from before: the circle warning and the heartbeat, the drop and canopy audio, the death animation, the stagger, the reload, the aim pose, the Saqqara map, the four maps, the six outfits, the plane and parachute, crates and attachments, the zone"
+    "The Events screen opens for real now: the list was always in the game, but the box came up empty and not one line showed",
+    "Each update is one line that wraps inside the screen, with its version number beside it",
+    "The list scrolls, so you can read everything from the first release up to the newest one",
+    "And everything from before: footsteps that tell sand from a built surface, the circle warning and the heartbeat, the drop audio, the death animation, the stagger, the reload, the aim pose, the Saqqara map, and the four maps"
   ],
   "size": 32439659,
   "notes": {
