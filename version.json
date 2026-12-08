@@ -1,27 +1,47 @@
 {
-  "version_name": "v5.37",
-  "version_code": 537,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.37.apk",
-  "sha256": "be35556d4496e330225bd28602cdf0b5acad2fdeb505b744c99a634f7a51d6ff",
+  "version_name": "v5.38",
+  "version_code": 538,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.38.apk",
+  "sha256": "e3982e0d568ca7108e8a0c937a20bebddd10c1b98880232452cf1211bcdcd481",
   "size_bytes": 33604162,
   "size": 33604162,
   "notes_ar": [
-    "كروت الخرايط كانت بتقطع كلمة باتل رويال عند حرف الكارت، فبقت باتل قصيرة والكارت بيقول نوعه كامل",
-    "من البيلد اللي قبله: إيدك ماسكة السلاح صح والقفاز بان، وحجم الإيد على قد كل سلاح"
+    "لوبي جديد: الكاميرا بقت بتوقف الجندي على الأرض، رجله وشادوه جوه الكادر، والأفق بقى يملأ السما الفاضية اللي تحت اللوجو",
+    "الهالة البرتقالي اللي كانت ورا كتف الجندي اتشالت، فبقى يبان جندي واقف مش صورة مقطوعة",
+    "الجراب التلاتة اللي على الصدر بقى راكب على صدر الشخصية نفسها، فمش بيطفو قدامها لما تكون بنت",
+    "قرص الشمس في السما بقى صغير وحاد بدل الوهج الواسع اللي كان بيلمع",
+    "تاجات الخرايط بقت مختصرة (BR / AR) وبقى حجمها مناسب، فأطول تاج إنجليزي (SAQQARA · BR) جوه الكارت كامل",
+    "كلمة الصعوبة والقتلات مبقتش تخرج تحت حرف كارت الأرينا",
+    "كل كلمة في القوايم بتتقاس على الكارت اللي جواها بالعربي والإنجليزي، فمفيش نص إنجليزي طويل يخرج بره"
   ],
   "notes_en": [
-    "The map tiles were cutting the Battle Royale tag off at the tile edge; the tag is now the short form and fits whole",
-    "Carried from the last build: the hands wrap the weapon, the glove shows against it, and hand size follows each weapon"
+    "New lobby framing: the camera puts the soldier's boots and shadow inside the frame and the horizon fills the empty sky under the logo",
+    "The orange glow blob behind the soldier's shoulder is gone, so he reads as a standing soldier instead of a cut-out",
+    "The three chest pouches now sit on the character's own chest instead of floating in front of it on the female body",
+    "The sun in the sky is a small sharp disc instead of a wide glow",
+    "Map tile tags are shorter (BR / AR) and sized to fit, so the longest English tag (SAQQARA · BR) stays inside its tile",
+    "The difficulty and kills labels no longer run under the arena card's edge",
+    "Every label is measured against the box it sits in, in Arabic and English, so long English text cannot spill out"
   ],
   "notes": {
     "ar": [
-      "كروت الخرايط كانت بتقطع كلمة باتل رويال عند حرف الكارت، فبقت باتل قصيرة والكارت بيقول نوعه كامل",
-      "من البيلد اللي قبله: إيدك ماسكة السلاح صح والقفاز بان، وحجم الإيد على قد كل سلاح"
+      "لوبي جديد: الكاميرا بقت بتوقف الجندي على الأرض، رجله وشادوه جوه الكادر، والأفق بقى يملأ السما الفاضية اللي تحت اللوجو",
+      "الهالة البرتقالي اللي كانت ورا كتف الجندي اتشالت، فبقى يبان جندي واقف مش صورة مقطوعة",
+      "الجراب التلاتة اللي على الصدر بقى راكب على صدر الشخصية نفسها، فمش بيطفو قدامها لما تكون بنت",
+      "قرص الشمس في السما بقى صغير وحاد بدل الوهج الواسع اللي كان بيلمع",
+      "تاجات الخرايط بقت مختصرة (BR / AR) وبقى حجمها مناسب، فأطول تاج إنجليزي (SAQQARA · BR) جوه الكارت كامل",
+      "كلمة الصعوبة والقتلات مبقتش تخرج تحت حرف كارت الأرينا",
+      "كل كلمة في القوايم بتتقاس على الكارت اللي جواها بالعربي والإنجليزي، فمفيش نص إنجليزي طويل يخرج بره"
     ],
     "en": [
-      "The map tiles were cutting the Battle Royale tag off at the tile edge; the tag is now the short form and fits whole",
-      "Carried from the last build: the hands wrap the weapon, the glove shows against it, and hand size follows each weapon"
+      "New lobby framing: the camera puts the soldier's boots and shadow inside the frame and the horizon fills the empty sky under the logo",
+      "The orange glow blob behind the soldier's shoulder is gone, so he reads as a standing soldier instead of a cut-out",
+      "The three chest pouches now sit on the character's own chest instead of floating in front of it on the female body",
+      "The sun in the sky is a small sharp disc instead of a wide glow",
+      "Map tile tags are shorter (BR / AR) and sized to fit, so the longest English tag (SAQQARA · BR) stays inside its tile",
+      "The difficulty and kills labels no longer run under the arena card's edge",
+      "Every label is measured against the box it sits in, in Arabic and English, so long English text cannot spill out"
     ]
   },
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.37/ZeroHour-v5.37.apk"
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.38/ZeroHour-v5.38.apk"
 }
