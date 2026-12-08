@@ -1,20 +1,20 @@
 {
-  "version_name": "v4.60",
-  "version_code": 460,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.60/ZeroHour-v4.60.apk",
-  "sha256": "a00f7485f3cec5e1114ae205f608a9449c80b42582b2f9857bcd90235fc5ab92",
+  "version_name": "v4.70",
+  "version_code": 470,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.70/ZeroHour-v4.70.apk",
+  "sha256": "780fc25aba11d0379723fff1f36fe68b174d706c9bda2e19891a87c2443c1a9c",
   "size_bytes": 32967357,
   "notes_ar": [
-    "لما تموت، مكان موتك بقى بيتعلم بعلامة X حمرا على الخريطة الصغيرة",
-    "العلامة بتفضل ظاهرة 10 ثواني بعد ما ترجع، فبتعرف من أي ناحية جالك الضرب",
-    "اتأكدت من الشاشة: بعد الرجوع، العلامة ظاهرة على الخريطة بعيد عن مكان رجوعك",
-    "وفيه كل اللي نزل قبل كده: الشنطة بقت شغالة باللمس، شاشة الموت، زرار الصوت، القطع على السلاح، سجل القتل تحت الخريطة، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
+    "شاشة الموت بقت بتقول كمان إيه اللي قتلك: اسم السلاح تحت العد التنازلي",
+    "اسم السلاح بيطلع بالعربي أو الإنجليزي حسب لغة اللعبة",
+    "اتأكدت من الشاشة في اللغتين: الاسم والسلاح والعداد ظاهرين في النص",
+    "وفيه كل اللي نزل قبل كده: علامة الموت على الخريطة، الشنطة بقت شغالة باللمس، شاشة الموت، زرار الصوت، القطع على السلاح، سجل القتل تحت الخريطة، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
   ],
   "notes_en": [
-    "When you die, the place you were killed is marked with a red X on the minimap",
-    "The mark stays for ten seconds after you respawn, so you can see which way the fire came from",
-    "I checked it on screen: after the respawn the X sits on the map, away from where you came back",
-    "And everything from before: the touch bag, the death screen, the sound button, parts on the weapon, the kill feed under the minimap, the missions screen, the end-of-match note, and the Events screen"
+    "The death screen now says what killed you as well: the weapon name sits under the countdown",
+    "The weapon name comes in Arabic or English to match the language the game is set to",
+    "I checked the screen in both languages: the name, the weapon and the count all sit in the middle",
+    "And everything from before: the death marker on the map, the touch bag, the death screen, the sound button, parts on the weapon, the kill feed under the minimap, the missions screen, the end-of-match note, and the Events screen"
   ],
   "size": 32439659,
   "notes": {
