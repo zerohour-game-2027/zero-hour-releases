@@ -1,22 +1,22 @@
 {
-  "version_name": "v5.03",
-  "version_code": 503,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.03/ZeroHour-v5.03.apk",
-  "sha256": "964982dcc2695d9a5038c78dd87e882a48efd37124ae8f327c6c5f43daaa11ab",
-  "size_bytes": 33036989,
+  "version_name": "v5.04",
+  "version_code": 504,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.04/ZeroHour-v5.04.apk",
+  "sha256": "79b4081d9d83eb51c1cc1491c43dd74294ae05744a40b1728cf47e9b08db9cb2",
+  "size_bytes": 33045181,
   "notes_ar": [
-    "مكان ظهورك في السوق اتزح 1.5 متر جوّه الحارة، فمش هتبدأ الماتش وحيطة لازقة في كتفك الشمال",
-    "الأرقام: الهوا قدامك 12 متر زي ما كان، والجنب اللي كان 4.5 متر بقى 12 متر",
-    "وفيه كل اللي نزل قبل كده: الطيارة في الرحلة، شاشة التحديث، ولفة اللاعب على أوسع حارة"
+    "تغيير المخزن بقى بحركة: الإيد الشمال بتروح على المخزن وترجع، والحركة مربوطة بوقت تغيير المخزن الحقيقي لكل سلاح",
+    "الحركة بتتحسب من مكان المخزن على السلاح نفسه، فبتشتغل مع كل سلاح وكل شخصية",
+    "وفيه كل اللي نزل قبل كده: الطيارة في الرحلة، شاشة التحديث، مكان الظهور في السوق، والقطع على الأسلحة"
   ],
   "notes_en": [
-    "The Market spawn moved 1.5 m into the lane, so a match no longer starts with a wall against your left shoulder",
-    "The numbers: 12 m of air ahead as before, and the flank that measured 4.5 m now measures 12 m",
-    "And everything from before: the plane in the ride, the update card, and the player turning to the open lane"
+    "Reloading has a motion now: the left hand travels down to the magazine and back, driven by the real reload time of each weapon",
+    "The pose is measured against the magazine on the weapon itself, so it holds for every weapon and every character",
+    "And everything from before: the plane in the ride, the update card, the Market spawn, and the weapon parts"
   ],
-  "size": 33036989,
+  "size": 33045181,
   "notes": {
-    "ar": "مكان ظهورك في السوق اتزح 1.5 متر جوّه الحارة، فمش هتبدأ الماتش وحيطة لازقة في كتفك الشمال",
-    "en": "The Market spawn moved 1.5 m into the lane, so a match no longer starts with a wall against your left shoulder"
+    "ar": "تغيير المخزن بقى بحركة: الإيد الشمال بتروح على المخزن وترجع، والحركة مربوطة بوقت تغيير المخزن الحقيقي لكل سلاح",
+    "en": "Reloading has a motion now: the left hand travels down to the magazine and back, driven by the real reload time of each weapon"
   }
 }
