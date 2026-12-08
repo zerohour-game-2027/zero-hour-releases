@@ -1,34 +1,26 @@
 {
-  "version_name": "v5.18",
-  "version_code": 518,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.18/ZeroHour-v5.18.apk",
-  "sha256": "e65071ef1692e244c0016530f83194b3cc86c6ab3a21b01f3aee006f90cee24e",
+  "version_name": "v5.19",
+  "version_code": 519,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.19/ZeroHour-v5.19.apk",
+  "sha256": "20999015a13829effc5d5dea46fda50e9b7e7c38db0dc15676737751e1b0fe16",
   "size_bytes": 33132483,
   "size": 33132483,
   "notes_ar": [
-    "كل خرطوشة تخبط في الحيطة بتسيب أثر (لحد 240 أثر، الأقدم بيتشال)",
-    "كل خرطوشة ليها تشتيت عشوائي لوحدها",
-    "التشتيت بيتضاعف 1.35 وانت بتتحرك، بحد أقصى 5 درجات من الوسط",
-    "إيدين المنظور الأول: كم غامق ورسغ فاتح، تحت السلاح ووراه",
-    "المخزن بيقع بمعدن أفتح ووش علوي فاتح",
-    "خط الطلقة بيبدأ من الكاميرا ويمشي في مسار الخرطوشة نفسها",
-    "أثر الرصاص بقى أكبر: 0.049 متر بدل 0.035",
-    "إصلاح: الرشاش التقيل والشوزن الأوتوماتيك بيضربوا دلوقتي",
-    "إصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً — كان أول بوت بس هو اللي بيشوفك"
+    "البوتات بقت أقل دقة من قريب: 35 في المية جوه 12 متر، وبترجع لدقتها الكاملة عند 35 متر",
+    "البوت بقى رد فعله أبطأ وبيضرب أبطأ بين الطلقات",
+    "اللاعب اللي بيتحرك أصعب في إصابته: الحركة بتقلل فرصة البوت ربعه",
+    "إصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً — كان أول بوت بس هو اللي بيشوفك",
+    "إصلاح: الرشاش التقيل والشوزن الأوتوماتيك بيضربوا دلوقتي"
   ],
   "notes_en": [
-    "Every pellet that hits a wall leaves a mark (up to 240, oldest reused)",
-    "Per-pellet random spread",
-    "1.35 movement spread multiplier with a 5 degree hip cap",
-    "First-person arms: dark sleeve plus pale wrist, under and behind the weapon",
-    "Magazine drop with lighter steel and a pale top face",
-    "The tracer starts at the camera and follows the pellet's own path",
-    "Bullet marks are larger: 0.049 m instead of 0.035 m",
-    "Fix: the Heavy Rifle and the Auto Shotgun now fire",
-    "Fix: in Battle Royale the bots now actually fight you - only the first bot ever saw the player"
+    "Bots are less accurate at close range: 35 per cent inside 12 m, back to full accuracy at 35 m",
+    "Bots react slower and fire slower between rounds",
+    "A moving player is harder to hit: movement now cuts a bot's chance by a quarter",
+    "Fix: in Battle Royale the bots now actually fight you - only the first bot ever saw the player",
+    "Fix: the Heavy Rifle and the Auto Shotgun now fire"
   ],
   "notes": {
-    "ar": "كل خرطوشة تخبط في الحيطة بتسيب أثر (لحد 240 أثر، الأقدم بيتشال)\nكل خرطوشة ليها تشتيت عشوائي لوحدها\nالتشتيت بيتضاعف 1.35 وانت بتتحرك، بحد أقصى 5 درجات من الوسط\nإيدين المنظور الأول: كم غامق ورسغ فاتح، تحت السلاح ووراه\nالمخزن بيقع بمعدن أفتح ووش علوي فاتح\nخط الطلقة بيبدأ من الكاميرا ويمشي في مسار الخرطوشة نفسها\nأثر الرصاص بقى أكبر: 0.049 متر بدل 0.035\nإصلاح: الرشاش التقيل والشوزن الأوتوماتيك بيضربوا دلوقتي\nإصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً — كان أول بوت بس هو اللي بيشوفك",
-    "en": "Every pellet that hits a wall leaves a mark (up to 240, oldest reused)\nPer-pellet random spread\n1.35 movement spread multiplier with a 5 degree hip cap\nFirst-person arms: dark sleeve plus pale wrist, under and behind the weapon\nMagazine drop with lighter steel and a pale top face\nThe tracer starts at the camera and follows the pellet's own path\nBullet marks are larger: 0.049 m instead of 0.035 m\nFix: the Heavy Rifle and the Auto Shotgun now fire\nFix: in Battle Royale the bots now actually fight you - only the first bot ever saw the player"
+    "ar": "البوتات بقت أقل دقة من قريب: 35 في المية جوه 12 متر، وبترجع لدقتها الكاملة عند 35 متر\nالبوت بقى رد فعله أبطأ وبيضرب أبطأ بين الطلقات\nاللاعب اللي بيتحرك أصعب في إصابته: الحركة بتقلل فرصة البوت ربعه\nإصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً — كان أول بوت بس هو اللي بيشوفك\nإصلاح: الرشاش التقيل والشوزن الأوتوماتيك بيضربوا دلوقتي",
+    "en": "Bots are less accurate at close range: 35 per cent inside 12 m, back to full accuracy at 35 m\nBots react slower and fire slower between rounds\nA moving player is harder to hit: movement now cuts a bot's chance by a quarter\nFix: in Battle Royale the bots now actually fight you - only the first bot ever saw the player\nFix: the Heavy Rifle and the Auto Shotgun now fire"
   }
 }
