@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.42",
-  "version_code": 542,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.42.apk",
-  "sha256": "cafa54b8d6503704b36f445c2461afc37dc5926772d8b6db23e04240f4fcc740",
+  "version_name": "v5.43",
+  "version_code": 543,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.43.apk",
+  "sha256": "29e0c353598f5937db0ef061e942478ea2dd58b37454c761c39c7d5d7e23e248",
   "size_bytes": 33612354,
   "size": "32.1 MB",
-  "notes_ar": "كفّة سودة على كل رسغ عند عظمة الرسغ: الساعد بقى ليه نهاية والإيد بدايتها واضحة. معروفة: الكفّة بتطلع شوية بره حد الساعد من بره، والرسغ اللي ماسك البندقية مش متأكد منه بصرياً لأنه مستخبي ورا البندقية.",
-  "notes_en": "A dark cuff on each wrist at the wrist bone: the forearm has an end now and the hand has a clear start. Known: the cuff stands slightly past the arm's outline on the outer side, and the wrist that holds the rifle could not be checked visually because it sits behind the rifle.",
+  "notes_ar": "اتشال الحزام السايب اللي كان معلق في الهوا جنب الشخصية: كفّة الرسغ بقت على الإيد المسبّلة بس، لأن دراع البندقية مش متطابقة مع عظمة الرسغ. وجرابات الشخصية اللي بالخوذة بقت زيتوني أفتح من البدلة الغامقة وبقت أوطى شوية فحزام الڤست مبقى مغطّي الجرابة اللي في النص.",
+  "notes_en": "The floating cuff is gone: the wrist cuff is now only on the hanging arm, because the rifle arm's bone does not match the drawn arm. The helmeted character's pouches are now an olive that separates from his near-black suit, and sit a little lower so his vest strap no longer covers the middle pouch.",
   "notes": {
-    "ar": "كفّة سودة على كل رسغ عند عظمة الرسغ: الساعد بقى ليه نهاية والإيد بدايتها واضحة. معروفة: الكفّة بتطلع شوية بره حد الساعد من بره، والرسغ اللي ماسك البندقية مش متأكد منه بصرياً لأنه مستخبي ورا البندقية.",
-    "en": "A dark cuff on each wrist at the wrist bone: the forearm has an end now and the hand has a clear start. Known: the cuff stands slightly past the arm's outline on the outer side, and the wrist that holds the rifle could not be checked visually because it sits behind the rifle."
+    "ar": "اتشال الحزام السايب اللي كان معلق في الهوا جنب الشخصية: كفّة الرسغ بقت على الإيد المسبّلة بس، لأن دراع البندقية مش متطابقة مع عظمة الرسغ. وجرابات الشخصية اللي بالخوذة بقت زيتوني أفتح من البدلة الغامقة وبقت أوطى شوية فحزام الڤست مبقى مغطّي الجرابة اللي في النص.",
+    "en": "The floating cuff is gone: the wrist cuff is now only on the hanging arm, because the rifle arm's bone does not match the drawn arm. The helmeted character's pouches are now an olive that separates from his near-black suit, and sit a little lower so his vest strap no longer covers the middle pouch."
   },
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.42/ZeroHour-v5.42.apk"
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.43/ZeroHour-v5.43.apk"
 }
