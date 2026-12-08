@@ -1,20 +1,20 @@
 {
-  "version_name": "v3.40",
-  "version_code": 340,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.40/ZeroHour-v3.40.apk",
-  "sha256": "35dd0a6a4a35e7f2d2e7a73cac2fe2cc58c58103d8e42399dda0b7719cdc1210",
+  "version_name": "v3.50",
+  "version_code": 350,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.50/ZeroHour-v3.50.apk",
+  "sha256": "519c98776a967ca44e2bb01fa8071f27da67388694803cda7629747c9e601a0f",
   "size_bytes": 32602399,
   "notes_ar": [
-    "الدايرة لما بتبدأ تقفل بقى ليها صوت تحذير، مش بس كلام على الشاشة - وانت بتبص في التصويب مش بتقرا الشاشة",
-    "لو أنت بره الدايرة فيه صوت تنبيه بيتكرر، وأسرع لما الضرر يزيد",
-    "لما صحتك تبقى أقل من 30 بيبقى فيه دقة قلب مسموعة، مش بس الشريط الأحمر",
-    "وفيه كل اللي نزل قبل كده: صوت النزلة والبرشوت، وأنيميشن الموت والرنّة والتعمير والتصويب، وخريطة سقارة، والخرايط الأربعة، والأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
+    "صوت الخطوة بقى بيفرّق بين الرمل والسطح المبني: وانت واقف على صندوق أو حيطة أو سطح الصوت أعلى وأحدّ من الرمل",
+    "حِدّة الصوت بقت بتتبع سرعتك، فمش نفس النغمة بتتكرر على نفس الإيقاع",
+    "البوتات كمان صوت خطوتها بيتبع نفس القاعدة، فتقدر تسمع الفرق بين واحد جاي على الرمل وواحد فوق حيطة",
+    "وفيه كل اللي نزل قبل كده: تحذير الدايرة ودقة القلب، وصوت النزلة والبرشوت، وأنيميشن الموت والرنّة والتعمير والتصويب، وخريطة سقارة، والخرايط الأربعة، والأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
   ],
   "notes_en": [
-    "The circle closing has a warning sound now, not just a line of text - you are not reading the HUD while you are looking down a sight",
-    "Outside the circle there is a repeating alert that gets faster as the damage ramps up",
-    "Under 30 health there is an audible heartbeat, not just the bar going red",
-    "And everything from before: the drop and canopy audio, the death animation, the stagger, the reload, the aim pose, the Saqqara map, the four maps, the six outfits, the plane and parachute, crates and attachments, the zone"
+    "A footstep now tells sand from a built surface: standing on a crate, a wall top or a roof sounds harder and louder than sand",
+    "The pitch follows your speed, so the same step does not repeat on the same note",
+    "Bot footsteps follow the same rule, so you can hear the difference between someone coming across the sand and someone up on a wall",
+    "And everything from before: the circle warning and the heartbeat, the drop and canopy audio, the death animation, the stagger, the reload, the aim pose, the Saqqara map, the four maps, the six outfits, the plane and parachute, crates and attachments, the zone"
   ],
   "size": 32439659,
   "notes": {
