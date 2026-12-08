@@ -1,20 +1,18 @@
 {
-  "version_name": "v5.15",
-  "version_code": 515,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.15/ZeroHour-v5.15.apk",
-  "sha256": "27f3dbdbb8b552e717713141a91142effb3490671f271d2bcd9859c41463b171",
+  "version_name": "v5.16",
+  "version_code": 516,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.16/ZeroHour-v5.16.apk",
+  "sha256": "790119308715ca4df5663c756d75092cfd22c207ae0e62e470c3e40440e0162b",
   "size_bytes": 33078508,
   "size": 33078508,
   "notes_ar": [
-    "«رشاش تقيل» بقى ليه موديله الخاص بدل ما كان بياخد شكل البندقية الآلية",
-    "«شوزن أوتوماتيك» بقى ليه موديله الخاص بدل ما كان بياخد شكل الشوزن العادية"
+    "إصلاح: اختيار «قناص» من القائمة كان بينزّلك بالرشاش التقيل، واختيار «رشاش تقيل» كان بينزّلك بالقناص — السلاحين كانوا متبدلين في جدول الاختيار"
   ],
   "notes_en": [
-    "The LMG has its own model instead of reusing the rifle's",
-    "The Auto Shotgun has its own model instead of reusing the shotgun's"
+    "Fix: picking the Sniper spawned you holding the LMG, and picking the LMG spawned you holding the Sniper - the two were swapped in the selection table"
   ],
   "notes": {
-    "ar": "«رشاش تقيل» بقى ليه موديله الخاص بدل ما كان بياخد شكل البندقية الآلية",
-    "en": "The LMG has its own model instead of reusing the rifle's"
+    "ar": "إصلاح: اختيار «قناص» من القائمة كان بينزّلك بالرشاش التقيل، واختيار «رشاش تقيل» كان بينزّلك بالقناص — السلاحين كانوا متبدلين في جدول الاختيار",
+    "en": "Fix: picking the Sniper spawned you holding the LMG, and picking the LMG spawned you holding the Sniper - the two were swapped in the selection table"
   }
 }
