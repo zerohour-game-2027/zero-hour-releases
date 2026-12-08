@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.44",
-  "version_code": 544,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.44.apk",
-  "sha256": "7d172ccb0981220b8606b4377b76018e3ee6eab60652b29a6f7bee44718ba3f7",
+  "version_name": "v5.45",
+  "version_code": 545,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.45.apk",
+  "sha256": "8a856bafff30f3e2a48cdc098dd90b6d967feaacbfbe022bc8f725eaef704f38",
   "size_bytes": 33612354,
   "size": "32.1 MB",
-  "notes_ar": "شريط اختيار القنبلة (انفجارية/دخان/صاعقة) كان واطي 50 بكسل عن الشبكة: المسافة اللي فوقه كانت 63 بكسل والباقي 13. رجع لمكانه في الشبكة تحت زرار إعادة التلقيم، والفرق بقى 13 بكسل زي باقي الصفوف.",
-  "notes_en": "The grenade selector strip (frag / smoke / flash) sat 50 px too low: the gap above it was 63 px where every other row has 13. It is back on the grid under the reload button, with the same 13 px gap as the rest.",
+  "notes_ar": "فحص جديد بيمشي على كل نسخة: أي نص عربي بيفضل ظاهر واللعبة إنجليزي. النتيجة في النسخة دي: 19 نص ظاهر في الهود الإنجليزي، فيهم واحد عربي بس وهو اسم اللاعب نفسه (لاعب) وده بيانات اللاعب مش نص مش مترجم. والفحص بيفشل لو حطيت نص عربي متعمد، فبيشتغل فعلاً. وكمان اتصلح في أداة التصوير إن وضع الماتش كان بيثبّت اللغة عربي، فبقى ياخد لغة اللاعب المحفوظة.",
+  "notes_en": "A new check that runs on every version: any string still in Arabic while the game is in English. Result in this build: 19 visible strings in the English HUD, one of them Arabic, and that one is the player's own name (لاعب), which is player data rather than an untranslated label. The check fails when an Arabic string is planted deliberately, so it works. Also fixed: the match capture hook used to pin the language to Arabic; it now uses the player's saved language.",
   "notes": {
-    "ar": "شريط اختيار القنبلة (انفجارية/دخان/صاعقة) كان واطي 50 بكسل عن الشبكة: المسافة اللي فوقه كانت 63 بكسل والباقي 13. رجع لمكانه في الشبكة تحت زرار إعادة التلقيم، والفرق بقى 13 بكسل زي باقي الصفوف.",
-    "en": "The grenade selector strip (frag / smoke / flash) sat 50 px too low: the gap above it was 63 px where every other row has 13. It is back on the grid under the reload button, with the same 13 px gap as the rest."
+    "ar": "فحص جديد بيمشي على كل نسخة: أي نص عربي بيفضل ظاهر واللعبة إنجليزي. النتيجة في النسخة دي: 19 نص ظاهر في الهود الإنجليزي، فيهم واحد عربي بس وهو اسم اللاعب نفسه (لاعب) وده بيانات اللاعب مش نص مش مترجم. والفحص بيفشل لو حطيت نص عربي متعمد، فبيشتغل فعلاً. وكمان اتصلح في أداة التصوير إن وضع الماتش كان بيثبّت اللغة عربي، فبقى ياخد لغة اللاعب المحفوظة.",
+    "en": "A new check that runs on every version: any string still in Arabic while the game is in English. Result in this build: 19 visible strings in the English HUD, one of them Arabic, and that one is the player's own name (لاعب), which is player data rather than an untranslated label. The check fails when an Arabic string is planted deliberately, so it works. Also fixed: the match capture hook used to pin the language to Arabic; it now uses the player's saved language."
   },
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.44/ZeroHour-v5.44.apk"
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.45/ZeroHour-v5.45.apk"
 }
