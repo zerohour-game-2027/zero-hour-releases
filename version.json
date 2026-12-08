@@ -1,22 +1,22 @@
 {
-  "version_name": "v5.09",
-  "version_code": 509,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.09/ZeroHour-v5.09.apk",
-  "sha256": "9cb9123ef29fe7f0a29f777ce19eca0b15d7f5c79b3b425f9a97469e1bc491e7",
+  "version_name": "v5.10",
+  "version_code": 510,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.10/ZeroHour-v5.10.apk",
+  "sha256": "72ed89a890ef771fb41d4759d28e0257abf5b78bd3f54e8c3e6b65ce4ef0091f",
   "size_bytes": 33053373,
   "notes_ar": [
-    "في صفحة العتاد الكاميرا بقت أقرب للجندي، فالسلاح اللي اخترته بيبان بحجمه الحقيقي وتقدر تفرق بين القناص والرشاش الخفيف والشوزن قبل ما تدخل الماتش",
-    "السلاح كله جوه اللوحة دلوقتي، مفيش فوهة مقطوعة عند الطرف",
-    "اسم الرشاش التقيل بقى مكتوب بنفس طريقة باقي الأسماء في الصف"
+    "أسماء الأسلحة في صفحة العتاد بقت أكبر خطوة، فتقدر تقرا الصف من غير ما تقرّب من الشاشة",
+    "المخزن بقى بيطلع من السلاح وينزل تاني في التبديل، في الرشاش الخفيف والقناص بس، لأنهم الموديلين الوحيدين اللي فيهم مخزن منفصل",
+    "باقي الخمسة موديل واحد من قطعة واحدة، فمفيش مخزن يتحرك فيها"
   ],
   "notes_en": [
-    "On the loadout page the camera now sits closer to the soldier, so the weapon you picked reads at its real size and you can tell the sniper from the smg from the shotgun before you enter a match",
-    "The whole weapon stays inside the panel now, with no muzzle cut off at the edge",
-    "The lmg name is spelled the same way as the rest of the row"
+    "The weapon names on the loadout page are a step larger, so the row reads without leaning into the screen",
+    "The magazine now drops out of the weapon and goes back in during a reload, on the smg and the sniper only, because those are the two models with a separate magazine",
+    "The other five are one solid mesh, so there is no magazine to move"
   ],
   "size": 33053373,
   "notes": {
-    "ar": "في صفحة العتاد الكاميرا بقت أقرب للجندي، فالسلاح اللي اخترته بيبان بحجمه الحقيقي وتقدر تفرق بين القناص والرشاش الخفيف والشوزن قبل ما تدخل الماتش",
-    "en": "On the loadout page the camera now sits closer to the soldier, so the weapon you picked reads at its real size and you can tell the sniper from the smg from the shotgun before you enter a match"
+    "ar": "أسماء الأسلحة في صفحة العتاد بقت أكبر خطوة، فتقدر تقرا الصف من غير ما تقرّب من الشاشة",
+    "en": "The weapon names on the loadout page are a step larger, so the row reads without leaning into the screen"
   }
 }
