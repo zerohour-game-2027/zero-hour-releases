@@ -1,25 +1,35 @@
 {
-  "version_name": "v5.27",
-  "version_code": 527,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.27.apk",
-  "sha256": "9d3e5808cab2ee9b965200623209d0f8674497d0b755947663c356e1fb9f59e3",
-  "size_bytes": 33144771,
-  "size": 33144771,
+  "version_name": "v5.28",
+  "version_code": 528,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.28.apk",
+  "sha256": "1dd8e2546a262c78ae41563ccc9703cd3b564a2170c3be21908be4803b8e6bae",
+  "size_bytes": 33595970,
+  "size": 33595970,
   "notes_ar": [
-    "التحديث بقى بينزل على أجزاء ٤ ميجا، كل جزء بيتكتب على الموبايل أول ما يوصل، فالتطبيق مش بيحجز الملف كله في الذاكرة",
-    "شريط التحميل بيتحرك مع اللي نزل فعلاً من أول ثانية، ولو الاتصال قطع بيكمل من اللي نزل لوحده",
-    "لو حجم الملف مش مكتوب في بيانات التحديث، بياخد بايت واحد الأول يعرف الحجم ويكمل على أجزاء برضه",
-    "من البيلد اللي قبله: شريط التقدم الحقيقي، ومهلة ١٥ دقيقة، والسيرفر التاني لو الأول مش رادّ"
+    "خط الواجهة اتغير لخط ضيق عريض (Rajdhani) للأرقام والنص اللاتيني، وتحته خط عربي بنفس الوزن (Tajawal) للنص العربي",
+    "الأرقام بقت أكبر وأوضح: عداد الرصاص ورقم الدم، والعناوين الصغيرة بقت رمادية تحت الأرقام",
+    "الخط الجديد شغال على شاشة اللعب والقائمة وأسماء اللاعبين فوق الشخصيات، وبنفس الحد الأسود اللي بيمنع ضياع النص على الرمل",
+    "مفيش أي تغيير في اللعب أو الأسلحة في البيلد ده"
   ],
   "notes_en": [
-    "The update now downloads in 4 MB parts, each one written to the phone as it arrives, so the app no longer holds the whole file in memory",
-    "The progress bar moves with what has actually arrived from the first second, and a dropped connection continues from what it already has by itself",
-    "If the file size is missing from the update data, one byte is read first to learn the size and it still continues in parts",
-    "Carried from the last build: the real progress bar, the fifteen-minute allowance, and the second server when the first does not answer"
+    "The UI face is now a condensed bold sans (Rajdhani) for numbers and Latin text, with a matching bold Arabic face (Tajawal) behind it for Arabic",
+    "Numbers are bigger and clearer: the ammo count and the health number, with the small labels now grey under them",
+    "The new face covers the in-game HUD, the menu and the player names above characters, keeping the dark outline that stops text getting lost on sand",
+    "No gameplay or weapon change in this build"
   ],
   "notes": {
-    "ar": "التحديث بقى بينزل على أجزاء ٤ ميجا، كل جزء بيتكتب على الموبايل أول ما يوصل، فالتطبيق مش بيحجز الملف كله في الذاكرة\nشريط التحميل بيتحرك مع اللي نزل فعلاً من أول ثانية، ولو الاتصال قطع بيكمل من اللي نزل لوحده\nلو حجم الملف مش مكتوب في بيانات التحديث، بياخد بايت واحد الأول يعرف الحجم ويكمل على أجزاء برضه\nمن البيلد اللي قبله: شريط التقدم الحقيقي، ومهلة ١٥ دقيقة، والسيرفر التاني لو الأول مش رادّ",
-    "en": "The update now downloads in 4 MB parts, each one written to the phone as it arrives, so the app no longer holds the whole file in memory\nThe progress bar moves with what has actually arrived from the first second, and a dropped connection continues from what it already has by itself\nIf the file size is missing from the update data, one byte is read first to learn the size and it still continues in parts\nCarried from the last build: the real progress bar, the fifteen-minute allowance, and the second server when the first does not answer"
+    "ar": [
+      "خط الواجهة اتغير لخط ضيق عريض (Rajdhani) للأرقام والنص اللاتيني، وتحته خط عربي بنفس الوزن (Tajawal) للنص العربي",
+      "الأرقام بقت أكبر وأوضح: عداد الرصاص ورقم الدم، والعناوين الصغيرة بقت رمادية تحت الأرقام",
+      "الخط الجديد شغال على شاشة اللعب والقائمة وأسماء اللاعبين فوق الشخصيات، وبنفس الحد الأسود اللي بيمنع ضياع النص على الرمل",
+      "مفيش أي تغيير في اللعب أو الأسلحة في البيلد ده"
+    ],
+    "en": [
+      "The UI face is now a condensed bold sans (Rajdhani) for numbers and Latin text, with a matching bold Arabic face (Tajawal) behind it for Arabic",
+      "Numbers are bigger and clearer: the ammo count and the health number, with the small labels now grey under them",
+      "The new face covers the in-game HUD, the menu and the player names above characters, keeping the dark outline that stops text getting lost on sand",
+      "No gameplay or weapon change in this build"
+    ]
   },
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.27/ZeroHour-v5.27.apk"
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.28.apk"
 }
