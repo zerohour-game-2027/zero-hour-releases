@@ -1,30 +1,24 @@
 {
-  "version_name": "v5.00",
-  "version_code": 500,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.00/ZeroHour-v5.00.apk",
-  "sha256": "e97b939380e458e9642aa96ff67bcd65e6af0296c382a2cf68f905665eba1324",
-  "size_bytes": 32991933,
+  "version_name": "v5.01",
+  "version_code": 501,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.01/ZeroHour-v5.01.apk",
+  "sha256": "1db869d177714eda7e1b82755b80ce7dde2e03e8df0260efb2df7cdb211cd6bc",
+  "size_bytes": 33036989,
   "notes_ar": [
-    "السلاح اللي في إيد اللاعب وعلى كل بوت بقى بيوريك القطع اللي عليه: موسّع على الفوهة، منظار على القضيب، مسكة تحت الماسورة، ومخزن أكبر",
-    "القطعة اللي تلتقطها بقت تبان على سلاحك في إيدك وعلى السلاح اللي في العالم، مش على السلاح اللي قدام عينك بس",
-    "البوتات شايلة قطع برضه: موسّع الفوهة لكلهم، والمسكة على الأسلحة اللي ليها حاضن، والمنظار للقناص، والمخزن الكبير للرشاش الثقيل والخفيف",
-    "المسدس مش بياخد مسكة تحت الماسورة، لأنها كانت بتطلع صندوق معلق في الهوا",
-    "السلاح اللي في إيدك مش بيبان وانت نازل من الطيارة، ويرجع أول ما تنزل",
-    "اتأكدت بنفسي: صوّرت سلاح بوت عن قرب وسلاح اللاعب عن قرب ومسدس وقناصة، والقطع راكبة على السلاح",
-    "وفيه كل اللي نزل قبل كده: الرمل بقى شكله رمل من فوق، شاشة الموت واسم السلاح اللي قتلك، علامة الموت على الخريطة، الشنطة باللمس، زرار الصوت، سجل القتل، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
+    "الطيارة بقت مجسم كامل: من برة جسم وجناح ومحركين وذيل، ومن جوة كابينة بنور وشبابيك وبنكات ودرج مفتوح ورا",
+    "وانت راكب تقدر تبص حواليك: الشباك على مستوى عينك، والدرج اللي بتقفز منه ورا",
+    "شاشة التحديث: الكارت بقى في وسط الشاشة وبمسافة من فوق، وقايمة التغييرات الطويلة بتتسحب وباين إن فيه المزيد",
+    "وفيه كل اللي نزل قبل كده: القطع على الأسلحة، الرمل، شاشة الموت، علامة الموت على الخريطة، الشنطة باللمس، زرار الصوت، سجل القتل، شاشة المهام، وشاشة الأحداث"
   ],
   "notes_en": [
-    "The weapon in your hands and on every bot now shows the parts it carries: a muzzle device, an optic on the rail, a foregrip under the handguard, and an extended magazine",
-    "A part you pick up now shows on the weapon in your hands and on the weapon in the world, not only on the one in front of the camera",
-    "Bots carry parts too: the muzzle device on all of them, the foregrip only on weapons with a handguard, the optic on the sniper, the extended magazine on the heavy and light machine guns",
-    "A pistol gets no foregrip, because it read as a box hanging off the barrel",
-    "The weapon in your hands stays out of sight while you drop from the plane, and comes back the moment you land",
-    "I checked it myself: a bot weapon close up, the player weapon close up, a pistol and a sniper, and the parts sit on the weapon",
-    "And everything from before: the sand reads as sand from above, the death screen with the weapon that killed you, the death marker on the map, the touch bag, the sound button, the kill feed, the missions screen, the end-of-match note, and the Events screen"
+    "The plane is a real model now: fuselage, wing, two engines and a tail outside, and a lit cabin inside with windows, benches and an open ramp behind",
+    "While you ride you can look around: the window band sits at eye level and the ramp you jump from is behind you",
+    "Update card: centred with a real margin from the top, and a long changelog now scrolls with a marker showing there is more below",
+    "And everything from before: weapon parts, the sand, the death screen, the death marker on the map, the touch bag, the sound button, the kill feed, the missions screen, and the Events screen"
   ],
-  "size": 32439659,
+  "size": 33036989,
   "notes": {
-    "ar": "وضعية الانخفاض صحيحة الآن: الفخذ للأمام والساق تحت الجسم والقدمين على الأرض، والبدن مايل قليلًا للأمام، والبندقية مرفوعة عند الكتف. إصلاح خامات السلاح، وتصحيح ارتفاع الكبسولة واقفًا ومنخفضًا، وضبط القدمين على الأرض واقفًا.",
-    "en": "Crouch pose rebuilt so the body drops as one piece, rifle shouldered; material fix, corrected collision capsules (1.80 standing, 1.34 crouched), feet planted, standing trim."
+    "ar": "الطيارة بقت مجسم كامل: من برة جسم وجناح ومحركين وذيل، ومن جوة كابينة بنور وشبابيك وبنكات ودرج مفتوح ورا، شاشة التحديث: الكارت بقى في وسط الشاشة وبمسافة من فوق، وقايمة التغييرات الطويلة بتتسحب وباين إن فيه المزيد",
+    "en": "The plane is a real model now: fuselage, wing, two engines and a tail outside, and a lit cabin inside with windows, benches and an open ramp behind; Update card: centred with a real margin from the top, and a long changelog now scrolls with a marker showing there is more below"
   }
 }
