@@ -1,18 +1,20 @@
 {
-  "version_name": "v3.20",
-  "version_code": 320,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.20/ZeroHour-v3.20.apk",
-  "sha256": "c2700eed4916398e00651db460a4d64453a62ed80d918346d0cdfd77781076a2",
+  "version_name": "v3.30",
+  "version_code": 330,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.30/ZeroHour-v3.30.apk",
+  "sha256": "fff0583e02d66711a88dff2823a8b26aab855afcd34354bc83b23ad383488d0c",
   "size_bytes": 32602399,
   "notes_ar": [
-    "البوت بقى بياخد وضع تصويب حقيقي ووضع ضرب: لما بيضرب الجسم بيترد للخلف شوية، ولما بيقف يصوّب بيرجع لوضع التصويب",
-    "كل سلاح بقى ليه ارتفاع وزاوية تصويب مختلفة: المسدس أقرب للجسم، والقناصة أعلى حاجة، والشوزن أخفض",
-    "وفيه كل اللي نزل قبل كده: التعمير، وأنيميشن الموت، والرنّة عند الفلاش، وخريطة سقارة، والخرايط الأربعة، والأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
+    "النزلة بقى ليها صوت: صوت هوا في الطيارة، وريح بتزيد مع السرعة وأنت بتقع، وبيخف تاني وأنت تحت البرشوت",
+    "البرشوت ليه صوت لحظة ما يفتح، وده اللي بيقولك إن الوقعة خلصت",
+    "الصوت بيسكت أول ما تنزل على الأرض، مش بيفضل شغال وراك",
+    "وفيه كل اللي نزل قبل كده: أنيميشن الموت والرنّة والتعمير ووضع التصويب، وخريطة سقارة، والخرايط الأربعة، والأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
   ],
   "notes_en": [
-    "A bot now holds a real aim pose and a firing pose: the body takes the firing pose while it is shooting and goes back to the aim hold when it stops",
-    "Every weapon has its own hold: the pistol sits closest to the body, the sniper highest, the shotgun lowest",
-    "And everything from before: the reload, the death animation, the stagger on the flash, the Saqqara map, the four maps, the six outfits, the plane and parachute, crates and attachments, the zone"
+    "The drop has sound now: a low wind in the plane, a rush that rises with your fall speed, and a quieter bed under the canopy",
+    "The canopy has a snap the moment it opens, which is the sound that tells you the fall is over",
+    "The drop audio stops the moment you land instead of playing on behind you",
+    "And everything from before: the death animation, the stagger, the reload, the aim pose, the Saqqara map, the four maps, the six outfits, the plane and parachute, crates and attachments, the zone"
   ],
   "size": 32439659,
   "notes": {
