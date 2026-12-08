@@ -1,22 +1,20 @@
 {
-  "version_name": "v4.50",
-  "version_code": 450,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.50/ZeroHour-v4.50.apk",
-  "sha256": "0868594dfa24a8c9baa0b82e5d0664e7ea3dc6365f555c12ba251f4af78590c9",
+  "version_name": "v4.60",
+  "version_code": 460,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.60/ZeroHour-v4.60.apk",
+  "sha256": "a00f7485f3cec5e1114ae205f608a9449c80b42582b2f9857bcd90235fc5ab92",
   "size_bytes": 32967357,
   "notes_ar": [
-    "الشنطة بقى ليها زرار في الماتش: قبل كده مكانش ينفع تفتحها على الموبايل أصلاً",
-    "كل سطر في الشنطة بقى زرار: تدوس على السلاح يطلع في إيدك، وتدوس على قطعة تتركب على السلاح اللي في إيدك",
-    "اتأكدت بنفسي: دوست على القطعة اللي في الشنطة، فركبت على السلاح، والسطر اتغير، والقطعة اختفت من قائمة القطع",
-    "وفي علامة X بتقفل الشنطة، وزرار الشنطة بيفتحها ويقفلها",
-    "وفيه كل اللي نزل قبل كده: شاشة الموت، زرار الصوت، القطع على السلاح، سجل القتل تحت الخريطة، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
+    "لما تموت، مكان موتك بقى بيتعلم بعلامة X حمرا على الخريطة الصغيرة",
+    "العلامة بتفضل ظاهرة 10 ثواني بعد ما ترجع، فبتعرف من أي ناحية جالك الضرب",
+    "اتأكدت من الشاشة: بعد الرجوع، العلامة ظاهرة على الخريطة بعيد عن مكان رجوعك",
+    "وفيه كل اللي نزل قبل كده: الشنطة بقت شغالة باللمس، شاشة الموت، زرار الصوت، القطع على السلاح، سجل القتل تحت الخريطة، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
   ],
   "notes_en": [
-    "The bag has a button in the match now - before this it could not be opened on a phone at all",
-    "Every line in the bag is a button: tap a weapon and it comes into your hands, tap a part and it fits the weapon in your hands",
-    "I checked it myself: I tapped the part in the bag, it fitted the weapon, the line changed, and the part left the spare list",
-    "An X closes the bag, and the bag button opens and closes it",
-    "And everything from before: the death screen, the sound button, parts on the weapon, the kill feed under the minimap, the missions screen, the end-of-match note, and the Events screen"
+    "When you die, the place you were killed is marked with a red X on the minimap",
+    "The mark stays for ten seconds after you respawn, so you can see which way the fire came from",
+    "I checked it on screen: after the respawn the X sits on the map, away from where you came back",
+    "And everything from before: the touch bag, the death screen, the sound button, parts on the weapon, the kill feed under the minimap, the missions screen, the end-of-match note, and the Events screen"
   ],
   "size": 32439659,
   "notes": {
