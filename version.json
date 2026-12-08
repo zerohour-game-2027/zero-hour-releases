@@ -1,22 +1,24 @@
 {
-  "version_name": "v5.12",
-  "version_code": 512,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.12/ZeroHour-v5.12.apk",
-  "sha256": "ee1489dd012f5ef6d9d64f6eabf276f794e4914ffe6826a9e3d25d526f2e4e64",
-  "size_bytes": 33061565,
-  "size": 33061565,
+  "version_name": "v5.13",
+  "version_code": 513,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.13/ZeroHour-v5.13.apk",
+  "sha256": "ea43fead8f792c2dd73c9d88958848609a83242a214001aec00bf136362b4f86",
+  "size_bytes": 33065661,
+  "size": 33065661,
   "notes_ar": [
-    "شاشة قبل التثبيت بتشرح بالعربي إيه اللي أندرويد هيسألك عليه وإيه اللي تدوس عليه، قبل ما تفتح شاشة تثبيت أندرويد",
-    "التحميل اللي خلص بيتحفظ: لو دخلت تاني مش هينزّل نفس الـ33 ميجا من الأول، بيفتح شاشة التثبيت على طول بعد ما يتأكد إن الملف سليم",
-    "سطر النسخة في كارت التحديث بقى بيورّي أرقام النسختين اللي اتقارنوا، مش علامة أكبر من"
+    "خمس رسائل فشل مختلفة بالعربي، كل واحدة بتقول السبب واللي بعده: مفيش نت، ملف التحديث مش موجود على السيرفر، الملف تالف، النت قطع والتحميل محفوظ وكمّل من مكانه، والتثبيت اللي مكملش",
+    "زرار المتصفح اتشال من شاشة التحديث، ومفيش أي جملة بتحوّل حد للمتصفح",
+    "إصلاح: رد فاشل زي 404 كان بيتكتب جوه ملف التحميل، فالمحاولة اللي بعده كانت بتكمّل من مكان غلط وتنزّل الملف كله وتطلع تالفة في الآخر",
+    "لو الاتصال قطع، اللي اتحمّل بيفضل محفوظ والزرار بيبقى «كمّل التحميل» بدل ما يبدأ من الأول"
   ],
   "notes_en": [
-    "A screen before installing explains, in Arabic, what Android will ask and what to tap, before the install screen opens",
-    "A finished download is kept: coming back later opens the install screen straight away after checking the file, instead of downloading the same 33 MB again",
-    "The version line on the update card now shows the two version codes it compared, not a greater-than sign"
+    "Five different failure messages in Arabic, each naming the cause and what to do next: no connection, the update file is not on the server, the file is damaged, the connection dropped and what was downloaded is kept, and an install that did not finish",
+    "The browser button is gone from the update screen, and no sentence sends anyone to a browser",
+    "Fix: a failed response such as a 404 was being written into the download file, so the next attempt continued from the wrong place, downloaded the whole file and ended up damaged",
+    "If the connection drops, what was downloaded is kept and the button becomes resume instead of starting again"
   ],
   "notes": {
-    "ar": "شاشة قبل التثبيت بتشرح بالعربي إيه اللي أندرويد هيسألك عليه وإيه اللي تدوس عليه، قبل ما تفتح شاشة تثبيت أندرويد",
-    "en": "A screen before installing explains, in Arabic, what Android will ask and what to tap, before the install screen opens"
+    "ar": "خمس رسائل فشل مختلفة بالعربي، كل واحدة بتقول السبب واللي بعده: مفيش نت، ملف التحديث مش موجود على السيرفر، الملف تالف، النت قطع والتحميل محفوظ وكمّل من مكانه، والتثبيت اللي مكملش",
+    "en": "Five different failure messages in Arabic, each naming the cause and what to do next: no connection, the update file is not on the server, the file is damaged, the connection dropped and what was downloaded is kept, and an install that did not finish"
   }
 }
