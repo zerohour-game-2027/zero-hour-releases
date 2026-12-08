@@ -1,26 +1,24 @@
 {
-  "version_name": "v5.21",
-  "version_code": 521,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.21/ZeroHour-v5.21.apk",
-  "sha256": "7c294b3c579d4c738ccbc65255c8e7d1cb015419fc9eaeb6c7a5dcd62d732430",
+  "version_name": "v5.22",
+  "version_code": 522,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.22/ZeroHour-v5.22.apk",
+  "sha256": "90e77f5f7a4bf35970fb8300dbf1bdca6d42fe44508bd2a5cdc31f02917d6266",
   "size_bytes": 33136579,
   "size": 33136579,
   "notes_ar": [
-    "رحلة الطيارة بقت مظبوطة: بتقف على الباب الخلفي المفتوح وبتشوف الخريطة والسما والأرض قدامك، مش جسم الطيارة من جوه",
-    "إصلاح: دقة البوت بقت احتمالية حقيقية. كان بياخد نفس الرقم طول الماتش، فالبوت إما بيجيب كل الطلقات أو بيضيعها كلها",
-    "البوتات بقت أقل دقة من قريب: البوت المتوسط بياخد حوالي ثلث صحتك في أول ثانيتين بدل ما يقتلك",
-    "رد فعل البوت أبطأ وبيضرب أبطأ بين الطلقات، واللاعب اللي بيتحرك أصعب في إصابته",
-    "إصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً، والرشاش التقيل والشوزن الأوتوماتيك بيضربوا"
+    "الباتل رويال بقى زرار في اللوبي نفسه فوق زرار العب: ٢٤ لاعب، دوسة واحدة، من غير ما تدور في القوائم",
+    "رحلة الطيارة اتظبطت من الأصل: ضهر الكابينة بقى مفتوح، فبتقف على الباب وبتشوف الخريطة والسما والأفق وإنت راكب",
+    "الرحلة والنطة والهبوط زي ما هما، المنظر بس هو اللي بقى صح",
+    "جايلك من البيلد اللي قبله: دقة البوت بقت احتمالية لكل طلقة، وأقل دقة من قريب، واللاعب اللي بيتحرك أصعب في إصابته"
   ],
   "notes_en": [
-    "The plane ride now reads properly: you stand at the open back looking out over the map, with the sky, the horizon and the ramp sill in front of you instead of the inside of the hull",
-    "Fix: bot accuracy is a real chance now. The roll was the same number for a whole match, so a bot either hit every shot or missed every shot",
-    "Bots are less accurate at close range: a mid bot takes about a third of your health in the first two seconds instead of killing you",
-    "Bots react slower and fire slower between rounds, and a moving player is harder to hit",
-    "Fix: in Battle Royale the bots now actually fight you, and the Heavy Rifle and Auto Shotgun fire"
+    "Battle Royale is now a button on the lobby itself, right above Play: 24 players, one tap, no digging through menus",
+    "The plane ride is fixed properly: the back of the cabin is open, so you stand at the tail and see the map, the sky and the horizon while you ride",
+    "The ride, the jump and the landing are the same as before, only the view is right now",
+    "Carried from the last build: bot accuracy is a real chance per shot, bots are less accurate at close range, and a moving player is harder to hit"
   ],
   "notes": {
-    "ar": "رحلة الطيارة بقت مظبوطة: بتقف على الباب الخلفي المفتوح وبتشوف الخريطة والسما والأرض قدامك، مش جسم الطيارة من جوه\nإصلاح: دقة البوت بقت احتمالية حقيقية. كان بياخد نفس الرقم طول الماتش، فالبوت إما بيجيب كل الطلقات أو بيضيعها كلها\nالبوتات بقت أقل دقة من قريب: البوت المتوسط بياخد حوالي ثلث صحتك في أول ثانيتين بدل ما يقتلك\nرد فعل البوت أبطأ وبيضرب أبطأ بين الطلقات، واللاعب اللي بيتحرك أصعب في إصابته\nإصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً، والرشاش التقيل والشوزن الأوتوماتيك بيضربوا",
-    "en": "The plane ride now reads properly: you stand at the open back looking out over the map, with the sky, the horizon and the ramp sill in front of you instead of the inside of the hull\nFix: bot accuracy is a real chance now. The roll was the same number for a whole match, so a bot either hit every shot or missed every shot\nBots are less accurate at close range: a mid bot takes about a third of your health in the first two seconds instead of killing you\nBots react slower and fire slower between rounds, and a moving player is harder to hit\nFix: in Battle Royale the bots now actually fight you, and the Heavy Rifle and Auto Shotgun fire"
+    "ar": "الباتل رويال بقى زرار في اللوبي نفسه فوق زرار العب: ٢٤ لاعب، دوسة واحدة، من غير ما تدور في القوائم\nرحلة الطيارة اتظبطت من الأصل: ضهر الكابينة بقى مفتوح، فبتقف على الباب وبتشوف الخريطة والسما والأفق وإنت راكب\nالرحلة والنطة والهبوط زي ما هما، المنظر بس هو اللي بقى صح\nجايلك من البيلد اللي قبله: دقة البوت بقت احتمالية لكل طلقة، وأقل دقة من قريب، واللاعب اللي بيتحرك أصعب في إصابته",
+    "en": "Battle Royale is now a button on the lobby itself, right above Play: 24 players, one tap, no digging through menus\nThe plane ride is fixed properly: the back of the cabin is open, so you stand at the tail and see the map, the sky and the horizon while you ride\nThe ride, the jump and the landing are the same as before, only the view is right now\nCarried from the last build: bot accuracy is a real chance per shot, bots are less accurate at close range, and a moving player is harder to hit"
   }
 }
