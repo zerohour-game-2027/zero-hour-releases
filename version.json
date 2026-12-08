@@ -1,26 +1,26 @@
 {
-  "version_name": "v5.19",
-  "version_code": 519,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.19/ZeroHour-v5.19.apk",
-  "sha256": "20999015a13829effc5d5dea46fda50e9b7e7c38db0dc15676737751e1b0fe16",
-  "size_bytes": 33132483,
-  "size": 33132483,
+  "version_name": "v5.20",
+  "version_code": 520,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.20/ZeroHour-v5.20.apk",
+  "sha256": "3c963c4420f3306cda1537281044d52d17c58c6bacbb5737e37100b9e7e8cc51",
+  "size_bytes": 33136579,
+  "size": 33136579,
   "notes_ar": [
-    "البوتات بقت أقل دقة من قريب: 35 في المية جوه 12 متر، وبترجع لدقتها الكاملة عند 35 متر",
-    "البوت بقى رد فعله أبطأ وبيضرب أبطأ بين الطلقات",
-    "اللاعب اللي بيتحرك أصعب في إصابته: الحركة بتقلل فرصة البوت ربعه",
+    "إصلاح: دقة البوت بقت احتمالية حقيقية. كان بياخد نفس الرقم طول الماتش، فالبوت إما بيجيب كل الطلقات أو بيضيعها كلها — وده اللي كان بيخلي أول مواجهه تقتلك في أقل من ثانية",
+    "البوتات بقت أقل دقة من قريب، ومظبوطة على تجارب مقاسة: البوت المتوسط بياخد حوالي ثلث صحتك في أول ثانيتين بدل ما يقتلك",
+    "رد فعل البوت أبطأ وبيضرب أبطأ بين الطلقات، واللاعب اللي بيتحرك أصعب في إصابته",
     "إصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً — كان أول بوت بس هو اللي بيشوفك",
     "إصلاح: الرشاش التقيل والشوزن الأوتوماتيك بيضربوا دلوقتي"
   ],
   "notes_en": [
-    "Bots are less accurate at close range: 35 per cent inside 12 m, back to full accuracy at 35 m",
-    "Bots react slower and fire slower between rounds",
-    "A moving player is harder to hit: movement now cuts a bot's chance by a quarter",
+    "Fix: bot accuracy is a real chance now. The roll was the same number for a whole match, so a bot either hit every shot or missed every shot - which is why a first contact could kill you in under a second",
+    "Bots are less accurate at close range, tuned on measured duels: a mid bot now takes about a third of your health in the first two seconds instead of killing you",
+    "Bots react slower and fire slower between rounds, and a moving player is harder to hit",
     "Fix: in Battle Royale the bots now actually fight you - only the first bot ever saw the player",
     "Fix: the Heavy Rifle and the Auto Shotgun now fire"
   ],
   "notes": {
-    "ar": "البوتات بقت أقل دقة من قريب: 35 في المية جوه 12 متر، وبترجع لدقتها الكاملة عند 35 متر\nالبوت بقى رد فعله أبطأ وبيضرب أبطأ بين الطلقات\nاللاعب اللي بيتحرك أصعب في إصابته: الحركة بتقلل فرصة البوت ربعه\nإصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً — كان أول بوت بس هو اللي بيشوفك\nإصلاح: الرشاش التقيل والشوزن الأوتوماتيك بيضربوا دلوقتي",
-    "en": "Bots are less accurate at close range: 35 per cent inside 12 m, back to full accuracy at 35 m\nBots react slower and fire slower between rounds\nA moving player is harder to hit: movement now cuts a bot's chance by a quarter\nFix: in Battle Royale the bots now actually fight you - only the first bot ever saw the player\nFix: the Heavy Rifle and the Auto Shotgun now fire"
+    "ar": "إصلاح: دقة البوت بقت احتمالية حقيقية. كان بياخد نفس الرقم طول الماتش، فالبوت إما بيجيب كل الطلقات أو بيضيعها كلها — وده اللي كان بيخلي أول مواجهه تقتلك في أقل من ثانية\nالبوتات بقت أقل دقة من قريب، ومظبوطة على تجارب مقاسة: البوت المتوسط بياخد حوالي ثلث صحتك في أول ثانيتين بدل ما يقتلك\nرد فعل البوت أبطأ وبيضرب أبطأ بين الطلقات، واللاعب اللي بيتحرك أصعب في إصابته\nإصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً — كان أول بوت بس هو اللي بيشوفك\nإصلاح: الرشاش التقيل والشوزن الأوتوماتيك بيضربوا دلوقتي",
+    "en": "Fix: bot accuracy is a real chance now. The roll was the same number for a whole match, so a bot either hit every shot or missed every shot - which is why a first contact could kill you in under a second\nBots are less accurate at close range, tuned on measured duels: a mid bot now takes about a third of your health in the first two seconds instead of killing you\nBots react slower and fire slower between rounds, and a moving player is harder to hit\nFix: in Battle Royale the bots now actually fight you - only the first bot ever saw the player\nFix: the Heavy Rifle and the Auto Shotgun now fire"
   }
 }
