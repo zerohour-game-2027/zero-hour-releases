@@ -1,24 +1,26 @@
 {
-  "version_name": "v5.22",
-  "version_code": 522,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.22/ZeroHour-v5.22.apk",
-  "sha256": "90e77f5f7a4bf35970fb8300dbf1bdca6d42fe44508bd2a5cdc31f02917d6266",
-  "size_bytes": 33136579,
-  "size": 33136579,
+  "version_name": "v5.23",
+  "version_code": 523,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.23/ZeroHour-v5.23.apk",
+  "sha256": "d492e0783d4ae4244af3af3fb94e97945e9ab71d8f9d33a09b9fcf6fbc0faca3",
+  "size_bytes": 33140675,
+  "size": 33140675,
   "notes_ar": [
-    "الباتل رويال بقى زرار في اللوبي نفسه فوق زرار العب: ٢٤ لاعب، دوسة واحدة، من غير ما تدور في القوائم",
-    "رحلة الطيارة اتظبطت من الأصل: ضهر الكابينة بقى مفتوح، فبتقف على الباب وبتشوف الخريطة والسما والأفق وإنت راكب",
-    "الرحلة والنطة والهبوط زي ما هما، المنظر بس هو اللي بقى صح",
-    "جايلك من البيلد اللي قبله: دقة البوت بقت احتمالية لكل طلقة، وأقل دقة من قريب، واللاعب اللي بيتحرك أصعب في إصابته"
+    "أزرار الشمال بقت شبكة مظبوطة: نطة، بروكس، تعمير، قنبلة، كل واحد بحجم كامل وبينهم مسافة، فالغلطة بتنزل على مكان فاضي مش على الزرار اللي جنبه",
+    "بقوا في التلت الأسفل من الشاشة، المكان اللي الإبهام بيرتاح فيه، بدل ما كانوا طالعين للنص",
+    "شريطي السلاح كانوا قاعدين فوق علبة الرصاص: اتنقلوا بعيد بمسافة عن العلبة وعن شريط الصحة",
+    "الأربع أزرار اللي فوق بقت أكبر وبينها مسافات",
+    "جايلك من البيلد اللي قبله: الباتل رويال في اللوبي، وضهر الطيارة المفتوح، وإصلاحات دقة البوت"
   ],
   "notes_en": [
-    "Battle Royale is now a button on the lobby itself, right above Play: 24 players, one tap, no digging through menus",
-    "The plane ride is fixed properly: the back of the cabin is open, so you stand at the tail and see the map, the sky and the horizon while you ride",
-    "The ride, the jump and the landing are the same as before, only the view is right now",
-    "Carried from the last build: bot accuracy is a real chance per shot, bots are less accurate at close range, and a moving player is harder to hit"
+    "The controls on the left are a proper grid now: jump, crouch, reload and grenade, each a full-size target with real space between them, so a missed thumb lands on empty space instead of the button next door",
+    "They sit inside the bottom third of the screen, where a thumb actually rests, instead of reaching up the middle",
+    "The two weapon-slot chips were sitting on top of the ammo box: moved clear, with a gap from it and from the health bar",
+    "The four buttons along the top edge are bigger with gaps between them",
+    "Carried from the last build: Battle Royale on the lobby, the open plane tail, and the bot accuracy fixes"
   ],
   "notes": {
-    "ar": "الباتل رويال بقى زرار في اللوبي نفسه فوق زرار العب: ٢٤ لاعب، دوسة واحدة، من غير ما تدور في القوائم\nرحلة الطيارة اتظبطت من الأصل: ضهر الكابينة بقى مفتوح، فبتقف على الباب وبتشوف الخريطة والسما والأفق وإنت راكب\nالرحلة والنطة والهبوط زي ما هما، المنظر بس هو اللي بقى صح\nجايلك من البيلد اللي قبله: دقة البوت بقت احتمالية لكل طلقة، وأقل دقة من قريب، واللاعب اللي بيتحرك أصعب في إصابته",
-    "en": "Battle Royale is now a button on the lobby itself, right above Play: 24 players, one tap, no digging through menus\nThe plane ride is fixed properly: the back of the cabin is open, so you stand at the tail and see the map, the sky and the horizon while you ride\nThe ride, the jump and the landing are the same as before, only the view is right now\nCarried from the last build: bot accuracy is a real chance per shot, bots are less accurate at close range, and a moving player is harder to hit"
+    "ar": "أزرار الشمال بقت شبكة مظبوطة: نطة، بروكس، تعمير، قنبلة، كل واحد بحجم كامل وبينهم مسافة، فالغلطة بتنزل على مكان فاضي مش على الزرار اللي جنبه\nبقوا في التلت الأسفل من الشاشة، المكان اللي الإبهام بيرتاح فيه، بدل ما كانوا طالعين للنص\nشريطي السلاح كانوا قاعدين فوق علبة الرصاص: اتنقلوا بعيد بمسافة عن العلبة وعن شريط الصحة\nالأربع أزرار اللي فوق بقت أكبر وبينها مسافات\nجايلك من البيلد اللي قبله: الباتل رويال في اللوبي، وضهر الطيارة المفتوح، وإصلاحات دقة البوت",
+    "en": "The controls on the left are a proper grid now: jump, crouch, reload and grenade, each a full-size target with real space between them, so a missed thumb lands on empty space instead of the button next door\nThey sit inside the bottom third of the screen, where a thumb actually rests, instead of reaching up the middle\nThe two weapon-slot chips were sitting on top of the ammo box: moved clear, with a gap from it and from the health bar\nThe four buttons along the top edge are bigger with gaps between them\nCarried from the last build: Battle Royale on the lobby, the open plane tail, and the bot accuracy fixes"
   }
 }
