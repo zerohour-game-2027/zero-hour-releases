@@ -1,7 +1,7 @@
 {
   "version_name": "v5.25",
   "version_code": 525,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.25/ZeroHour-v5.25.apk",
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.25.apk",
   "sha256": "93503aa2af7053d6e79aeec5f035396d28de04b61b66e05caef407a0c65bffbd",
   "size_bytes": 33144771,
   "size": 33144771,
@@ -18,5 +18,6 @@
   "notes": {
     "ar": "البوصلة فوق بقت بتوري الاتجاهات مش شرطات بس: ش، ق، ج، غ بتتحرك مع علامة النص، والدرجة مكتوبة تحتها\nالخريطة بقت مربع بإطار رفيع فاتح بدل الحلقة الدهبية، وحلقة المنطقة بقت أهدى فتقدر تقرا الخريطة اللي تحتها\nجايلك من البيلد اللي قبله: كبسولة الأحياء والقتلات فوق شمال، وشريط الصحة تحت في النص ومعاه الرقم، والأزرار الغامقة الشفافة بأيقونات بيضا",
     "en": "The compass across the top now shows its points, not just ticks: N, E, S, W (ش، ق، ج، غ in Arabic) slide past with the centre mark, and the bearing in degrees sits under it\nThe minimap reads as a square map with a thin light border instead of a gold ring, and the zone ring is quieter so the map under it stays readable\nCarried from the last build: the top-left alive/kills pill, the health bar bottom-centre with its number, and the translucent dark buttons with white glyphs"
-  }
+  },
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.25/ZeroHour-v5.25.apk"
 }
