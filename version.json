@@ -1,20 +1,20 @@
 {
-  "version_name": "v4.70",
-  "version_code": 470,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.70/ZeroHour-v4.70.apk",
-  "sha256": "780fc25aba11d0379723fff1f36fe68b174d706c9bda2e19891a87c2443c1a9c",
-  "size_bytes": 32967357,
+  "version_name": "v4.80",
+  "version_code": 480,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.80/ZeroHour-v4.80.apk",
+  "sha256": "53d3c6018e00fc430a1bf26676e50dee342673f8cd0ca38b1487f98dff174b01",
+  "size_bytes": 32971453,
   "notes_ar": [
-    "شاشة الموت بقت بتقول كمان إيه اللي قتلك: اسم السلاح تحت العد التنازلي",
-    "اسم السلاح بيطلع بالعربي أو الإنجليزي حسب لغة اللعبة",
-    "اتأكدت من الشاشة في اللغتين: الاسم والسلاح والعداد ظاهرين في النص",
-    "وفيه كل اللي نزل قبل كده: علامة الموت على الخريطة، الشنطة بقت شغالة باللمس، شاشة الموت، زرار الصوت، القطع على السلاح، سجل القتل تحت الخريطة، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
+    "الصالات اللي بتدخلها بقت منوّرة من جوه: نور خفيف تحت السقف بيوريك الأرض والحيطان",
+    "النور جوّه الصالة بس، والشمس والجو اللي برّه زي ما هما",
+    "اتأكدت بنفسي: صوّرت نفس المكان والنور مقفول وبعدين مفتوح، والفرق جوه الصالة واضح",
+    "وفيه كل اللي نزل قبل كده: شاشة الموت واسم السلاح اللي قتلك، علامة الموت على الخريطة، الشنطة بقت شغالة باللمس، زرار الصوت، القطع على السلاح، سجل القتل تحت الخريطة، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
   ],
   "notes_en": [
-    "The death screen now says what killed you as well: the weapon name sits under the countdown",
-    "The weapon name comes in Arabic or English to match the language the game is set to",
-    "I checked the screen in both languages: the name, the weapon and the count all sit in the middle",
-    "And everything from before: the death marker on the map, the touch bag, the death screen, the sound button, parts on the weapon, the kill feed under the minimap, the missions screen, the end-of-match note, and the Events screen"
+    "The halls you can walk into are lit inside now: a soft light under the roof shows you the floor and the walls",
+    "The light stays inside the hall; the sun and the sky outside are untouched",
+    "I checked it myself: I shot the same spot with the light off and then on, and the difference inside the hall is plain",
+    "And everything from before: the death screen with the weapon that killed you, the death marker on the map, the touch bag, the sound button, parts on the weapon, the kill feed under the minimap, the missions screen, the end-of-match note, and the Events screen"
   ],
   "size": 32439659,
   "notes": {
