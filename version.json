@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.39",
-  "version_code": 539,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.39.apk",
-  "sha256": "93f70e4f3a7f2112a34f3d7ca6b03cb697516dcdd249ac570c1eba67e42c3162",
+  "version_name": "v5.40",
+  "version_code": 540,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.40.apk",
+  "sha256": "346604613972fe7019b9fb8f0e25b902500796a29c59d36499b2c0add1bc1117",
   "size_bytes": 33608258,
   "size": "32.1 MB",
-  "notes_ar": "الوش بقى مقروء من مسافة اللوبي: عينين وحواجب وخط فم على سطح وش الموديل نفسه.",
-  "notes_en": "Readable face at lobby distance: eyes, brow lines and a mouth line placed on the model's own head surface.",
+  "notes_ar": "الوش بقى في نور المشهد: بشرة خمري متوسطة بتفصل بوضوح عن القميص الغامق، ونور الوش ونور البرفيو اتخفضوا فمبقى في أبيض محروق على الجلد. أشكال الوش اللي اتضافت في 5.39 اتشالت: قياسها 0.06/255 من الصورة، يعني مكانتش بتغيّر حاجة، ومكتوب هنا بالصح إن وش 5.39 مكانش بيظهر.",
+  "notes_en": "The face now sits in the scene's light: a warm mid-tan skin that separates clearly from the dark shirt, with the face light and preview light lowered so the skin no longer clips to white. The added face geometry from 5.39 is removed: it measured 0.06/255 of the picture, so it changed nothing. For the record, 539's notes described a face change that did not render; this version is the correction.",
   "notes": {
-    "ar": "الوش بقى مقروء من مسافة اللوبي: عينين وحواجب وخط فم على سطح وش الموديل نفسه.",
-    "en": "Readable face at lobby distance: eyes, brow lines and a mouth line placed on the model's own head surface."
+    "ar": "الوش بقى في نور المشهد: بشرة خمري متوسطة بتفصل بوضوح عن القميص الغامق، ونور الوش ونور البرفيو اتخفضوا فمبقى في أبيض محروق على الجلد. أشكال الوش اللي اتضافت في 5.39 اتشالت: قياسها 0.06/255 من الصورة، يعني مكانتش بتغيّر حاجة، ومكتوب هنا بالصح إن وش 5.39 مكانش بيظهر.",
+    "en": "The face now sits in the scene's light: a warm mid-tan skin that separates clearly from the dark shirt, with the face light and preview light lowered so the skin no longer clips to white. The added face geometry from 5.39 is removed: it measured 0.06/255 of the picture, so it changed nothing. For the record, 539's notes described a face change that did not render; this version is the correction."
   },
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.39/ZeroHour-v5.39.apk"
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.40/ZeroHour-v5.40.apk"
 }
