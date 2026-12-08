@@ -1,35 +1,35 @@
 {
-  "version_name": "v5.31",
-  "version_code": 531,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.31.apk",
-  "sha256": "8d265a657acfcb28b82a454372bd6d74960dc074fdae177e1b850e1741d8ad65",
+  "version_name": "v5.32",
+  "version_code": 532,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.32.apk",
+  "sha256": "f0e7c49e373f3a7c103752eaa15f44a8f07123b8b4aef81e6029c7c57849047a",
   "size_bytes": 33600066,
   "size": 33600066,
   "notes_ar": [
-    "منظر الطيارة في أول ماتش الباتل رويال بقى واضح: الأرض والسما اتفصلوا عن بعض، والمباني والدايرة والنزلة بتتشاف",
-    "لون الضباب بقى رملي غامق مش كريمي زي السما، وكثافته اتقلت فمفيش نص الشاشة ضباب",
-    "من البيلد اللي قبله: كارت اللاعب بعد اللغة، واسم الضيف بيتبع اللغة، والبوصلة بعلامة واحدة لكل اتجاه",
+    "الخليلي والقلعة بقى ضبابهم زي الجيزة: رملي غامق مش كريمي، وكثافته اتقلت فالماب مبقتش غرقانة في الضباب",
+    "الثلاث خرايط بقى ليهم نفس عائلة الألوان في المسافة، فمفيش خريطة بتبان باهتة والتانية واضحة",
+    "من البيلد اللي قبله: منظر الطيارة في الباتل رويال بقى واضح",
     "مفيش أي تغيير في اللعب أو الأسلحة"
   ],
   "notes_en": [
-    "The plane view at the start of a Battle Royale match reads properly now: ground and sky separate, and the buildings, the zone ring and the drop zone are all visible",
-    "Fog is a deeper sand instead of the sky's cream, and thinner, so half the screen is no longer fog",
-    "Carried from the last build: the player card built after the language, the guest name following the language, and one compass label per direction",
+    "Khan and Citadel now fog like Giza: deeper sand instead of cream, and thinner, so neither map sits in haze",
+    "All three maps now share one distance colour family, so no map reads washed out next to another",
+    "Carried from the last build: the Battle Royale plane view reads properly",
     "No gameplay or weapon change"
   ],
   "notes": {
     "ar": [
-      "منظر الطيارة في أول ماتش الباتل رويال بقى واضح: الأرض والسما اتفصلوا عن بعض، والمباني والدايرة والنزلة بتتشاف",
-      "لون الضباب بقى رملي غامق مش كريمي زي السما، وكثافته اتقلت فمفيش نص الشاشة ضباب",
-      "من البيلد اللي قبله: كارت اللاعب بعد اللغة، واسم الضيف بيتبع اللغة، والبوصلة بعلامة واحدة لكل اتجاه",
+      "الخليلي والقلعة بقى ضبابهم زي الجيزة: رملي غامق مش كريمي، وكثافته اتقلت فالماب مبقتش غرقانة في الضباب",
+      "الثلاث خرايط بقى ليهم نفس عائلة الألوان في المسافة، فمفيش خريطة بتبان باهتة والتانية واضحة",
+      "من البيلد اللي قبله: منظر الطيارة في الباتل رويال بقى واضح",
       "مفيش أي تغيير في اللعب أو الأسلحة"
     ],
     "en": [
-      "The plane view at the start of a Battle Royale match reads properly now: ground and sky separate, and the buildings, the zone ring and the drop zone are all visible",
-      "Fog is a deeper sand instead of the sky's cream, and thinner, so half the screen is no longer fog",
-      "Carried from the last build: the player card built after the language, the guest name following the language, and one compass label per direction",
+      "Khan and Citadel now fog like Giza: deeper sand instead of cream, and thinner, so neither map sits in haze",
+      "All three maps now share one distance colour family, so no map reads washed out next to another",
+      "Carried from the last build: the Battle Royale plane view reads properly",
       "No gameplay or weapon change"
     ]
   },
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.31.apk"
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.32.apk"
 }
