@@ -1,22 +1,22 @@
 {
-  "version_name": "v4.40",
-  "version_code": 440,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.40/ZeroHour-v4.40.apk",
-  "sha256": "802cfd6da5851a52fcf1f0a2d5d4a14fb8e5dbfc5f6729549532eacfab2ce999",
-  "size_bytes": 32963261,
+  "version_name": "v4.50",
+  "version_code": 450,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.50/ZeroHour-v4.50.apk",
+  "sha256": "0868594dfa24a8c9baa0b82e5d0664e7ea3dc6365f555c12ba251f4af78590c9",
+  "size_bytes": 32967357,
   "notes_ar": [
-    "بقى للموت شاشة لوحده: الشاشة بتضلم من الجناب، وبتشوف مين اللي قتلك، وعداد بينزل لحد ما ترجع تاني",
-    "الكروس هير والمنظار بيختفوا وانت واقع، ويرجعوا أول ما ترجع تلعب",
-    "اتأكدت من الشاشة بالإنجليزي والعربي: الاسم والعداد في نص الشاشة، وبعد الرجوع الصورة بترجع زي ما كانت",
-    "في الباتل رويال مفيش الشاشة دي، لأن كارت النتيجة هو اللي بيطلعلك وقتها",
-    "وفيه كل اللي نزل قبل كده: زرار الصوت، القطع على السلاح، سجل القتل تحت الخريطة، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
+    "الشنطة بقى ليها زرار في الماتش: قبل كده مكانش ينفع تفتحها على الموبايل أصلاً",
+    "كل سطر في الشنطة بقى زرار: تدوس على السلاح يطلع في إيدك، وتدوس على قطعة تتركب على السلاح اللي في إيدك",
+    "اتأكدت بنفسي: دوست على القطعة اللي في الشنطة، فركبت على السلاح، والسطر اتغير، والقطعة اختفت من قائمة القطع",
+    "وفي علامة X بتقفل الشنطة، وزرار الشنطة بيفتحها ويقفلها",
+    "وفيه كل اللي نزل قبل كده: شاشة الموت، زرار الصوت، القطع على السلاح، سجل القتل تحت الخريطة، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
   ],
   "notes_en": [
-    "Dying has its own screen now: the edges of the view go dark, it says who killed you, and a count runs down to the respawn",
-    "The aim cross and the scope go away while you are down and come back the moment you are back in the match",
-    "I checked it on screen in English and Arabic: the name and the count sit in the middle, and the view returns to normal after the respawn",
-    "Battle Royale does not show this screen, because the results card is what a death shows there",
-    "And everything from before: the sound button, parts showing on the weapon, the kill feed under the minimap, the missions screen, the end-of-match note, and the Events screen"
+    "The bag has a button in the match now - before this it could not be opened on a phone at all",
+    "Every line in the bag is a button: tap a weapon and it comes into your hands, tap a part and it fits the weapon in your hands",
+    "I checked it myself: I tapped the part in the bag, it fitted the weapon, the line changed, and the part left the spare list",
+    "An X closes the bag, and the bag button opens and closes it",
+    "And everything from before: the death screen, the sound button, parts on the weapon, the kill feed under the minimap, the missions screen, the end-of-match note, and the Events screen"
   ],
   "size": 32439659,
   "notes": {
