@@ -1,20 +1,18 @@
 {
-  "version_name": "v3.10",
-  "version_code": 310,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.10/ZeroHour-v3.10.apk",
-  "sha256": "112f69129971193e4b5058402bd78b5506103374575c2405032df75e8a2da3cc",
-  "size_bytes": 32598303,
+  "version_name": "v3.20",
+  "version_code": 320,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.20/ZeroHour-v3.20.apk",
+  "sha256": "c2700eed4916398e00651db460a4d64453a62ed80d918346d0cdfd77781076a2",
+  "size_bytes": 32602399,
   "notes_ar": [
-    "البوتات بقى عندها مخزن رصاص حقيقي: بتضرب اللي في المخزن، وبعدها بتوقف تعمّر بنفس وقت التعمير بتاع نفس السلاح عندك",
-    "وأنت شايفها وهي بتعمّر: السلاح بينزل على الجسم ويطلع تاني خلال وقت التعمير، وبعدها بترجع للتصويب",
-    "اللي بيعمّر مش بيضرب، فالتبادل بقى فيه فترات زي ما بيحصل معاك",
-    "وفيه كل اللي نزل قبل كده: أنيميشن الموت، والرنّة عند الفلاش، وخريطة سقارة، والخرايط الأربعة، والأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
+    "البوت بقى بياخد وضع تصويب حقيقي ووضع ضرب: لما بيضرب الجسم بيترد للخلف شوية، ولما بيقف يصوّب بيرجع لوضع التصويب",
+    "كل سلاح بقى ليه ارتفاع وزاوية تصويب مختلفة: المسدس أقرب للجسم، والقناصة أعلى حاجة، والشوزن أخفض",
+    "وفيه كل اللي نزل قبل كده: التعمير، وأنيميشن الموت، والرنّة عند الفلاش، وخريطة سقارة، والخرايط الأربعة، والأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
   ],
   "notes_en": [
-    "Bots have a real magazine now: they fire what is in it, then stop and reload for the same time the same weapon takes in your hands",
-    "You can see them reload: the weapon drops toward the body and comes back up over the reload window, then the aim pose returns",
-    "A bot that is reloading is not shooting, so fights have gaps in them the way yours do",
-    "And everything from before: the death animation, the stagger on the flash, the Saqqara map, the four maps, the six outfits, the plane and parachute, crates and attachments, the zone"
+    "A bot now holds a real aim pose and a firing pose: the body takes the firing pose while it is shooting and goes back to the aim hold when it stops",
+    "Every weapon has its own hold: the pistol sits closest to the body, the sniper highest, the shotgun lowest",
+    "And everything from before: the reload, the death animation, the stagger on the flash, the Saqqara map, the four maps, the six outfits, the plane and parachute, crates and attachments, the zone"
   ],
   "size": 32439659,
   "notes": {
