@@ -1,20 +1,20 @@
 {
-  "version_name": "v4.20",
-  "version_code": 420,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.20/ZeroHour-v4.20.apk",
-  "sha256": "b7a06bd79515a4915d71d301a8d459774210ee5c71099b9be2dd568f44313a6c",
+  "version_name": "v4.30",
+  "version_code": 430,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.30/ZeroHour-v4.30.apk",
+  "sha256": "b908aed1b88adf2a6494f596407b1f109fb6945d75538ea133bff54c645bcc5c",
   "size_bytes": 32963261,
   "notes_ar": [
-    "القطع اللي بتلقطها بقت بتبان على السلاح اللي في إيدك: المنظار بيقعد على السكة، والكاتم على فوهة الماسورة، والقبضة تحت الماسورة، والمخزن الكبير أطول من العادي",
-    "المنظار بيقعد مكان النقطة الحمرا الصغيرة مش فوقيها، فالشكل بيفضل نضيف",
-    "اتأكدت من الشكل على فريم من نص الماتش: المنظار والكاتم باينين على السلاح",
-    "وفيه كل اللي نزل قبل كده: سجل القتل تحت الخريطة، مفيش سلاح في إيدك وانت في الطيارة، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
+    "بقى فيه زرار للصوت في الإعدادات: عالي، متوسط، واطي، ومقفول — وبيطبق على صوت اللعبة كله",
+    "الاختيار بيتحفظ، فالصوت بيفضل زي ما ظبطته لما تفتح اللعبة تاني",
+    "اتأكدت من الشاشة: الزرار ظاهر في الإعدادات تحت مساعدة التصويب، والصوت بيتطبق أول ما اللعبة تفتح",
+    "وفيه كل اللي نزل قبل كده: القطع بتبان على السلاح، سجل القتل تحت الخريطة، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
   ],
   "notes_en": [
-    "The parts you pick up now show on the weapon in your hands: the scope sits on the rail, the suppressor on the muzzle, the foregrip under the barrel, and the extended magazine is longer than the standard one",
-    "The scope takes the place of the small red dot rather than sitting on top of it, so the gun still reads clean",
-    "I checked the look on a frame from the middle of a match: scope and suppressor both visible on the weapon",
-    "And everything from before: the kill feed under the minimap, no weapon in your hands on the plane, the missions screen, the end-of-match note, and the Events screen"
+    "The settings now have a sound button: loud, medium, low and off, and it applies to the whole game",
+    "The choice is saved, so the sound stays where you set it the next time you open the game",
+    "I checked the screen: the button sits in the settings under aim assist, and the level is applied as soon as the game starts",
+    "And everything from before: parts showing on the weapon, the kill feed under the minimap, the missions screen, the end-of-match note, and the Events screen"
   ],
   "size": 32439659,
   "notes": {
