@@ -1,22 +1,22 @@
 {
-  "version_name": "v5.02",
-  "version_code": 502,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.02/ZeroHour-v5.02.apk",
-  "sha256": "03096f8f00392cb6762eb10078b2a4cc9ccd0ac86b6c6f66592976441bc5a0a9",
+  "version_name": "v5.03",
+  "version_code": 503,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.03/ZeroHour-v5.03.apk",
+  "sha256": "964982dcc2695d9a5038c78dd87e882a48efd37124ae8f327c6c5f43daaa11ab",
   "size_bytes": 33036989,
   "notes_ar": [
-    "أول ما الماتش يبدأ مش هتلاقي نفسك واقف بصة في حيطة: اللاعب بيلف لوحده على أوسع حارة حوالين مكان الظهور",
-    "الزاوية بتتقاس على كل خريطة، مش رقم ثابت، وبتحسب الحارة والجنبين مش الاتجاه اللي قدام بس",
-    "وفيه كل اللي نزل قبل كده: الطيارة في الرحلة، شاشة التحديث، القطع على الأسلحة، الرمل، شاشة الموت، وعلامة الموت على الخريطة"
+    "مكان ظهورك في السوق اتزح 1.5 متر جوّه الحارة، فمش هتبدأ الماتش وحيطة لازقة في كتفك الشمال",
+    "الأرقام: الهوا قدامك 12 متر زي ما كان، والجنب اللي كان 4.5 متر بقى 12 متر",
+    "وفيه كل اللي نزل قبل كده: الطيارة في الرحلة، شاشة التحديث، ولفة اللاعب على أوسع حارة"
   ],
   "notes_en": [
-    "A match no longer starts with you standing nose to a wall: the player turns himself to the widest open lane around the spawn",
-    "The angle is measured on each map, not a fixed number, and it looks at the lane's flanks as well as straight ahead",
-    "And everything from before: the plane in the ride, the update card, weapon parts, the sand, the death screen, and the death marker on the map"
+    "The Market spawn moved 1.5 m into the lane, so a match no longer starts with a wall against your left shoulder",
+    "The numbers: 12 m of air ahead as before, and the flank that measured 4.5 m now measures 12 m",
+    "And everything from before: the plane in the ride, the update card, and the player turning to the open lane"
   ],
   "size": 33036989,
   "notes": {
-    "ar": "أول ما الماتش يبدأ مش هتلاقي نفسك واقف بصة في حيطة: اللاعب بيلف لوحده على أوسع حارة حوالين مكان الظهور",
-    "en": "A match no longer starts with you standing nose to a wall: the player turns himself to the widest open lane around the spawn"
+    "ar": "مكان ظهورك في السوق اتزح 1.5 متر جوّه الحارة، فمش هتبدأ الماتش وحيطة لازقة في كتفك الشمال",
+    "en": "The Market spawn moved 1.5 m into the lane, so a match no longer starts with a wall against your left shoulder"
   }
 }
