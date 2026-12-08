@@ -1,20 +1,18 @@
 {
-  "version_name": "v4.00",
-  "version_code": 400,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.00/ZeroHour-v4.00.apk",
-  "sha256": "cf4af04f579626952ce38d50be8531b6c4435fa8bc8a72226334e8ab1c873dda",
+  "version_name": "v4.10",
+  "version_code": 410,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.10/ZeroHour-v4.10.apk",
+  "sha256": "18a7360d46c13aedac1f33cec0926f1f6717166e4b49288f773e865dcebd60ab",
   "size_bytes": 32959165,
   "notes_ar": [
-    "وانت في الطيارة أو نازل بالبرشوت مبقاش السلاح في إيدك: كان بيقف قدام الكاميرا وانت لسه فوق، ويرجع في إيدك أول ما تنزل على الأرض",
-    "شاشة المهام اتظبطت: كل مهمة بقى شريط تقدمها تحتها على طول، والمهمة اللي لسه ما بدأتهاش باين إن ليها شريط فاضي بدل ما كانت تبان سطر لوحده",
-    "وفيه كل اللي نزل قبل كده: نغمة آخر الماتش، شاشة الأحداث، صوت الخطوة، تحذير الدايرة ودقة القلب، الأنيميشن كله، وخريطة سقارة",
-    "والخرايط بقت بترسم بأوامر أقل، فالأداء المفروض يبقى أحسن على الأجهزة الأضعف"
+    "سجل القتل بقى تحت الخريطة مش تحتها: كان بيتكتب في نفس مكان دايرة الخريطة ومش بيتقري خالص",
+    "دلوقتي كل قتلة بتظهر في لوحة صغيرة تحت الخريطة على اليمين، باينة وواضحة",
+    "وفيه كل اللي نزل قبل كده: مفيش سلاح في إيدك وانت في الطيارة، شاشة المهام، نغمة آخر الماتش، شاشة الأحداث، صوت الخطوة، وخريطة سقارة"
   ],
   "notes_en": [
-    "On the plane and under the canopy the weapon is no longer in your hands: it used to hang in front of the camera while you were still in the air, and now it comes back when you land",
-    "The missions screen is tidier: every mission has its progress bar right under it, and a mission you have not started shows an empty track instead of looking like a bare line",
-    "And everything from before: the end-of-match note, the Events screen, footsteps, the circle warning and the heartbeat, the whole animation set, and the Saqqara map",
-    "And the maps draw with fewer commands now, so weaker phones should hold up better"
+    "The kill feed now sits below the minimap instead of underneath it: it was drawn in the same place as the minimap circle and could not be read at all",
+    "Every kill now shows in a small plate under the minimap on the right, clear and readable",
+    "And everything from before: no weapon in your hands while you are on the plane, the missions screen, the end-of-match note, the Events screen, footsteps, and the Saqqara map"
   ],
   "size": 32439659,
   "notes": {
