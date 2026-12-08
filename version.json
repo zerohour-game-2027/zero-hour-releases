@@ -1,18 +1,20 @@
 {
-  "version_name": "v5.14",
-  "version_code": 514,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.14/ZeroHour-v5.14.apk",
-  "sha256": "ccdbffa2cdb6610d3475a9a76779570a81f328ec79db05998524e6a15507c75e",
-  "size_bytes": 33065661,
-  "size": 33065661,
+  "version_name": "v5.15",
+  "version_code": 515,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.15/ZeroHour-v5.15.apk",
+  "sha256": "27f3dbdbb8b552e717713141a91142effb3490671f271d2bcd9859c41463b171",
+  "size_bytes": 33078508,
+  "size": 33078508,
   "notes_ar": [
-    "رسالة «مفيش نت» اتفصلت لاتنين: لو التليفون مش متصل بأي شبكة بيقول كده، ولو الشبكة شغالة وسيرفر التحديث مش بيرد بيقول إن السيرفر مش بيرد دلوقتي — عشان محدش يتقاله إن النت بتاعه بايظ وهو سليم"
+    "«رشاش تقيل» بقى ليه موديله الخاص بدل ما كان بياخد شكل البندقية الآلية",
+    "«شوزن أوتوماتيك» بقى ليه موديله الخاص بدل ما كان بياخد شكل الشوزن العادية"
   ],
   "notes_en": [
-    "The \"no internet\" message is split in two: a phone with no network at all is told so, and a phone with a working network whose update server is not answering is told the update server is not responding right now, so nobody is told their connection is broken when it is not"
+    "The LMG has its own model instead of reusing the rifle's",
+    "The Auto Shotgun has its own model instead of reusing the shotgun's"
   ],
   "notes": {
-    "ar": "رسالة «مفيش نت» اتفصلت لاتنين: لو التليفون مش متصل بأي شبكة بيقول كده، ولو الشبكة شغالة وسيرفر التحديث مش بيرد بيقول إن السيرفر مش بيرد دلوقتي — عشان محدش يتقاله إن النت بتاعه بايظ وهو سليم",
-    "en": "The \"no internet\" message is split in two: a phone with no network at all is told so, and a phone with a working network whose update server is not answering is told the update server is not responding right now, so nobody is told their connection is broken when it is not"
+    "ar": "«رشاش تقيل» بقى ليه موديله الخاص بدل ما كان بياخد شكل البندقية الآلية",
+    "en": "The LMG has its own model instead of reusing the rifle's"
   }
 }
