@@ -1,22 +1,22 @@
 {
-  "version_name": "v5.11",
-  "version_code": 511,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.11/ZeroHour-v5.11.apk",
-  "sha256": "afa99b94c9df0de8c2c9b4dc72fa5a3c678eb7e7dcb6ca3ed26859494c1c7c43",
-  "size_bytes": 33057469,
+  "version_name": "v5.12",
+  "version_code": 512,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.12/ZeroHour-v5.12.apk",
+  "sha256": "ee1489dd012f5ef6d9d64f6eabf276f794e4914ffe6826a9e3d25d526f2e4e64",
+  "size_bytes": 33061565,
+  "size": 33061565,
   "notes_ar": [
-    "شريط التحميل بقى بيوريك كم ميجا اتحمّل من الإجمالي، مش شريط من غير رقم",
-    "فيه زرار إلغاء: لو وقفت التحميل، اللي اتحمّل بيتحفظ، والزرار بيبقى «كمّل التحميل» وبيكمّل من نفس المكان بدل ما يبدأ من الأول",
-    "ولو التحميل اتقطع في النص، اللعبة بتكمّل من اللي اتحمّل، وبتتأكد إن الملف سليم قبل ما تفتح التثبيت"
+    "شاشة قبل التثبيت بتشرح بالعربي إيه اللي أندرويد هيسألك عليه وإيه اللي تدوس عليه، قبل ما تفتح شاشة تثبيت أندرويد",
+    "التحميل اللي خلص بيتحفظ: لو دخلت تاني مش هينزّل نفس الـ33 ميجا من الأول، بيفتح شاشة التثبيت على طول بعد ما يتأكد إن الملف سليم",
+    "سطر النسخة في كارت التحديث بقى بيورّي أرقام النسختين اللي اتقارنوا، مش علامة أكبر من"
   ],
   "notes_en": [
-    "The download bar now shows how many megabytes are in of the total, not a bar without a number",
-    "There is a cancel button: stopping keeps what was downloaded, the button becomes RESUME DOWNLOAD, and it continues from that point instead of starting again",
-    "If the download breaks halfway, the game continues from what it has and checks the file before opening the installer"
+    "A screen before installing explains, in Arabic, what Android will ask and what to tap, before the install screen opens",
+    "A finished download is kept: coming back later opens the install screen straight away after checking the file, instead of downloading the same 33 MB again",
+    "The version line on the update card now shows the two version codes it compared, not a greater-than sign"
   ],
-  "size": 33057469,
   "notes": {
-    "ar": "شريط التحميل بقى بيوريك كم ميجا اتحمّل من الإجمالي، مش شريط من غير رقم",
-    "en": "The download bar now shows how many megabytes are in of the total, not a bar without a number"
+    "ar": "شاشة قبل التثبيت بتشرح بالعربي إيه اللي أندرويد هيسألك عليه وإيه اللي تدوس عليه، قبل ما تفتح شاشة تثبيت أندرويد",
+    "en": "A screen before installing explains, in Arabic, what Android will ask and what to tap, before the install screen opens"
   }
 }
