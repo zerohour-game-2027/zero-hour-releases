@@ -1,22 +1,22 @@
 {
-  "version_name": "v5.08",
-  "version_code": 508,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.08/ZeroHour-v5.08.apk",
-  "sha256": "1461b832934f942dbd86beac680efc0eef63a5e99f7da174ea93c32a40625d14",
+  "version_name": "v5.09",
+  "version_code": 509,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.09/ZeroHour-v5.09.apk",
+  "sha256": "9cb9123ef29fe7f0a29f777ce19eca0b15d7f5c79b3b425f9a97469e1bc491e7",
   "size_bytes": 33053373,
   "notes_ar": [
-    "الجندي في صفحة العتاد بقى لابس البدلة اللي إنت واصلها فعلاً وبنفس ألوان الماتش، مش الموديل الأبيض اللي كان بيطلع قبل كده",
-    "السلاح في إيده زي الماتش بالظبط، والكاميرا بقت جانبية شوية فتقدر تشوف شكل السلاح وطوله قبل ما تختاره",
-    "وفيه اللي نزل قبل كده: تغيير المخزن بحركة وميل الجسم، وصورة الشخصية جانب اللوحة، والطيارة وشاشة التحديث ومكان الظهور في السوق"
+    "في صفحة العتاد الكاميرا بقت أقرب للجندي، فالسلاح اللي اخترته بيبان بحجمه الحقيقي وتقدر تفرق بين القناص والرشاش الخفيف والشوزن قبل ما تدخل الماتش",
+    "السلاح كله جوه اللوحة دلوقتي، مفيش فوهة مقطوعة عند الطرف",
+    "اسم الرشاش التقيل بقى مكتوب بنفس طريقة باقي الأسماء في الصف"
   ],
   "notes_en": [
-    "The soldier on the loadout page wears the outfit you actually earned, in the same colours the match uses, not the bare white model it used to show",
-    "The weapon sits in his hand the way it does in a match, and the camera now sits off to the side so you can see the weapon's shape and length before you pick it",
-    "And what came before: the reload motion and the lean that goes with it, the character beside the panel, the plane, the update card and the Market spawn"
+    "On the loadout page the camera now sits closer to the soldier, so the weapon you picked reads at its real size and you can tell the sniper from the smg from the shotgun before you enter a match",
+    "The whole weapon stays inside the panel now, with no muzzle cut off at the edge",
+    "The lmg name is spelled the same way as the rest of the row"
   ],
   "size": 33053373,
   "notes": {
-    "ar": "الجندي في صفحة العتاد بقى لابس البدلة اللي إنت واصلها فعلاً وبنفس ألوان الماتش، مش الموديل الأبيض اللي كان بيطلع قبل كده",
-    "en": "The soldier on the loadout page wears the outfit you actually earned, in the same colours the match uses, not the bare white model it used to show"
+    "ar": "في صفحة العتاد الكاميرا بقت أقرب للجندي، فالسلاح اللي اخترته بيبان بحجمه الحقيقي وتقدر تفرق بين القناص والرشاش الخفيف والشوزن قبل ما تدخل الماتش",
+    "en": "On the loadout page the camera now sits closer to the soldier, so the weapon you picked reads at its real size and you can tell the sniper from the smg from the shotgun before you enter a match"
   }
 }
