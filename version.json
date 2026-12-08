@@ -1,39 +1,35 @@
 {
-  "version_name": "v5.30",
-  "version_code": 530,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.30.apk",
-  "sha256": "5165b6bc9b12a9001df3b7627ef9a23212b93fd0f2d11136707481af67993ab0",
+  "version_name": "v5.31",
+  "version_code": 531,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.31.apk",
+  "sha256": "8d265a657acfcb28b82a454372bd6d74960dc074fdae177e1b850e1741d8ad65",
   "size_bytes": 33600066,
   "size": 33600066,
   "notes_ar": [
-    "كارت اللاعب في اللوبي بقى بيتجهز بعد ما اللغة تتحدد، فمفيش لحظة بيظهر فيها بالعربي على شاشة إنجليزي",
-    "اسم الضيف الافتراضي بقى يتبع اللغة (Guest أو ضيف) لحد ما تكتب اسمك بنفسك، وبعد كده اسمك هو اللي يظهر",
-    "شريط البوصلة بقى فيه علامة واحدة لكل اتجاه، والأحرف مبقتش تخرج بره حدود الشريط",
-    "من البيلد اللي قبله: الشمس العالية، والسحاب في السما، والألوان الهادية",
+    "منظر الطيارة في أول ماتش الباتل رويال بقى واضح: الأرض والسما اتفصلوا عن بعض، والمباني والدايرة والنزلة بتتشاف",
+    "لون الضباب بقى رملي غامق مش كريمي زي السما، وكثافته اتقلت فمفيش نص الشاشة ضباب",
+    "من البيلد اللي قبله: كارت اللاعب بعد اللغة، واسم الضيف بيتبع اللغة، والبوصلة بعلامة واحدة لكل اتجاه",
     "مفيش أي تغيير في اللعب أو الأسلحة"
   ],
   "notes_en": [
-    "The lobby player card is now built after the language is set, so it can no longer appear in Arabic for a moment on an English screen",
-    "The default guest name follows the language (Guest or ضيف) until you type a name of your own, and after that your name is what shows",
-    "The compass strip carries one label per direction, and no label draws outside the strip any more",
-    "Carried from the last build: the higher sun, the cloud in the sky and the calmer palette",
+    "The plane view at the start of a Battle Royale match reads properly now: ground and sky separate, and the buildings, the zone ring and the drop zone are all visible",
+    "Fog is a deeper sand instead of the sky's cream, and thinner, so half the screen is no longer fog",
+    "Carried from the last build: the player card built after the language, the guest name following the language, and one compass label per direction",
     "No gameplay or weapon change"
   ],
   "notes": {
     "ar": [
-      "كارت اللاعب في اللوبي بقى بيتجهز بعد ما اللغة تتحدد، فمفيش لحظة بيظهر فيها بالعربي على شاشة إنجليزي",
-      "اسم الضيف الافتراضي بقى يتبع اللغة (Guest أو ضيف) لحد ما تكتب اسمك بنفسك، وبعد كده اسمك هو اللي يظهر",
-      "شريط البوصلة بقى فيه علامة واحدة لكل اتجاه، والأحرف مبقتش تخرج بره حدود الشريط",
-      "من البيلد اللي قبله: الشمس العالية، والسحاب في السما، والألوان الهادية",
+      "منظر الطيارة في أول ماتش الباتل رويال بقى واضح: الأرض والسما اتفصلوا عن بعض، والمباني والدايرة والنزلة بتتشاف",
+      "لون الضباب بقى رملي غامق مش كريمي زي السما، وكثافته اتقلت فمفيش نص الشاشة ضباب",
+      "من البيلد اللي قبله: كارت اللاعب بعد اللغة، واسم الضيف بيتبع اللغة، والبوصلة بعلامة واحدة لكل اتجاه",
       "مفيش أي تغيير في اللعب أو الأسلحة"
     ],
     "en": [
-      "The lobby player card is now built after the language is set, so it can no longer appear in Arabic for a moment on an English screen",
-      "The default guest name follows the language (Guest or ضيف) until you type a name of your own, and after that your name is what shows",
-      "The compass strip carries one label per direction, and no label draws outside the strip any more",
-      "Carried from the last build: the higher sun, the cloud in the sky and the calmer palette",
+      "The plane view at the start of a Battle Royale match reads properly now: ground and sky separate, and the buildings, the zone ring and the drop zone are all visible",
+      "Fog is a deeper sand instead of the sky's cream, and thinner, so half the screen is no longer fog",
+      "Carried from the last build: the player card built after the language, the guest name following the language, and one compass label per direction",
       "No gameplay or weapon change"
     ]
   },
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.30.apk"
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.31.apk"
 }
