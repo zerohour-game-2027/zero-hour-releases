@@ -1,43 +1,39 @@
 {
-  "version_name": "v5.29",
-  "version_code": 529,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.29.apk",
-  "sha256": "d7e622564f64e17eb3aab243b5746db0caefb5dbd639a5cf96cf74772a90ca08",
+  "version_name": "v5.30",
+  "version_code": 530,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.30.apk",
+  "sha256": "5165b6bc9b12a9001df3b7627ef9a23212b93fd0f2d11136707481af67993ab0",
   "size_bytes": 33600066,
   "size": 33600066,
   "notes_ar": [
-    "الشمس بقت عالية (حوالي ٤٠ درجة) بدل ما كانت واطية: الظلال بقت قصيرة والرمل مش مولّع",
-    "السماء بقى فيها سحاب حقيقي بيتحرك ببطء، مش تدرّج لون واحد",
-    "الألوان بقت أهدى: التشبع والتباين اتقلوا شوية فالصورة بقت عسكرية مش بوستكارد",
-    "لون الضباب بقى نفس لون الأفق، فالأرض البعيدة بتدوب في السما اللي فوقها",
-    "من البيلد اللي قبله: الخط الجديد وأرقام أكبر في الواجهة",
+    "كارت اللاعب في اللوبي بقى بيتجهز بعد ما اللغة تتحدد، فمفيش لحظة بيظهر فيها بالعربي على شاشة إنجليزي",
+    "اسم الضيف الافتراضي بقى يتبع اللغة (Guest أو ضيف) لحد ما تكتب اسمك بنفسك، وبعد كده اسمك هو اللي يظهر",
+    "شريط البوصلة بقى فيه علامة واحدة لكل اتجاه، والأحرف مبقتش تخرج بره حدود الشريط",
+    "من البيلد اللي قبله: الشمس العالية، والسحاب في السما، والألوان الهادية",
     "مفيش أي تغيير في اللعب أو الأسلحة"
   ],
   "notes_en": [
-    "The sun now sits at about 40 degrees instead of 17: shadows are shorter and the sand is no longer lit edge-on",
-    "The sky has real cloud in it, drifting slowly, instead of one flat gradient",
-    "The palette is calmer: contrast and saturation came down, so the picture reads military rather than postcard",
-    "Fog colour now matches the horizon, so distant ground dissolves into the sky above it",
-    "Carried from the last build: the new UI face and the bigger numbers",
+    "The lobby player card is now built after the language is set, so it can no longer appear in Arabic for a moment on an English screen",
+    "The default guest name follows the language (Guest or ضيف) until you type a name of your own, and after that your name is what shows",
+    "The compass strip carries one label per direction, and no label draws outside the strip any more",
+    "Carried from the last build: the higher sun, the cloud in the sky and the calmer palette",
     "No gameplay or weapon change"
   ],
   "notes": {
     "ar": [
-      "الشمس بقت عالية (حوالي ٤٠ درجة) بدل ما كانت واطية: الظلال بقت قصيرة والرمل مش مولّع",
-      "السماء بقى فيها سحاب حقيقي بيتحرك ببطء، مش تدرّج لون واحد",
-      "الألوان بقت أهدى: التشبع والتباين اتقلوا شوية فالصورة بقت عسكرية مش بوستكارد",
-      "لون الضباب بقى نفس لون الأفق، فالأرض البعيدة بتدوب في السما اللي فوقها",
-      "من البيلد اللي قبله: الخط الجديد وأرقام أكبر في الواجهة",
+      "كارت اللاعب في اللوبي بقى بيتجهز بعد ما اللغة تتحدد، فمفيش لحظة بيظهر فيها بالعربي على شاشة إنجليزي",
+      "اسم الضيف الافتراضي بقى يتبع اللغة (Guest أو ضيف) لحد ما تكتب اسمك بنفسك، وبعد كده اسمك هو اللي يظهر",
+      "شريط البوصلة بقى فيه علامة واحدة لكل اتجاه، والأحرف مبقتش تخرج بره حدود الشريط",
+      "من البيلد اللي قبله: الشمس العالية، والسحاب في السما، والألوان الهادية",
       "مفيش أي تغيير في اللعب أو الأسلحة"
     ],
     "en": [
-      "The sun now sits at about 40 degrees instead of 17: shadows are shorter and the sand is no longer lit edge-on",
-      "The sky has real cloud in it, drifting slowly, instead of one flat gradient",
-      "The palette is calmer: contrast and saturation came down, so the picture reads military rather than postcard",
-      "Fog colour now matches the horizon, so distant ground dissolves into the sky above it",
-      "Carried from the last build: the new UI face and the bigger numbers",
+      "The lobby player card is now built after the language is set, so it can no longer appear in Arabic for a moment on an English screen",
+      "The default guest name follows the language (Guest or ضيف) until you type a name of your own, and after that your name is what shows",
+      "The compass strip carries one label per direction, and no label draws outside the strip any more",
+      "Carried from the last build: the higher sun, the cloud in the sky and the calmer palette",
       "No gameplay or weapon change"
     ]
   },
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.29.apk"
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.30.apk"
 }
