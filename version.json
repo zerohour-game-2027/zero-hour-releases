@@ -1,26 +1,26 @@
 {
-  "version_name": "v5.20",
-  "version_code": 520,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.20/ZeroHour-v5.20.apk",
-  "sha256": "3c963c4420f3306cda1537281044d52d17c58c6bacbb5737e37100b9e7e8cc51",
+  "version_name": "v5.21",
+  "version_code": 521,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.21/ZeroHour-v5.21.apk",
+  "sha256": "7c294b3c579d4c738ccbc65255c8e7d1cb015419fc9eaeb6c7a5dcd62d732430",
   "size_bytes": 33136579,
   "size": 33136579,
   "notes_ar": [
-    "إصلاح: دقة البوت بقت احتمالية حقيقية. كان بياخد نفس الرقم طول الماتش، فالبوت إما بيجيب كل الطلقات أو بيضيعها كلها — وده اللي كان بيخلي أول مواجهه تقتلك في أقل من ثانية",
-    "البوتات بقت أقل دقة من قريب، ومظبوطة على تجارب مقاسة: البوت المتوسط بياخد حوالي ثلث صحتك في أول ثانيتين بدل ما يقتلك",
+    "رحلة الطيارة بقت مظبوطة: بتقف على الباب الخلفي المفتوح وبتشوف الخريطة والسما والأرض قدامك، مش جسم الطيارة من جوه",
+    "إصلاح: دقة البوت بقت احتمالية حقيقية. كان بياخد نفس الرقم طول الماتش، فالبوت إما بيجيب كل الطلقات أو بيضيعها كلها",
+    "البوتات بقت أقل دقة من قريب: البوت المتوسط بياخد حوالي ثلث صحتك في أول ثانيتين بدل ما يقتلك",
     "رد فعل البوت أبطأ وبيضرب أبطأ بين الطلقات، واللاعب اللي بيتحرك أصعب في إصابته",
-    "إصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً — كان أول بوت بس هو اللي بيشوفك",
-    "إصلاح: الرشاش التقيل والشوزن الأوتوماتيك بيضربوا دلوقتي"
+    "إصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً، والرشاش التقيل والشوزن الأوتوماتيك بيضربوا"
   ],
   "notes_en": [
-    "Fix: bot accuracy is a real chance now. The roll was the same number for a whole match, so a bot either hit every shot or missed every shot - which is why a first contact could kill you in under a second",
-    "Bots are less accurate at close range, tuned on measured duels: a mid bot now takes about a third of your health in the first two seconds instead of killing you",
+    "The plane ride now reads properly: you stand at the open back looking out over the map, with the sky, the horizon and the ramp sill in front of you instead of the inside of the hull",
+    "Fix: bot accuracy is a real chance now. The roll was the same number for a whole match, so a bot either hit every shot or missed every shot",
+    "Bots are less accurate at close range: a mid bot takes about a third of your health in the first two seconds instead of killing you",
     "Bots react slower and fire slower between rounds, and a moving player is harder to hit",
-    "Fix: in Battle Royale the bots now actually fight you - only the first bot ever saw the player",
-    "Fix: the Heavy Rifle and the Auto Shotgun now fire"
+    "Fix: in Battle Royale the bots now actually fight you, and the Heavy Rifle and Auto Shotgun fire"
   ],
   "notes": {
-    "ar": "إصلاح: دقة البوت بقت احتمالية حقيقية. كان بياخد نفس الرقم طول الماتش، فالبوت إما بيجيب كل الطلقات أو بيضيعها كلها — وده اللي كان بيخلي أول مواجهه تقتلك في أقل من ثانية\nالبوتات بقت أقل دقة من قريب، ومظبوطة على تجارب مقاسة: البوت المتوسط بياخد حوالي ثلث صحتك في أول ثانيتين بدل ما يقتلك\nرد فعل البوت أبطأ وبيضرب أبطأ بين الطلقات، واللاعب اللي بيتحرك أصعب في إصابته\nإصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً — كان أول بوت بس هو اللي بيشوفك\nإصلاح: الرشاش التقيل والشوزن الأوتوماتيك بيضربوا دلوقتي",
-    "en": "Fix: bot accuracy is a real chance now. The roll was the same number for a whole match, so a bot either hit every shot or missed every shot - which is why a first contact could kill you in under a second\nBots are less accurate at close range, tuned on measured duels: a mid bot now takes about a third of your health in the first two seconds instead of killing you\nBots react slower and fire slower between rounds, and a moving player is harder to hit\nFix: in Battle Royale the bots now actually fight you - only the first bot ever saw the player\nFix: the Heavy Rifle and the Auto Shotgun now fire"
+    "ar": "رحلة الطيارة بقت مظبوطة: بتقف على الباب الخلفي المفتوح وبتشوف الخريطة والسما والأرض قدامك، مش جسم الطيارة من جوه\nإصلاح: دقة البوت بقت احتمالية حقيقية. كان بياخد نفس الرقم طول الماتش، فالبوت إما بيجيب كل الطلقات أو بيضيعها كلها\nالبوتات بقت أقل دقة من قريب: البوت المتوسط بياخد حوالي ثلث صحتك في أول ثانيتين بدل ما يقتلك\nرد فعل البوت أبطأ وبيضرب أبطأ بين الطلقات، واللاعب اللي بيتحرك أصعب في إصابته\nإصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً، والرشاش التقيل والشوزن الأوتوماتيك بيضربوا",
+    "en": "The plane ride now reads properly: you stand at the open back looking out over the map, with the sky, the horizon and the ramp sill in front of you instead of the inside of the hull\nFix: bot accuracy is a real chance now. The roll was the same number for a whole match, so a bot either hit every shot or missed every shot\nBots are less accurate at close range: a mid bot takes about a third of your health in the first two seconds instead of killing you\nBots react slower and fire slower between rounds, and a moving player is harder to hit\nFix: in Battle Royale the bots now actually fight you, and the Heavy Rifle and Auto Shotgun fire"
   }
 }
