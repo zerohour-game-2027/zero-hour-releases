@@ -1,26 +1,22 @@
 {
-  "version_name": "v5.24",
-  "version_code": 524,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.24/ZeroHour-v5.24.apk",
-  "sha256": "127a4c9c496ed676ced075c92fae14180f859764eccc46cf6d3ffc7d351d093b",
-  "size_bytes": 33140675,
-  "size": 33140675,
+  "version_name": "v5.25",
+  "version_code": 525,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.25/ZeroHour-v5.25.apk",
+  "sha256": "93503aa2af7053d6e79aeec5f035396d28de04b61b66e05caef407a0c65bffbd",
+  "size_bytes": 33144771,
+  "size": 33144771,
   "notes_ar": [
-    "الواجهة اتبنت من جديد على شكل شوتر باتل رويال: كبسولة فوق شمال فيها عدد الأحياء وقتلاتك، وشريط بوصلة في نص فوق فيه اتجاهك بالدرجات، والساعة تحته، والخريطة فوق يمين وتحتها سطر المنطقة",
-    "شريط الصحة نزل تحت في النص ومعاه الرقم، مكان ما الإبهام بيرتاح والعين بتقع",
-    "الأزرار بقت دواير غامقة شفافة بإطار رفيع فاتح وأيقونات بيضا، فبقت تبان أدوات فوق اللعبة مش زينة دهبية",
-    "نص الشاشة سايبه فاضي للتصويب: مفيش حاجة في النص غير علامة التصويب",
-    "جايلك من البيلد اللي قبله: شبكة أزرار الشمال، وشرائح السلاح بعيد عن علبة الرصاص، والباتل رويال في اللوبي وضهر الطيارة المفتوح"
+    "البوصلة فوق بقت بتوري الاتجاهات مش شرطات بس: ش، ق، ج، غ بتتحرك مع علامة النص، والدرجة مكتوبة تحتها",
+    "الخريطة بقت مربع بإطار رفيع فاتح بدل الحلقة الدهبية، وحلقة المنطقة بقت أهدى فتقدر تقرا الخريطة اللي تحتها",
+    "جايلك من البيلد اللي قبله: كبسولة الأحياء والقتلات فوق شمال، وشريط الصحة تحت في النص ومعاه الرقم، والأزرار الغامقة الشفافة بأيقونات بيضا"
   ],
   "notes_en": [
-    "The HUD is rebuilt in the shape a battle royale shooter uses: a rounded pill at the top left with who is left and your kills, a compass strip across the top centre with your bearing in degrees, the match clock under it, and the minimap at the top right with the zone line right under it",
-    "Health moved to the bottom centre with the number on it, where a thumb rests and the eye falls",
-    "The buttons are translucent dark discs with a thin light ring and white glyphs, so they read as tools over the world instead of gold ornaments",
-    "The middle of the screen is left clear for aiming: nothing sits in the central band except the crosshair",
-    "Carried from the last build: the left control grid, the slot chips clear of the ammo box, Battle Royale on the lobby and the open plane tail"
+    "The compass across the top now shows its points, not just ticks: N, E, S, W (ش، ق، ج، غ in Arabic) slide past with the centre mark, and the bearing in degrees sits under it",
+    "The minimap reads as a square map with a thin light border instead of a gold ring, and the zone ring is quieter so the map under it stays readable",
+    "Carried from the last build: the top-left alive/kills pill, the health bar bottom-centre with its number, and the translucent dark buttons with white glyphs"
   ],
   "notes": {
-    "ar": "الواجهة اتبنت من جديد على شكل شوتر باتل رويال: كبسولة فوق شمال فيها عدد الأحياء وقتلاتك، وشريط بوصلة في نص فوق فيه اتجاهك بالدرجات، والساعة تحته، والخريطة فوق يمين وتحتها سطر المنطقة\nشريط الصحة نزل تحت في النص ومعاه الرقم، مكان ما الإبهام بيرتاح والعين بتقع\nالأزرار بقت دواير غامقة شفافة بإطار رفيع فاتح وأيقونات بيضا، فبقت تبان أدوات فوق اللعبة مش زينة دهبية\nنص الشاشة سايبه فاضي للتصويب: مفيش حاجة في النص غير علامة التصويب\nجايلك من البيلد اللي قبله: شبكة أزرار الشمال، وشرائح السلاح بعيد عن علبة الرصاص، والباتل رويال في اللوبي وضهر الطيارة المفتوح",
-    "en": "The HUD is rebuilt in the shape a battle royale shooter uses: a rounded pill at the top left with who is left and your kills, a compass strip across the top centre with your bearing in degrees, the match clock under it, and the minimap at the top right with the zone line right under it\nHealth moved to the bottom centre with the number on it, where a thumb rests and the eye falls\nThe buttons are translucent dark discs with a thin light ring and white glyphs, so they read as tools over the world instead of gold ornaments\nThe middle of the screen is left clear for aiming: nothing sits in the central band except the crosshair\nCarried from the last build: the left control grid, the slot chips clear of the ammo box, Battle Royale on the lobby and the open plane tail"
+    "ar": "البوصلة فوق بقت بتوري الاتجاهات مش شرطات بس: ش، ق، ج، غ بتتحرك مع علامة النص، والدرجة مكتوبة تحتها\nالخريطة بقت مربع بإطار رفيع فاتح بدل الحلقة الدهبية، وحلقة المنطقة بقت أهدى فتقدر تقرا الخريطة اللي تحتها\nجايلك من البيلد اللي قبله: كبسولة الأحياء والقتلات فوق شمال، وشريط الصحة تحت في النص ومعاه الرقم، والأزرار الغامقة الشفافة بأيقونات بيضا",
+    "en": "The compass across the top now shows its points, not just ticks: N, E, S, W (ش، ق، ج، غ in Arabic) slide past with the centre mark, and the bearing in degrees sits under it\nThe minimap reads as a square map with a thin light border instead of a gold ring, and the zone ring is quieter so the map under it stays readable\nCarried from the last build: the top-left alive/kills pill, the health bar bottom-centre with its number, and the translucent dark buttons with white glyphs"
   }
 }
