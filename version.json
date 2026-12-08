@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.45",
-  "version_code": 545,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.45.apk",
-  "sha256": "8a856bafff30f3e2a48cdc098dd90b6d967feaacbfbe022bc8f725eaef704f38",
+  "version_name": "v5.46",
+  "version_code": 546,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.46.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.46/ZeroHour-v5.46.apk",
+  "sha256": "89f27daca71a2d119d62e1e4c2084a62943f0fd3915ff8a5f2854adc77a9ca82",
   "size_bytes": 33612354,
   "size": "32.1 MB",
-  "notes_ar": "فحص جديد بيمشي على كل نسخة: أي نص عربي بيفضل ظاهر واللعبة إنجليزي. النتيجة في النسخة دي: 19 نص ظاهر في الهود الإنجليزي، فيهم واحد عربي بس وهو اسم اللاعب نفسه (لاعب) وده بيانات اللاعب مش نص مش مترجم. والفحص بيفشل لو حطيت نص عربي متعمد، فبيشتغل فعلاً. وكمان اتصلح في أداة التصوير إن وضع الماتش كان بيثبّت اللغة عربي، فبقى ياخد لغة اللاعب المحفوظة.",
-  "notes_en": "A new check that runs on every version: any string still in Arabic while the game is in English. Result in this build: 19 visible strings in the English HUD, one of them Arabic, and that one is the player's own name (لاعب), which is player data rather than an untranslated label. The check fails when an Arabic string is planted deliberately, so it works. Also fixed: the match capture hook used to pin the language to Arabic; it now uses the player's saved language.",
+  "notes_ar": "التحكم على الشاشة بقى جوّه المنطقة الآمنة: كل الأزرار (القفز، الانبطاح، إعادة التذخير، القنبلة، مبدّل القنابل، الطلق، التصويب، وشريط القوائم اللي فوق) اتبعدت 48 نقطة جوه من حواف الشاشة، فمش هتقع تحت شريط الإيماءات ولا تحت الحرف المستدير. وكمان أسماء الأسلحة في الشرائط اللي تحت بقت من غير رقم الفتحة: «Sniper 5» بدل «1 Sniper 5»، لأن الفتحة المختارة باينة من الإطار المضيء حولها. وكده بند «الثمانية أزرار» اتقفل.",
+  "notes_en": "On-screen controls now sit inside the safe area: every touch control (jump, crouch, reload, grenade, grenade selector, fire, aim, and the top menu strip) moved 48 dp in from the screen edge, so none of them lands under the gesture strip or a rounded corner. Weapon slot labels also lost their leading slot number, reading \"Sniper 5\" instead of \"1 Sniper 5\", because the selected slot already shows from its highlight. This closes the eight-controls item.",
   "notes": {
-    "ar": "فحص جديد بيمشي على كل نسخة: أي نص عربي بيفضل ظاهر واللعبة إنجليزي. النتيجة في النسخة دي: 19 نص ظاهر في الهود الإنجليزي، فيهم واحد عربي بس وهو اسم اللاعب نفسه (لاعب) وده بيانات اللاعب مش نص مش مترجم. والفحص بيفشل لو حطيت نص عربي متعمد، فبيشتغل فعلاً. وكمان اتصلح في أداة التصوير إن وضع الماتش كان بيثبّت اللغة عربي، فبقى ياخد لغة اللاعب المحفوظة.",
-    "en": "A new check that runs on every version: any string still in Arabic while the game is in English. Result in this build: 19 visible strings in the English HUD, one of them Arabic, and that one is the player's own name (لاعب), which is player data rather than an untranslated label. The check fails when an Arabic string is planted deliberately, so it works. Also fixed: the match capture hook used to pin the language to Arabic; it now uses the player's saved language."
-  },
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.45/ZeroHour-v5.45.apk"
+    "ar": "التحكم على الشاشة بقى جوّه المنطقة الآمنة: كل الأزرار (القفز، الانبطاح، إعادة التذخير، القنبلة، مبدّل القنابل، الطلق، التصويب، وشريط القوائم اللي فوق) اتبعدت 48 نقطة جوه من حواف الشاشة، فمش هتقع تحت شريط الإيماءات ولا تحت الحرف المستدير. وكمان أسماء الأسلحة في الشرائط اللي تحت بقت من غير رقم الفتحة: «Sniper 5» بدل «1 Sniper 5»، لأن الفتحة المختارة باينة من الإطار المضيء حولها. وكده بند «الثمانية أزرار» اتقفل.",
+    "en": "On-screen controls now sit inside the safe area: every touch control (jump, crouch, reload, grenade, grenade selector, fire, aim, and the top menu strip) moved 48 dp in from the screen edge, so none of them lands under the gesture strip or a rounded corner. Weapon slot labels also lost their leading slot number, reading \"Sniper 5\" instead of \"1 Sniper 5\", because the selected slot already shows from its highlight. This closes the eight-controls item."
+  }
 }
