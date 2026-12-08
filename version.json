@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.43",
-  "version_code": 543,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.43.apk",
-  "sha256": "29e0c353598f5937db0ef061e942478ea2dd58b37454c761c39c7d5d7e23e248",
+  "version_name": "v5.44",
+  "version_code": 544,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.44.apk",
+  "sha256": "7d172ccb0981220b8606b4377b76018e3ee6eab60652b29a6f7bee44718ba3f7",
   "size_bytes": 33612354,
   "size": "32.1 MB",
-  "notes_ar": "اتشال الحزام السايب اللي كان معلق في الهوا جنب الشخصية: كفّة الرسغ بقت على الإيد المسبّلة بس، لأن دراع البندقية مش متطابقة مع عظمة الرسغ. وجرابات الشخصية اللي بالخوذة بقت زيتوني أفتح من البدلة الغامقة وبقت أوطى شوية فحزام الڤست مبقى مغطّي الجرابة اللي في النص.",
-  "notes_en": "The floating cuff is gone: the wrist cuff is now only on the hanging arm, because the rifle arm's bone does not match the drawn arm. The helmeted character's pouches are now an olive that separates from his near-black suit, and sit a little lower so his vest strap no longer covers the middle pouch.",
+  "notes_ar": "شريط اختيار القنبلة (انفجارية/دخان/صاعقة) كان واطي 50 بكسل عن الشبكة: المسافة اللي فوقه كانت 63 بكسل والباقي 13. رجع لمكانه في الشبكة تحت زرار إعادة التلقيم، والفرق بقى 13 بكسل زي باقي الصفوف.",
+  "notes_en": "The grenade selector strip (frag / smoke / flash) sat 50 px too low: the gap above it was 63 px where every other row has 13. It is back on the grid under the reload button, with the same 13 px gap as the rest.",
   "notes": {
-    "ar": "اتشال الحزام السايب اللي كان معلق في الهوا جنب الشخصية: كفّة الرسغ بقت على الإيد المسبّلة بس، لأن دراع البندقية مش متطابقة مع عظمة الرسغ. وجرابات الشخصية اللي بالخوذة بقت زيتوني أفتح من البدلة الغامقة وبقت أوطى شوية فحزام الڤست مبقى مغطّي الجرابة اللي في النص.",
-    "en": "The floating cuff is gone: the wrist cuff is now only on the hanging arm, because the rifle arm's bone does not match the drawn arm. The helmeted character's pouches are now an olive that separates from his near-black suit, and sit a little lower so his vest strap no longer covers the middle pouch."
+    "ar": "شريط اختيار القنبلة (انفجارية/دخان/صاعقة) كان واطي 50 بكسل عن الشبكة: المسافة اللي فوقه كانت 63 بكسل والباقي 13. رجع لمكانه في الشبكة تحت زرار إعادة التلقيم، والفرق بقى 13 بكسل زي باقي الصفوف.",
+    "en": "The grenade selector strip (frag / smoke / flash) sat 50 px too low: the gap above it was 63 px where every other row has 13. It is back on the grid under the reload button, with the same 13 px gap as the rest."
   },
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.43/ZeroHour-v5.43.apk"
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.44/ZeroHour-v5.44.apk"
 }
