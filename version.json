@@ -1,25 +1,25 @@
 {
-  "version_name": "v5.26",
-  "version_code": 526,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.26.apk",
-  "sha256": "2938653bf6a18960ed514b0c1a38f8cbfb7996d8b46cdda9da4c372b3f4a8453",
+  "version_name": "v5.27",
+  "version_code": 527,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.27.apk",
+  "sha256": "9d3e5808cab2ee9b965200623209d0f8674497d0b755947663c356e1fb9f59e3",
   "size_bytes": 33144771,
   "size": 33144771,
   "notes_ar": [
-    "شريط التحميل بقى بيتحرك مع البايت اللي بينزل فعلاً، مش واقف على صفر لحد آخر الملف",
-    "لو النت بطيء التحديث بيستنى لحد ربع ساعة قبل ما يقول فشل، بدل خمس دقايق",
-    "لو السيرفر قطع التحديث بيكمل من اللي نزل لوحده، ولو السيرفر الأول مش رادّ بيجرب السيرفر التاني",
-    "من البيلد اللي قبله: البوصلة بالاتجاهات ش، ق، ج، غ والدرجة تحتها، والخريطة مربع بإطار فاتح"
+    "التحديث بقى بينزل على أجزاء ٤ ميجا، كل جزء بيتكتب على الموبايل أول ما يوصل، فالتطبيق مش بيحجز الملف كله في الذاكرة",
+    "شريط التحميل بيتحرك مع اللي نزل فعلاً من أول ثانية، ولو الاتصال قطع بيكمل من اللي نزل لوحده",
+    "لو حجم الملف مش مكتوب في بيانات التحديث، بياخد بايت واحد الأول يعرف الحجم ويكمل على أجزاء برضه",
+    "من البيلد اللي قبله: شريط التقدم الحقيقي، ومهلة ١٥ دقيقة، والسيرفر التاني لو الأول مش رادّ"
   ],
   "notes_en": [
-    "The download bar now moves with the bytes actually arriving, instead of sitting at zero until the whole file lands",
-    "A slow link now gets up to fifteen minutes before the update reports a failure, instead of five",
-    "If the server drops, the update continues from what it already has by itself, and if the first server does not answer it tries the second",
-    "Carried from the last build: the compass with its points (ش، ق، ج، غ) and the bearing under it, and the minimap as a square with a light border"
+    "The update now downloads in 4 MB parts, each one written to the phone as it arrives, so the app no longer holds the whole file in memory",
+    "The progress bar moves with what has actually arrived from the first second, and a dropped connection continues from what it already has by itself",
+    "If the file size is missing from the update data, one byte is read first to learn the size and it still continues in parts",
+    "Carried from the last build: the real progress bar, the fifteen-minute allowance, and the second server when the first does not answer"
   ],
   "notes": {
-    "ar": "شريط التحميل بقى بيتحرك مع البايت اللي بينزل فعلاً، مش واقف على صفر لحد آخر الملف\nلو النت بطيء التحديث بيستنى لحد ربع ساعة قبل ما يقول فشل، بدل خمس دقايق\nلو السيرفر قطع التحديث بيكمل من اللي نزل لوحده، ولو السيرفر الأول مش رادّ بيجرب السيرفر التاني\nمن البيلد اللي قبله: البوصلة بالاتجاهات ش، ق، ج، غ والدرجة تحتها، والخريطة مربع بإطار فاتح",
-    "en": "The download bar now moves with the bytes actually arriving, instead of sitting at zero until the whole file lands\nA slow link now gets up to fifteen minutes before the update reports a failure, instead of five\nIf the server drops, the update continues from what it already has by itself, and if the first server does not answer it tries the second\nCarried from the last build: the compass with its points (ش، ق، ج، غ) and the bearing under it, and the minimap as a square with a light border"
+    "ar": "التحديث بقى بينزل على أجزاء ٤ ميجا، كل جزء بيتكتب على الموبايل أول ما يوصل، فالتطبيق مش بيحجز الملف كله في الذاكرة\nشريط التحميل بيتحرك مع اللي نزل فعلاً من أول ثانية، ولو الاتصال قطع بيكمل من اللي نزل لوحده\nلو حجم الملف مش مكتوب في بيانات التحديث، بياخد بايت واحد الأول يعرف الحجم ويكمل على أجزاء برضه\nمن البيلد اللي قبله: شريط التقدم الحقيقي، ومهلة ١٥ دقيقة، والسيرفر التاني لو الأول مش رادّ",
+    "en": "The update now downloads in 4 MB parts, each one written to the phone as it arrives, so the app no longer holds the whole file in memory\nThe progress bar moves with what has actually arrived from the first second, and a dropped connection continues from what it already has by itself\nIf the file size is missing from the update data, one byte is read first to learn the size and it still continues in parts\nCarried from the last build: the real progress bar, the fifteen-minute allowance, and the second server when the first does not answer"
   },
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.26/ZeroHour-v5.26.apk"
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.27/ZeroHour-v5.27.apk"
 }
