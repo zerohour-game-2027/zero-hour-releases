@@ -1,35 +1,43 @@
 {
-  "version_name": "v5.28",
-  "version_code": 528,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.28.apk",
-  "sha256": "1dd8e2546a262c78ae41563ccc9703cd3b564a2170c3be21908be4803b8e6bae",
-  "size_bytes": 33595970,
-  "size": 33595970,
+  "version_name": "v5.29",
+  "version_code": 529,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.29.apk",
+  "sha256": "d7e622564f64e17eb3aab243b5746db0caefb5dbd639a5cf96cf74772a90ca08",
+  "size_bytes": 33600066,
+  "size": 33600066,
   "notes_ar": [
-    "خط الواجهة اتغير لخط ضيق عريض (Rajdhani) للأرقام والنص اللاتيني، وتحته خط عربي بنفس الوزن (Tajawal) للنص العربي",
-    "الأرقام بقت أكبر وأوضح: عداد الرصاص ورقم الدم، والعناوين الصغيرة بقت رمادية تحت الأرقام",
-    "الخط الجديد شغال على شاشة اللعب والقائمة وأسماء اللاعبين فوق الشخصيات، وبنفس الحد الأسود اللي بيمنع ضياع النص على الرمل",
-    "مفيش أي تغيير في اللعب أو الأسلحة في البيلد ده"
+    "الشمس بقت عالية (حوالي ٤٠ درجة) بدل ما كانت واطية: الظلال بقت قصيرة والرمل مش مولّع",
+    "السماء بقى فيها سحاب حقيقي بيتحرك ببطء، مش تدرّج لون واحد",
+    "الألوان بقت أهدى: التشبع والتباين اتقلوا شوية فالصورة بقت عسكرية مش بوستكارد",
+    "لون الضباب بقى نفس لون الأفق، فالأرض البعيدة بتدوب في السما اللي فوقها",
+    "من البيلد اللي قبله: الخط الجديد وأرقام أكبر في الواجهة",
+    "مفيش أي تغيير في اللعب أو الأسلحة"
   ],
   "notes_en": [
-    "The UI face is now a condensed bold sans (Rajdhani) for numbers and Latin text, with a matching bold Arabic face (Tajawal) behind it for Arabic",
-    "Numbers are bigger and clearer: the ammo count and the health number, with the small labels now grey under them",
-    "The new face covers the in-game HUD, the menu and the player names above characters, keeping the dark outline that stops text getting lost on sand",
-    "No gameplay or weapon change in this build"
+    "The sun now sits at about 40 degrees instead of 17: shadows are shorter and the sand is no longer lit edge-on",
+    "The sky has real cloud in it, drifting slowly, instead of one flat gradient",
+    "The palette is calmer: contrast and saturation came down, so the picture reads military rather than postcard",
+    "Fog colour now matches the horizon, so distant ground dissolves into the sky above it",
+    "Carried from the last build: the new UI face and the bigger numbers",
+    "No gameplay or weapon change"
   ],
   "notes": {
     "ar": [
-      "خط الواجهة اتغير لخط ضيق عريض (Rajdhani) للأرقام والنص اللاتيني، وتحته خط عربي بنفس الوزن (Tajawal) للنص العربي",
-      "الأرقام بقت أكبر وأوضح: عداد الرصاص ورقم الدم، والعناوين الصغيرة بقت رمادية تحت الأرقام",
-      "الخط الجديد شغال على شاشة اللعب والقائمة وأسماء اللاعبين فوق الشخصيات، وبنفس الحد الأسود اللي بيمنع ضياع النص على الرمل",
-      "مفيش أي تغيير في اللعب أو الأسلحة في البيلد ده"
+      "الشمس بقت عالية (حوالي ٤٠ درجة) بدل ما كانت واطية: الظلال بقت قصيرة والرمل مش مولّع",
+      "السماء بقى فيها سحاب حقيقي بيتحرك ببطء، مش تدرّج لون واحد",
+      "الألوان بقت أهدى: التشبع والتباين اتقلوا شوية فالصورة بقت عسكرية مش بوستكارد",
+      "لون الضباب بقى نفس لون الأفق، فالأرض البعيدة بتدوب في السما اللي فوقها",
+      "من البيلد اللي قبله: الخط الجديد وأرقام أكبر في الواجهة",
+      "مفيش أي تغيير في اللعب أو الأسلحة"
     ],
     "en": [
-      "The UI face is now a condensed bold sans (Rajdhani) for numbers and Latin text, with a matching bold Arabic face (Tajawal) behind it for Arabic",
-      "Numbers are bigger and clearer: the ammo count and the health number, with the small labels now grey under them",
-      "The new face covers the in-game HUD, the menu and the player names above characters, keeping the dark outline that stops text getting lost on sand",
-      "No gameplay or weapon change in this build"
+      "The sun now sits at about 40 degrees instead of 17: shadows are shorter and the sand is no longer lit edge-on",
+      "The sky has real cloud in it, drifting slowly, instead of one flat gradient",
+      "The palette is calmer: contrast and saturation came down, so the picture reads military rather than postcard",
+      "Fog colour now matches the horizon, so distant ground dissolves into the sky above it",
+      "Carried from the last build: the new UI face and the bigger numbers",
+      "No gameplay or weapon change"
     ]
   },
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.28.apk"
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.29.apk"
 }
