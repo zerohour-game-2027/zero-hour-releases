@@ -1,23 +1,25 @@
 {
-  "version_name": "v5.25",
-  "version_code": 525,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.25.apk",
-  "sha256": "93503aa2af7053d6e79aeec5f035396d28de04b61b66e05caef407a0c65bffbd",
+  "version_name": "v5.26",
+  "version_code": 526,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.26.apk",
+  "sha256": "2938653bf6a18960ed514b0c1a38f8cbfb7996d8b46cdda9da4c372b3f4a8453",
   "size_bytes": 33144771,
   "size": 33144771,
   "notes_ar": [
-    "البوصلة فوق بقت بتوري الاتجاهات مش شرطات بس: ش، ق، ج، غ بتتحرك مع علامة النص، والدرجة مكتوبة تحتها",
-    "الخريطة بقت مربع بإطار رفيع فاتح بدل الحلقة الدهبية، وحلقة المنطقة بقت أهدى فتقدر تقرا الخريطة اللي تحتها",
-    "جايلك من البيلد اللي قبله: كبسولة الأحياء والقتلات فوق شمال، وشريط الصحة تحت في النص ومعاه الرقم، والأزرار الغامقة الشفافة بأيقونات بيضا"
+    "شريط التحميل بقى بيتحرك مع البايت اللي بينزل فعلاً، مش واقف على صفر لحد آخر الملف",
+    "لو النت بطيء التحديث بيستنى لحد ربع ساعة قبل ما يقول فشل، بدل خمس دقايق",
+    "لو السيرفر قطع التحديث بيكمل من اللي نزل لوحده، ولو السيرفر الأول مش رادّ بيجرب السيرفر التاني",
+    "من البيلد اللي قبله: البوصلة بالاتجاهات ش، ق، ج، غ والدرجة تحتها، والخريطة مربع بإطار فاتح"
   ],
   "notes_en": [
-    "The compass across the top now shows its points, not just ticks: N, E, S, W (ش، ق، ج، غ in Arabic) slide past with the centre mark, and the bearing in degrees sits under it",
-    "The minimap reads as a square map with a thin light border instead of a gold ring, and the zone ring is quieter so the map under it stays readable",
-    "Carried from the last build: the top-left alive/kills pill, the health bar bottom-centre with its number, and the translucent dark buttons with white glyphs"
+    "The download bar now moves with the bytes actually arriving, instead of sitting at zero until the whole file lands",
+    "A slow link now gets up to fifteen minutes before the update reports a failure, instead of five",
+    "If the server drops, the update continues from what it already has by itself, and if the first server does not answer it tries the second",
+    "Carried from the last build: the compass with its points (ش، ق، ج، غ) and the bearing under it, and the minimap as a square with a light border"
   ],
   "notes": {
-    "ar": "البوصلة فوق بقت بتوري الاتجاهات مش شرطات بس: ش، ق، ج، غ بتتحرك مع علامة النص، والدرجة مكتوبة تحتها\nالخريطة بقت مربع بإطار رفيع فاتح بدل الحلقة الدهبية، وحلقة المنطقة بقت أهدى فتقدر تقرا الخريطة اللي تحتها\nجايلك من البيلد اللي قبله: كبسولة الأحياء والقتلات فوق شمال، وشريط الصحة تحت في النص ومعاه الرقم، والأزرار الغامقة الشفافة بأيقونات بيضا",
-    "en": "The compass across the top now shows its points, not just ticks: N, E, S, W (ش، ق، ج، غ in Arabic) slide past with the centre mark, and the bearing in degrees sits under it\nThe minimap reads as a square map with a thin light border instead of a gold ring, and the zone ring is quieter so the map under it stays readable\nCarried from the last build: the top-left alive/kills pill, the health bar bottom-centre with its number, and the translucent dark buttons with white glyphs"
+    "ar": "شريط التحميل بقى بيتحرك مع البايت اللي بينزل فعلاً، مش واقف على صفر لحد آخر الملف\nلو النت بطيء التحديث بيستنى لحد ربع ساعة قبل ما يقول فشل، بدل خمس دقايق\nلو السيرفر قطع التحديث بيكمل من اللي نزل لوحده، ولو السيرفر الأول مش رادّ بيجرب السيرفر التاني\nمن البيلد اللي قبله: البوصلة بالاتجاهات ش، ق، ج، غ والدرجة تحتها، والخريطة مربع بإطار فاتح",
+    "en": "The download bar now moves with the bytes actually arriving, instead of sitting at zero until the whole file lands\nA slow link now gets up to fifteen minutes before the update reports a failure, instead of five\nIf the server drops, the update continues from what it already has by itself, and if the first server does not answer it tries the second\nCarried from the last build: the compass with its points (ش، ق، ج، غ) and the bearing under it, and the minimap as a square with a light border"
   },
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.25/ZeroHour-v5.25.apk"
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.26/ZeroHour-v5.26.apk"
 }
