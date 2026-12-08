@@ -1,18 +1,20 @@
 {
-  "version_name": "v3.70",
-  "version_code": 370,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.70/ZeroHour-v3.70.apk",
-  "sha256": "a406ca935f7c1efb01fb1b91a5fa4249613e66d015e2f06c1e026ecba33f296f",
-  "size_bytes": 32955069,
+  "version_name": "v3.80",
+  "version_code": 380,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.80/ZeroHour-v3.80.apk",
+  "sha256": "dd5730bfd96e707b0ae71c4709a8bd9d2fc4c30dc52090ab4340627695ae496b",
+  "size_bytes": 32959165,
   "notes_ar": [
-    "آخر الماتش بقى ليه نغمة نهاية: صوت قصير بيطلع مع كارت النتيجة، طالع لفوق لو كسبت وهابط لتحت لو خسرت",
-    "النغمة دي معمولة مخصوص للعبة، مش مأخوذة من حد ولا محتاجة ترخيص من أي مكان",
-    "وفيه كل اللي نزل قبل كده: شاشة الأحداث اللي بقت تفتح وتتعمّر بالتحديثات، وصوت الخطوة اللي بيفرّق بين الرمل والمبني، وتحذير الدايرة ودقة القلب، وأنيميشن الموت والرنّة والتعمير والتصويب، وخريطة سقارة"
+    "الشجر والحجر والحيطان في الخرايط بقوا بيتجمعوا في قطعة واحدة لكل منطقة، فاللعبة بقت بتبعت للموبايل أوامر رسم أقل في كل فريم",
+    "على الخريطة الكبيرة الرسم نزل من حوالي 1185 أمر لـ 909 في نفس المشهد، والشكل زي ما هو",
+    "اتأكدت من الشكل على الخريطتين: نفس النخل والحجر والحيطان والضل، مفيش حاجة اختفت ولا اتقلبت شفافة",
+    "وفيه كل اللي نزل قبل كده: نغمة آخر الماتش، شاشة الأحداث اللي بتفتح، صوت الخطوة، تحذير الدايرة ودقة القلب، الأنيميشن كله، وخريطة سقارة"
   ],
   "notes_en": [
-    "The end of a match has its own closing note now: a short musical hit lands with the results card, rising if you won and falling if you lost",
-    "That sting was made for this game, not taken from anyone, and needs no licence from anywhere",
-    "And everything from before: the Events screen that now opens and fills with the changelog, footsteps that tell sand from a built surface, the circle warning and the heartbeat, the death animation, the stagger, the reload, the aim pose, and the Saqqara map"
+    "Trees, rocks and walls on the maps are now gathered into one piece per area, so the game sends the phone fewer drawing commands every frame",
+    "On the big map that went from about 1185 commands to 909 in the same scene, with the look unchanged",
+    "I checked the look on both maps: same palms, rock and walls, same shadows, nothing vanished and nothing turned see-through",
+    "And everything from before: the end-of-match note, the Events screen that opens, footsteps, the circle warning and the heartbeat, the whole animation set, and the Saqqara map"
   ],
   "size": 32439659,
   "notes": {
