@@ -1,35 +1,35 @@
 {
-  "version_name": "v5.32",
-  "version_code": 532,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.32.apk",
-  "sha256": "f0e7c49e373f3a7c103752eaa15f44a8f07123b8b4aef81e6029c7c57849047a",
+  "version_name": "v5.33",
+  "version_code": 533,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.33.apk",
+  "sha256": "7883c5054f61439e2c3a056508b2e29dc590ebc8ca7df5c86324e5b42ea1993e",
   "size_bytes": 33600066,
   "size": 33600066,
   "notes_ar": [
-    "الخليلي والقلعة بقى ضبابهم زي الجيزة: رملي غامق مش كريمي، وكثافته اتقلت فالماب مبقتش غرقانة في الضباب",
-    "الثلاث خرايط بقى ليهم نفس عائلة الألوان في المسافة، فمفيش خريطة بتبان باهتة والتانية واضحة",
-    "من البيلد اللي قبله: منظر الطيارة في الباتل رويال بقى واضح",
+    "زر الباتل رويال بقى يقول العدد الحقيقي للخريطة اللي مختارة: ٢٤ لاعب في الجيزة وسقارة، ٨ لاعبين في الخليلي والقلعة",
+    "كروت الخرايط بقى مكتوب عليها نوعها: باتل رويال أو أرينا، فمش هتختار أرينا ٤٨ متر وانت فاكرها خريطة باتل رويال كبيرة",
+    "من البيلد اللي قبله: ضباب الخليلي والقلعة بقى زي الجيزة",
     "مفيش أي تغيير في اللعب أو الأسلحة"
   ],
   "notes_en": [
-    "Khan and Citadel now fog like Giza: deeper sand instead of cream, and thinner, so neither map sits in haze",
-    "All three maps now share one distance colour family, so no map reads washed out next to another",
-    "Carried from the last build: the Battle Royale plane view reads properly",
+    "The Battle Royale button now shows the real player count for the selected map: 24 on Giza and Saqqara, 8 on Khan and Citadel",
+    "The map tiles now say what each map is, Battle Royale or Arena, so a 48 m arena is not picked expecting a big drop",
+    "Carried from the last build: Khan and Citadel fog matches Giza",
     "No gameplay or weapon change"
   ],
   "notes": {
     "ar": [
-      "الخليلي والقلعة بقى ضبابهم زي الجيزة: رملي غامق مش كريمي، وكثافته اتقلت فالماب مبقتش غرقانة في الضباب",
-      "الثلاث خرايط بقى ليهم نفس عائلة الألوان في المسافة، فمفيش خريطة بتبان باهتة والتانية واضحة",
-      "من البيلد اللي قبله: منظر الطيارة في الباتل رويال بقى واضح",
+      "زر الباتل رويال بقى يقول العدد الحقيقي للخريطة اللي مختارة: ٢٤ لاعب في الجيزة وسقارة، ٨ لاعبين في الخليلي والقلعة",
+      "كروت الخرايط بقى مكتوب عليها نوعها: باتل رويال أو أرينا، فمش هتختار أرينا ٤٨ متر وانت فاكرها خريطة باتل رويال كبيرة",
+      "من البيلد اللي قبله: ضباب الخليلي والقلعة بقى زي الجيزة",
       "مفيش أي تغيير في اللعب أو الأسلحة"
     ],
     "en": [
-      "Khan and Citadel now fog like Giza: deeper sand instead of cream, and thinner, so neither map sits in haze",
-      "All three maps now share one distance colour family, so no map reads washed out next to another",
-      "Carried from the last build: the Battle Royale plane view reads properly",
+      "The Battle Royale button now shows the real player count for the selected map: 24 on Giza and Saqqara, 8 on Khan and Citadel",
+      "The map tiles now say what each map is, Battle Royale or Arena, so a 48 m arena is not picked expecting a big drop",
+      "Carried from the last build: Khan and Citadel fog matches Giza",
       "No gameplay or weapon change"
     ]
   },
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.32.apk"
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.33.apk"
 }
