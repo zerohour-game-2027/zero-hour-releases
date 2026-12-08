@@ -1,22 +1,22 @@
 {
-  "version_name": "v5.05",
-  "version_code": 505,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.05/ZeroHour-v5.05.apk",
-  "sha256": "d11ea33db5f58615946c606fb837e2cb6234661c82c1db8d6f27abe639f8dd42",
+  "version_name": "v5.06",
+  "version_code": 506,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.06/ZeroHour-v5.06.apk",
+  "sha256": "b2848d43c3aae6b182b52e40a28615baebbda89fba26c74c093084ada3fd9a50",
   "size_bytes": 33045181,
   "notes_ar": [
-    "الراجل بقى بيتّكئ على السلاح وهو بيغيّر المخزن: جسمه بيميل لقدام ويلف شوية ناحية السلاح، والإيد الشمال بتروح على المخزن وترجع",
-    "الحركة مربوطة بوقت تغيير المخزن الحقيقي لكل سلاح، وبتتحسب من مكان المخزن على السلاح نفسه",
-    "وفيه كل اللي نزل قبل كده: الطيارة في الرحلة، شاشة التحديث، مكان الظهور في السوق، والقطع على الأسلحة"
+    "صفحة العتاد بقى فيها الجندي اللي بتحطه جانب اللوحة: كامل من راسه لرجله، بسلاحه في إيده، وبيتحرك في وضع الوقوف",
+    "الصفحة مش بتعتم الشاشة كلها زي باقي الصفحات، فتقدر تشوف الشخصية وإنت بتغيّر السلاح أو البدلة",
+    "وفيه اللي نزل قبل كده: حركة تغيير المخزن، ميل الجسم معاها، والطيارة وشاشة التحديث ومكان الظهور في السوق"
   ],
   "notes_en": [
-    "A man leans into a reload now: the torso tips forward and turns slightly toward the weapon while the left hand goes down to the magazine and back",
-    "The motion runs on each weapon's real reload time and is measured against the magazine on the weapon itself",
-    "And everything from before: the plane in the ride, the update card, the Market spawn, and the weapon parts"
+    "The loadout page shows the soldier beside the panel now: full body, his weapon in his hand, standing in his idle",
+    "The page no longer blacks out the whole screen like the other pages, so you can see the character while you change weapon or outfit",
+    "And what came before: the reload motion, the lean that goes with it, the plane, the update card and the Market spawn"
   ],
   "size": 33045181,
   "notes": {
-    "ar": "الراجل بقى بيتّكئ على السلاح وهو بيغيّر المخزن: جسمه بيميل لقدام ويلف شوية ناحية السلاح، والإيد الشمال بتروح على المخزن وترجع",
-    "en": "A man leans into a reload now: the torso tips forward and turns slightly toward the weapon while the left hand goes down to the magazine and back"
+    "ar": "صفحة العتاد بقى فيها الجندي اللي بتحطه جانب اللوحة: كامل من راسه لرجله، بسلاحه في إيده، وبيتحرك في وضع الوقوف",
+    "en": "The loadout page shows the soldier beside the panel now: full body, his weapon in his hand, standing in his idle"
   }
 }
