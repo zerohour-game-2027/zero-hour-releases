@@ -1,18 +1,34 @@
 {
-  "version_name": "v5.16",
-  "version_code": 516,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.16/ZeroHour-v5.16.apk",
-  "sha256": "790119308715ca4df5663c756d75092cfd22c207ae0e62e470c3e40440e0162b",
-  "size_bytes": 33078508,
-  "size": 33078508,
+  "version_name": "v5.18",
+  "version_code": 518,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.18/ZeroHour-v5.18.apk",
+  "sha256": "e65071ef1692e244c0016530f83194b3cc86c6ab3a21b01f3aee006f90cee24e",
+  "size_bytes": 33132483,
+  "size": 33132483,
   "notes_ar": [
-    "إصلاح: اختيار «قناص» من القائمة كان بينزّلك بالرشاش التقيل، واختيار «رشاش تقيل» كان بينزّلك بالقناص — السلاحين كانوا متبدلين في جدول الاختيار"
+    "كل خرطوشة تخبط في الحيطة بتسيب أثر (لحد 240 أثر، الأقدم بيتشال)",
+    "كل خرطوشة ليها تشتيت عشوائي لوحدها",
+    "التشتيت بيتضاعف 1.35 وانت بتتحرك، بحد أقصى 5 درجات من الوسط",
+    "إيدين المنظور الأول: كم غامق ورسغ فاتح، تحت السلاح ووراه",
+    "المخزن بيقع بمعدن أفتح ووش علوي فاتح",
+    "خط الطلقة بيبدأ من الكاميرا ويمشي في مسار الخرطوشة نفسها",
+    "أثر الرصاص بقى أكبر: 0.049 متر بدل 0.035",
+    "إصلاح: الرشاش التقيل والشوزن الأوتوماتيك بيضربوا دلوقتي",
+    "إصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً — كان أول بوت بس هو اللي بيشوفك"
   ],
   "notes_en": [
-    "Fix: picking the Sniper spawned you holding the LMG, and picking the LMG spawned you holding the Sniper - the two were swapped in the selection table"
+    "Every pellet that hits a wall leaves a mark (up to 240, oldest reused)",
+    "Per-pellet random spread",
+    "1.35 movement spread multiplier with a 5 degree hip cap",
+    "First-person arms: dark sleeve plus pale wrist, under and behind the weapon",
+    "Magazine drop with lighter steel and a pale top face",
+    "The tracer starts at the camera and follows the pellet's own path",
+    "Bullet marks are larger: 0.049 m instead of 0.035 m",
+    "Fix: the Heavy Rifle and the Auto Shotgun now fire",
+    "Fix: in Battle Royale the bots now actually fight you - only the first bot ever saw the player"
   ],
   "notes": {
-    "ar": "إصلاح: اختيار «قناص» من القائمة كان بينزّلك بالرشاش التقيل، واختيار «رشاش تقيل» كان بينزّلك بالقناص — السلاحين كانوا متبدلين في جدول الاختيار",
-    "en": "Fix: picking the Sniper spawned you holding the LMG, and picking the LMG spawned you holding the Sniper - the two were swapped in the selection table"
+    "ar": "كل خرطوشة تخبط في الحيطة بتسيب أثر (لحد 240 أثر، الأقدم بيتشال)\nكل خرطوشة ليها تشتيت عشوائي لوحدها\nالتشتيت بيتضاعف 1.35 وانت بتتحرك، بحد أقصى 5 درجات من الوسط\nإيدين المنظور الأول: كم غامق ورسغ فاتح، تحت السلاح ووراه\nالمخزن بيقع بمعدن أفتح ووش علوي فاتح\nخط الطلقة بيبدأ من الكاميرا ويمشي في مسار الخرطوشة نفسها\nأثر الرصاص بقى أكبر: 0.049 متر بدل 0.035\nإصلاح: الرشاش التقيل والشوزن الأوتوماتيك بيضربوا دلوقتي\nإصلاح: في الباتل رويال البوتات بقت بتحاربك فعلاً — كان أول بوت بس هو اللي بيشوفك",
+    "en": "Every pellet that hits a wall leaves a mark (up to 240, oldest reused)\nPer-pellet random spread\n1.35 movement spread multiplier with a 5 degree hip cap\nFirst-person arms: dark sleeve plus pale wrist, under and behind the weapon\nMagazine drop with lighter steel and a pale top face\nThe tracer starts at the camera and follows the pellet's own path\nBullet marks are larger: 0.049 m instead of 0.035 m\nFix: the Heavy Rifle and the Auto Shotgun now fire\nFix: in Battle Royale the bots now actually fight you - only the first bot ever saw the player"
   }
 }
