@@ -1,18 +1,20 @@
 {
-  "version_name": "v4.10",
-  "version_code": 410,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.10/ZeroHour-v4.10.apk",
-  "sha256": "18a7360d46c13aedac1f33cec0926f1f6717166e4b49288f773e865dcebd60ab",
-  "size_bytes": 32959165,
+  "version_name": "v4.20",
+  "version_code": 420,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v4.20/ZeroHour-v4.20.apk",
+  "sha256": "b7a06bd79515a4915d71d301a8d459774210ee5c71099b9be2dd568f44313a6c",
+  "size_bytes": 32963261,
   "notes_ar": [
-    "سجل القتل بقى تحت الخريطة مش تحتها: كان بيتكتب في نفس مكان دايرة الخريطة ومش بيتقري خالص",
-    "دلوقتي كل قتلة بتظهر في لوحة صغيرة تحت الخريطة على اليمين، باينة وواضحة",
-    "وفيه كل اللي نزل قبل كده: مفيش سلاح في إيدك وانت في الطيارة، شاشة المهام، نغمة آخر الماتش، شاشة الأحداث، صوت الخطوة، وخريطة سقارة"
+    "القطع اللي بتلقطها بقت بتبان على السلاح اللي في إيدك: المنظار بيقعد على السكة، والكاتم على فوهة الماسورة، والقبضة تحت الماسورة، والمخزن الكبير أطول من العادي",
+    "المنظار بيقعد مكان النقطة الحمرا الصغيرة مش فوقيها، فالشكل بيفضل نضيف",
+    "اتأكدت من الشكل على فريم من نص الماتش: المنظار والكاتم باينين على السلاح",
+    "وفيه كل اللي نزل قبل كده: سجل القتل تحت الخريطة، مفيش سلاح في إيدك وانت في الطيارة، شاشة المهام، نغمة آخر الماتش، وشاشة الأحداث"
   ],
   "notes_en": [
-    "The kill feed now sits below the minimap instead of underneath it: it was drawn in the same place as the minimap circle and could not be read at all",
-    "Every kill now shows in a small plate under the minimap on the right, clear and readable",
-    "And everything from before: no weapon in your hands while you are on the plane, the missions screen, the end-of-match note, the Events screen, footsteps, and the Saqqara map"
+    "The parts you pick up now show on the weapon in your hands: the scope sits on the rail, the suppressor on the muzzle, the foregrip under the barrel, and the extended magazine is longer than the standard one",
+    "The scope takes the place of the small red dot rather than sitting on top of it, so the gun still reads clean",
+    "I checked the look on a frame from the middle of a match: scope and suppressor both visible on the weapon",
+    "And everything from before: the kill feed under the minimap, no weapon in your hands on the plane, the missions screen, the end-of-match note, and the Events screen"
   ],
   "size": 32439659,
   "notes": {
