@@ -1,22 +1,22 @@
 {
-  "version_name": "v5.10",
-  "version_code": 510,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.10/ZeroHour-v5.10.apk",
-  "sha256": "72ed89a890ef771fb41d4759d28e0257abf5b78bd3f54e8c3e6b65ce4ef0091f",
-  "size_bytes": 33053373,
+  "version_name": "v5.11",
+  "version_code": 511,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.11/ZeroHour-v5.11.apk",
+  "sha256": "afa99b94c9df0de8c2c9b4dc72fa5a3c678eb7e7dcb6ca3ed26859494c1c7c43",
+  "size_bytes": 33057469,
   "notes_ar": [
-    "أسماء الأسلحة في صفحة العتاد بقت أكبر خطوة، فتقدر تقرا الصف من غير ما تقرّب من الشاشة",
-    "المخزن بقى بيطلع من السلاح وينزل تاني في التبديل، في الرشاش الخفيف والقناص بس، لأنهم الموديلين الوحيدين اللي فيهم مخزن منفصل",
-    "باقي الخمسة موديل واحد من قطعة واحدة، فمفيش مخزن يتحرك فيها"
+    "شريط التحميل بقى بيوريك كم ميجا اتحمّل من الإجمالي، مش شريط من غير رقم",
+    "فيه زرار إلغاء: لو وقفت التحميل، اللي اتحمّل بيتحفظ، والزرار بيبقى «كمّل التحميل» وبيكمّل من نفس المكان بدل ما يبدأ من الأول",
+    "ولو التحميل اتقطع في النص، اللعبة بتكمّل من اللي اتحمّل، وبتتأكد إن الملف سليم قبل ما تفتح التثبيت"
   ],
   "notes_en": [
-    "The weapon names on the loadout page are a step larger, so the row reads without leaning into the screen",
-    "The magazine now drops out of the weapon and goes back in during a reload, on the smg and the sniper only, because those are the two models with a separate magazine",
-    "The other five are one solid mesh, so there is no magazine to move"
+    "The download bar now shows how many megabytes are in of the total, not a bar without a number",
+    "There is a cancel button: stopping keeps what was downloaded, the button becomes RESUME DOWNLOAD, and it continues from that point instead of starting again",
+    "If the download breaks halfway, the game continues from what it has and checks the file before opening the installer"
   ],
-  "size": 33053373,
+  "size": 33057469,
   "notes": {
-    "ar": "أسماء الأسلحة في صفحة العتاد بقت أكبر خطوة، فتقدر تقرا الصف من غير ما تقرّب من الشاشة",
-    "en": "The weapon names on the loadout page are a step larger, so the row reads without leaning into the screen"
+    "ar": "شريط التحميل بقى بيوريك كم ميجا اتحمّل من الإجمالي، مش شريط من غير رقم",
+    "en": "The download bar now shows how many megabytes are in of the total, not a bar without a number"
   }
 }
