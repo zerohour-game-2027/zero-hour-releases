@@ -1,35 +1,35 @@
 {
-  "version_name": "v5.33",
-  "version_code": 533,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.33.apk",
-  "sha256": "7883c5054f61439e2c3a056508b2e29dc590ebc8ca7df5c86324e5b42ea1993e",
-  "size_bytes": 33600066,
-  "size": 33600066,
+  "version_name": "v5.34",
+  "version_code": 534,
   "notes_ar": [
-    "زر الباتل رويال بقى يقول العدد الحقيقي للخريطة اللي مختارة: ٢٤ لاعب في الجيزة وسقارة، ٨ لاعبين في الخليلي والقلعة",
-    "كروت الخرايط بقى مكتوب عليها نوعها: باتل رويال أو أرينا، فمش هتختار أرينا ٤٨ متر وانت فاكرها خريطة باتل رويال كبيرة",
-    "من البيلد اللي قبله: ضباب الخليلي والقلعة بقى زي الجيزة",
-    "مفيش أي تغيير في اللعب أو الأسلحة"
+    "الكاميرا بقت تهتز مع كل طلقة: السلاح كان بيبعت إشارة الاهتزاز من زمان ومحدش كان بيقراها، فالكاميرا كانت ثابتة زي الحجر",
+    "إعداد جديد في القائمة: اهتزاز الكاميرا، عادي أو خفيف أو مقفول. اللي بيتعب من الاهتزاز يقفله ويبقى زي الأول بالظبط",
+    "من البيلد اللي قبله: زر الباتل رويال بيقول العدد الحقيقي للخريطة المختارة، وكروت الخرايط مكتوب عليها نوعها",
+    "مفيش أي تغيير في اللعب أو الأسلحة أو الضرر"
   ],
   "notes_en": [
-    "The Battle Royale button now shows the real player count for the selected map: 24 on Giza and Saqqara, 8 on Khan and Citadel",
-    "The map tiles now say what each map is, Battle Royale or Arena, so a 48 m arena is not picked expecting a big drop",
-    "Carried from the last build: Khan and Citadel fog matches Giza",
-    "No gameplay or weapon change"
+    "The camera now shakes on every shot: the weapon had been raising a shake value all along and nothing read it, so the camera was rock steady",
+    "New row in the settings panel: camera shake, normal, reduced or off. Anyone who dislikes it can switch it off and get exactly the old behaviour",
+    "Carried from the last build: the Battle Royale button shows the real player count for the selected map, and the map tiles say which are Battle Royale and which are arena",
+    "No gameplay, weapon or damage change"
   ],
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.34.apk",
+  "sha256": "45003e6b67428af9427227a3d542fd1b299187e0496e82b30bac142040d64eca",
+  "size_bytes": 33600066,
+  "size": 33600066,
   "notes": {
     "ar": [
-      "زر الباتل رويال بقى يقول العدد الحقيقي للخريطة اللي مختارة: ٢٤ لاعب في الجيزة وسقارة، ٨ لاعبين في الخليلي والقلعة",
-      "كروت الخرايط بقى مكتوب عليها نوعها: باتل رويال أو أرينا، فمش هتختار أرينا ٤٨ متر وانت فاكرها خريطة باتل رويال كبيرة",
-      "من البيلد اللي قبله: ضباب الخليلي والقلعة بقى زي الجيزة",
-      "مفيش أي تغيير في اللعب أو الأسلحة"
+      "الكاميرا بقت تهتز مع كل طلقة: السلاح كان بيبعت إشارة الاهتزاز من زمان ومحدش كان بيقراها، فالكاميرا كانت ثابتة زي الحجر",
+      "إعداد جديد في القائمة: اهتزاز الكاميرا، عادي أو خفيف أو مقفول. اللي بيتعب من الاهتزاز يقفله ويبقى زي الأول بالظبط",
+      "من البيلد اللي قبله: زر الباتل رويال بيقول العدد الحقيقي للخريطة المختارة، وكروت الخرايط مكتوب عليها نوعها",
+      "مفيش أي تغيير في اللعب أو الأسلحة أو الضرر"
     ],
     "en": [
-      "The Battle Royale button now shows the real player count for the selected map: 24 on Giza and Saqqara, 8 on Khan and Citadel",
-      "The map tiles now say what each map is, Battle Royale or Arena, so a 48 m arena is not picked expecting a big drop",
-      "Carried from the last build: Khan and Citadel fog matches Giza",
-      "No gameplay or weapon change"
+      "The camera now shakes on every shot: the weapon had been raising a shake value all along and nothing read it, so the camera was rock steady",
+      "New row in the settings panel: camera shake, normal, reduced or off. Anyone who dislikes it can switch it off and get exactly the old behaviour",
+      "Carried from the last build: the Battle Royale button shows the real player count for the selected map, and the map tiles say which are Battle Royale and which are arena",
+      "No gameplay, weapon or damage change"
     ]
   },
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.33.apk"
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.34/ZeroHour-v5.34.apk"
 }
