@@ -1,22 +1,22 @@
 {
-  "version_name": "v5.04",
-  "version_code": 504,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.04/ZeroHour-v5.04.apk",
-  "sha256": "79b4081d9d83eb51c1cc1491c43dd74294ae05744a40b1728cf47e9b08db9cb2",
+  "version_name": "v5.05",
+  "version_code": 505,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.05/ZeroHour-v5.05.apk",
+  "sha256": "d11ea33db5f58615946c606fb837e2cb6234661c82c1db8d6f27abe639f8dd42",
   "size_bytes": 33045181,
   "notes_ar": [
-    "تغيير المخزن بقى بحركة: الإيد الشمال بتروح على المخزن وترجع، والحركة مربوطة بوقت تغيير المخزن الحقيقي لكل سلاح",
-    "الحركة بتتحسب من مكان المخزن على السلاح نفسه، فبتشتغل مع كل سلاح وكل شخصية",
+    "الراجل بقى بيتّكئ على السلاح وهو بيغيّر المخزن: جسمه بيميل لقدام ويلف شوية ناحية السلاح، والإيد الشمال بتروح على المخزن وترجع",
+    "الحركة مربوطة بوقت تغيير المخزن الحقيقي لكل سلاح، وبتتحسب من مكان المخزن على السلاح نفسه",
     "وفيه كل اللي نزل قبل كده: الطيارة في الرحلة، شاشة التحديث، مكان الظهور في السوق، والقطع على الأسلحة"
   ],
   "notes_en": [
-    "Reloading has a motion now: the left hand travels down to the magazine and back, driven by the real reload time of each weapon",
-    "The pose is measured against the magazine on the weapon itself, so it holds for every weapon and every character",
+    "A man leans into a reload now: the torso tips forward and turns slightly toward the weapon while the left hand goes down to the magazine and back",
+    "The motion runs on each weapon's real reload time and is measured against the magazine on the weapon itself",
     "And everything from before: the plane in the ride, the update card, the Market spawn, and the weapon parts"
   ],
   "size": 33045181,
   "notes": {
-    "ar": "تغيير المخزن بقى بحركة: الإيد الشمال بتروح على المخزن وترجع، والحركة مربوطة بوقت تغيير المخزن الحقيقي لكل سلاح",
-    "en": "Reloading has a motion now: the left hand travels down to the magazine and back, driven by the real reload time of each weapon"
+    "ar": "الراجل بقى بيتّكئ على السلاح وهو بيغيّر المخزن: جسمه بيميل لقدام ويلف شوية ناحية السلاح، والإيد الشمال بتروح على المخزن وترجع",
+    "en": "A man leans into a reload now: the torso tips forward and turns slightly toward the weapon while the left hand goes down to the magazine and back"
   }
 }
