@@ -1,18 +1,20 @@
 {
-  "version_name": "v3.00",
-  "version_code": 300,
-  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.00/ZeroHour-v3.00.apk",
-  "sha256": "9faaea1789352bfb51ef7a7f9718cbea4001161f2695b6bafcd5f71aeba8b5f6",
+  "version_name": "v3.10",
+  "version_code": 310,
+  "apk_url": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v3.10/ZeroHour-v3.10.apk",
+  "sha256": "112f69129971193e4b5058402bd78b5506103374575c2405032df75e8a2da3cc",
   "size_bytes": 32598303,
   "notes_ar": [
-    "البوت اللي بياخد فلاش بيترنّح فعلاً: كان التوقف مجرد عداد بيوقفه عن الضرب والجسم بيكمل جري كأن مافيش حاجة",
-    "الرنّة بتيجي من أنيميشن الاستقبال الموجود في الموديل نفسه",
-    "وفيه كل اللي نزل قبل كده: أنيميشن الموت، وخريطة سقارة، والخرايط الأربعة، والأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
+    "البوتات بقى عندها مخزن رصاص حقيقي: بتضرب اللي في المخزن، وبعدها بتوقف تعمّر بنفس وقت التعمير بتاع نفس السلاح عندك",
+    "وأنت شايفها وهي بتعمّر: السلاح بينزل على الجسم ويطلع تاني خلال وقت التعمير، وبعدها بترجع للتصويب",
+    "اللي بيعمّر مش بيضرب، فالتبادل بقى فيه فترات زي ما بيحصل معاك",
+    "وفيه كل اللي نزل قبل كده: أنيميشن الموت، والرنّة عند الفلاش، وخريطة سقارة، والخرايط الأربعة، والأطقم الستة، والطيارة والقفزة، والصناديق والقطع، والزون"
   ],
   "notes_en": [
-    "A bot caught by the flash now actually staggers: the stun used to be only a timer that stopped it shooting while the body kept running through the blast",
-    "The stagger is the model's own hit-receive clip",
-    "And everything from before: the death animation, the Saqqara map, the four maps, the six outfits, the plane and parachute, crates and attachments, the zone"
+    "Bots have a real magazine now: they fire what is in it, then stop and reload for the same time the same weapon takes in your hands",
+    "You can see them reload: the weapon drops toward the body and comes back up over the reload window, then the aim pose returns",
+    "A bot that is reloading is not shooting, so fights have gaps in them the way yours do",
+    "And everything from before: the death animation, the stagger on the flash, the Saqqara map, the four maps, the six outfits, the plane and parachute, crates and attachments, the zone"
   ],
   "size": 32439659,
   "notes": {
