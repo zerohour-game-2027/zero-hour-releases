@@ -1,35 +1,35 @@
 {
-  "version_name": "v5.34",
-  "version_code": 534,
-  "notes_ar": [
-    "الكاميرا بقت تهتز مع كل طلقة: السلاح كان بيبعت إشارة الاهتزاز من زمان ومحدش كان بيقراها، فالكاميرا كانت ثابتة زي الحجر",
-    "إعداد جديد في القائمة: اهتزاز الكاميرا، عادي أو خفيف أو مقفول. اللي بيتعب من الاهتزاز يقفله ويبقى زي الأول بالظبط",
-    "من البيلد اللي قبله: زر الباتل رويال بيقول العدد الحقيقي للخريطة المختارة، وكروت الخرايط مكتوب عليها نوعها",
-    "مفيش أي تغيير في اللعب أو الأسلحة أو الضرر"
-  ],
-  "notes_en": [
-    "The camera now shakes on every shot: the weapon had been raising a shake value all along and nothing read it, so the camera was rock steady",
-    "New row in the settings panel: camera shake, normal, reduced or off. Anyone who dislikes it can switch it off and get exactly the old behaviour",
-    "Carried from the last build: the Battle Royale button shows the real player count for the selected map, and the map tiles say which are Battle Royale and which are arena",
-    "No gameplay, weapon or damage change"
-  ],
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.34.apk",
-  "sha256": "45003e6b67428af9427227a3d542fd1b299187e0496e82b30bac142040d64eca",
+  "version_name": "v5.35",
+  "version_code": 535,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.35.apk",
+  "sha256": "8c51cbd184625a6dd7321f068e8aac47d19da4b694fc70b7ee09aaf738afd179",
   "size_bytes": 33600066,
   "size": 33600066,
+  "notes_ar": [
+    "إيدك بقت ماسكة السلاح بجد: الكف اليمين على المقبض والكف الشمال على الأخمص، بدل ما كانت القبضة معلقة تحت السلاح ومقلوبة",
+    "اتظبط في كل الأسلحة السبعة اللي بتختار منها، والمسدس زي ما هو",
+    "من البيلد اللي قبله: الكاميرا بتهتز مع كل طلقة، وفي إعداد يقفلها",
+    "مفيش أي تغيير في اللعب أو الضرر"
+  ],
+  "notes_en": [
+    "Your hands now actually hold the weapon: the right hand on the pistol grip and the left on the handguard, instead of a fist hanging under the receiver turned the wrong way",
+    "Checked on all seven weapons you can pick, the sidearm is untouched",
+    "Carried from the last build: the camera shakes on every shot, with a setting to turn it off",
+    "No gameplay or damage change"
+  ],
   "notes": {
     "ar": [
-      "الكاميرا بقت تهتز مع كل طلقة: السلاح كان بيبعت إشارة الاهتزاز من زمان ومحدش كان بيقراها، فالكاميرا كانت ثابتة زي الحجر",
-      "إعداد جديد في القائمة: اهتزاز الكاميرا، عادي أو خفيف أو مقفول. اللي بيتعب من الاهتزاز يقفله ويبقى زي الأول بالظبط",
-      "من البيلد اللي قبله: زر الباتل رويال بيقول العدد الحقيقي للخريطة المختارة، وكروت الخرايط مكتوب عليها نوعها",
-      "مفيش أي تغيير في اللعب أو الأسلحة أو الضرر"
+      "إيدك بقت ماسكة السلاح بجد: الكف اليمين على المقبض والكف الشمال على الأخمص، بدل ما كانت القبضة معلقة تحت السلاح ومقلوبة",
+      "اتظبط في كل الأسلحة السبعة اللي بتختار منها، والمسدس زي ما هو",
+      "من البيلد اللي قبله: الكاميرا بتهتز مع كل طلقة، وفي إعداد يقفلها",
+      "مفيش أي تغيير في اللعب أو الضرر"
     ],
     "en": [
-      "The camera now shakes on every shot: the weapon had been raising a shake value all along and nothing read it, so the camera was rock steady",
-      "New row in the settings panel: camera shake, normal, reduced or off. Anyone who dislikes it can switch it off and get exactly the old behaviour",
-      "Carried from the last build: the Battle Royale button shows the real player count for the selected map, and the map tiles say which are Battle Royale and which are arena",
-      "No gameplay, weapon or damage change"
+      "Your hands now actually hold the weapon: the right hand on the pistol grip and the left on the handguard, instead of a fist hanging under the receiver turned the wrong way",
+      "Checked on all seven weapons you can pick, the sidearm is untouched",
+      "Carried from the last build: the camera shakes on every shot, with a setting to turn it off",
+      "No gameplay or damage change"
     ]
   },
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.34/ZeroHour-v5.34.apk"
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.35/ZeroHour-v5.35.apk"
 }
