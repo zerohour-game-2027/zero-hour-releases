@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.41",
-  "version_code": 541,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.41.apk",
-  "sha256": "7176d024d7508c24d7033bfc424e71249b68e3d642d68cb8c5c730e7cc00ae5d",
-  "size_bytes": 33608258,
+  "version_name": "v5.42",
+  "version_code": 542,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.42.apk",
+  "sha256": "cafa54b8d6503704b36f445c2461afc37dc5926772d8b6db23e04240f4fcc740",
+  "size_bytes": 33612354,
   "size": "32.1 MB",
-  "notes_ar": "الجرابات بقت gear حقيقي على الصدر: كل جربة متمايلة شوية فوشها العلوي بيبان، ومعاها سيفون وحزام صغير، وثلاث جرابات منفصلة مش بلاطة. نور الوش اتظبط شوية (نور الوش 1.00، نور الفيل 0.19). لسه في فرق 7/255 بين الوش والرقبة، يعني الرقبة أفتح شوية، وده مش متصلح في النسخة دي.",
-  "notes_en": "The chest pouches now read as gear: each one is tilted so its top face catches light, with a flap and a small buckle, three separate pouches instead of one slab. Face light raised to 1.00 and fill light lowered to 0.19. The neck is still about 7/255 brighter than the face, so the two-tone head is not fixed in this version.",
+  "notes_ar": "كفّة سودة على كل رسغ عند عظمة الرسغ: الساعد بقى ليه نهاية والإيد بدايتها واضحة. معروفة: الكفّة بتطلع شوية بره حد الساعد من بره، والرسغ اللي ماسك البندقية مش متأكد منه بصرياً لأنه مستخبي ورا البندقية.",
+  "notes_en": "A dark cuff on each wrist at the wrist bone: the forearm has an end now and the hand has a clear start. Known: the cuff stands slightly past the arm's outline on the outer side, and the wrist that holds the rifle could not be checked visually because it sits behind the rifle.",
   "notes": {
-    "ar": "الجرابات بقت gear حقيقي على الصدر: كل جربة متمايلة شوية فوشها العلوي بيبان، ومعاها سيفون وحزام صغير، وثلاث جرابات منفصلة مش بلاطة. نور الوش اتظبط شوية (نور الوش 1.00، نور الفيل 0.19). لسه في فرق 7/255 بين الوش والرقبة، يعني الرقبة أفتح شوية، وده مش متصلح في النسخة دي.",
-    "en": "The chest pouches now read as gear: each one is tilted so its top face catches light, with a flap and a small buckle, three separate pouches instead of one slab. Face light raised to 1.00 and fill light lowered to 0.19. The neck is still about 7/255 brighter than the face, so the two-tone head is not fixed in this version."
+    "ar": "كفّة سودة على كل رسغ عند عظمة الرسغ: الساعد بقى ليه نهاية والإيد بدايتها واضحة. معروفة: الكفّة بتطلع شوية بره حد الساعد من بره، والرسغ اللي ماسك البندقية مش متأكد منه بصرياً لأنه مستخبي ورا البندقية.",
+    "en": "A dark cuff on each wrist at the wrist bone: the forearm has an end now and the hand has a clear start. Known: the cuff stands slightly past the arm's outline on the outer side, and the wrist that holds the rifle could not be checked visually because it sits behind the rifle."
   },
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.41/ZeroHour-v5.41.apk"
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.42/ZeroHour-v5.42.apk"
 }
