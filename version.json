@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.07",
-  "version_code": 607,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.07.apk",
-  "sha256": "f5dd9b0cbd81c90a831d5d731489e7e42d2bca3ebd198808acf3412376b7b2fc",
+  "version_name": "v6.08",
+  "version_code": 608,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.08.apk",
+  "sha256": "9eca4bc51d48f6a1de427e6b95a1ea573df5554cc4108ee6aabe285cc1bde342",
   "size_bytes": 33764800,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.07.apk",
-  "notes_ar": "تحديث 6.07\n\n• كل أزرار ولوحات المنيو بقت على نظام واحد: حبر غامق دافي، إطار ذهبي، نص رملي، ولون واحد للأزرار اللي بتتداس\n• كارت أريا الأزرق اتشال، وبقى بنفس مادة باقي الشاشة، وصور الخرايط لسه واضحة جواه",
-  "notes_en": "Update 6.07\n\n- Every menu surface now draws from one kit: warm ink, a gold rim, sand text, and a single accent for anything you press\n- The blue painted arena card is gone; the card is the same material as the rest of the screen, with the map thumbnails still readable inside it",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.08.apk",
+  "notes_ar": "تحديث 6.08\n\n• شاشة البداية بقت من مادة اللعبة: حبر غامق فوق ورملي دافي تحت، والشعار الذهبي واسم ساعة الصفر تحته\n• شريط التحميل الذهبي بقى ظاهر وبيمتلي، كان موجود قبل كده بس متزحلق بره مساره\n• رقم الإصدار في كورنر أول شاشة",
+  "notes_en": "Update 6.08\n\n- The opening screen is made of the game's own material now: deep ink above running to warm sand below, with the gold title and the Arabic name under it\n- The gold loading line actually shows and fills - it was there before but positioned off its track, so the splash had no visible progress\n- The build number sits in the corner of the first screen",
   "notes": {
-    "ar": "تحديث 6.07\n\n• كل أزرار ولوحات المنيو بقت على نظام واحد: حبر غامق دافي، إطار ذهبي، نص رملي، ولون واحد للأزرار اللي بتتداس\n• كارت أريا الأزرق اتشال، وبقى بنفس مادة باقي الشاشة، وصور الخرايط لسه واضحة جواه",
-    "en": "Update 6.07\n\n- Every menu surface now draws from one kit: warm ink, a gold rim, sand text, and a single accent for anything you press\n- The blue painted arena card is gone; the card is the same material as the rest of the screen, with the map thumbnails still readable inside it"
+    "ar": "تحديث 6.08\n\n• شاشة البداية بقت من مادة اللعبة: حبر غامق فوق ورملي دافي تحت، والشعار الذهبي واسم ساعة الصفر تحته\n• شريط التحميل الذهبي بقى ظاهر وبيمتلي، كان موجود قبل كده بس متزحلق بره مساره\n• رقم الإصدار في كورنر أول شاشة",
+    "en": "Update 6.08\n\n- The opening screen is made of the game's own material now: deep ink above running to warm sand below, with the gold title and the Arabic name under it\n- The gold loading line actually shows and fills - it was there before but positioned off its track, so the splash had no visible progress\n- The build number sits in the corner of the first screen"
   }
 }
