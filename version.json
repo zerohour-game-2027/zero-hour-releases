@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.01",
-  "version_code": 601,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.01.apk",
-  "sha256": "7a268f232f0169eeb91badde31930e905886cd37262a22906b3ba3cab58ce364",
+  "version_name": "v6.02",
+  "version_code": 602,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.02.apk",
+  "sha256": "a6ef40add85a1cd744801b1c59ab1f5fc2bcf4683357e3ea2fd4fb00ce591152",
   "size_bytes": 33756608,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.01.apk",
-  "notes_ar": "تحديث 6.01\n\n• الشمس بقت أقل ارتفاع وبزاوية أوسع، فالمستطبة بقت بترمي ظل على الرمل مش على ضهرها\n• ضوء تعبئة بارد خفيف بيرفع الوشوش اللي في الظل، فمفيش حتة بقت سودة",
-  "notes_en": "Update 6.01\n\n- The sun sits lower and further round, so the mastaba throws a cast shadow onto the sand instead of behind itself\n- A weak cool fill lifts the faces the sun leaves, so nothing reads as dead shadow",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.02.apk",
+  "notes_ar": "تحديث 6.02\n\n• الأفق بقى تدرّج حقيقي من الرمل للسما بدل شريط باهت فاصل بينهم\n• السما بقت أغمق وأصفى، والضباب البعيد بقى بلون الرمل مش ليلكي",
+  "notes_en": "Update 6.02\n\n- The horizon is a real gradient from sand into sky instead of a pale band sitting between them\n- The sky reads deeper and the distance haze takes the sand's own colour instead of a lilac",
   "notes": {
-    "ar": "تحديث 6.01\n\n• الشمس بقت أقل ارتفاع وبزاوية أوسع، فالمستطبة بقت بترمي ظل على الرمل مش على ضهرها\n• ضوء تعبئة بارد خفيف بيرفع الوشوش اللي في الظل، فمفيش حتة بقت سودة",
-    "en": "Update 6.01\n\n- The sun sits lower and further round, so the mastaba throws a cast shadow onto the sand instead of behind itself\n- A weak cool fill lifts the faces the sun leaves, so nothing reads as dead shadow"
+    "ar": "تحديث 6.02\n\n• الأفق بقى تدرّج حقيقي من الرمل للسما بدل شريط باهت فاصل بينهم\n• السما بقت أغمق وأصفى، والضباب البعيد بقى بلون الرمل مش ليلكي",
+    "en": "Update 6.02\n\n- The horizon is a real gradient from sand into sky instead of a pale band sitting between them\n- The sky reads deeper and the distance haze takes the sand's own colour instead of a lilac"
   }
 }
