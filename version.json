@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.67",
-  "version_code": 567,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.67.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.67/ZeroHour-v5.67.apk",
-  "sha256": "28301ca9269552906049f8141b16c40f4e1e655f822e2daa19f8b646e9bec86d",
+  "version_name": "v5.68",
+  "version_code": 568,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.68.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.68/ZeroHour-v5.68.apk",
+  "sha256": "1bea657812663893336fd9685fc7faca65039dcc29fa46960999eda9a03634fb",
   "size_bytes": 33719744,
   "size": "33.7 MB",
-  "notes_ar": "الدهبي بقى دهب. كان لونه كريمي زي الرمل بالظبط، ودلوقتي قاس: لون الدهب بقى بعيد ١٦ درجة عن لون الرمل وغمق منه شوية، فالسلاح بيبان دهب حقيقي جنب الرمل مش رمل فاتح. والمشكلة كانت لمعة بيضا من النور العادي كانت بتغطي الدهب؛ شيلتها، وبقى لمعان الدهب كله من السما نفسها. والتركواز على جنب البندقية وعلى المنظار زي ما هو. والشكل التاني (المستعمل) بقى زيتي غامق باين الشكل ومش مبسوط زي الرمل.",
-  "notes_en": "The gold is gold now. It was coming out cream, the same colour as the sand; measured, the gold sits 16 degrees away from the sand on the colour wheel and slightly darker, so it reads as metal beside sand instead of as pale sand. The cause was a white highlight from the ordinary specular lighting laying itself over the gold face; with that gone the shine comes from the reflected sky itself. The turquoise on the receiver's flank and on the optic is unchanged. The second finish (worn) is a dark olive now, readable in shape and clearly not sand.",
+  "notes_ar": "شكل البندقية بقى أحسن. المقدمة بقت تضيق ناحية الفوهة بدل ما تكون قالب واحد، وفيها كاتم فوهة بشقوق، والمخزن بقى أنحف وفيه خط علوي على ظهره، والقضيب اللي فوق اتقعد على الجسم بدل ما يكون طاير فوقه. والتركواز بقى أصغر وأدق. ده أول مرحلة في الشكل، والجسم نفسه لسه قطعة واحدة والشغل عليه مكمل.",
+  "notes_en": "The rifle's shape is better. The front narrows toward the muzzle instead of being one slab, it ends in a slotted muzzle device, the stock is slimmer with a top line along it, and the rail sits on the body instead of floating above it. The turquoise is smaller and sharper. This is the first pass at the shape: the receiver itself is still one piece and that work continues.",
   "notes": {
-    "ar": "الدهبي بقى دهب. كان لونه كريمي زي الرمل بالظبط، ودلوقتي قاس: لون الدهب بقى بعيد ١٦ درجة عن لون الرمل وغمق منه شوية، فالسلاح بيبان دهب حقيقي جنب الرمل مش رمل فاتح. والمشكلة كانت لمعة بيضا من النور العادي كانت بتغطي الدهب؛ شيلتها، وبقى لمعان الدهب كله من السما نفسها. والتركواز على جنب البندقية وعلى المنظار زي ما هو. والشكل التاني (المستعمل) بقى زيتي غامق باين الشكل ومش مبسوط زي الرمل.",
-    "en": "The gold is gold now. It was coming out cream, the same colour as the sand; measured, the gold sits 16 degrees away from the sand on the colour wheel and slightly darker, so it reads as metal beside sand instead of as pale sand. The cause was a white highlight from the ordinary specular lighting laying itself over the gold face; with that gone the shine comes from the reflected sky itself. The turquoise on the receiver's flank and on the optic is unchanged. The second finish (worn) is a dark olive now, readable in shape and clearly not sand."
+    "ar": "شكل البندقية بقى أحسن. المقدمة بقت تضيق ناحية الفوهة بدل ما تكون قالب واحد، وفيها كاتم فوهة بشقوق، والمخزن بقى أنحف وفيه خط علوي على ظهره، والقضيب اللي فوق اتقعد على الجسم بدل ما يكون طاير فوقه. والتركواز بقى أصغر وأدق. ده أول مرحلة في الشكل، والجسم نفسه لسه قطعة واحدة والشغل عليه مكمل.",
+    "en": "The rifle's shape is better. The front narrows toward the muzzle instead of being one slab, it ends in a slotted muzzle device, the stock is slimmer with a top line along it, and the rail sits on the body instead of floating above it. The turquoise is smaller and sharper. This is the first pass at the shape: the receiver itself is still one piece and that work continues."
   }
 }
