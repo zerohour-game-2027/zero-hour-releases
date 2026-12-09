@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.66",
-  "version_code": 566,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.66.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.66/ZeroHour-v5.66.apk",
-  "sha256": "2ef8417ad44ad8b0cbbe37b22982e3fefd51e4419c5f16a0f3d88798c1e45e95",
-  "size_bytes": 33715648,
+  "version_name": "v5.67",
+  "version_code": 567,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.67.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.67/ZeroHour-v5.67.apk",
+  "sha256": "28301ca9269552906049f8141b16c40f4e1e655f822e2daa19f8b646e9bec86d",
+  "size_bytes": 33719744,
   "size": "33.7 MB",
-  "notes_ar": "البندقية بقت بدهب وأسود. الجسم أسود، والخِرَز والخشب دهبي، وفي تركواز مصري على جنب البندقية وعلى دايرة المنظار، فالسلاح بقى ليه شكل مش لون. والدهب بقى معدن حقيقي مش دهان: بيلمع من ناحية الشمس وبيطفي من الناحية التانية، لأن اللمعة بتتحسب من سما الصحرا نفسها اللي البندقية واقفة تحتها. وفي شكل تاني للسلاح (مستعمل، مطفي، فيه خربشة وشغل قديم) موجود في الكود ولسه مش هو الأساسي.",
-  "notes_en": "The rifle is gold and black now. The body is black, the furniture is gold, and there is Egyptian turquoise on the receiver's flank and on the optic's ring, so the weapon has a shape and not just a colour. The gold reads as metal rather than paint: it catches the sun on one side and falls off on the other, because the highlight is built from the desert sky the gun is standing under. A second finish (worn, matte, scratched, used) is in the code and is not the default.",
+  "notes_ar": "الدهبي بقى دهب. كان لونه كريمي زي الرمل بالظبط، ودلوقتي قاس: لون الدهب بقى بعيد ١٦ درجة عن لون الرمل وغمق منه شوية، فالسلاح بيبان دهب حقيقي جنب الرمل مش رمل فاتح. والمشكلة كانت لمعة بيضا من النور العادي كانت بتغطي الدهب؛ شيلتها، وبقى لمعان الدهب كله من السما نفسها. والتركواز على جنب البندقية وعلى المنظار زي ما هو. والشكل التاني (المستعمل) بقى زيتي غامق باين الشكل ومش مبسوط زي الرمل.",
+  "notes_en": "The gold is gold now. It was coming out cream, the same colour as the sand; measured, the gold sits 16 degrees away from the sand on the colour wheel and slightly darker, so it reads as metal beside sand instead of as pale sand. The cause was a white highlight from the ordinary specular lighting laying itself over the gold face; with that gone the shine comes from the reflected sky itself. The turquoise on the receiver's flank and on the optic is unchanged. The second finish (worn) is a dark olive now, readable in shape and clearly not sand.",
   "notes": {
-    "ar": "البندقية بقت بدهب وأسود. الجسم أسود، والخِرَز والخشب دهبي، وفي تركواز مصري على جنب البندقية وعلى دايرة المنظار، فالسلاح بقى ليه شكل مش لون. والدهب بقى معدن حقيقي مش دهان: بيلمع من ناحية الشمس وبيطفي من الناحية التانية، لأن اللمعة بتتحسب من سما الصحرا نفسها اللي البندقية واقفة تحتها. وفي شكل تاني للسلاح (مستعمل، مطفي، فيه خربشة وشغل قديم) موجود في الكود ولسه مش هو الأساسي.",
-    "en": "The rifle is gold and black now. The body is black, the furniture is gold, and there is Egyptian turquoise on the receiver's flank and on the optic's ring, so the weapon has a shape and not just a colour. The gold reads as metal rather than paint: it catches the sun on one side and falls off on the other, because the highlight is built from the desert sky the gun is standing under. A second finish (worn, matte, scratched, used) is in the code and is not the default."
+    "ar": "الدهبي بقى دهب. كان لونه كريمي زي الرمل بالظبط، ودلوقتي قاس: لون الدهب بقى بعيد ١٦ درجة عن لون الرمل وغمق منه شوية، فالسلاح بيبان دهب حقيقي جنب الرمل مش رمل فاتح. والمشكلة كانت لمعة بيضا من النور العادي كانت بتغطي الدهب؛ شيلتها، وبقى لمعان الدهب كله من السما نفسها. والتركواز على جنب البندقية وعلى المنظار زي ما هو. والشكل التاني (المستعمل) بقى زيتي غامق باين الشكل ومش مبسوط زي الرمل.",
+    "en": "The gold is gold now. It was coming out cream, the same colour as the sand; measured, the gold sits 16 degrees away from the sand on the colour wheel and slightly darker, so it reads as metal beside sand instead of as pale sand. The cause was a white highlight from the ordinary specular lighting laying itself over the gold face; with that gone the shine comes from the reflected sky itself. The turquoise on the receiver's flank and on the optic is unchanged. The second finish (worn) is a dark olive now, readable in shape and clearly not sand."
   }
 }
