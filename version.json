@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.95",
-  "version_code": 595,
-  "notes_ar": "تحديث 5.95\n\n• حدود المنطقة بقت كحلي مع خط واضح على الرمل، فالسور بقى شكله سور مش ليزر\n• أسوار الأماكن بقى لها كورنيش فوقها وبوابات بإطار وعتبة، فالفتحة بقت باب مش فراغ\n• المستطبة جانب الأهرامات بقى لها حجر بارز على كل درجة وباب كاذب محفور بنيتش",
-  "notes_en": "Update 5.95\n\n- The zone boundary is indigo with a solid line on the sand, so the edge reads as a wall instead of a laser\n- Compound walls now carry a cornice along the top and a framed gate on every opening\n- The mastaba by the pyramids has a proud stone course on each tier and a carved false door with an offering niche",
-  "notes": {
-    "ar": "تحديث 5.95\n\n• حدود المنطقة بقت كحلي مع خط واضح على الرمل، فالسور بقى شكله سور مش ليزر\n• أسوار الأماكن بقى لها كورنيش فوقها وبوابات بإطار وعتبة، فالفتحة بقت باب مش فراغ\n• المستطبة جانب الأهرامات بقى لها حجر بارز على كل درجة وباب كاذب محفور بنيتش",
-    "en": "Update 5.95\n\n- The zone boundary is indigo with a solid line on the sand, so the edge reads as a wall instead of a laser\n- Compound walls now carry a cornice along the top and a framed gate on every opening\n- The mastaba by the pyramids has a proud stone course on each tier and a carved false door with an offering niche"
-  },
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.95.apk",
-  "sha256": "c90fa74f0e1c6b046efbf1d2d42cc3ecd72792d20d88f82ad82f5ed88dab79cb",
+  "version_name": "v5.96",
+  "version_code": 596,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.96.apk",
+  "sha256": "c0764c4774d17b62773d806b32e0aa995905c9f8270a3e17dc1db5a880e1fbcd",
   "size_bytes": 33752512,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.95.apk"
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.96.apk",
+  "notes_ar": "تحديث 5.96\n\n• الصخور والأعمدة المكسورة مبقتش تطلع في مداخل الأماكن ولا قدام الباب الكاذب بتاع المستطبة\n• الغطا بقى بعيد عن حواجز الأماكن والبوايات، فمفيش حجر بيسد الباب",
+  "notes_en": "Update 5.96\n\n- Boulders and broken columns no longer spawn in compound doorways or in front of the mastaba's false door\n- Scatter cover now keeps clear of compound walls, the gates and the mastaba approach",
+  "notes": {
+    "ar": "تحديث 5.96\n\n• الصخور والأعمدة المكسورة مبقتش تطلع في مداخل الأماكن ولا قدام الباب الكاذب بتاع المستطبة\n• الغطا بقى بعيد عن حواجز الأماكن والبوايات، فمفيش حجر بيسد الباب",
+    "en": "Update 5.96\n\n- Boulders and broken columns no longer spawn in compound doorways or in front of the mastaba's false door\n- Scatter cover now keeps clear of compound walls, the gates and the mastaba approach"
+  }
 }
