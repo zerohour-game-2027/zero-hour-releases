@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.10",
-  "version_code": 610,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.10.apk",
-  "sha256": "34c1613971bd7b3e117c0809778a31578f0611c40d4150a1d9366fcea63a6a7c",
+  "version_name": "v6.11",
+  "version_code": 611,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.11.apk",
+  "sha256": "c3f6fc81f93e586290997869a58c85496046c867a6a7c027528f120b67df1472",
   "size_bytes": 33764800,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.10.apk",
-  "notes_ar": "تحديث 6.10\n\n• شريط البوصلة وعدّاد الأحياء بقوا بنفس مادة المنيو: حبر دافي وخط ذهبي، بدل ما ياخدوا لون السما ويبانوا شريط كحلي من تصميم تاني\n• بنفس الكادر: العدّاد نزل من 37 لـ 21 والبوصلة من 40 لـ 22، ولسه مقروئين على السما والرمل\n• أزرار الكنترول الدائرية وزرار الإطلاق بقوا ماسكين قيمتهم على الرمل الفاتح",
-  "notes_en": "Update 6.10\n\n- The compass strip and the alive/kills counter are made of the same material as the menu now: warm ink with a gold hairline, instead of taking the sky's blue and reading as a navy band from another design\n- Measured in the same frame: the counter went from 37 to 21 and the compass strip from 40 to 22, both still legible over sky and sand\n- The round controls on the left and the fire button hold their value over bright sand instead of washing into it",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.11.apk",
+  "notes_ar": "تحديث 6.11\n\n• علامة الإصابة بقت تبان لما الرصاصة تيجي في العدو: إكس أبيض على علامة التصويب، وبيبقى ذهبي وأكبر لو كانت القتلة\n• العلامة ما كانتش بتترسم في الماتش أصلاً: كانت بتتبني على طبقة الهود بتاعة المنيو، والماتش بيستبدلها، فالكود اللي بيوريها كان بيشتغل على حاجة مش موجودة\n• المقاسين بقوا في نص علامة التصويب بالظبط، بدل ما يبقوا تحتها في مقاس القتلة وفوقها في مقاس الإصابة",
+  "notes_en": "Update 6.11\n\n- Hit confirmation now shows when your shot lands: a white X on the reticle, gold and larger on a kill\n- The mark had never been drawn in a match. It was built on the menu's HUD layer, which a match replaces, so the code that shows it was working against nothing\n- Both sizes now sit centred on the reticle instead of hanging below it at kill size and above it at hit size",
   "notes": {
-    "ar": "تحديث 6.10\n\n• شريط البوصلة وعدّاد الأحياء بقوا بنفس مادة المنيو: حبر دافي وخط ذهبي، بدل ما ياخدوا لون السما ويبانوا شريط كحلي من تصميم تاني\n• بنفس الكادر: العدّاد نزل من 37 لـ 21 والبوصلة من 40 لـ 22، ولسه مقروئين على السما والرمل\n• أزرار الكنترول الدائرية وزرار الإطلاق بقوا ماسكين قيمتهم على الرمل الفاتح",
-    "en": "Update 6.10\n\n- The compass strip and the alive/kills counter are made of the same material as the menu now: warm ink with a gold hairline, instead of taking the sky's blue and reading as a navy band from another design\n- Measured in the same frame: the counter went from 37 to 21 and the compass strip from 40 to 22, both still legible over sky and sand\n- The round controls on the left and the fire button hold their value over bright sand instead of washing into it"
+    "ar": "تحديث 6.11\n\n• علامة الإصابة بقت تبان لما الرصاصة تيجي في العدو: إكس أبيض على علامة التصويب، وبيبقى ذهبي وأكبر لو كانت القتلة\n• العلامة ما كانتش بتترسم في الماتش أصلاً: كانت بتتبني على طبقة الهود بتاعة المنيو، والماتش بيستبدلها، فالكود اللي بيوريها كان بيشتغل على حاجة مش موجودة\n• المقاسين بقوا في نص علامة التصويب بالظبط، بدل ما يبقوا تحتها في مقاس القتلة وفوقها في مقاس الإصابة",
+    "en": "Update 6.11\n\n- Hit confirmation now shows when your shot lands: a white X on the reticle, gold and larger on a kill\n- The mark had never been drawn in a match. It was built on the menu's HUD layer, which a match replaces, so the code that shows it was working against nothing\n- Both sizes now sit centred on the reticle instead of hanging below it at kill size and above it at hit size"
   }
 }
