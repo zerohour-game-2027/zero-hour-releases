@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.69",
-  "version_code": 569,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.69.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.69/ZeroHour-v5.69.apk",
-  "sha256": "daef2c4013ff4e31e29a9fb035966ff553953ec060be5c0279daadac11620e67",
+  "version_name": "v5.70",
+  "version_code": 570,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.70.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.70/ZeroHour-v5.70.apk",
+  "sha256": "c6a6c7409f601a0a92719153542b546781da6652e98362434403c65415dbaf94",
   "size_bytes": 33719744,
   "size": "33.7 MB",
-  "notes_ar": "البندقية بقت أهدى. اليد اللي قدام بقت غامقة زي باقي البدن بدل ما كانت قطعة فاتحة بتشد العين، والتركواز بقى شرطتين صغيرين محفورين في المعدن بدل ما يكون شريط طويل على طول الجسم. والجسم نفسه مش قطعة مستطيلة واحدة خلاص: وشّه بيضيق ناحية المقدمة وحوافه مشطوفة، والمخزن بقى منحني، وحلقة الزناد بقت موجودة. الشغل على الشكل لسه مكمل.",
-  "notes_en": "The rifle is quieter to look at. The handguard is dark like the rest of the body instead of a pale part that pulled the eye, and the turquoise is two short marks set into the metal like machined inlays rather than a long band down the receiver. The receiver is no longer one rectangular block: it narrows toward the front with cut edges, the magazine curves, and there is a trigger guard. The shape work continues.",
+  "notes_ar": "الكتلة الفاتحة اللي كانت بتشد العين على البندقية كانت إيدك الشمال، مش اليد اللي قدام. القفاز بقى غامق زي باقي السلاح وباين من ملمسه الناشف مش من لونه، والذهبي بقى هو الحاجة الدافية الوحيدة على البندقية. الشغل على الشكل لسه مكمل.",
+  "notes_en": "The pale mass that pulled the eye on the rifle was the support glove, not the handguard. The glove is dark like the rest of the weapon now and reads by its matte texture instead of its tone, so the gold is the only warm note on the gun. The shape work continues.",
   "notes": {
-    "ar": "البندقية بقت أهدى. اليد اللي قدام بقت غامقة زي باقي البدن بدل ما كانت قطعة فاتحة بتشد العين، والتركواز بقى شرطتين صغيرين محفورين في المعدن بدل ما يكون شريط طويل على طول الجسم. والجسم نفسه مش قطعة مستطيلة واحدة خلاص: وشّه بيضيق ناحية المقدمة وحوافه مشطوفة، والمخزن بقى منحني، وحلقة الزناد بقت موجودة. الشغل على الشكل لسه مكمل.",
-    "en": "The rifle is quieter to look at. The handguard is dark like the rest of the body instead of a pale part that pulled the eye, and the turquoise is two short marks set into the metal like machined inlays rather than a long band down the receiver. The receiver is no longer one rectangular block: it narrows toward the front with cut edges, the magazine curves, and there is a trigger guard. The shape work continues."
+    "ar": "الكتلة الفاتحة اللي كانت بتشد العين على البندقية كانت إيدك الشمال، مش اليد اللي قدام. القفاز بقى غامق زي باقي السلاح وباين من ملمسه الناشف مش من لونه، والذهبي بقى هو الحاجة الدافية الوحيدة على البندقية. الشغل على الشكل لسه مكمل.",
+    "en": "The pale mass that pulled the eye on the rifle was the support glove, not the handguard. The glove is dark like the rest of the weapon now and reads by its matte texture instead of its tone, so the gold is the only warm note on the gun. The shape work continues."
   }
 }
