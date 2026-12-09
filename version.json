@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.99",
-  "version_code": 599,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.99.apk",
-  "sha256": "941b19648bb5ff35a686faaaeec57ba22b7b71a19c6d00c4309be4475617bc40",
+  "version_name": "v6.00",
+  "version_code": 600,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.00.apk",
+  "sha256": "3e675823d2b8ef9acc3c524c5653e4501419a77754b53f0f87774fd53cd0482e",
   "size_bytes": 33756608,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.99.apk",
-  "notes_ar": "تحديث 5.99\n\n• حجر الأهرام والمستطبة بقى فيه مداميك واضحة بفروق في القيمة، مش لون كريمي واحد\n• الرمل بقى فيه بقع فاتحة وغامقة على المسافة اللي اللاعب شايفها، مش برتقالي مسطح",
-  "notes_en": "Update 5.99\n\n- The pyramid and mastaba stone carries visible courses with real value variation instead of one flat cream\n- The sand has light and dark patches at the distance a player actually sees, instead of one flat orange",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.00.apk",
+  "notes_ar": "تحديث 6.00\n\n• المستطبة بقت حجر رملي أغمق من الأهرام، فالعين بقت تفصل بينهم\n• كل درجة في المستطبة بقى تحتها خط ظل غامق",
+  "notes_en": "Update 6.00\n\n- The mastaba is warm sandstone a value under the pyramids, so the near landmark separates from the skyline\n- Every tier carries a darker course band, which reads as a shadow line under each step",
   "notes": {
-    "ar": "تحديث 5.99\n\n• حجر الأهرام والمستطبة بقى فيه مداميك واضحة بفروق في القيمة، مش لون كريمي واحد\n• الرمل بقى فيه بقع فاتحة وغامقة على المسافة اللي اللاعب شايفها، مش برتقالي مسطح",
-    "en": "Update 5.99\n\n- The pyramid and mastaba stone carries visible courses with real value variation instead of one flat cream\n- The sand has light and dark patches at the distance a player actually sees, instead of one flat orange"
+    "ar": "تحديث 6.00\n\n• المستطبة بقت حجر رملي أغمق من الأهرام، فالعين بقت تفصل بينهم\n• كل درجة في المستطبة بقى تحتها خط ظل غامق",
+    "en": "Update 6.00\n\n- The mastaba is warm sandstone a value under the pyramids, so the near landmark separates from the skyline\n- Every tier carries a darker course band, which reads as a shadow line under each step"
   }
 }
