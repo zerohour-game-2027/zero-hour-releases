@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.77",
-  "version_code": 577,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.77.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.77/ZeroHour-v5.77.apk",
-  "sha256": "8dd129834a49b9e77d70b5eb6fed1b39899192876da86a65e54d9e119be13bf6",
-  "size_bytes": 33723840,
+  "version_name": "v5.78",
+  "version_code": 578,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.78.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.78/ZeroHour-v5.78.apk",
+  "sha256": "PENDING",
+  "size_bytes": 0,
   "size": "33.7 MB",
-  "notes_ar": "جسم البندقية بقى له خصر: بيضيق عند اليد من قدام، وأوسع عند بيت المخزن، وبيرجع يضيق وهو داخل على الأخشاب.",
-  "notes_en": "The receiver has a waist now: narrow behind the handguard, widest at the magazine well, then narrowing again into the stock.",
+  "notes_ar": "الدنيا بقى ليها تدرّج قيم: الصخور أغمق حاجة واقفة على الرمل، وبعدها الأعمدة المكسورة، وبعدها السواتر، وأعمدة الصف الأخف، والهرم فوقهم، والسماء أفتح حاجة في الكادر. وكل حجر بقى ليه درجة مختلفة شوية عن اللي جنبه.",
+  "notes_en": "The world has a value ladder now: rocks are the darkest thing standing on the sand, then broken columns, then cover walls, then the colonnade, with the pyramid above them and the sky the brightest thing in frame. Every prop also steps a little off its family's value, so no two blocks read as the same surface.",
   "notes": {
-    "ar": "جسم البندقية بقى له خصر: بيضيق عند اليد من قدام، وأوسع عند بيت المخزن، وبيرجع يضيق وهو داخل على الأخشاب.",
-    "en": "The receiver has a waist now: narrow behind the handguard, widest at the magazine well, then narrowing again into the stock."
+    "ar": "الدنيا بقى ليها تدرّج قيم: الصخور أغمق حاجة واقفة على الرمل، وبعدها الأعمدة المكسورة، وبعدها السواتر، وأعمدة الصف الأخف، والهرم فوقهم، والسماء أفتح حاجة في الكادر. وكل حجر بقى ليه درجة مختلفة شوية عن اللي جنبه.",
+    "en": "The world has a value ladder now: rocks are the darkest thing standing on the sand, then broken columns, then cover walls, then the colonnade, with the pyramid above them and the sky the brightest thing in frame. Every prop also steps a little off its family's value, so no two blocks read as the same surface."
   }
 }
