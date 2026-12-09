@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.17",
-  "version_code": 617,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.17.apk",
-  "sha256": "25fba042584a074b05f3a61553048ef1fd0ee142ffec27269cc9f530b5792153",
-  "size_bytes": 36504433,
+  "version_name": "v6.18",
+  "version_code": 618,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.18.apk",
+  "sha256": "66e7363b22e71adbb1bb844ef78d6667bdd10191a72da21548aa146bb406fc42",
+  "size_bytes": 36508529,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.17.apk",
-  "notes_ar": "v6.17\n\n- سكن السلاح في شاشة التجهيز: أسود زي ما البندقية بتطلع، وذهبي وفرعوني بيتفتحوا باللعب والرقم تحت كل واحد بيقولك محتاج كام قتلة في ماتش واحد\n- البندقية في يدك بقت بتاخد السكن اللي مختاره، ومحفوظ مع تقدمك",
-  "notes_en": "v6.17\n\n- Weapon skins in the loadout: black is how the gun is issued, gold and Egyptian unlock through play and the number under each says how many kills in one match it asks for\n- The gun in your hands now carries the skin you picked, saved with your progress",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.18.apk",
+  "notes_ar": "v6.18\n\n- سكنين جداد للسلاح: صحراوي (بيتفتح عند 12 قتلة في ماتش) وبحري (عند 20)، مع الذهبي والفرعوني اللي كانوا موجودين\n- كل سكن ليه لونه على البندقية نفسها في إيدك، مش على الورق",
+  "notes_en": "v6.18\n\n- Two new weapon skins: Desert (unlocks at 12 kills in one match) and Navy (at 20), alongside the gold and Egyptian ones\n- Each skin carries its own colour on the gun in your hands, not on paper",
   "notes": {
-    "ar": "v6.17\n\n- سكن السلاح في شاشة التجهيز: أسود زي ما البندقية بتطلع، وذهبي وفرعوني بيتفتحوا باللعب والرقم تحت كل واحد بيقولك محتاج كام قتلة في ماتش واحد\n- البندقية في يدك بقت بتاخد السكن اللي مختاره، ومحفوظ مع تقدمك",
-    "en": "v6.17\n\n- Weapon skins in the loadout: black is how the gun is issued, gold and Egyptian unlock through play and the number under each says how many kills in one match it asks for\n- The gun in your hands now carries the skin you picked, saved with your progress"
+    "ar": "v6.18\n\n- سكنين جداد للسلاح: صحراوي (بيتفتح عند 12 قتلة في ماتش) وبحري (عند 20)، مع الذهبي والفرعوني اللي كانوا موجودين\n- كل سكن ليه لونه على البندقية نفسها في إيدك، مش على الورق",
+    "en": "v6.18\n\n- Two new weapon skins: Desert (unlocks at 12 kills in one match) and Navy (at 20), alongside the gold and Egyptian ones\n- Each skin carries its own colour on the gun in your hands, not on paper"
   }
 }
