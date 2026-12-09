@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.91",
-  "version_code": 591,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.91.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.91/ZeroHour-v5.91.apk",
-  "sha256": "09fce729879cf7a6fc8e47b486600114de6c4cc4346187d0d09f4474cf2a8cf3",
-  "size_bytes": 33740224,
-  "size": "33.7 MB",
-  "notes_ar": "تحديث 5.91\n\n• كل سلاح بقى فيه ستيل مستعمل في الحتت اللي بيتلمس فيها: فوهة الماسورة، ومدخل المخزن، ومقبض الترباس\n• السلاح مش مصقول بالتساوي، فيه حتة لامعة واحدة عند كل نقطة لمس",
-  "notes_en": "Update 5.91\n\n- Every weapon now carries worn steel at the points it is handled: the muzzle face, the magazine well lip and the bolt handle\n- The gun is not evenly polished: one bright note at each contact point",
+  "version_name": "v5.92",
+  "version_code": 592,
+  "notes_ar": "تحديث 5.92\n\n• الاستعمال على السلاح بقى باين من بعيد: ستيل فاتح عند نقطة المسك وآخر عند فوهة الماسورة\n• شلت نقط اللمس الزيادة، فضل نقطتين بس في كل سلاح",
+  "notes_en": "Update 5.92\n\n- The wear on each weapon now reads at hip range: bright bare steel where the hand sits and at the muzzle end\n- Removed the extra contact points; every weapon carries exactly two",
   "notes": {
-    "ar": "تحديث 5.91\n\n• كل سلاح بقى فيه ستيل مستعمل في الحتت اللي بيتلمس فيها: فوهة الماسورة، ومدخل المخزن، ومقبض الترباس\n• السلاح مش مصقول بالتساوي، فيه حتة لامعة واحدة عند كل نقطة لمس",
-    "en": "Update 5.91\n\n- Every weapon now carries worn steel at the points it is handled: the muzzle face, the magazine well lip and the bolt handle\n- The gun is not evenly polished: one bright note at each contact point"
-  }
+    "ar": "تحديث 5.92\n\n• الاستعمال على السلاح بقى باين من بعيد: ستيل فاتح عند نقطة المسك وآخر عند فوهة الماسورة\n• شلت نقط اللمس الزيادة، فضل نقطتين بس في كل سلاح",
+    "en": "Update 5.92\n\n- The wear on each weapon now reads at hip range: bright bare steel where the hand sits and at the muzzle end\n- Removed the extra contact points; every weapon carries exactly two"
+  },
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.92.apk",
+  "sha256": "bf3ba512d969bbc4f1275368c8dc6e17f9a83671783c15f94b23dc6709f1d64f",
+  "size_bytes": 33740224,
+  "size": "32.2 MB",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.92.apk"
 }
