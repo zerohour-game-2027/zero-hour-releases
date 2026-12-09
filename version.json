@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.59",
-  "version_code": 559,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.59.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.59/ZeroHour-v5.59.apk",
-  "sha256": "c4b851d2cd8d5c53f83e1acde3fa581c1113402065d6dc89e6c5e5edfb5bf703",
+  "version_name": "v5.60",
+  "version_code": 560,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.60.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.60/ZeroHour-v5.60.apk",
+  "sha256": "6e1633d5d39d75a080af25e940daf1d17cf9edc369348c3c1f3c68ec3f2fe51d",
   "size_bytes": 33649582,
   "size": "32.1 MB",
-  "notes_ar": "البوتات بقت تنزل في وضع الانحناء ورا الغطا. لما يكون واقف باين للخصم والقعدة هي اللي تخفيه، بينزل على ركبه: شكله بيتغير فعلاً (الوضع كان متبني على الهيكل لأن مفيش أنيميشن انحناء في الباك)، وحجمه اللي بيتضرب بقى بينزل معاه من 1.80 متر لـ 1.15، فالطلقات بتعدي من فوق دماغه بدل ما تضربه في جسم مش موجود. واللي بينزل بيمشي أبطأ، حوالي نص سرعته. وفي حاجة تانية: نقاط الظهور بقت بتتفحص على الفيزيا قبل ما حد يظهر فيها، وكانت 15 نقطة من 72 في الجيزة بتحط جسمك جوه حيطة، ودلوقتي مفيش ولا واحدة.",
-  "notes_en": "Bots now go down behind cover. When standing is what gives him away and crouching is what hides him, a bot takes a knee: the pose is built on the skeleton because the pack ships no crouch clip, and his hit volume drops with him from 1.80 m to 1.15 m, so shots pass over his head instead of hitting a body that is not there. A crouched man moves at about half pace. Also: spawn points are checked against the physics world before anyone is placed, because 15 of 72 spawn points on Giza put a body inside a wall, and now none do.",
+  "notes_ar": "البوت اللي بيتضرب بقى يكسر الخط بدل ما يفضل يمشي ناحية اللي بيضربه. لو مفيش غطا قريب يوصله، بياخد خطوة جانبية سريعة ويرجع شوية لورا لمدة ثانية تقريباً وبعدين يرجع يظبط نفسه، بدل ما يزحف على النار. في القياس: 9 و10 كسرات في الدقيقة على 11 بوت، وكل كسرة بتزقه جنب 0.5 لـ 5.7 متر وبتبعد بينه وبين اللي بيضربه 0.4 لـ 2.3 متر. وفي وضع الانحناء، ظهر البوت بقى مايل لقدام 15 درجة، فبقى شكله نازل ياخد غطا مش قاعد على الهوا.",
+  "notes_en": "A bot that has been shot now breaks the line instead of walking into the fire. When there is no cover within reach it takes a quick lateral step and gives ground for about a second, then re-forms. Measured: 9 and 10 breaks per minute across 11 bots, each one moving him 0.5 to 5.7 m sideways and opening 0.4 to 2.3 m of distance from the shooter. And in the crouch, the torso now leans forward 15 degrees, so he reads as a man going down behind cover instead of a man sitting on air.",
   "notes": {
-    "ar": "البوتات بقت تنزل في وضع الانحناء ورا الغطا. لما يكون واقف باين للخصم والقعدة هي اللي تخفيه، بينزل على ركبه: شكله بيتغير فعلاً (الوضع كان متبني على الهيكل لأن مفيش أنيميشن انحناء في الباك)، وحجمه اللي بيتضرب بقى بينزل معاه من 1.80 متر لـ 1.15، فالطلقات بتعدي من فوق دماغه بدل ما تضربه في جسم مش موجود. واللي بينزل بيمشي أبطأ، حوالي نص سرعته. وفي حاجة تانية: نقاط الظهور بقت بتتفحص على الفيزيا قبل ما حد يظهر فيها، وكانت 15 نقطة من 72 في الجيزة بتحط جسمك جوه حيطة، ودلوقتي مفيش ولا واحدة.",
-    "en": "Bots now go down behind cover. When standing is what gives him away and crouching is what hides him, a bot takes a knee: the pose is built on the skeleton because the pack ships no crouch clip, and his hit volume drops with him from 1.80 m to 1.15 m, so shots pass over his head instead of hitting a body that is not there. A crouched man moves at about half pace. Also: spawn points are checked against the physics world before anyone is placed, because 15 of 72 spawn points on Giza put a body inside a wall, and now none do."
+    "ar": "البوت اللي بيتضرب بقى يكسر الخط بدل ما يفضل يمشي ناحية اللي بيضربه. لو مفيش غطا قريب يوصله، بياخد خطوة جانبية سريعة ويرجع شوية لورا لمدة ثانية تقريباً وبعدين يرجع يظبط نفسه، بدل ما يزحف على النار. في القياس: 9 و10 كسرات في الدقيقة على 11 بوت، وكل كسرة بتزقه جنب 0.5 لـ 5.7 متر وبتبعد بينه وبين اللي بيضربه 0.4 لـ 2.3 متر. وفي وضع الانحناء، ظهر البوت بقى مايل لقدام 15 درجة، فبقى شكله نازل ياخد غطا مش قاعد على الهوا.",
+    "en": "A bot that has been shot now breaks the line instead of walking into the fire. When there is no cover within reach it takes a quick lateral step and gives ground for about a second, then re-forms. Measured: 9 and 10 breaks per minute across 11 bots, each one moving him 0.5 to 5.7 m sideways and opening 0.4 to 2.3 m of distance from the shooter. And in the crouch, the torso now leans forward 15 degrees, so he reads as a man going down behind cover instead of a man sitting on air."
   }
 }
