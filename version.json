@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.81",
-  "version_code": 581,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.81.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.81/ZeroHour-v5.81.apk",
-  "sha256": "eb9599d4005249ab99dd2f59347b50e0e0e29655fb486253e46ea82f149c6819",
-  "size_bytes": 33727936,
+  "version_name": "v5.82",
+  "version_code": 582,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.82.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.82/ZeroHour-v5.82.apk",
+  "sha256": "PENDING",
+  "size_bytes": 0,
   "size": "33.7 MB",
-  "notes_ar": "تحديث 5.81\n\n• نافذة التحديثات بقت ثابتة الحجم والنص بيسحل جواها\n• الرمل بقى أقل تشبّع في القريب\n• أعالي حوائط المباني بقت مكسّرة في وش السما\n• صناديق الغنيمة بقت أغمق ومش بتلمع",
-  "notes_en": "Update 5.81\n\n- The update card keeps its size and the notes scroll inside it\n- Near sand is a touch less saturated\n- Compound wall tops are broken against the sky\n- Loot crates are darker and no longer glow",
+  "notes_ar": "تحديث 5.82\n\n• نافذة التحديثات بقت بتتسحب بالإصبع فعلاً\n• الكارت مش بيتغير حجمه وقت السحب\n• علامة (اسحب لأسفل) بقت محجوزة مكانها",
+  "notes_en": "Update 5.82\n\n- The update notes now scroll with a finger drag\n- The card keeps its size while you drag\n- The scroll marker keeps its space",
   "notes": {
-    "ar": "تحديث 5.81\n\n• نافذة التحديثات بقت ثابتة الحجم والنص بيسحل جواها\n• الرمل بقى أقل تشبّع في القريب\n• أعالي حوائط المباني بقت مكسّرة في وش السما\n• صناديق الغنيمة بقت أغمق ومش بتلمع",
-    "en": "Update 5.81\n\n- The update card keeps its size and the notes scroll inside it\n- Near sand is a touch less saturated\n- Compound wall tops are broken against the sky\n- Loot crates are darker and no longer glow"
+    "ar": "تحديث 5.82\n\n• نافذة التحديثات بقت بتتسحب بالإصبع فعلاً\n• الكارت مش بيتغير حجمه وقت السحب\n• علامة (اسحب لأسفل) بقت محجوزة مكانها",
+    "en": "Update 5.82\n\n- The update notes now scroll with a finger drag\n- The card keeps its size while you drag\n- The scroll marker keeps its space"
   }
 }
