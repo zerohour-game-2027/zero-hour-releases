@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.58",
-  "version_code": 558,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.58.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.58/ZeroHour-v5.58.apk",
-  "sha256": "1562c45c377f016b2f5bfae5feae65d1f12c0174220c468dc54dd813d873d015",
-  "size_bytes": 33641026,
+  "version_name": "v5.59",
+  "version_code": 559,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.59.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.59/ZeroHour-v5.59.apk",
+  "sha256": "c4b851d2cd8d5c53f83e1acde3fa581c1113402065d6dc89e6c5e5edfb5bf703",
+  "size_bytes": 33649582,
   "size": "32.1 MB",
-  "notes_ar": "إصلاحات لماتش الباتل رويال. اللاعب بقى بيخرج من الماتش من أول موتة، مش مرتين: كان في مسار ضرر من المنطقة بيعدّ الموتة تاني كل فريم لو الصحة صفر، فكانت بتتحسب موتتين. وكل ماتش بيقول دلوقتي ليه خلص: موت، أو آخر واحد فاضل، أو الوقت خلص. والطيران: اللاعب وهو في الطيارة مش هدف ومش ممكن يموت قبل ما ينزل، فالماتش مش بيخلص قبل ما الهبوط يبدأ. زيادة على ده، كل بوت بقى بيتسجل عنه في اللوج مسافته من نقطة ظهوره وعدد الطلقات اللي ضربها، عشان نعرف مين بيتحرك ومين واقف.",
-  "notes_en": "Battle Royale fixes. A player is now out on his first death, not his second: a zone damage path was counting a death again on every frame once health was at zero, so one death was recorded as two. Every match now says why it ended: a kill, the last one standing, or the clock. And the plane: a player inside the aircraft is not a target and cannot die before the drop, so a match no longer ends before the drop begins. On top of that, every bot now logs how far it has travelled from its spawn and how many rounds it fired, so it is possible to tell which bots move and which stand still.",
+  "notes_ar": "البوتات بقت تنزل في وضع الانحناء ورا الغطا. لما يكون واقف باين للخصم والقعدة هي اللي تخفيه، بينزل على ركبه: شكله بيتغير فعلاً (الوضع كان متبني على الهيكل لأن مفيش أنيميشن انحناء في الباك)، وحجمه اللي بيتضرب بقى بينزل معاه من 1.80 متر لـ 1.15، فالطلقات بتعدي من فوق دماغه بدل ما تضربه في جسم مش موجود. واللي بينزل بيمشي أبطأ، حوالي نص سرعته. وفي حاجة تانية: نقاط الظهور بقت بتتفحص على الفيزيا قبل ما حد يظهر فيها، وكانت 15 نقطة من 72 في الجيزة بتحط جسمك جوه حيطة، ودلوقتي مفيش ولا واحدة.",
+  "notes_en": "Bots now go down behind cover. When standing is what gives him away and crouching is what hides him, a bot takes a knee: the pose is built on the skeleton because the pack ships no crouch clip, and his hit volume drops with him from 1.80 m to 1.15 m, so shots pass over his head instead of hitting a body that is not there. A crouched man moves at about half pace. Also: spawn points are checked against the physics world before anyone is placed, because 15 of 72 spawn points on Giza put a body inside a wall, and now none do.",
   "notes": {
-    "ar": "إصلاحات لماتش الباتل رويال. اللاعب بقى بيخرج من الماتش من أول موتة، مش مرتين: كان في مسار ضرر من المنطقة بيعدّ الموتة تاني كل فريم لو الصحة صفر، فكانت بتتحسب موتتين. وكل ماتش بيقول دلوقتي ليه خلص: موت، أو آخر واحد فاضل، أو الوقت خلص. والطيران: اللاعب وهو في الطيارة مش هدف ومش ممكن يموت قبل ما ينزل، فالماتش مش بيخلص قبل ما الهبوط يبدأ. زيادة على ده، كل بوت بقى بيتسجل عنه في اللوج مسافته من نقطة ظهوره وعدد الطلقات اللي ضربها، عشان نعرف مين بيتحرك ومين واقف.",
-    "en": "Battle Royale fixes. A player is now out on his first death, not his second: a zone damage path was counting a death again on every frame once health was at zero, so one death was recorded as two. Every match now says why it ended: a kill, the last one standing, or the clock. And the plane: a player inside the aircraft is not a target and cannot die before the drop, so a match no longer ends before the drop begins. On top of that, every bot now logs how far it has travelled from its spawn and how many rounds it fired, so it is possible to tell which bots move and which stand still."
+    "ar": "البوتات بقت تنزل في وضع الانحناء ورا الغطا. لما يكون واقف باين للخصم والقعدة هي اللي تخفيه، بينزل على ركبه: شكله بيتغير فعلاً (الوضع كان متبني على الهيكل لأن مفيش أنيميشن انحناء في الباك)، وحجمه اللي بيتضرب بقى بينزل معاه من 1.80 متر لـ 1.15، فالطلقات بتعدي من فوق دماغه بدل ما تضربه في جسم مش موجود. واللي بينزل بيمشي أبطأ، حوالي نص سرعته. وفي حاجة تانية: نقاط الظهور بقت بتتفحص على الفيزيا قبل ما حد يظهر فيها، وكانت 15 نقطة من 72 في الجيزة بتحط جسمك جوه حيطة، ودلوقتي مفيش ولا واحدة.",
+    "en": "Bots now go down behind cover. When standing is what gives him away and crouching is what hides him, a bot takes a knee: the pose is built on the skeleton because the pack ships no crouch clip, and his hit volume drops with him from 1.80 m to 1.15 m, so shots pass over his head instead of hitting a body that is not there. A crouched man moves at about half pace. Also: spawn points are checked against the physics world before anyone is placed, because 15 of 72 spawn points on Giza put a body inside a wall, and now none do."
   }
 }
