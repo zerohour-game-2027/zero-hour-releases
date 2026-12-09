@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.73",
-  "version_code": 573,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.73.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.73/ZeroHour-v5.73.apk",
-  "sha256": "a0355eee68c07879ef35f6b8a3adc63b1826ee52fec27fe18bb44b75a8083bea",
+  "version_name": "v5.74",
+  "version_code": 574,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.74.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.74/ZeroHour-v5.74.apk",
+  "sha256": "ad140fabf6af2201f9b5394dfc82dcf916f4c13a1e6b0dd5d67e97a9cca7be7e",
   "size_bytes": 33723840,
   "size": "33.7 MB",
-  "notes_ar": "برميل البندقية بقى له شكل مش عمود واحد: جزء تخين عند خروجه من اليد، وحلقة فاصلة، وبلوك الغاز، وجزء رفيع لحد الفوهة، وأنبوب غاز فوقه. تغيير صغير في اللعب، بس موجود.",
-  "notes_en": "The barrel has a profile now instead of one rod: a heavier section where it leaves the handguard, a step ring, the gas block, a thin run out to the muzzle device, and a gas tube above it. A small change at play distance, but it is there.",
+  "notes_ar": "المنظار بقى منظار فعلاً: عدسة قدام واسعة، وعين من ورا واسعة، وحلقتين تثبيت، ومقابض ضبط من فوق ومن الجنب. العدسة اللي قدام بقت أكبر، ودي الحاجة اللي بتتشاف من بعيد.",
+  "notes_en": "The optic is a scope now: a wider objective lens at the front, a flared eyepiece at the back, two mount rings, and elevation and windage turrets. The front ring is bigger, and that is the part you can actually see at play distance.",
   "notes": {
-    "ar": "برميل البندقية بقى له شكل مش عمود واحد: جزء تخين عند خروجه من اليد، وحلقة فاصلة، وبلوك الغاز، وجزء رفيع لحد الفوهة، وأنبوب غاز فوقه. تغيير صغير في اللعب، بس موجود.",
-    "en": "The barrel has a profile now instead of one rod: a heavier section where it leaves the handguard, a step ring, the gas block, a thin run out to the muzzle device, and a gas tube above it. A small change at play distance, but it is there."
+    "ar": "المنظار بقى منظار فعلاً: عدسة قدام واسعة، وعين من ورا واسعة، وحلقتين تثبيت، ومقابض ضبط من فوق ومن الجنب. العدسة اللي قدام بقت أكبر، ودي الحاجة اللي بتتشاف من بعيد.",
+    "en": "The optic is a scope now: a wider objective lens at the front, a flared eyepiece at the back, two mount rings, and elevation and windage turrets. The front ring is bigger, and that is the part you can actually see at play distance."
   }
 }
