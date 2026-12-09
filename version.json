@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.02",
-  "version_code": 602,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.02.apk",
-  "sha256": "a6ef40add85a1cd744801b1c59ab1f5fc2bcf4683357e3ea2fd4fb00ce591152",
+  "version_name": "v6.03",
+  "version_code": 603,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.03.apk",
+  "sha256": "0012ca093e99980d26ce81107cf66d068f0c21c4459492edad559da8d94ce649",
   "size_bytes": 33756608,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.02.apk",
-  "notes_ar": "تحديث 6.02\n\n• الأفق بقى تدرّج حقيقي من الرمل للسما بدل شريط باهت فاصل بينهم\n• السما بقت أغمق وأصفى، والضباب البعيد بقى بلون الرمل مش ليلكي",
-  "notes_en": "Update 6.02\n\n- The horizon is a real gradient from sand into sky instead of a pale band sitting between them\n- The sky reads deeper and the distance haze takes the sand's own colour instead of a lilac",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.03.apk",
+  "notes_ar": "تحديث 6.03\n\n• الصخور في الأرض المفتوحة بقت على أغمق درجة في سلم الحجر بدل ما تبان باهتة زي الطباشير\n• الصخور والأعمدة المكسورة اللي بين المناطق بطّلت تشيل أفتح قيمة في المشهد",
+  "notes_en": "Update 6.03\n\n- The rocks out in the open ground take the stone ladder's darkest rung instead of reading as pale as chalk\n- The rock fields and broken columns between the places stop carrying the brightest values in the scene",
   "notes": {
-    "ar": "تحديث 6.02\n\n• الأفق بقى تدرّج حقيقي من الرمل للسما بدل شريط باهت فاصل بينهم\n• السما بقت أغمق وأصفى، والضباب البعيد بقى بلون الرمل مش ليلكي",
-    "en": "Update 6.02\n\n- The horizon is a real gradient from sand into sky instead of a pale band sitting between them\n- The sky reads deeper and the distance haze takes the sand's own colour instead of a lilac"
+    "ar": "تحديث 6.03\n\n• الصخور في الأرض المفتوحة بقت على أغمق درجة في سلم الحجر بدل ما تبان باهتة زي الطباشير\n• الصخور والأعمدة المكسورة اللي بين المناطق بطّلت تشيل أفتح قيمة في المشهد",
+    "en": "Update 6.03\n\n- The rocks out in the open ground take the stone ladder's darkest rung instead of reading as pale as chalk\n- The rock fields and broken columns between the places stop carrying the brightest values in the scene"
   }
 }
