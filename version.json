@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.09",
-  "version_code": 609,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.09.apk",
-  "sha256": "8a69257b549192c80557111c226974b041ab5250ecdf9eb2cc541179f4343d66",
+  "version_name": "v6.10",
+  "version_code": 610,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.10.apk",
+  "sha256": "34c1613971bd7b3e117c0809778a31578f0611c40d4150a1d9366fcea63a6a7c",
   "size_bytes": 33764800,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.09.apk",
-  "notes_ar": "تحديث 6.09\n\n• معالجة لاحقة للكادر: أطراف الصورة بتغمق شوية والعين بتتشد للنص، فالمشهد بقى ليه عمق بدل ما يكون مسطح\n• بنفس الكادر: نص الصورة زي ما هو 149، والكورنر نزل من 149 لـ 98، والHUD مالوش دعوة",
-  "notes_en": "Update 6.09\n\n- Post pass on the arena picture: the edges of the frame fall away and the eye is pulled to the middle, so the scene reads with depth instead of flat\n- Measured in the same frame: the middle of the picture is unchanged at 149, the bottom corner went from 149 to 98, and the HUD is untouched",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.10.apk",
+  "notes_ar": "تحديث 6.10\n\n• شريط البوصلة وعدّاد الأحياء بقوا بنفس مادة المنيو: حبر دافي وخط ذهبي، بدل ما ياخدوا لون السما ويبانوا شريط كحلي من تصميم تاني\n• بنفس الكادر: العدّاد نزل من 37 لـ 21 والبوصلة من 40 لـ 22، ولسه مقروئين على السما والرمل\n• أزرار الكنترول الدائرية وزرار الإطلاق بقوا ماسكين قيمتهم على الرمل الفاتح",
+  "notes_en": "Update 6.10\n\n- The compass strip and the alive/kills counter are made of the same material as the menu now: warm ink with a gold hairline, instead of taking the sky's blue and reading as a navy band from another design\n- Measured in the same frame: the counter went from 37 to 21 and the compass strip from 40 to 22, both still legible over sky and sand\n- The round controls on the left and the fire button hold their value over bright sand instead of washing into it",
   "notes": {
-    "ar": "تحديث 6.09\n\n• معالجة لاحقة للكادر: أطراف الصورة بتغمق شوية والعين بتتشد للنص، فالمشهد بقى ليه عمق بدل ما يكون مسطح\n• بنفس الكادر: نص الصورة زي ما هو 149، والكورنر نزل من 149 لـ 98، والHUD مالوش دعوة",
-    "en": "Update 6.09\n\n- Post pass on the arena picture: the edges of the frame fall away and the eye is pulled to the middle, so the scene reads with depth instead of flat\n- Measured in the same frame: the middle of the picture is unchanged at 149, the bottom corner went from 149 to 98, and the HUD is untouched"
+    "ar": "تحديث 6.10\n\n• شريط البوصلة وعدّاد الأحياء بقوا بنفس مادة المنيو: حبر دافي وخط ذهبي، بدل ما ياخدوا لون السما ويبانوا شريط كحلي من تصميم تاني\n• بنفس الكادر: العدّاد نزل من 37 لـ 21 والبوصلة من 40 لـ 22، ولسه مقروئين على السما والرمل\n• أزرار الكنترول الدائرية وزرار الإطلاق بقوا ماسكين قيمتهم على الرمل الفاتح",
+    "en": "Update 6.10\n\n- The compass strip and the alive/kills counter are made of the same material as the menu now: warm ink with a gold hairline, instead of taking the sky's blue and reading as a navy band from another design\n- Measured in the same frame: the counter went from 37 to 21 and the compass strip from 40 to 22, both still legible over sky and sand\n- The round controls on the left and the fire button hold their value over bright sand instead of washing into it"
   }
 }
