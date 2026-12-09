@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.06",
-  "version_code": 606,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.06.apk",
-  "sha256": "3a4118232ce4d995369ebeafaaf620e09388397887f4989c3c2f891d88b8966e",
-  "size_bytes": 33760704,
+  "version_name": "v6.07",
+  "version_code": 607,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.07.apk",
+  "sha256": "f5dd9b0cbd81c90a831d5d731489e7e42d2bca3ebd198808acf3412376b7b2fc",
+  "size_bytes": 33764800,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.06.apk",
-  "notes_ar": "تحديث 6.06\n\n• اللوبي بقى مكان جوه اللعبة: الأهرامات التلاتة في الأفق، مصطبة مدرّجة، عمودين وراهم نخلة، صخر وخط أكياس رمل، بدل جندي واقف على أرض فاضية\n• سما اللوبي بقت بنفس أفق الأرينا الدافي، والأرض بتمتد للأفق بدل ما تقف 30 متر وراه",
-  "notes_en": "Update 6.06\n\n- The lobby is a place in the game now: the three pyramids on the skyline, a stepped mastaba, two columns with a palm behind them, rock and a sandbag line, instead of a soldier standing on an empty plain\n- The lobby sky takes the same warm horizon the arena uses, and the ground runs out to the skyline instead of ending 30 m behind him",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.07.apk",
+  "notes_ar": "تحديث 6.07\n\n• كل أزرار ولوحات المنيو بقت على نظام واحد: حبر غامق دافي، إطار ذهبي، نص رملي، ولون واحد للأزرار اللي بتتداس\n• كارت أريا الأزرق اتشال، وبقى بنفس مادة باقي الشاشة، وصور الخرايط لسه واضحة جواه",
+  "notes_en": "Update 6.07\n\n- Every menu surface now draws from one kit: warm ink, a gold rim, sand text, and a single accent for anything you press\n- The blue painted arena card is gone; the card is the same material as the rest of the screen, with the map thumbnails still readable inside it",
   "notes": {
-    "ar": "تحديث 6.06\n\n• اللوبي بقى مكان جوه اللعبة: الأهرامات التلاتة في الأفق، مصطبة مدرّجة، عمودين وراهم نخلة، صخر وخط أكياس رمل، بدل جندي واقف على أرض فاضية\n• سما اللوبي بقت بنفس أفق الأرينا الدافي، والأرض بتمتد للأفق بدل ما تقف 30 متر وراه",
-    "en": "Update 6.06\n\n- The lobby is a place in the game now: the three pyramids on the skyline, a stepped mastaba, two columns with a palm behind them, rock and a sandbag line, instead of a soldier standing on an empty plain\n- The lobby sky takes the same warm horizon the arena uses, and the ground runs out to the skyline instead of ending 30 m behind him"
+    "ar": "تحديث 6.07\n\n• كل أزرار ولوحات المنيو بقت على نظام واحد: حبر غامق دافي، إطار ذهبي، نص رملي، ولون واحد للأزرار اللي بتتداس\n• كارت أريا الأزرق اتشال، وبقى بنفس مادة باقي الشاشة، وصور الخرايط لسه واضحة جواه",
+    "en": "Update 6.07\n\n- Every menu surface now draws from one kit: warm ink, a gold rim, sand text, and a single accent for anything you press\n- The blue painted arena card is gone; the card is the same material as the rest of the screen, with the map thumbnails still readable inside it"
   }
 }
