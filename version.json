@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.84",
-  "version_code": 584,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.84.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.84/ZeroHour-v5.84.apk",
-  "sha256": "a77534efe9a211ba9880b4b03461fdf971a37ba372fdf9ae802a5ffdb6b01964",
+  "version_name": "v5.85",
+  "version_code": 585,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.85.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.85/ZeroHour-v5.85.apk",
+  "sha256": "658be6a18aa0d1caf4e04f1434d466bb1f6d3d6b49a8a2227985a1198f4bac52",
   "size_bytes": 33732032,
   "size": "33.7 MB",
-  "notes_ar": "تحديث 5.84\n\n• كل الأسلحة بقت سودا من أول اللعبة، زي ما طلبت\n• السواد مش لون واحد: الريسيفر لمّاع، الحاضن مطفي، الأخمص والمخزن درجات تانية\n• معدن مخدوش لامع على فوهة السلاح وفتحة الخرطوش وحرف فتحة المخزن، يعني مكان إيدك\n• الدهان الذهبي والفيروزي بقى سكن أسطوري منفصل، مش اللون الأساسي، ومفيش تركواز في السلاح الافتراضي",
-  "notes_en": "Update 5.84\n\n- Every weapon is black from the first match, as asked\n- Not one flat black: the receiver is glossier, the handguard duller, the stock and magazine their own values\n- Worn bright metal on the muzzle, the ejection port lip and the magazine well lip, where a hand or a bolt touches\n- The gold and turquoise finish is now a separate legendary skin, not the base colour, and the default weapon carries no turquoise",
+  "notes_ar": "تحديث 5.85\n\n• كتلة الأخمص والمخزن والقبضة اتفصلوا في السلاح الأسود: كل جزء بقى له لمعة مختلفة، فالشمس بترسم خط مختلف على كل واحد\n• المخزن بقى مطفي والأخمص لامع، فبقوا بيتقروا كتلتين مش كتلة واحدة",
+  "notes_en": "Update 5.85\n\n- The stock, magazine and grip now separate on the black weapon: each has its own gloss, so the sun draws a different highlight on each one\n- The magazine is matte and the stock is glossy, so they read as two masses instead of one",
   "notes": {
-    "ar": "تحديث 5.84\n\n• كل الأسلحة بقت سودا من أول اللعبة، زي ما طلبت\n• السواد مش لون واحد: الريسيفر لمّاع، الحاضن مطفي، الأخمص والمخزن درجات تانية\n• معدن مخدوش لامع على فوهة السلاح وفتحة الخرطوش وحرف فتحة المخزن، يعني مكان إيدك\n• الدهان الذهبي والفيروزي بقى سكن أسطوري منفصل، مش اللون الأساسي، ومفيش تركواز في السلاح الافتراضي",
-    "en": "Update 5.84\n\n- Every weapon is black from the first match, as asked\n- Not one flat black: the receiver is glossier, the handguard duller, the stock and magazine their own values\n- Worn bright metal on the muzzle, the ejection port lip and the magazine well lip, where a hand or a bolt touches\n- The gold and turquoise finish is now a separate legendary skin, not the base colour, and the default weapon carries no turquoise"
+    "ar": "تحديث 5.85\n\n• كتلة الأخمص والمخزن والقبضة اتفصلوا في السلاح الأسود: كل جزء بقى له لمعة مختلفة، فالشمس بترسم خط مختلف على كل واحد\n• المخزن بقى مطفي والأخمص لامع، فبقوا بيتقروا كتلتين مش كتلة واحدة",
+    "en": "Update 5.85\n\n- The stock, magazine and grip now separate on the black weapon: each has its own gloss, so the sun draws a different highlight on each one\n- The magazine is matte and the stock is glossy, so they read as two masses instead of one"
   }
 }
