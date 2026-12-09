@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.88",
-  "version_code": 588,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.88.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.88/ZeroHour-v5.88.apk",
-  "sha256": "679b7c9b1a9d07a642601856fa989c964d9f64eb57e3abbde52f94909c2ec67f",
-  "size_bytes": 33732032,
+  "version_name": "v5.89",
+  "version_code": 589,
+  "notes_ar": "تحديث 5.89\n\n• اسم السلاح اللي في إيدك بقى جنب عدّاده الكبير على الشمال، ومكانش تحت لوحة السلاح التاني\n• كلمة \"لاعب\" الافتراضية مش بتظهر تحت أزرار القائمة لو مفيش اسم متسجل\n• إصلاح داخلي: الواجهة بقت تتبني مرة واحدة، ومكانش بيفضل نسخة قديمة منها شغالة تحتها",
+  "notes_en": "Update 5.89\n\n- The name of the weapon in your hands now sits with its own big ammo readout on the left, instead of under the other weapon's plate\n- The default word \"player\" is no longer drawn under the menu row when no name is saved\n- Internal fix: the HUD is built once per match, so an older copy can no longer keep drawing underneath it",
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.89.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.89/ZeroHour-v5.89.apk",
+  "sha256": "9fcd6252e8cb0e710b05d5ede267c05dfcec5010fc6629b9bfebd515880f87e7",
+  "size_bytes": 33736128,
   "size": "33.7 MB",
-  "notes_ar": "تحديث 5.88\n\n• اسم المنطقة بقى بيظهر ثواني أول ما تدخل المكان وبعدين بيختفي، مش قاعد على الشاشة طول الوقت\n• رتبتك طلعت من وسط الشاشة العلوي، وبقى فيه اسمك بس تحت أزرار القائمة\n• وقت المباراة بقى جوّه شريط البوصلة في أوله، ومكانش بيتكتب فوق تحذير المنطقة\n• شلت لوحة السلاح اللي في إيدك من تحت، لأن عدادها كان مكرر مع العداد الكبير",
-  "notes_en": "Update 5.88\n\n- The place name now shows for a few seconds when you enter an area and then fades, instead of sitting on screen\n- Your rank left the top centre; only your name stays, under the menu row\n- The match clock sits at the start of the compass strip instead of printing over the zone warning\n- The plate for the weapon in your hands is gone, because its count was already in the big readout",
   "notes": {
-    "ar": "تحديث 5.88\n\n• اسم المنطقة بقى بيظهر ثواني أول ما تدخل المكان وبعدين بيختفي، مش قاعد على الشاشة طول الوقت\n• رتبتك طلعت من وسط الشاشة العلوي، وبقى فيه اسمك بس تحت أزرار القائمة\n• وقت المباراة بقى جوّه شريط البوصلة في أوله، ومكانش بيتكتب فوق تحذير المنطقة\n• شلت لوحة السلاح اللي في إيدك من تحت، لأن عدادها كان مكرر مع العداد الكبير",
-    "en": "Update 5.88\n\n- The place name now shows for a few seconds when you enter an area and then fades, instead of sitting on screen\n- Your rank left the top centre; only your name stays, under the menu row\n- The match clock sits at the start of the compass strip instead of printing over the zone warning\n- The plate for the weapon in your hands is gone, because its count was already in the big readout"
+    "ar": "تحديث 5.89\n\n• اسم السلاح اللي في إيدك بقى جنب عدّاده الكبير على الشمال، ومكانش تحت لوحة السلاح التاني\n• كلمة \"لاعب\" الافتراضية مش بتظهر تحت أزرار القائمة لو مفيش اسم متسجل\n• إصلاح داخلي: الواجهة بقت تتبني مرة واحدة، ومكانش بيفضل نسخة قديمة منها شغالة تحتها",
+    "en": "Update 5.89\n\n- The name of the weapon in your hands now sits with its own big ammo readout on the left, instead of under the other weapon's plate\n- The default word \"player\" is no longer drawn under the menu row when no name is saved\n- Internal fix: the HUD is built once per match, so an older copy can no longer keep drawing underneath it"
   }
 }
