@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.80",
-  "version_code": 580,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.80.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.80/ZeroHour-v5.80.apk",
-  "sha256": "310c68025ffeea7f5f078587cf16290de6c20905e7d2f740f33f80f389bc22ee",
-  "size_bytes": 33723840,
+  "version_name": "v5.81",
+  "version_code": 581,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.81.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.81/ZeroHour-v5.81.apk",
+  "sha256": "PENDING",
+  "size_bytes": 0,
   "size": "33.7 MB",
-  "notes_ar": "لقيت اللي كان بيرسم الصناديق الفاتحة: سواتر الميدان (أكياس الرمل) كانت بتعمل مادّتها بنفسها، وكانت أفتح حاجة في الكادر — أفتح من السما نفسها. نزلت على سلّم القيم تحت الرمل، فبقى مفيش حاجة في الدنيا أفتح من السما.",
-  "notes_en": "Found the builder behind the pale slabs: the sandbag cover lines make their own material and were the brightest thing in the frame, brighter than the sky itself. They sit on the value ladder under the sand now, so nothing in the world is brighter than the sky.",
+  "notes_ar": "تحديث 5.81\n\n• نافذة التحديثات بقت ثابتة الحجم والنص بيسحل جواها\n• الرمل بقى أقل تشبّع في القريب\n• أعالي حوائط المباني بقت مكسّرة في وش السما\n• صناديق الغنيمة بقت أغمق ومش بتلمع",
+  "notes_en": "Update 5.81\n\n- The update card keeps its size and the notes scroll inside it\n- Near sand is a touch less saturated\n- Compound wall tops are broken against the sky\n- Loot crates are darker and no longer glow",
   "notes": {
-    "ar": "لقيت اللي كان بيرسم الصناديق الفاتحة: سواتر الميدان (أكياس الرمل) كانت بتعمل مادّتها بنفسها، وكانت أفتح حاجة في الكادر — أفتح من السما نفسها. نزلت على سلّم القيم تحت الرمل، فبقى مفيش حاجة في الدنيا أفتح من السما.",
-    "en": "Found the builder behind the pale slabs: the sandbag cover lines make their own material and were the brightest thing in the frame, brighter than the sky itself. They sit on the value ladder under the sand now, so nothing in the world is brighter than the sky."
+    "ar": "تحديث 5.81\n\n• نافذة التحديثات بقت ثابتة الحجم والنص بيسحل جواها\n• الرمل بقى أقل تشبّع في القريب\n• أعالي حوائط المباني بقت مكسّرة في وش السما\n• صناديق الغنيمة بقت أغمق ومش بتلمع",
+    "en": "Update 5.81\n\n- The update card keeps its size and the notes scroll inside it\n- Near sand is a touch less saturated\n- Compound wall tops are broken against the sky\n- Loot crates are darker and no longer glow"
   }
 }
