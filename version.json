@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.64",
-  "version_code": 564,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.64.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.64/ZeroHour-v5.64.apk",
-  "sha256": "741b0bf92566123480a3d23e815e3d7e591a3c6838ec89137fe931b3ac74b80e",
-  "size_bytes": 33695087,
+  "version_name": "v5.65",
+  "version_code": 565,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.65.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.65/ZeroHour-v5.65.apk",
+  "sha256": "07887977d80d0b645228c4d5224e06198edd94611b90bd5a48f1d5a5cb2c8980",
+  "size_bytes": 33715648,
   "size": "33.7 MB",
-  "notes_ar": "الظل بقى ظل مش خرم في الأرض. الغطا القريب كان وشّه الأسود بيبان كحيطة سودة وتحته ظل أسود قاطع، ودلوقتي الوش بقى له لون وشكل والظل بقى فيه نور. القياس: وش الصندوق اللي كان 29.9 بقى 58.2، والرمل اللي في الشمس فضل زي ما هو 106 لـ 100.5، فالظل بقى حوالي نص اللي في الشمس بدل ربعه. وحواف الظل بقت أنعم، والدواير السودة اللي تحت العساكر البعيدين بقت أخف.",
-  "notes_en": "Shade reads as shade now, not as a hole in the ground. A close piece of cover used to have a black front face and a razor-cut black shadow under it; now the front has colour and form and the shadow has light in it. Measured: the box front went from 29.9 to 58.2 while sunlit sand held at 106 to 100.5, so shade sits at about half of lit instead of a quarter. Shadow edges are softer, and the flat discs under distant soldiers are lighter.",
+  "notes_ar": "البندقية بقت في إيدين حد فعلاً. الإيدين والذراعين اتبنوا من جديد: كف بيمسك الحاضن، وكف على المقبض، ورسغ وكُمّ في الاتنين، ومفيش قطع معلّقة في البندقية. وحجمها في الشاشة اتظبط: بقت تاخد حوالي خُمس عرض الشاشة بدل تسعة في المية، ومايلة لجوه شوية عشان تشوف جنب جسم البندقية والسبطانة لسه رايحة على التلت الأوسط. والتصويب بقى نقطة حمرا جوه دايرة على المنظار، كل عنصر منها بحرف أسود عشان يبان على الرمل، والمنظار في نص الشاشة بالظبط. التصميمات التلاتة (الدهبي والمستعمل والمصري) لسه بتتحكم ومش في البيلد ده.",
+  "notes_en": "The rifle is held by hands now. The hands and arms were rebuilt: a palm gripping the handguard, a hand on the grip, a wrist and a cuff on both, and no floating pieces. Its size in frame is set too: it takes about a fifth of the screen width instead of nine percent, canted inward so you see the receiver's flank with the muzzle still running at the centre third. Aiming gives a red dot inside a ring on the optic, every element edged in black so it reads against the sand, with the optic dead centre. The three skin treatments (gold, worn, Egyptian) are still being judged and are not in this build.",
   "notes": {
-    "ar": "الظل بقى ظل مش خرم في الأرض. الغطا القريب كان وشّه الأسود بيبان كحيطة سودة وتحته ظل أسود قاطع، ودلوقتي الوش بقى له لون وشكل والظل بقى فيه نور. القياس: وش الصندوق اللي كان 29.9 بقى 58.2، والرمل اللي في الشمس فضل زي ما هو 106 لـ 100.5، فالظل بقى حوالي نص اللي في الشمس بدل ربعه. وحواف الظل بقت أنعم، والدواير السودة اللي تحت العساكر البعيدين بقت أخف.",
-    "en": "Shade reads as shade now, not as a hole in the ground. A close piece of cover used to have a black front face and a razor-cut black shadow under it; now the front has colour and form and the shadow has light in it. Measured: the box front went from 29.9 to 58.2 while sunlit sand held at 106 to 100.5, so shade sits at about half of lit instead of a quarter. Shadow edges are softer, and the flat discs under distant soldiers are lighter."
+    "ar": "البندقية بقت في إيدين حد فعلاً. الإيدين والذراعين اتبنوا من جديد: كف بيمسك الحاضن، وكف على المقبض، ورسغ وكُمّ في الاتنين، ومفيش قطع معلّقة في البندقية. وحجمها في الشاشة اتظبط: بقت تاخد حوالي خُمس عرض الشاشة بدل تسعة في المية، ومايلة لجوه شوية عشان تشوف جنب جسم البندقية والسبطانة لسه رايحة على التلت الأوسط. والتصويب بقى نقطة حمرا جوه دايرة على المنظار، كل عنصر منها بحرف أسود عشان يبان على الرمل، والمنظار في نص الشاشة بالظبط. التصميمات التلاتة (الدهبي والمستعمل والمصري) لسه بتتحكم ومش في البيلد ده.",
+    "en": "The rifle is held by hands now. The hands and arms were rebuilt: a palm gripping the handguard, a hand on the grip, a wrist and a cuff on both, and no floating pieces. Its size in frame is set too: it takes about a fifth of the screen width instead of nine percent, canted inward so you see the receiver's flank with the muzzle still running at the centre third. Aiming gives a red dot inside a ring on the optic, every element edged in black so it reads against the sand, with the optic dead centre. The three skin treatments (gold, worn, Egyptian) are still being judged and are not in this build."
   }
 }
