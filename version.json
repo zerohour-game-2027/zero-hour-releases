@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.75",
-  "version_code": 575,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.75.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.75/ZeroHour-v5.75.apk",
-  "sha256": "559c9695ab77733120c8c0ddb19917046b9af401856331f1234ef76e1a552e2b",
+  "version_name": "v5.76",
+  "version_code": 576,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.76.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.76/ZeroHour-v5.76.apk",
+  "sha256": "5c3df9ff681e653a0d86b8edb710030f8e224596bc3241b44d3afe111b906ba3",
   "size_bytes": 33723840,
   "size": "33.7 MB",
-  "notes_ar": "الدهبي بقى علامة على السلاح مش لون السلاح. الأخشاب بقت سودا وفيها شريط دهبي رفيع على طول ضهرها وحتتين رفيعين على الجناب، والمخزن بقى فيه صفيحة دهبي على جنبه. الدهبي بقى أقل وحوالين نص الشاشة، فعينك بترجع على مكان التصويب.",
-  "notes_en": "The gold is a mark on the weapon now, not the weapon's colour. The stock is black with a thin gold band along its top and two thin inlays on its flanks, and the magazine carries a gold plate. There is less gold and it sits nearer the centre, so the eye comes back to where you aim.",
+  "notes_ar": "الدهبي على المخزن بقى قطعة واحدة متصلة بدل شرايط، والشرايط الرفيعة اللي كانت على الأخشاب اتشالت، وفضل الشريط اللي على ضهر الأخشاب. والدهبي رجع جوّه حدود السلاح تاني.",
+  "notes_en": "The gold on the magazine is one continuous panel now instead of strips, the thin inlays on the stock are gone, and the band along the top of the stock stays. The gold sits inside the weapon's outline again.",
   "notes": {
-    "ar": "الدهبي بقى علامة على السلاح مش لون السلاح. الأخشاب بقت سودا وفيها شريط دهبي رفيع على طول ضهرها وحتتين رفيعين على الجناب، والمخزن بقى فيه صفيحة دهبي على جنبه. الدهبي بقى أقل وحوالين نص الشاشة، فعينك بترجع على مكان التصويب.",
-    "en": "The gold is a mark on the weapon now, not the weapon's colour. The stock is black with a thin gold band along its top and two thin inlays on its flanks, and the magazine carries a gold plate. There is less gold and it sits nearer the centre, so the eye comes back to where you aim."
+    "ar": "الدهبي على المخزن بقى قطعة واحدة متصلة بدل شرايط، والشرايط الرفيعة اللي كانت على الأخشاب اتشالت، وفضل الشريط اللي على ضهر الأخشاب. والدهبي رجع جوّه حدود السلاح تاني.",
+    "en": "The gold on the magazine is one continuous panel now instead of strips, the thin inlays on the stock are gone, and the band along the top of the stock stays. The gold sits inside the weapon's outline again."
   }
 }
