@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.92",
-  "version_code": 592,
-  "notes_ar": "تحديث 5.92\n\n• الاستعمال على السلاح بقى باين من بعيد: ستيل فاتح عند نقطة المسك وآخر عند فوهة الماسورة\n• شلت نقط اللمس الزيادة، فضل نقطتين بس في كل سلاح",
-  "notes_en": "Update 5.92\n\n- The wear on each weapon now reads at hip range: bright bare steel where the hand sits and at the muzzle end\n- Removed the extra contact points; every weapon carries exactly two",
+  "version_name": "v5.93",
+  "version_code": 593,
+  "notes_ar": "تحديث 5.93\n\n• الأثر على المقبض بقى متدرج: فاتح في النص وبيخفت على الأطراف، زي الاستعمال الحقيقي مش بقعة محددة\n• فوهة الماسورة بقت أهدى من الحيطة اللي وراها، فبتتقري استعمال مش لمعة",
+  "notes_en": "Update 5.93\n\n- The wear on the grip fades from the middle out, the way a handled surface wears, instead of stopping at a hard edge\n- The muzzle band now sits just under the lit wall behind it, so it reads as wear and not as a highlight",
   "notes": {
-    "ar": "تحديث 5.92\n\n• الاستعمال على السلاح بقى باين من بعيد: ستيل فاتح عند نقطة المسك وآخر عند فوهة الماسورة\n• شلت نقط اللمس الزيادة، فضل نقطتين بس في كل سلاح",
-    "en": "Update 5.92\n\n- The wear on each weapon now reads at hip range: bright bare steel where the hand sits and at the muzzle end\n- Removed the extra contact points; every weapon carries exactly two"
+    "ar": "تحديث 5.93\n\n• الأثر على المقبض بقى متدرج: فاتح في النص وبيخفت على الأطراف، زي الاستعمال الحقيقي مش بقعة محددة\n• فوهة الماسورة بقت أهدى من الحيطة اللي وراها، فبتتقري استعمال مش لمعة",
+    "en": "Update 5.93\n\n- The wear on the grip fades from the middle out, the way a handled surface wears, instead of stopping at a hard edge\n- The muzzle band now sits just under the lit wall behind it, so it reads as wear and not as a highlight"
   },
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.92.apk",
-  "sha256": "bf3ba512d969bbc4f1275368c8dc6e17f9a83671783c15f94b23dc6709f1d64f",
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.93.apk",
+  "sha256": "b62c1d9cea0d3f08809d9092c847b7452438e6affbbcad69d07763195ea3f30f",
   "size_bytes": 33740224,
   "size": "32.2 MB",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.92/ZeroHour-v5.92.apk"
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.93.apk"
 }
