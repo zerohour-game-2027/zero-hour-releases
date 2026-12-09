@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.53",
-  "version_code": 553,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.53.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.53/ZeroHour-v5.53.apk",
-  "sha256": "b24a2c966c9084cef5a8c87f01bb211cf0f7a791a741189981dd2e51859d71b9",
-  "size_bytes": 33620546,
+  "version_name": "v5.54",
+  "version_code": 554,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.54.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.54/ZeroHour-v5.54.apk",
+  "sha256": "d9804d7d388fe7b9897aeb24054aa31ff6464cbfbe45035272a51ecd8cb418e3",
+  "size_bytes": 33624642,
   "size": "32.1 MB",
-  "notes_ar": "تلات تغييرات. أولاً البوتات بقت تسمع ضرب النار بتاعك: قبل كده مكانوش بيسمعوا غير ضرب بعض، فطلقاتك كانت بتعدي من غير رد فعل. دلوقتي كل طلقة بتاعتك بتدخل قايمة الأصوات، وأي بوت مش شايف حد بيمشي ناحية آخر طلقة سمعها في حدود 160 متر. ثانياً كاتم الصوت بقى موجود كاختيار تاني في نفس مكان الكومبنسيتور: بيقلل مسافة سماع الطلقة لـ 34% (حوالي 54 متر) وصوت الطلقة بيطلع مكتوم، وفي المقابل بيقلل الارتداد أقل من الكومبنسيتور (0.90 مقابل 0.70)، ومينفعش تركب الاتنين على نفس السلاح. ثالثاً في شنطة القطع، الصف في العربي بقى يبدأ من اليمين تحت العنوان بدل ما كان ملزوق في أقصى الشمال.",
-  "notes_en": "Three changes. First, bots now hear your gunfire: before this they only ever heard each other, so your shots went unanswered. Every shot you fire enters the heard list, and a bot with nothing in sight walks toward the newest shot it heard within 160 m. Second, the suppressor is now a real second choice in the same slot as the compensator: it cuts how far the shot carries to 34% (about 54 m) and the shot sounds muffled, but it cuts recoil less than the compensator (0.90 against 0.70), and the two cannot both be fitted to one gun. Third, in the parts bag the Arabic row now starts at the right under the header instead of sitting at the far left.",
+  "notes_ar": "البوتات بقت تسمع ضرب النار في الماتشات الجماعية كمان، مش في الباتل رويال بس: نفس قايمة الأصوات اللي اتعملت في الإصدار اللي فات، وأي بوت مش شايف عدو قدامه بيمشي ناحية آخر طلقة سمعها في حدود المسافة المسموعة. البوت اللي شايف عدو بيفضل يطارده، لأن اللي قدامك أهم من صوت في ضهرك. الكاتم بيقلل مسافة السماع زي ما هو في كل الأوضاع.",
+  "notes_en": "Bots now hear gunfire in team matches too, not only in Battle Royale: the same heard list built in the last version, and any bot with no enemy in sight walks toward the newest shot it heard within its hearing range. A bot that can see an enemy keeps hunting that enemy, because what is in front of it matters more than a sound behind it. The suppressor cuts the heard range in every mode, as before.",
   "notes": {
-    "ar": "تلات تغييرات. أولاً البوتات بقت تسمع ضرب النار بتاعك: قبل كده مكانوش بيسمعوا غير ضرب بعض، فطلقاتك كانت بتعدي من غير رد فعل. دلوقتي كل طلقة بتاعتك بتدخل قايمة الأصوات، وأي بوت مش شايف حد بيمشي ناحية آخر طلقة سمعها في حدود 160 متر. ثانياً كاتم الصوت بقى موجود كاختيار تاني في نفس مكان الكومبنسيتور: بيقلل مسافة سماع الطلقة لـ 34% (حوالي 54 متر) وصوت الطلقة بيطلع مكتوم، وفي المقابل بيقلل الارتداد أقل من الكومبنسيتور (0.90 مقابل 0.70)، ومينفعش تركب الاتنين على نفس السلاح. ثالثاً في شنطة القطع، الصف في العربي بقى يبدأ من اليمين تحت العنوان بدل ما كان ملزوق في أقصى الشمال.",
-    "en": "Three changes. First, bots now hear your gunfire: before this they only ever heard each other, so your shots went unanswered. Every shot you fire enters the heard list, and a bot with nothing in sight walks toward the newest shot it heard within 160 m. Second, the suppressor is now a real second choice in the same slot as the compensator: it cuts how far the shot carries to 34% (about 54 m) and the shot sounds muffled, but it cuts recoil less than the compensator (0.90 against 0.70), and the two cannot both be fitted to one gun. Third, in the parts bag the Arabic row now starts at the right under the header instead of sitting at the far left."
+    "ar": "البوتات بقت تسمع ضرب النار في الماتشات الجماعية كمان، مش في الباتل رويال بس: نفس قايمة الأصوات اللي اتعملت في الإصدار اللي فات، وأي بوت مش شايف عدو قدامه بيمشي ناحية آخر طلقة سمعها في حدود المسافة المسموعة. البوت اللي شايف عدو بيفضل يطارده، لأن اللي قدامك أهم من صوت في ضهرك. الكاتم بيقلل مسافة السماع زي ما هو في كل الأوضاع.",
+    "en": "Bots now hear gunfire in team matches too, not only in Battle Royale: the same heard list built in the last version, and any bot with no enemy in sight walks toward the newest shot it heard within its hearing range. A bot that can see an enemy keeps hunting that enemy, because what is in front of it matters more than a sound behind it. The suppressor cuts the heard range in every mode, as before."
   }
 }
