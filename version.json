@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.08",
-  "version_code": 608,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.08.apk",
-  "sha256": "9eca4bc51d48f6a1de427e6b95a1ea573df5554cc4108ee6aabe285cc1bde342",
+  "version_name": "v6.09",
+  "version_code": 609,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.09.apk",
+  "sha256": "8a69257b549192c80557111c226974b041ab5250ecdf9eb2cc541179f4343d66",
   "size_bytes": 33764800,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.08.apk",
-  "notes_ar": "تحديث 6.08\n\n• شاشة البداية بقت من مادة اللعبة: حبر غامق فوق ورملي دافي تحت، والشعار الذهبي واسم ساعة الصفر تحته\n• شريط التحميل الذهبي بقى ظاهر وبيمتلي، كان موجود قبل كده بس متزحلق بره مساره\n• رقم الإصدار في كورنر أول شاشة",
-  "notes_en": "Update 6.08\n\n- The opening screen is made of the game's own material now: deep ink above running to warm sand below, with the gold title and the Arabic name under it\n- The gold loading line actually shows and fills - it was there before but positioned off its track, so the splash had no visible progress\n- The build number sits in the corner of the first screen",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.09.apk",
+  "notes_ar": "تحديث 6.09\n\n• معالجة لاحقة للكادر: أطراف الصورة بتغمق شوية والعين بتتشد للنص، فالمشهد بقى ليه عمق بدل ما يكون مسطح\n• بنفس الكادر: نص الصورة زي ما هو 149، والكورنر نزل من 149 لـ 98، والHUD مالوش دعوة",
+  "notes_en": "Update 6.09\n\n- Post pass on the arena picture: the edges of the frame fall away and the eye is pulled to the middle, so the scene reads with depth instead of flat\n- Measured in the same frame: the middle of the picture is unchanged at 149, the bottom corner went from 149 to 98, and the HUD is untouched",
   "notes": {
-    "ar": "تحديث 6.08\n\n• شاشة البداية بقت من مادة اللعبة: حبر غامق فوق ورملي دافي تحت، والشعار الذهبي واسم ساعة الصفر تحته\n• شريط التحميل الذهبي بقى ظاهر وبيمتلي، كان موجود قبل كده بس متزحلق بره مساره\n• رقم الإصدار في كورنر أول شاشة",
-    "en": "Update 6.08\n\n- The opening screen is made of the game's own material now: deep ink above running to warm sand below, with the gold title and the Arabic name under it\n- The gold loading line actually shows and fills - it was there before but positioned off its track, so the splash had no visible progress\n- The build number sits in the corner of the first screen"
+    "ar": "تحديث 6.09\n\n• معالجة لاحقة للكادر: أطراف الصورة بتغمق شوية والعين بتتشد للنص، فالمشهد بقى ليه عمق بدل ما يكون مسطح\n• بنفس الكادر: نص الصورة زي ما هو 149، والكورنر نزل من 149 لـ 98، والHUD مالوش دعوة",
+    "en": "Update 6.09\n\n- Post pass on the arena picture: the edges of the frame fall away and the eye is pulled to the middle, so the scene reads with depth instead of flat\n- Measured in the same frame: the middle of the picture is unchanged at 149, the bottom corner went from 149 to 98, and the HUD is untouched"
   }
 }
