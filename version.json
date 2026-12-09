@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.90",
-  "version_code": 590,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.90.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.90/ZeroHour-v5.90.apk",
-  "sha256": "ec6c1810e69896a6f4930c6040968b44e3385cbc443f4d3fcbd4cc413900f081",
+  "version_name": "v5.91",
+  "version_code": 591,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.91.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.91/ZeroHour-v5.91.apk",
+  "sha256": "09fce729879cf7a6fc8e47b486600114de6c4cc4346187d0d09f4474cf2a8cf3",
   "size_bytes": 33740224,
   "size": "33.7 MB",
-  "notes_ar": "تحديث 5.90\n\n• السلاح بقى ليه إضاءة خاصة بيه، فأجزاءه بتتفكك وتبان في الضل بدل ما تبقى كتلة سودة واحدة، ومفيش حاجة في اللعبة نفسها اتغيرت\n• الإضاءة خفيفة ودافية زي نور الحيطة اللي حواليك، مش كشاف\n• اللمعان سايبه للشمس، فالسلاح مش بيلمع أكتر من الحتة اللي هو واقف فيها",
-  "notes_en": "Update 5.90\n\n- The weapon carries its own light now, so its parts separate and read in shade instead of running into one black mass, and nothing in the game world changes\n- The light is dim and warm like the walls around you, not a torch\n- The highlights stay with the sun, so the gun never shines brighter than the corner it stands in",
+  "notes_ar": "تحديث 5.91\n\n• كل سلاح بقى فيه ستيل مستعمل في الحتت اللي بيتلمس فيها: فوهة الماسورة، ومدخل المخزن، ومقبض الترباس\n• السلاح مش مصقول بالتساوي، فيه حتة لامعة واحدة عند كل نقطة لمس",
+  "notes_en": "Update 5.91\n\n- Every weapon now carries worn steel at the points it is handled: the muzzle face, the magazine well lip and the bolt handle\n- The gun is not evenly polished: one bright note at each contact point",
   "notes": {
-    "ar": "تحديث 5.90\n\n• السلاح بقى ليه إضاءة خاصة بيه، فأجزاءه بتتفكك وتبان في الضل بدل ما تبقى كتلة سودة واحدة، ومفيش حاجة في اللعبة نفسها اتغيرت\n• الإضاءة خفيفة ودافية زي نور الحيطة اللي حواليك، مش كشاف\n• اللمعان سايبه للشمس، فالسلاح مش بيلمع أكتر من الحتة اللي هو واقف فيها",
-    "en": "Update 5.90\n\n- The weapon carries its own light now, so its parts separate and read in shade instead of running into one black mass, and nothing in the game world changes\n- The light is dim and warm like the walls around you, not a torch\n- The highlights stay with the sun, so the gun never shines brighter than the corner it stands in"
+    "ar": "تحديث 5.91\n\n• كل سلاح بقى فيه ستيل مستعمل في الحتت اللي بيتلمس فيها: فوهة الماسورة، ومدخل المخزن، ومقبض الترباس\n• السلاح مش مصقول بالتساوي، فيه حتة لامعة واحدة عند كل نقطة لمس",
+    "en": "Update 5.91\n\n- Every weapon now carries worn steel at the points it is handled: the muzzle face, the magazine well lip and the bolt handle\n- The gun is not evenly polished: one bright note at each contact point"
   }
 }
