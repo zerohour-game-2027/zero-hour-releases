@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.83",
-  "version_code": 583,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.83.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.83/ZeroHour-v5.83.apk",
-  "sha256": "e0485ab55456edb2c392394f25d6a304bb3f1eefc45d79b62b5324d4b0bfe879",
-  "size_bytes": 33727936,
+  "version_name": "v5.84",
+  "version_code": 584,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.84.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.84/ZeroHour-v5.84.apk",
+  "sha256": "a77534efe9a211ba9880b4b03461fdf971a37ba372fdf9ae802a5ffdb6b01964",
+  "size_bytes": 33732032,
   "size": "33.7 MB",
-  "notes_ar": "تحديث 5.83\n\n• نصوص التحديث بقت بتظهر كاملة في الكارت\n• الكارت بيعرض العنوان، وبعد كل تغيير في سطر لوحده\n• علامة (اسحب لأسفل) بقت محجوزة مكانها فالكارت مش بيتحرك",
-  "notes_en": "Update 5.83\n\n- The update notes now show in full on the card\n- The card shows a heading and one line per change\n- The scroll marker keeps its space, so the card never moves",
+  "notes_ar": "تحديث 5.84\n\n• كل الأسلحة بقت سودا من أول اللعبة، زي ما طلبت\n• السواد مش لون واحد: الريسيفر لمّاع، الحاضن مطفي، الأخمص والمخزن درجات تانية\n• معدن مخدوش لامع على فوهة السلاح وفتحة الخرطوش وحرف فتحة المخزن، يعني مكان إيدك\n• الدهان الذهبي والفيروزي بقى سكن أسطوري منفصل، مش اللون الأساسي، ومفيش تركواز في السلاح الافتراضي",
+  "notes_en": "Update 5.84\n\n- Every weapon is black from the first match, as asked\n- Not one flat black: the receiver is glossier, the handguard duller, the stock and magazine their own values\n- Worn bright metal on the muzzle, the ejection port lip and the magazine well lip, where a hand or a bolt touches\n- The gold and turquoise finish is now a separate legendary skin, not the base colour, and the default weapon carries no turquoise",
   "notes": {
-    "ar": "تحديث 5.83\n\n• نصوص التحديث بقت بتظهر كاملة في الكارت\n• الكارت بيعرض العنوان، وبعد كل تغيير في سطر لوحده\n• علامة (اسحب لأسفل) بقت محجوزة مكانها فالكارت مش بيتحرك",
-    "en": "Update 5.83\n\n- The update notes now show in full on the card\n- The card shows a heading and one line per change\n- The scroll marker keeps its space, so the card never moves"
+    "ar": "تحديث 5.84\n\n• كل الأسلحة بقت سودا من أول اللعبة، زي ما طلبت\n• السواد مش لون واحد: الريسيفر لمّاع، الحاضن مطفي، الأخمص والمخزن درجات تانية\n• معدن مخدوش لامع على فوهة السلاح وفتحة الخرطوش وحرف فتحة المخزن، يعني مكان إيدك\n• الدهان الذهبي والفيروزي بقى سكن أسطوري منفصل، مش اللون الأساسي، ومفيش تركواز في السلاح الافتراضي",
+    "en": "Update 5.84\n\n- Every weapon is black from the first match, as asked\n- Not one flat black: the receiver is glossier, the handguard duller, the stock and magazine their own values\n- Worn bright metal on the muzzle, the ejection port lip and the magazine well lip, where a hand or a bolt touches\n- The gold and turquoise finish is now a separate legendary skin, not the base colour, and the default weapon carries no turquoise"
   }
 }
