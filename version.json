@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.14",
-  "version_code": 614,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.14.apk",
-  "sha256": "43dca9cfa6443607bec93f444d66ca298398b501513d923e692428c3180b3727",
-  "size_bytes": 36495937,
+  "version_name": "v6.15",
+  "version_code": 615,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.15.apk",
+  "sha256": "b12386377ca7ecffd0c69adc4c4a7d4d94e4445d6725e6ab068028dca3bea918",
+  "size_bytes": 36500186,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.14.apk",
-  "notes_ar": "بناء الشخصية: الجندية\n\n- اللوبي بقى يعرض بنت بشكل طبيعي على جسم MakeHuman، مش الشكل المكعب القديم.\n- لبسها عسكري كامل: درع عليه جيوب وحزام، وخوذة وجوانتي وقميص ميدان وبنطلون وجزم. مفيش لبس جيم.\n- اتصلحت الهندسة المخفية اللي كانت بترسم جيبة طويلة حواليها في كل بناء MakeHuman.\n- الحركة اتعملها ري تارجت على هيكلها واتخزنت جوه الموديل: وقوف، تصويب، ضرب، جري، مشي، قرفصاء، موت، وتعبئة.\n- بشرتها مبقتش تتضرب في لون الفريق، فوشها باين صح من بعيد.\n- تكستشرات الشخصية اتضغطت JPEG بمقاس 512: الموديل 3.1 ميجا بدل 12.5 ميجا.",
-  "notes_en": "Character build: the female soldier\n\n- The lobby now shows a realistic woman on a MakeHuman body, not the blocky stand-in.\n- She ships in a soldier's kit: vest with pouches and belt, helmet, gloves, field shirt, trousers and boots. No gym clothes.\n- Fixed the hidden helper geometry that had been drawing a floor-length skirt around every MakeHuman build.\n- Her animation set is retargeted onto her own skeleton and baked into the model: idle, aim, shoot, run, walk, crouch, death and reload.\n- Her skin is no longer multiplied by the team colour, so her face reads as a face at game distance.\n- Character textures compressed to JPEG at 512 max: her model is 3.1 MB, down from 12.5 MB of clothing maps.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.15.apk",
+  "notes_ar": "بناء الشخصية: الخوذة وحمل السلاح\n\n- الخوذة بقت تبان خوذة فعلاً: القبة أكبر وبتنزل على الودان، وحرف قدام فوق العين، والقاعدة فوق. قبل كده كانت بتبان كاب ملسا جنب خوذة الراجل.\n- السلاح بقى متركب على عظمة إيدها هي. في الماتش كان متركب على اسم عظمة مش موجود في هيكلها، فكان معلق في الهيكل مش في إيدها.",
+  "notes_en": "Character build: helmet and weapon mount\n\n- Her helmet reads as a helmet now: a bigger dome that comes down over the ears, a brim over the eyes and the mount block on top. Before it read as a smooth cap next to the male's helmet.\n- Her weapon now mounts on her own hand bone. In a match it had been attached to a bone name her rig does not have, so it hung off the skeleton instead of her hand.",
   "notes": {
-    "ar": "بناء الشخصية: الجندية\n\n- اللوبي بقى يعرض بنت بشكل طبيعي على جسم MakeHuman، مش الشكل المكعب القديم.\n- لبسها عسكري كامل: درع عليه جيوب وحزام، وخوذة وجوانتي وقميص ميدان وبنطلون وجزم. مفيش لبس جيم.\n- اتصلحت الهندسة المخفية اللي كانت بترسم جيبة طويلة حواليها في كل بناء MakeHuman.\n- الحركة اتعملها ري تارجت على هيكلها واتخزنت جوه الموديل: وقوف، تصويب، ضرب، جري، مشي، قرفصاء، موت، وتعبئة.\n- بشرتها مبقتش تتضرب في لون الفريق، فوشها باين صح من بعيد.\n- تكستشرات الشخصية اتضغطت JPEG بمقاس 512: الموديل 3.1 ميجا بدل 12.5 ميجا.",
-    "en": "Character build: the female soldier\n\n- The lobby now shows a realistic woman on a MakeHuman body, not the blocky stand-in.\n- She ships in a soldier's kit: vest with pouches and belt, helmet, gloves, field shirt, trousers and boots. No gym clothes.\n- Fixed the hidden helper geometry that had been drawing a floor-length skirt around every MakeHuman build.\n- Her animation set is retargeted onto her own skeleton and baked into the model: idle, aim, shoot, run, walk, crouch, death and reload.\n- Her skin is no longer multiplied by the team colour, so her face reads as a face at game distance.\n- Character textures compressed to JPEG at 512 max: her model is 3.1 MB, down from 12.5 MB of clothing maps."
+    "ar": "بناء الشخصية: الخوذة وحمل السلاح\n\n- الخوذة بقت تبان خوذة فعلاً: القبة أكبر وبتنزل على الودان، وحرف قدام فوق العين، والقاعدة فوق. قبل كده كانت بتبان كاب ملسا جنب خوذة الراجل.\n- السلاح بقى متركب على عظمة إيدها هي. في الماتش كان متركب على اسم عظمة مش موجود في هيكلها، فكان معلق في الهيكل مش في إيدها.",
+    "en": "Character build: helmet and weapon mount\n\n- Her helmet reads as a helmet now: a bigger dome that comes down over the ears, a brim over the eyes and the mount block on top. Before it read as a smooth cap next to the male's helmet.\n- Her weapon now mounts on her own hand bone. In a match it had been attached to a bone name her rig does not have, so it hung off the skeleton instead of her hand."
   }
 }
