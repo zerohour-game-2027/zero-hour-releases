@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.79",
-  "version_code": 579,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.79.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.79/ZeroHour-v5.79.apk",
-  "sha256": "2a4cab6a2348e62eaafe89dd6345827b32d195ddc3995f07e5eefb6c49287429",
-  "size_bytes": 33723840,
+  "version_name": "v5.80",
+  "version_code": 580,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.80.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.80/ZeroHour-v5.80.apk",
+  "sha256": "PENDING",
+  "size_bytes": 0,
   "size": "33.7 MB",
-  "notes_ar": "الرمل بقى لونه رملي فاتح بدل البرتقالي الصدأ اللي كان بيخلي الأرض تشبه المريخ: قيمته طلعت من 0.47 لـ 0.55 وتشبّعه نزل من 0.84 لـ 0.74، والسماء بقت أفتح حاجة في الكادر. وكمان سواتر الميدان (الجدران المكسورة والصخور والصناديق والبراميل) نزلت على نفس سلّم القيم تحت الرمل، والبراميل بقت معدن غامق مش أخضر.",
-  "notes_en": "The sand is pale gold now instead of rust orange: its value came up from 0.47 to 0.55 and its saturation down from 0.84 to 0.74, so the sky is the brightest thing in the frame. The field cover (broken walls, boulders, crates, barrels) moved onto the same ladder below the sand, and the barrels are dark metal rather than green.",
+  "notes_ar": "لقيت اللي كان بيرسم الصناديق الفاتحة: سواتر الميدان (أكياس الرمل) كانت بتعمل مادّتها بنفسها، وكانت أفتح حاجة في الكادر — أفتح من السما نفسها. نزلت على سلّم القيم تحت الرمل، فبقى مفيش حاجة في الدنيا أفتح من السما.",
+  "notes_en": "Found the builder behind the pale slabs: the sandbag cover lines make their own material and were the brightest thing in the frame, brighter than the sky itself. They sit on the value ladder under the sand now, so nothing in the world is brighter than the sky.",
   "notes": {
-    "ar": "الرمل بقى لونه رملي فاتح بدل البرتقالي الصدأ اللي كان بيخلي الأرض تشبه المريخ: قيمته طلعت من 0.47 لـ 0.55 وتشبّعه نزل من 0.84 لـ 0.74، والسماء بقت أفتح حاجة في الكادر. وكمان سواتر الميدان (الجدران المكسورة والصخور والصناديق والبراميل) نزلت على نفس سلّم القيم تحت الرمل، والبراميل بقت معدن غامق مش أخضر.",
-    "en": "The sand is pale gold now instead of rust orange: its value came up from 0.47 to 0.55 and its saturation down from 0.84 to 0.74, so the sky is the brightest thing in the frame. The field cover (broken walls, boulders, crates, barrels) moved onto the same ladder below the sand, and the barrels are dark metal rather than green."
+    "ar": "لقيت اللي كان بيرسم الصناديق الفاتحة: سواتر الميدان (أكياس الرمل) كانت بتعمل مادّتها بنفسها، وكانت أفتح حاجة في الكادر — أفتح من السما نفسها. نزلت على سلّم القيم تحت الرمل، فبقى مفيش حاجة في الدنيا أفتح من السما.",
+    "en": "Found the builder behind the pale slabs: the sandbag cover lines make their own material and were the brightest thing in the frame, brighter than the sky itself. They sit on the value ladder under the sand now, so nothing in the world is brighter than the sky."
   }
 }
