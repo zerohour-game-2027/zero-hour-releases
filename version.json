@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.15",
-  "version_code": 615,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.15.apk",
-  "sha256": "b12386377ca7ecffd0c69adc4c4a7d4d94e4445d6725e6ab068028dca3bea918",
+  "version_name": "v6.16",
+  "version_code": 616,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.16.apk",
+  "sha256": "8f7f871960dad4aebea33525eb9503bd3f2200391f805e70694a8641b503c087",
   "size_bytes": 36500186,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.15.apk",
-  "notes_ar": "بناء الشخصية: الخوذة وحمل السلاح\n\n- الخوذة بقت تبان خوذة فعلاً: القبة أكبر وبتنزل على الودان، وحرف قدام فوق العين، والقاعدة فوق. قبل كده كانت بتبان كاب ملسا جنب خوذة الراجل.\n- السلاح بقى متركب على عظمة إيدها هي. في الماتش كان متركب على اسم عظمة مش موجود في هيكلها، فكان معلق في الهيكل مش في إيدها.",
-  "notes_en": "Character build: helmet and weapon mount\n\n- Her helmet reads as a helmet now: a bigger dome that comes down over the ears, a brim over the eyes and the mount block on top. Before it read as a smooth cap next to the male's helmet.\n- Her weapon now mounts on her own hand bone. In a match it had been attached to a bone name her rig does not have, so it hung off the skeleton instead of her hand.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.16.apk",
+  "notes_ar": "v6.16\n\n- الشخصية الأنثى تنخفض فعليًا في وضع الكروتش: كانت تقف بينما مساحة إصابتها تنخفض، والآن تلعب حركة الكروتش الخاصة بها\n- التحقق من وضعية الكروتش والموت داخل مباراة حقيقية",
+  "notes_en": "v6.16\n\n- The female character actually crouches: she used to stay standing while her hit volume dropped, and now plays her own crouch clip\n- Crouch and death verified inside a live match",
   "notes": {
-    "ar": "بناء الشخصية: الخوذة وحمل السلاح\n\n- الخوذة بقت تبان خوذة فعلاً: القبة أكبر وبتنزل على الودان، وحرف قدام فوق العين، والقاعدة فوق. قبل كده كانت بتبان كاب ملسا جنب خوذة الراجل.\n- السلاح بقى متركب على عظمة إيدها هي. في الماتش كان متركب على اسم عظمة مش موجود في هيكلها، فكان معلق في الهيكل مش في إيدها.",
-    "en": "Character build: helmet and weapon mount\n\n- Her helmet reads as a helmet now: a bigger dome that comes down over the ears, a brim over the eyes and the mount block on top. Before it read as a smooth cap next to the male's helmet.\n- Her weapon now mounts on her own hand bone. In a match it had been attached to a bone name her rig does not have, so it hung off the skeleton instead of her hand."
+    "ar": "v6.16\n\n- الشخصية الأنثى تنخفض فعليًا في وضع الكروتش: كانت تقف بينما مساحة إصابتها تنخفض، والآن تلعب حركة الكروتش الخاصة بها\n- التحقق من وضعية الكروتش والموت داخل مباراة حقيقية",
+    "en": "v6.16\n\n- The female character actually crouches: she used to stay standing while her hit volume dropped, and now plays her own crouch clip\n- Crouch and death verified inside a live match"
   }
 }
