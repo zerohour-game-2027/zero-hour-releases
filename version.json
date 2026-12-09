@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.72",
-  "version_code": 572,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.72.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.72/ZeroHour-v5.72.apk",
-  "sha256": "0d511e203ec988b021937cd56b2338d6cb72dfcd9efdc00cc153c9dc56ce2b46",
+  "version_name": "v5.73",
+  "version_code": 573,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.73.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.73/ZeroHour-v5.73.apk",
+  "sha256": "a0355eee68c07879ef35f6b8a3adc63b1826ee52fec27fe18bb44b75a8083bea",
   "size_bytes": 33723840,
   "size": "33.7 MB",
-  "notes_ar": "جسم البندقية بقى له شكل من فوق مش شريط. بيضيق من قدام عند اليد، وأوسع حتة فيه عند بيت المخزن، وبيضيق تاني وهو داخل على الأخشاب. وفتحة القذف بقت على الجنب بحرف بارز فوقها، وبيت المخزن فتحته أوسع من جواه، وفيه حلقة عند مكان ما اليد بتوصل بالجسم.",
-  "notes_en": "The receiver has a shape from above now instead of being a strip. It narrows at the front where the hand meets it, is widest at the magazine well, and narrows again into the stock. There is an ejection port with a lip on the flank, the magazine well opens wider than its throat, and a collar where the handguard meets the body.",
+  "notes_ar": "برميل البندقية بقى له شكل مش عمود واحد: جزء تخين عند خروجه من اليد، وحلقة فاصلة، وبلوك الغاز، وجزء رفيع لحد الفوهة، وأنبوب غاز فوقه. تغيير صغير في اللعب، بس موجود.",
+  "notes_en": "The barrel has a profile now instead of one rod: a heavier section where it leaves the handguard, a step ring, the gas block, a thin run out to the muzzle device, and a gas tube above it. A small change at play distance, but it is there.",
   "notes": {
-    "ar": "جسم البندقية بقى له شكل من فوق مش شريط. بيضيق من قدام عند اليد، وأوسع حتة فيه عند بيت المخزن، وبيضيق تاني وهو داخل على الأخشاب. وفتحة القذف بقت على الجنب بحرف بارز فوقها، وبيت المخزن فتحته أوسع من جواه، وفيه حلقة عند مكان ما اليد بتوصل بالجسم.",
-    "en": "The receiver has a shape from above now instead of being a strip. It narrows at the front where the hand meets it, is widest at the magazine well, and narrows again into the stock. There is an ejection port with a lip on the flank, the magazine well opens wider than its throat, and a collar where the handguard meets the body."
+    "ar": "برميل البندقية بقى له شكل مش عمود واحد: جزء تخين عند خروجه من اليد، وحلقة فاصلة، وبلوك الغاز، وجزء رفيع لحد الفوهة، وأنبوب غاز فوقه. تغيير صغير في اللعب، بس موجود.",
+    "en": "The barrel has a profile now instead of one rod: a heavier section where it leaves the handguard, a step ring, the gas block, a thin run out to the muzzle device, and a gas tube above it. A small change at play distance, but it is there."
   }
 }
