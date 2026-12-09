@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.70",
-  "version_code": 570,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.70.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.70/ZeroHour-v5.70.apk",
-  "sha256": "c6a6c7409f601a0a92719153542b546781da6652e98362434403c65415dbaf94",
+  "version_name": "v5.71",
+  "version_code": 571,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.71.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.71/ZeroHour-v5.71.apk",
+  "sha256": "2bc7343784da4c1e887ca3e128b68fc2a435ffae7f534e4d52c46f2d7bb76e80",
   "size_bytes": 33719744,
   "size": "33.7 MB",
-  "notes_ar": "الكتلة الفاتحة اللي كانت بتشد العين على البندقية كانت إيدك الشمال، مش اليد اللي قدام. القفاز بقى غامق زي باقي السلاح وباين من ملمسه الناشف مش من لونه، والذهبي بقى هو الحاجة الدافية الوحيدة على البندقية. الشغل على الشكل لسه مكمل.",
-  "notes_en": "The pale mass that pulled the eye on the rifle was the support glove, not the handguard. The glove is dark like the rest of the weapon now and reads by its matte texture instead of its tone, so the gold is the only warm note on the gun. The shape work continues.",
+  "notes_ar": "اليد الشمال بقت إيد فعلاً. قبل كده كانت كتلة واحدة محفور فيها خطوط، وكانت بتقرأ كأنها مكعبات مركّبة فوق السلاح. دلوقتي ليها كف وصوابع، كل صباع من تلات أجزاء وكل واحد بيلف على حتة مختلفة، والإبهام على الناحية التانية، والمعصم متوصل بالكم.",
+  "notes_en": "The support hand is an actual hand now. It was one mass with grooves cut into it, which read as cubes stacked over the weapon. It has a palm, four fingers of three tapered segments each wrapping at slightly different angles, a thumb on the far side, and a wrist that meets the sleeve.",
   "notes": {
-    "ar": "الكتلة الفاتحة اللي كانت بتشد العين على البندقية كانت إيدك الشمال، مش اليد اللي قدام. القفاز بقى غامق زي باقي السلاح وباين من ملمسه الناشف مش من لونه، والذهبي بقى هو الحاجة الدافية الوحيدة على البندقية. الشغل على الشكل لسه مكمل.",
-    "en": "The pale mass that pulled the eye on the rifle was the support glove, not the handguard. The glove is dark like the rest of the weapon now and reads by its matte texture instead of its tone, so the gold is the only warm note on the gun. The shape work continues."
+    "ar": "اليد الشمال بقت إيد فعلاً. قبل كده كانت كتلة واحدة محفور فيها خطوط، وكانت بتقرأ كأنها مكعبات مركّبة فوق السلاح. دلوقتي ليها كف وصوابع، كل صباع من تلات أجزاء وكل واحد بيلف على حتة مختلفة، والإبهام على الناحية التانية، والمعصم متوصل بالكم.",
+    "en": "The support hand is an actual hand now. It was one mass with grooves cut into it, which read as cubes stacked over the weapon. It has a palm, four fingers of three tapered segments each wrapping at slightly different angles, a thumb on the far side, and a wrist that meets the sleeve."
   }
 }
