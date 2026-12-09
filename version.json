@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.74",
-  "version_code": 574,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.74.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.74/ZeroHour-v5.74.apk",
-  "sha256": "ad140fabf6af2201f9b5394dfc82dcf916f4c13a1e6b0dd5d67e97a9cca7be7e",
+  "version_name": "v5.75",
+  "version_code": 575,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.75.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.75/ZeroHour-v5.75.apk",
+  "sha256": "559c9695ab77733120c8c0ddb19917046b9af401856331f1234ef76e1a552e2b",
   "size_bytes": 33723840,
   "size": "33.7 MB",
-  "notes_ar": "المنظار بقى منظار فعلاً: عدسة قدام واسعة، وعين من ورا واسعة، وحلقتين تثبيت، ومقابض ضبط من فوق ومن الجنب. العدسة اللي قدام بقت أكبر، ودي الحاجة اللي بتتشاف من بعيد.",
-  "notes_en": "The optic is a scope now: a wider objective lens at the front, a flared eyepiece at the back, two mount rings, and elevation and windage turrets. The front ring is bigger, and that is the part you can actually see at play distance.",
+  "notes_ar": "الدهبي بقى علامة على السلاح مش لون السلاح. الأخشاب بقت سودا وفيها شريط دهبي رفيع على طول ضهرها وحتتين رفيعين على الجناب، والمخزن بقى فيه صفيحة دهبي على جنبه. الدهبي بقى أقل وحوالين نص الشاشة، فعينك بترجع على مكان التصويب.",
+  "notes_en": "The gold is a mark on the weapon now, not the weapon's colour. The stock is black with a thin gold band along its top and two thin inlays on its flanks, and the magazine carries a gold plate. There is less gold and it sits nearer the centre, so the eye comes back to where you aim.",
   "notes": {
-    "ar": "المنظار بقى منظار فعلاً: عدسة قدام واسعة، وعين من ورا واسعة، وحلقتين تثبيت، ومقابض ضبط من فوق ومن الجنب. العدسة اللي قدام بقت أكبر، ودي الحاجة اللي بتتشاف من بعيد.",
-    "en": "The optic is a scope now: a wider objective lens at the front, a flared eyepiece at the back, two mount rings, and elevation and windage turrets. The front ring is bigger, and that is the part you can actually see at play distance."
+    "ar": "الدهبي بقى علامة على السلاح مش لون السلاح. الأخشاب بقت سودا وفيها شريط دهبي رفيع على طول ضهرها وحتتين رفيعين على الجناب، والمخزن بقى فيه صفيحة دهبي على جنبه. الدهبي بقى أقل وحوالين نص الشاشة، فعينك بترجع على مكان التصويب.",
+    "en": "The gold is a mark on the weapon now, not the weapon's colour. The stock is black with a thin gold band along its top and two thin inlays on its flanks, and the magazine carries a gold plate. There is less gold and it sits nearer the centre, so the eye comes back to where you aim."
   }
 }
