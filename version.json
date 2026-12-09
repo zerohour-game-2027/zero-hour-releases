@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.78",
-  "version_code": 578,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.78.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.78/ZeroHour-v5.78.apk",
-  "sha256": "e67b8d8eeecb8f98d770cbe231f3dd1ca2bc08e73d07345439158048be413ddd",
-  "size_bytes": 33723840,
+  "version_name": "v5.79",
+  "version_code": 579,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.79.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.79/ZeroHour-v5.79.apk",
+  "sha256": "PENDING",
+  "size_bytes": 0,
   "size": "33.7 MB",
-  "notes_ar": "الدنيا بقى ليها تدرّج قيم: الصخور أغمق حاجة واقفة على الرمل، وبعدها الأعمدة المكسورة، وبعدها السواتر، وأعمدة الصف الأخف، والهرم فوقهم، والسماء أفتح حاجة في الكادر. وكل حجر بقى ليه درجة مختلفة شوية عن اللي جنبه.",
-  "notes_en": "The world has a value ladder now: rocks are the darkest thing standing on the sand, then broken columns, then cover walls, then the colonnade, with the pyramid above them and the sky the brightest thing in frame. Every prop also steps a little off its family's value, so no two blocks read as the same surface.",
+  "notes_ar": "الرمل بقى لونه رملي فاتح بدل البرتقالي الصدأ اللي كان بيخلي الأرض تشبه المريخ: قيمته طلعت من 0.47 لـ 0.55 وتشبّعه نزل من 0.84 لـ 0.74، والسماء بقت أفتح حاجة في الكادر. وكمان سواتر الميدان (الجدران المكسورة والصخور والصناديق والبراميل) نزلت على نفس سلّم القيم تحت الرمل، والبراميل بقت معدن غامق مش أخضر.",
+  "notes_en": "The sand is pale gold now instead of rust orange: its value came up from 0.47 to 0.55 and its saturation down from 0.84 to 0.74, so the sky is the brightest thing in the frame. The field cover (broken walls, boulders, crates, barrels) moved onto the same ladder below the sand, and the barrels are dark metal rather than green.",
   "notes": {
-    "ar": "الدنيا بقى ليها تدرّج قيم: الصخور أغمق حاجة واقفة على الرمل، وبعدها الأعمدة المكسورة، وبعدها السواتر، وأعمدة الصف الأخف، والهرم فوقهم، والسماء أفتح حاجة في الكادر. وكل حجر بقى ليه درجة مختلفة شوية عن اللي جنبه.",
-    "en": "The world has a value ladder now: rocks are the darkest thing standing on the sand, then broken columns, then cover walls, then the colonnade, with the pyramid above them and the sky the brightest thing in frame. Every prop also steps a little off its family's value, so no two blocks read as the same surface."
+    "ar": "الرمل بقى لونه رملي فاتح بدل البرتقالي الصدأ اللي كان بيخلي الأرض تشبه المريخ: قيمته طلعت من 0.47 لـ 0.55 وتشبّعه نزل من 0.84 لـ 0.74، والسماء بقت أفتح حاجة في الكادر. وكمان سواتر الميدان (الجدران المكسورة والصخور والصناديق والبراميل) نزلت على نفس سلّم القيم تحت الرمل، والبراميل بقت معدن غامق مش أخضر.",
+    "en": "The sand is pale gold now instead of rust orange: its value came up from 0.47 to 0.55 and its saturation down from 0.84 to 0.74, so the sky is the brightest thing in the frame. The field cover (broken walls, boulders, crates, barrels) moved onto the same ladder below the sand, and the barrels are dark metal rather than green."
   }
 }
