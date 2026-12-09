@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.49",
-  "version_code": 549,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.49.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.49/ZeroHour-v5.49.apk",
-  "sha256": "add6c875465a94f6384d774de8fe07eee16432978c1f0bc5252018b732429470",
+  "version_name": "v5.50",
+  "version_code": 550,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.50.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.50/ZeroHour-v5.50.apk",
+  "sha256": "f280bd8b424a18c03d3f7dd51f2d14c9349e16926997ba295375e03476750294",
   "size_bytes": 33616450,
   "size": "32.1 MB",
-  "notes_ar": "إثبات إن الاحتياطي بينقص فعلاً: التذخير اتجرّب في ماتش حقيقي، المخزن كان 1 والاحتياطي 20، وبعد التذخير بقى 5 / 16 والسجل كتب إنه أخد 4. العداد في الشاشة والسجل متفقين. ونص «خلصت الذخيرة» اتشاف على الشاشة بالعربي جوه اللوحة من غير قص. وفحص النص في اللغتين نظيف: 31 نص، صفر تجاوز، أسوأ 1.04 إنجليزي و1.07 عربي. وفحص العربي في الوضع الإنجليزي: 19 نص ظاهر، فيهم واحد عربي وهو اسم اللاعب.",
-  "notes_en": "Proof that the reserve actually draws down: a reload was forced in a real match, magazine 1 with reserve 20, and after the reload the readout read 5 / 16 while the log printed that it took 4. The readout and the log agree. The Arabic dry string was seen on screen inside its plate, not clipped. Text fit is clean in both languages: 31 labels, zero overflows, worst 1.04 English and 1.07 Arabic. The Arabic-in-English scan found 19 visible strings, one Arabic, and that one is the player's own name.",
+  "notes_ar": "صناديق ذخيرة على الأرض: حوالي 3 صناديق من كل 10 بتشيل ذخيرة بدل سلاح أو قطعة. الصندوق بيدي مخزنين من السلاح اللي في إيدك (قناص 10 طلقات، رشاش آلي 60، مسدس 24، شوزن 12، رشاش ثقيل 120)، وبيوصل الاحتياطي لأقصى 4 مخازن ومش أكتر. الصندوق شكله مختلف: طوبة مفلطحة لونها دهبي، مش مكعب بلون الندرة زي صناديق الأسلحة، عشان تعرف إنه ذخيرة من بعيد. ولما تاخده بيطلع سطر بيقول كام زاد وكام بقى الاحتياطي. وفي حاجة اتصلحت: العداد مكانش بيتحدّث بعد الالتقاط، فكان بيوري الرقم القديم لحد ما تضرب أو تعيد التذخير.",
+  "notes_en": "Ammo boxes on the ground: about three crates in ten carry loose ammo instead of a gun or a part. A box gives two magazines of the weapon in your hands (sniper 10 rounds, rifle 60, pistol 24, shotgun 12, LMG 120) and tops the reserve up to a maximum of four magazines. The box looks different on purpose: a flat gold brick, not a rarity-coloured cube, so it reads as ammo at range. Picking one up prints a line with how much it added and what the reserve is now. Also fixed: the readout did not refresh after the pickup and kept showing the old number until you fired or reloaded.",
   "notes": {
-    "ar": "إثبات إن الاحتياطي بينقص فعلاً: التذخير اتجرّب في ماتش حقيقي، المخزن كان 1 والاحتياطي 20، وبعد التذخير بقى 5 / 16 والسجل كتب إنه أخد 4. العداد في الشاشة والسجل متفقين. ونص «خلصت الذخيرة» اتشاف على الشاشة بالعربي جوه اللوحة من غير قص. وفحص النص في اللغتين نظيف: 31 نص، صفر تجاوز، أسوأ 1.04 إنجليزي و1.07 عربي. وفحص العربي في الوضع الإنجليزي: 19 نص ظاهر، فيهم واحد عربي وهو اسم اللاعب.",
-    "en": "Proof that the reserve actually draws down: a reload was forced in a real match, magazine 1 with reserve 20, and after the reload the readout read 5 / 16 while the log printed that it took 4. The readout and the log agree. The Arabic dry string was seen on screen inside its plate, not clipped. Text fit is clean in both languages: 31 labels, zero overflows, worst 1.04 English and 1.07 Arabic. The Arabic-in-English scan found 19 visible strings, one Arabic, and that one is the player's own name."
+    "ar": "صناديق ذخيرة على الأرض: حوالي 3 صناديق من كل 10 بتشيل ذخيرة بدل سلاح أو قطعة. الصندوق بيدي مخزنين من السلاح اللي في إيدك (قناص 10 طلقات، رشاش آلي 60، مسدس 24، شوزن 12، رشاش ثقيل 120)، وبيوصل الاحتياطي لأقصى 4 مخازن ومش أكتر. الصندوق شكله مختلف: طوبة مفلطحة لونها دهبي، مش مكعب بلون الندرة زي صناديق الأسلحة، عشان تعرف إنه ذخيرة من بعيد. ولما تاخده بيطلع سطر بيقول كام زاد وكام بقى الاحتياطي. وفي حاجة اتصلحت: العداد مكانش بيتحدّث بعد الالتقاط، فكان بيوري الرقم القديم لحد ما تضرب أو تعيد التذخير.",
+    "en": "Ammo boxes on the ground: about three crates in ten carry loose ammo instead of a gun or a part. A box gives two magazines of the weapon in your hands (sniper 10 rounds, rifle 60, pistol 24, shotgun 12, LMG 120) and tops the reserve up to a maximum of four magazines. The box looks different on purpose: a flat gold brick, not a rarity-coloured cube, so it reads as ammo at range. Picking one up prints a line with how much it added and what the reserve is now. Also fixed: the readout did not refresh after the pickup and kept showing the old number until you fired or reloaded."
   }
 }
