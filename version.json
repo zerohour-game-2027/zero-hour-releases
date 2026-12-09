@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.48",
-  "version_code": 548,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.48.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.48/ZeroHour-v5.48.apk",
-  "sha256": "b6975e64d2ddefc5dc66dedbc988d810ce62ed808aa159ad6ac02b390884cc6c",
+  "version_name": "v5.49",
+  "version_code": 549,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.49.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.49/ZeroHour-v5.49.apk",
+  "sha256": "add6c875465a94f6384d774de8fe07eee16432978c1f0bc5252018b732429470",
   "size_bytes": 33616450,
   "size": "32.1 MB",
-  "notes_ar": "الذخيرة بقت مخزن + احتياطي: كل سلاح ليه احتياطي 4 مخازن، وإعادة التذخير بتاخد منه. العداد في الشاشة بقى «مخزن / احتياطي» بدل رقم مكرر. لو الاحتياطي خلص، زرار التذخير مش بيعمل حاجة والشاشة بتكتب «خلصت الذخيرة» بالأحمر، مش بتسيب صفر ساكت. وأخذ سلاح جديد بيملا الاحتياطي من جديد. وكمان: سطر الغنيمة الفاضي مكانش بيختفي، ودلوقتي بيتخفي أول ما النص يروح.",
-  "notes_en": "Ammo is a magazine plus a reserve now: every weapon carries four spare magazines and a reload draws from them. The readout is mag / reserve instead of the same number twice. When the reserve is empty the reload does nothing and the HUD says NO AMMO in red rather than leaving a silent zero. Picking up a weapon refills its reserve. Also: the empty loot line no longer stays on screen, it hides as soon as its text goes.",
+  "notes_ar": "إثبات إن الاحتياطي بينقص فعلاً: التذخير اتجرّب في ماتش حقيقي، المخزن كان 1 والاحتياطي 20، وبعد التذخير بقى 5 / 16 والسجل كتب إنه أخد 4. العداد في الشاشة والسجل متفقين. ونص «خلصت الذخيرة» اتشاف على الشاشة بالعربي جوه اللوحة من غير قص. وفحص النص في اللغتين نظيف: 31 نص، صفر تجاوز، أسوأ 1.04 إنجليزي و1.07 عربي. وفحص العربي في الوضع الإنجليزي: 19 نص ظاهر، فيهم واحد عربي وهو اسم اللاعب.",
+  "notes_en": "Proof that the reserve actually draws down: a reload was forced in a real match, magazine 1 with reserve 20, and after the reload the readout read 5 / 16 while the log printed that it took 4. The readout and the log agree. The Arabic dry string was seen on screen inside its plate, not clipped. Text fit is clean in both languages: 31 labels, zero overflows, worst 1.04 English and 1.07 Arabic. The Arabic-in-English scan found 19 visible strings, one Arabic, and that one is the player's own name.",
   "notes": {
-    "ar": "الذخيرة بقت مخزن + احتياطي: كل سلاح ليه احتياطي 4 مخازن، وإعادة التذخير بتاخد منه. العداد في الشاشة بقى «مخزن / احتياطي» بدل رقم مكرر. لو الاحتياطي خلص، زرار التذخير مش بيعمل حاجة والشاشة بتكتب «خلصت الذخيرة» بالأحمر، مش بتسيب صفر ساكت. وأخذ سلاح جديد بيملا الاحتياطي من جديد. وكمان: سطر الغنيمة الفاضي مكانش بيختفي، ودلوقتي بيتخفي أول ما النص يروح.",
-    "en": "Ammo is a magazine plus a reserve now: every weapon carries four spare magazines and a reload draws from them. The readout is mag / reserve instead of the same number twice. When the reserve is empty the reload does nothing and the HUD says NO AMMO in red rather than leaving a silent zero. Picking up a weapon refills its reserve. Also: the empty loot line no longer stays on screen, it hides as soon as its text goes."
+    "ar": "إثبات إن الاحتياطي بينقص فعلاً: التذخير اتجرّب في ماتش حقيقي، المخزن كان 1 والاحتياطي 20، وبعد التذخير بقى 5 / 16 والسجل كتب إنه أخد 4. العداد في الشاشة والسجل متفقين. ونص «خلصت الذخيرة» اتشاف على الشاشة بالعربي جوه اللوحة من غير قص. وفحص النص في اللغتين نظيف: 31 نص، صفر تجاوز، أسوأ 1.04 إنجليزي و1.07 عربي. وفحص العربي في الوضع الإنجليزي: 19 نص ظاهر، فيهم واحد عربي وهو اسم اللاعب.",
+    "en": "Proof that the reserve actually draws down: a reload was forced in a real match, magazine 1 with reserve 20, and after the reload the readout read 5 / 16 while the log printed that it took 4. The readout and the log agree. The Arabic dry string was seen on screen inside its plate, not clipped. Text fit is clean in both languages: 31 labels, zero overflows, worst 1.04 English and 1.07 Arabic. The Arabic-in-English scan found 19 visible strings, one Arabic, and that one is the player's own name."
   }
 }
