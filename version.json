@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.76",
-  "version_code": 576,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.76.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.76/ZeroHour-v5.76.apk",
-  "sha256": "5c3df9ff681e653a0d86b8edb710030f8e224596bc3241b44d3afe111b906ba3",
+  "version_name": "v5.77",
+  "version_code": 577,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.77.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.77/ZeroHour-v5.77.apk",
+  "sha256": "8dd129834a49b9e77d70b5eb6fed1b39899192876da86a65e54d9e119be13bf6",
   "size_bytes": 33723840,
   "size": "33.7 MB",
-  "notes_ar": "الدهبي على المخزن بقى قطعة واحدة متصلة بدل شرايط، والشرايط الرفيعة اللي كانت على الأخشاب اتشالت، وفضل الشريط اللي على ضهر الأخشاب. والدهبي رجع جوّه حدود السلاح تاني.",
-  "notes_en": "The gold on the magazine is one continuous panel now instead of strips, the thin inlays on the stock are gone, and the band along the top of the stock stays. The gold sits inside the weapon's outline again.",
+  "notes_ar": "جسم البندقية بقى له خصر: بيضيق عند اليد من قدام، وأوسع عند بيت المخزن، وبيرجع يضيق وهو داخل على الأخشاب.",
+  "notes_en": "The receiver has a waist now: narrow behind the handguard, widest at the magazine well, then narrowing again into the stock.",
   "notes": {
-    "ar": "الدهبي على المخزن بقى قطعة واحدة متصلة بدل شرايط، والشرايط الرفيعة اللي كانت على الأخشاب اتشالت، وفضل الشريط اللي على ضهر الأخشاب. والدهبي رجع جوّه حدود السلاح تاني.",
-    "en": "The gold on the magazine is one continuous panel now instead of strips, the thin inlays on the stock are gone, and the band along the top of the stock stays. The gold sits inside the weapon's outline again."
+    "ar": "جسم البندقية بقى له خصر: بيضيق عند اليد من قدام، وأوسع عند بيت المخزن، وبيرجع يضيق وهو داخل على الأخشاب.",
+    "en": "The receiver has a waist now: narrow behind the handguard, widest at the magazine well, then narrowing again into the stock."
   }
 }
