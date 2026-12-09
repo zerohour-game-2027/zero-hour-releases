@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.61",
-  "version_code": 561,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.61.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.61/ZeroHour-v5.61.apk",
-  "sha256": "0233b7bb7841ba494720c316031fd2e07c0bdfbe0249f3a0460f258b0797c2a4",
-  "size_bytes": 33657917,
+  "version_name": "v5.62",
+  "version_code": 562,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.62.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.62/ZeroHour-v5.62.apk",
+  "sha256": "0914dd058f588563c132d40a71775fca4829688cdabf17ea4c4ac88dc6fc0c2c",
+  "size_bytes": 33666109,
   "size": "32.1 MB",
-  "notes_ar": "الخريطة بقى فيها غطا واطي: خطوط أكياس رمل ومتاريس نص الطول على الطرق بين الأماكن، وحول صناديق الغنايم، بارتفاع 1.32 متر. الغطا ده بيخفي البوت وهو قاعد مش وهو واقف، فاللي بيتضرب وبيدور على غطا بقى ينزل وراه. والبوتات بقت تفضّل الغطا الواطي القريب لو في متناولها، مش أول حاجة قريبة منها وبس. وفي القياس: من غير الغطا الواطي 5 قعدات في 27 قرار غطا، ومعاه 13 في 28 قرار، على نفس البذور.",
-  "notes_en": "The map now has low cover: sandbag lines and half-height barriers on the routes between the named places and around the loot crates, 1.32 m tall. That height hides a crouched man and not a standing one, so a bot taking fire goes down behind it. Bots now also prefer a low prop within reach instead of whichever prop happens to be nearest. Measured on the same seeds: without the low cover, 5 crouches in 27 cover decisions; with it, 13 in 28.",
+  "notes_ar": "البوت اللي بيحاول يضرب واحد ورا حيطة بقى يلف ويغيّر مكانه بدل ما يعيد نفس المحاولة من نفس المكان. في موقف ثابت تلاتة ضد واحد: الطلقات المرفوضة نزلت من 149 لـ79 والطلق الحقيقي طلع من 13 لـ37، وفي الباتل رويال النتيجة زي ما هي أو أحسن شوية (149/69/159 طلقة على نفس التلات بذور).",
+  "notes_en": "A bot whose shot is refused because a wall is in the way now breaks sideways and re-forms, instead of trying the same shot again from the same spot. In a fixed three-against-one situation, refused shots fell from 149 to 79 and real shots rose from 13 to 37; in Battle Royale the change is neutral to slightly better (shots 149/69/159 against 149/68/144 on the same three seeds).",
   "notes": {
-    "ar": "الخريطة بقى فيها غطا واطي: خطوط أكياس رمل ومتاريس نص الطول على الطرق بين الأماكن، وحول صناديق الغنايم، بارتفاع 1.32 متر. الغطا ده بيخفي البوت وهو قاعد مش وهو واقف، فاللي بيتضرب وبيدور على غطا بقى ينزل وراه. والبوتات بقت تفضّل الغطا الواطي القريب لو في متناولها، مش أول حاجة قريبة منها وبس. وفي القياس: من غير الغطا الواطي 5 قعدات في 27 قرار غطا، ومعاه 13 في 28 قرار، على نفس البذور.",
-    "en": "The map now has low cover: sandbag lines and half-height barriers on the routes between the named places and around the loot crates, 1.32 m tall. That height hides a crouched man and not a standing one, so a bot taking fire goes down behind it. Bots now also prefer a low prop within reach instead of whichever prop happens to be nearest. Measured on the same seeds: without the low cover, 5 crouches in 27 cover decisions; with it, 13 in 28."
+    "ar": "البوت اللي بيحاول يضرب واحد ورا حيطة بقى يلف ويغيّر مكانه بدل ما يعيد نفس المحاولة من نفس المكان. في موقف ثابت تلاتة ضد واحد: الطلقات المرفوضة نزلت من 149 لـ79 والطلق الحقيقي طلع من 13 لـ37، وفي الباتل رويال النتيجة زي ما هي أو أحسن شوية (149/69/159 طلقة على نفس التلات بذور).",
+    "en": "A bot whose shot is refused because a wall is in the way now breaks sideways and re-forms, instead of trying the same shot again from the same spot. In a fixed three-against-one situation, refused shots fell from 149 to 79 and real shots rose from 13 to 37; in Battle Royale the change is neutral to slightly better (shots 149/69/159 against 149/68/144 on the same three seeds)."
   }
 }
