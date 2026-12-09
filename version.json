@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.54",
-  "version_code": 554,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.54.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.54/ZeroHour-v5.54.apk",
-  "sha256": "d9804d7d388fe7b9897aeb24054aa31ff6464cbfbe45035272a51ecd8cb418e3",
+  "version_name": "v5.55",
+  "version_code": 555,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.55.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.55/ZeroHour-v5.55.apk",
+  "sha256": "bec9213ecb07c9f04f257050e1662917480acd942a9081aa9230cd4e6b7ba37d",
   "size_bytes": 33624642,
   "size": "32.1 MB",
-  "notes_ar": "البوتات بقت تسمع ضرب النار في الماتشات الجماعية كمان، مش في الباتل رويال بس: نفس قايمة الأصوات اللي اتعملت في الإصدار اللي فات، وأي بوت مش شايف عدو قدامه بيمشي ناحية آخر طلقة سمعها في حدود المسافة المسموعة. البوت اللي شايف عدو بيفضل يطارده، لأن اللي قدامك أهم من صوت في ضهرك. الكاتم بيقلل مسافة السماع زي ما هو في كل الأوضاع.",
-  "notes_en": "Bots now hear gunfire in team matches too, not only in Battle Royale: the same heard list built in the last version, and any bot with no enemy in sight walks toward the newest shot it heard within its hearing range. A bot that can see an enemy keeps hunting that enemy, because what is in front of it matters more than a sound behind it. The suppressor cuts the heard range in every mode, as before.",
+  "notes_ar": "إصدار إثبات، ومفيش أي تغيير في اللعب نفسه. اللي اتغير إن الذكاء الاصطناعي بقى يسجّل في اللوج كل مرة بوت يقرر يروح ناحية صوت طلقة: اسم البوت، والفرع اللي قرر، والمسافة من الطلقة في اللحظة دي. التسجيل ده هو اللي خلّى الحركة نفسها تبان بالأرقام مش بالكلام، وهو شغال بس لما يكون وضع الاختبار شغال، فمش بيأثر على الماتش العادي.",
+  "notes_en": "A proof build. No gameplay change. What changed is that the AI now logs every time a bot decides to walk toward a gunshot: which bot, which branch decided, and the distance to the shot at that moment. That log is what turned the walk from a claim into numbers, and it only runs under the test hook, so a normal match is untouched.",
   "notes": {
-    "ar": "البوتات بقت تسمع ضرب النار في الماتشات الجماعية كمان، مش في الباتل رويال بس: نفس قايمة الأصوات اللي اتعملت في الإصدار اللي فات، وأي بوت مش شايف عدو قدامه بيمشي ناحية آخر طلقة سمعها في حدود المسافة المسموعة. البوت اللي شايف عدو بيفضل يطارده، لأن اللي قدامك أهم من صوت في ضهرك. الكاتم بيقلل مسافة السماع زي ما هو في كل الأوضاع.",
-    "en": "Bots now hear gunfire in team matches too, not only in Battle Royale: the same heard list built in the last version, and any bot with no enemy in sight walks toward the newest shot it heard within its hearing range. A bot that can see an enemy keeps hunting that enemy, because what is in front of it matters more than a sound behind it. The suppressor cuts the heard range in every mode, as before."
+    "ar": "إصدار إثبات، ومفيش أي تغيير في اللعب نفسه. اللي اتغير إن الذكاء الاصطناعي بقى يسجّل في اللوج كل مرة بوت يقرر يروح ناحية صوت طلقة: اسم البوت، والفرع اللي قرر، والمسافة من الطلقة في اللحظة دي. التسجيل ده هو اللي خلّى الحركة نفسها تبان بالأرقام مش بالكلام، وهو شغال بس لما يكون وضع الاختبار شغال، فمش بيأثر على الماتش العادي.",
+    "en": "A proof build. No gameplay change. What changed is that the AI now logs every time a bot decides to walk toward a gunshot: which bot, which branch decided, and the distance to the shot at that moment. That log is what turned the walk from a claim into numbers, and it only runs under the test hook, so a normal match is untouched."
   }
 }
