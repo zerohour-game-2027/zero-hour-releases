@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.87",
-  "version_code": 587,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.87.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.87/ZeroHour-v5.87.apk",
-  "sha256": "9a6cd7bff4febc1a4eb32994c6cc18ffbf7cb04f6026926730e8dcccae84bdb0",
+  "version_name": "v5.88",
+  "version_code": 588,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.88.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.88/ZeroHour-v5.88.apk",
+  "sha256": "679b7c9b1a9d07a642601856fa989c964d9f64eb57e3abbde52f94909c2ec67f",
   "size_bytes": 33732032,
   "size": "33.7 MB",
-  "notes_ar": "تحديث 5.87\n\n• اسم المنطقة وتحذير (اضغط للقفز) خرجوا من نص الشاشة: الاسم بقى تحت شريط المنطقة، والتحذير فوق شريط الصحة\n• وسط الشاشة بقى للتصويب بس، والكابشر بيفشل تلقائيًا لو أي عنصر في الواجهة أو أي لافتة في العالم دخلت النص",
-  "notes_en": "Update 5.87\n\n- The place name and the jump hint are out of the middle of the screen: the name sits under the zone banner, the hint above the health bar\n- The centre of the screen belongs to the reticle alone, and the capture now fails if any HUD element or world label enters it",
+  "notes_ar": "تحديث 5.88\n\n• اسم المنطقة بقى بيظهر ثواني أول ما تدخل المكان وبعدين بيختفي، مش قاعد على الشاشة طول الوقت\n• رتبتك طلعت من وسط الشاشة العلوي، وبقى فيه اسمك بس تحت أزرار القائمة\n• وقت المباراة بقى جوّه شريط البوصلة في أوله، ومكانش بيتكتب فوق تحذير المنطقة\n• شلت لوحة السلاح اللي في إيدك من تحت، لأن عدادها كان مكرر مع العداد الكبير",
+  "notes_en": "Update 5.88\n\n- The place name now shows for a few seconds when you enter an area and then fades, instead of sitting on screen\n- Your rank left the top centre; only your name stays, under the menu row\n- The match clock sits at the start of the compass strip instead of printing over the zone warning\n- The plate for the weapon in your hands is gone, because its count was already in the big readout",
   "notes": {
-    "ar": "تحديث 5.87\n\n• اسم المنطقة وتحذير (اضغط للقفز) خرجوا من نص الشاشة: الاسم بقى تحت شريط المنطقة، والتحذير فوق شريط الصحة\n• وسط الشاشة بقى للتصويب بس، والكابشر بيفشل تلقائيًا لو أي عنصر في الواجهة أو أي لافتة في العالم دخلت النص",
-    "en": "Update 5.87\n\n- The place name and the jump hint are out of the middle of the screen: the name sits under the zone banner, the hint above the health bar\n- The centre of the screen belongs to the reticle alone, and the capture now fails if any HUD element or world label enters it"
+    "ar": "تحديث 5.88\n\n• اسم المنطقة بقى بيظهر ثواني أول ما تدخل المكان وبعدين بيختفي، مش قاعد على الشاشة طول الوقت\n• رتبتك طلعت من وسط الشاشة العلوي، وبقى فيه اسمك بس تحت أزرار القائمة\n• وقت المباراة بقى جوّه شريط البوصلة في أوله، ومكانش بيتكتب فوق تحذير المنطقة\n• شلت لوحة السلاح اللي في إيدك من تحت، لأن عدادها كان مكرر مع العداد الكبير",
+    "en": "Update 5.88\n\n- The place name now shows for a few seconds when you enter an area and then fades, instead of sitting on screen\n- Your rank left the top centre; only your name stays, under the menu row\n- The match clock sits at the start of the compass strip instead of printing over the zone warning\n- The plate for the weapon in your hands is gone, because its count was already in the big readout"
   }
 }
