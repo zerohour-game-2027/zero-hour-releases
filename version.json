@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.94",
-  "version_code": 594,
-  "notes_ar": "تحديث 5.94\n\n• التدرج بقى على كل الأسلحة: الأثر فاتح في نص نقطة اللمس وبيخفت على الأطراف، مفيش حدود حادة\n• القناصة والرشاش والخرطوش والمدفع بقى فيهم نقطتي لمس ظاهرين: نقطة المسك ونقطة الفوهة",
-  "notes_en": "Update 5.94\n\n- The fade is on every weapon now: the wear is brightest at the middle of each contact and fades at the edges, with no hard border\n- The sniper, smg, shotgun and lmg each show two contacts: where the hand sits and the muzzle",
+  "version_name": "v5.95",
+  "version_code": 595,
+  "notes_ar": "تحديث 5.95\n\n• حدود المنطقة بقت كحلي مع خط واضح على الرمل، فالسور بقى شكله سور مش ليزر\n• أسوار الأماكن بقى لها كورنيش فوقها وبوابات بإطار وعتبة، فالفتحة بقت باب مش فراغ\n• المستطبة جانب الأهرامات بقى لها حجر بارز على كل درجة وباب كاذب محفور بنيتش",
+  "notes_en": "Update 5.95\n\n- The zone boundary is indigo with a solid line on the sand, so the edge reads as a wall instead of a laser\n- Compound walls now carry a cornice along the top and a framed gate on every opening\n- The mastaba by the pyramids has a proud stone course on each tier and a carved false door with an offering niche",
   "notes": {
-    "ar": "تحديث 5.94\n\n• التدرج بقى على كل الأسلحة: الأثر فاتح في نص نقطة اللمس وبيخفت على الأطراف، مفيش حدود حادة\n• القناصة والرشاش والخرطوش والمدفع بقى فيهم نقطتي لمس ظاهرين: نقطة المسك ونقطة الفوهة",
-    "en": "Update 5.94\n\n- The fade is on every weapon now: the wear is brightest at the middle of each contact and fades at the edges, with no hard border\n- The sniper, smg, shotgun and lmg each show two contacts: where the hand sits and the muzzle"
+    "ar": "تحديث 5.95\n\n• حدود المنطقة بقت كحلي مع خط واضح على الرمل، فالسور بقى شكله سور مش ليزر\n• أسوار الأماكن بقى لها كورنيش فوقها وبوابات بإطار وعتبة، فالفتحة بقت باب مش فراغ\n• المستطبة جانب الأهرامات بقى لها حجر بارز على كل درجة وباب كاذب محفور بنيتش",
+    "en": "Update 5.95\n\n- The zone boundary is indigo with a solid line on the sand, so the edge reads as a wall instead of a laser\n- Compound walls now carry a cornice along the top and a framed gate on every opening\n- The mastaba by the pyramids has a proud stone course on each tier and a carved false door with an offering niche"
   },
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.94.apk",
-  "sha256": "1ec8f6b5ca908f835e73ceebbd559d5d1b199c80aa8d6233581740f41389c9bc",
-  "size_bytes": 33740224,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.95.apk",
+  "sha256": "c90fa74f0e1c6b046efbf1d2d42cc3ecd72792d20d88f82ad82f5ed88dab79cb",
+  "size_bytes": 33752512,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.94.apk"
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.95.apk"
 }
