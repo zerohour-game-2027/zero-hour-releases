@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.89",
-  "version_code": 589,
-  "notes_ar": "تحديث 5.89\n\n• اسم السلاح اللي في إيدك بقى جنب عدّاده الكبير على الشمال، ومكانش تحت لوحة السلاح التاني\n• كلمة \"لاعب\" الافتراضية مش بتظهر تحت أزرار القائمة لو مفيش اسم متسجل\n• إصلاح داخلي: الواجهة بقت تتبني مرة واحدة، ومكانش بيفضل نسخة قديمة منها شغالة تحتها",
-  "notes_en": "Update 5.89\n\n- The name of the weapon in your hands now sits with its own big ammo readout on the left, instead of under the other weapon's plate\n- The default word \"player\" is no longer drawn under the menu row when no name is saved\n- Internal fix: the HUD is built once per match, so an older copy can no longer keep drawing underneath it",
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.89.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.89/ZeroHour-v5.89.apk",
-  "sha256": "9fcd6252e8cb0e710b05d5ede267c05dfcec5010fc6629b9bfebd515880f87e7",
-  "size_bytes": 33736128,
+  "version_name": "v5.90",
+  "version_code": 590,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.90.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.90/ZeroHour-v5.90.apk",
+  "sha256": "ec6c1810e69896a6f4930c6040968b44e3385cbc443f4d3fcbd4cc413900f081",
+  "size_bytes": 33740224,
   "size": "33.7 MB",
+  "notes_ar": "تحديث 5.90\n\n• السلاح بقى ليه إضاءة خاصة بيه، فأجزاءه بتتفكك وتبان في الضل بدل ما تبقى كتلة سودة واحدة، ومفيش حاجة في اللعبة نفسها اتغيرت\n• الإضاءة خفيفة ودافية زي نور الحيطة اللي حواليك، مش كشاف\n• اللمعان سايبه للشمس، فالسلاح مش بيلمع أكتر من الحتة اللي هو واقف فيها",
+  "notes_en": "Update 5.90\n\n- The weapon carries its own light now, so its parts separate and read in shade instead of running into one black mass, and nothing in the game world changes\n- The light is dim and warm like the walls around you, not a torch\n- The highlights stay with the sun, so the gun never shines brighter than the corner it stands in",
   "notes": {
-    "ar": "تحديث 5.89\n\n• اسم السلاح اللي في إيدك بقى جنب عدّاده الكبير على الشمال، ومكانش تحت لوحة السلاح التاني\n• كلمة \"لاعب\" الافتراضية مش بتظهر تحت أزرار القائمة لو مفيش اسم متسجل\n• إصلاح داخلي: الواجهة بقت تتبني مرة واحدة، ومكانش بيفضل نسخة قديمة منها شغالة تحتها",
-    "en": "Update 5.89\n\n- The name of the weapon in your hands now sits with its own big ammo readout on the left, instead of under the other weapon's plate\n- The default word \"player\" is no longer drawn under the menu row when no name is saved\n- Internal fix: the HUD is built once per match, so an older copy can no longer keep drawing underneath it"
+    "ar": "تحديث 5.90\n\n• السلاح بقى ليه إضاءة خاصة بيه، فأجزاءه بتتفكك وتبان في الضل بدل ما تبقى كتلة سودة واحدة، ومفيش حاجة في اللعبة نفسها اتغيرت\n• الإضاءة خفيفة ودافية زي نور الحيطة اللي حواليك، مش كشاف\n• اللمعان سايبه للشمس، فالسلاح مش بيلمع أكتر من الحتة اللي هو واقف فيها",
+    "en": "Update 5.90\n\n- The weapon carries its own light now, so its parts separate and read in shade instead of running into one black mass, and nothing in the game world changes\n- The light is dim and warm like the walls around you, not a torch\n- The highlights stay with the sun, so the gun never shines brighter than the corner it stands in"
   }
 }
