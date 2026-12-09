@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.62",
-  "version_code": 562,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.62.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.62/ZeroHour-v5.62.apk",
-  "sha256": "0914dd058f588563c132d40a71775fca4829688cdabf17ea4c4ac88dc6fc0c2c",
-  "size_bytes": 33666109,
-  "size": "32.1 MB",
-  "notes_ar": "البوت اللي بيحاول يضرب واحد ورا حيطة بقى يلف ويغيّر مكانه بدل ما يعيد نفس المحاولة من نفس المكان. في موقف ثابت تلاتة ضد واحد: الطلقات المرفوضة نزلت من 149 لـ79 والطلق الحقيقي طلع من 13 لـ37، وفي الباتل رويال النتيجة زي ما هي أو أحسن شوية (149/69/159 طلقة على نفس التلات بذور).",
-  "notes_en": "A bot whose shot is refused because a wall is in the way now breaks sideways and re-forms, instead of trying the same shot again from the same spot. In a fixed three-against-one situation, refused shots fell from 149 to 79 and real shots rose from 13 to 37; in Battle Royale the change is neutral to slightly better (shots 149/69/159 against 149/68/144 on the same three seeds).",
+  "version_name": "v5.63",
+  "version_code": 563,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.63.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.63/ZeroHour-v5.63.apk",
+  "sha256": "59264fe0890ddd80ce9f43a98e5c3304a4b170aa470e916616d8d1e8c32b8d5b",
+  "size_bytes": 33695087,
+  "size": "33.7 MB",
+  "notes_ar": "المسافة بقت بتبان. كل حاجة بعيدة بقى لونها يميل للسما اللي فوق الأفق بدل ما تفضل بنفس حدة اللي تحت رجلك: 22% عند 70 متر، و29% عند 90 متر، وكاملة عند 320 متر. والسور الكريمي اللي كان بيقفل يمين الكادر أبيض بقى حجر دافي في الشمس، والعمارات اللي في النص رجع ليها شكل بدل ما كانت لون واحد فاتح. في القياس: البكسل اللي كان 255,242,218 بقى 232,187,139، وتلت الكادر اليمين اللي كان 40% منه مقصوص بقى 7%.",
+  "notes_en": "The distance reads now. Everything far fades toward the colour of the sky above the horizon instead of holding the contrast of something under your feet: 22 percent at 70 m, 29 at 90, full by 320. The cream wall that used to pin the right of every frame at white is warm stone in sun, and the mid-distance buildings have form instead of one flat pale value. Measured: the pixel that was 255,242,218 is now 232,187,139, and the right third of the frame went from 40 percent clipped to 7.",
   "notes": {
-    "ar": "البوت اللي بيحاول يضرب واحد ورا حيطة بقى يلف ويغيّر مكانه بدل ما يعيد نفس المحاولة من نفس المكان. في موقف ثابت تلاتة ضد واحد: الطلقات المرفوضة نزلت من 149 لـ79 والطلق الحقيقي طلع من 13 لـ37، وفي الباتل رويال النتيجة زي ما هي أو أحسن شوية (149/69/159 طلقة على نفس التلات بذور).",
-    "en": "A bot whose shot is refused because a wall is in the way now breaks sideways and re-forms, instead of trying the same shot again from the same spot. In a fixed three-against-one situation, refused shots fell from 149 to 79 and real shots rose from 13 to 37; in Battle Royale the change is neutral to slightly better (shots 149/69/159 against 149/68/144 on the same three seeds)."
+    "ar": "المسافة بقت بتبان. كل حاجة بعيدة بقى لونها يميل للسما اللي فوق الأفق بدل ما تفضل بنفس حدة اللي تحت رجلك: 22% عند 70 متر، و29% عند 90 متر، وكاملة عند 320 متر. والسور الكريمي اللي كان بيقفل يمين الكادر أبيض بقى حجر دافي في الشمس، والعمارات اللي في النص رجع ليها شكل بدل ما كانت لون واحد فاتح. في القياس: البكسل اللي كان 255,242,218 بقى 232,187,139، وتلت الكادر اليمين اللي كان 40% منه مقصوص بقى 7%.",
+    "en": "The distance reads now. Everything far fades toward the colour of the sky above the horizon instead of holding the contrast of something under your feet: 22 percent at 70 m, 29 at 90, full by 320. The cream wall that used to pin the right of every frame at white is warm stone in sun, and the mid-distance buildings have form instead of one flat pale value. Measured: the pixel that was 255,242,218 is now 232,187,139, and the right third of the frame went from 40 percent clipped to 7."
   }
 }
