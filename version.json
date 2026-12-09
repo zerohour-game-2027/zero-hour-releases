@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.63",
-  "version_code": 563,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.63.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.63/ZeroHour-v5.63.apk",
-  "sha256": "59264fe0890ddd80ce9f43a98e5c3304a4b170aa470e916616d8d1e8c32b8d5b",
+  "version_name": "v5.64",
+  "version_code": 564,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.64.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.64/ZeroHour-v5.64.apk",
+  "sha256": "741b0bf92566123480a3d23e815e3d7e591a3c6838ec89137fe931b3ac74b80e",
   "size_bytes": 33695087,
   "size": "33.7 MB",
-  "notes_ar": "المسافة بقت بتبان. كل حاجة بعيدة بقى لونها يميل للسما اللي فوق الأفق بدل ما تفضل بنفس حدة اللي تحت رجلك: 22% عند 70 متر، و29% عند 90 متر، وكاملة عند 320 متر. والسور الكريمي اللي كان بيقفل يمين الكادر أبيض بقى حجر دافي في الشمس، والعمارات اللي في النص رجع ليها شكل بدل ما كانت لون واحد فاتح. في القياس: البكسل اللي كان 255,242,218 بقى 232,187,139، وتلت الكادر اليمين اللي كان 40% منه مقصوص بقى 7%.",
-  "notes_en": "The distance reads now. Everything far fades toward the colour of the sky above the horizon instead of holding the contrast of something under your feet: 22 percent at 70 m, 29 at 90, full by 320. The cream wall that used to pin the right of every frame at white is warm stone in sun, and the mid-distance buildings have form instead of one flat pale value. Measured: the pixel that was 255,242,218 is now 232,187,139, and the right third of the frame went from 40 percent clipped to 7.",
+  "notes_ar": "الظل بقى ظل مش خرم في الأرض. الغطا القريب كان وشّه الأسود بيبان كحيطة سودة وتحته ظل أسود قاطع، ودلوقتي الوش بقى له لون وشكل والظل بقى فيه نور. القياس: وش الصندوق اللي كان 29.9 بقى 58.2، والرمل اللي في الشمس فضل زي ما هو 106 لـ 100.5، فالظل بقى حوالي نص اللي في الشمس بدل ربعه. وحواف الظل بقت أنعم، والدواير السودة اللي تحت العساكر البعيدين بقت أخف.",
+  "notes_en": "Shade reads as shade now, not as a hole in the ground. A close piece of cover used to have a black front face and a razor-cut black shadow under it; now the front has colour and form and the shadow has light in it. Measured: the box front went from 29.9 to 58.2 while sunlit sand held at 106 to 100.5, so shade sits at about half of lit instead of a quarter. Shadow edges are softer, and the flat discs under distant soldiers are lighter.",
   "notes": {
-    "ar": "المسافة بقت بتبان. كل حاجة بعيدة بقى لونها يميل للسما اللي فوق الأفق بدل ما تفضل بنفس حدة اللي تحت رجلك: 22% عند 70 متر، و29% عند 90 متر، وكاملة عند 320 متر. والسور الكريمي اللي كان بيقفل يمين الكادر أبيض بقى حجر دافي في الشمس، والعمارات اللي في النص رجع ليها شكل بدل ما كانت لون واحد فاتح. في القياس: البكسل اللي كان 255,242,218 بقى 232,187,139، وتلت الكادر اليمين اللي كان 40% منه مقصوص بقى 7%.",
-    "en": "The distance reads now. Everything far fades toward the colour of the sky above the horizon instead of holding the contrast of something under your feet: 22 percent at 70 m, 29 at 90, full by 320. The cream wall that used to pin the right of every frame at white is warm stone in sun, and the mid-distance buildings have form instead of one flat pale value. Measured: the pixel that was 255,242,218 is now 232,187,139, and the right third of the frame went from 40 percent clipped to 7."
+    "ar": "الظل بقى ظل مش خرم في الأرض. الغطا القريب كان وشّه الأسود بيبان كحيطة سودة وتحته ظل أسود قاطع، ودلوقتي الوش بقى له لون وشكل والظل بقى فيه نور. القياس: وش الصندوق اللي كان 29.9 بقى 58.2، والرمل اللي في الشمس فضل زي ما هو 106 لـ 100.5، فالظل بقى حوالي نص اللي في الشمس بدل ربعه. وحواف الظل بقت أنعم، والدواير السودة اللي تحت العساكر البعيدين بقت أخف.",
+    "en": "Shade reads as shade now, not as a hole in the ground. A close piece of cover used to have a black front face and a razor-cut black shadow under it; now the front has colour and form and the shadow has light in it. Measured: the box front went from 29.9 to 58.2 while sunlit sand held at 106 to 100.5, so shade sits at about half of lit instead of a quarter. Shadow edges are softer, and the flat discs under distant soldiers are lighter."
   }
 }
