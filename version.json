@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.05",
-  "version_code": 605,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.05.apk",
-  "sha256": "2faf09cde4e92233e5ff73a51de3dac8ff8d8a2f31a3a3a9ed393910cba80a63",
-  "size_bytes": 33756608,
+  "version_name": "v6.06",
+  "version_code": 606,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.06.apk",
+  "sha256": "3a4118232ce4d995369ebeafaaf620e09388397887f4989c3c2f891d88b8966e",
+  "size_bytes": 33760704,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.05.apk",
-  "notes_ar": "تحديث 6.05\n\n• السواتر في الأرض المفتوحة (أكياس رمل، حيطة مهدودة، صناديق) بقت أغمق من الرمل مش أفتح منه\n• نفس الكادر: أفتحهم نزل من 165 لـ 108 والرمل 149",
-  "notes_en": "Update 6.05\n\n- The cover in the open ground - sandbag lines, broken walls, crate stacks - now renders darker than the sand instead of paler than it\n- Measured in the same frame: the palest of them dropped from 165 to 108 against sand at 149",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.06.apk",
+  "notes_ar": "تحديث 6.06\n\n• اللوبي بقى مكان جوه اللعبة: الأهرامات التلاتة في الأفق، مصطبة مدرّجة، عمودين وراهم نخلة، صخر وخط أكياس رمل، بدل جندي واقف على أرض فاضية\n• سما اللوبي بقت بنفس أفق الأرينا الدافي، والأرض بتمتد للأفق بدل ما تقف 30 متر وراه",
+  "notes_en": "Update 6.06\n\n- The lobby is a place in the game now: the three pyramids on the skyline, a stepped mastaba, two columns with a palm behind them, rock and a sandbag line, instead of a soldier standing on an empty plain\n- The lobby sky takes the same warm horizon the arena uses, and the ground runs out to the skyline instead of ending 30 m behind him",
   "notes": {
-    "ar": "تحديث 6.05\n\n• السواتر في الأرض المفتوحة (أكياس رمل، حيطة مهدودة، صناديق) بقت أغمق من الرمل مش أفتح منه\n• نفس الكادر: أفتحهم نزل من 165 لـ 108 والرمل 149",
-    "en": "Update 6.05\n\n- The cover in the open ground - sandbag lines, broken walls, crate stacks - now renders darker than the sand instead of paler than it\n- Measured in the same frame: the palest of them dropped from 165 to 108 against sand at 149"
+    "ar": "تحديث 6.06\n\n• اللوبي بقى مكان جوه اللعبة: الأهرامات التلاتة في الأفق، مصطبة مدرّجة، عمودين وراهم نخلة، صخر وخط أكياس رمل، بدل جندي واقف على أرض فاضية\n• سما اللوبي بقت بنفس أفق الأرينا الدافي، والأرض بتمتد للأفق بدل ما تقف 30 متر وراه",
+    "en": "Update 6.06\n\n- The lobby is a place in the game now: the three pyramids on the skyline, a stepped mastaba, two columns with a palm behind them, rock and a sandbag line, instead of a soldier standing on an empty plain\n- The lobby sky takes the same warm horizon the arena uses, and the ground runs out to the skyline instead of ending 30 m behind him"
   }
 }
