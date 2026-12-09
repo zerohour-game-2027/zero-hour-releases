@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.68",
-  "version_code": 568,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.68.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.68/ZeroHour-v5.68.apk",
-  "sha256": "1bea657812663893336fd9685fc7faca65039dcc29fa46960999eda9a03634fb",
+  "version_name": "v5.69",
+  "version_code": 569,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.69.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.69/ZeroHour-v5.69.apk",
+  "sha256": "daef2c4013ff4e31e29a9fb035966ff553953ec060be5c0279daadac11620e67",
   "size_bytes": 33719744,
   "size": "33.7 MB",
-  "notes_ar": "شكل البندقية بقى أحسن. المقدمة بقت تضيق ناحية الفوهة بدل ما تكون قالب واحد، وفيها كاتم فوهة بشقوق، والمخزن بقى أنحف وفيه خط علوي على ظهره، والقضيب اللي فوق اتقعد على الجسم بدل ما يكون طاير فوقه. والتركواز بقى أصغر وأدق. ده أول مرحلة في الشكل، والجسم نفسه لسه قطعة واحدة والشغل عليه مكمل.",
-  "notes_en": "The rifle's shape is better. The front narrows toward the muzzle instead of being one slab, it ends in a slotted muzzle device, the stock is slimmer with a top line along it, and the rail sits on the body instead of floating above it. The turquoise is smaller and sharper. This is the first pass at the shape: the receiver itself is still one piece and that work continues.",
+  "notes_ar": "البندقية بقت أهدى. اليد اللي قدام بقت غامقة زي باقي البدن بدل ما كانت قطعة فاتحة بتشد العين، والتركواز بقى شرطتين صغيرين محفورين في المعدن بدل ما يكون شريط طويل على طول الجسم. والجسم نفسه مش قطعة مستطيلة واحدة خلاص: وشّه بيضيق ناحية المقدمة وحوافه مشطوفة، والمخزن بقى منحني، وحلقة الزناد بقت موجودة. الشغل على الشكل لسه مكمل.",
+  "notes_en": "The rifle is quieter to look at. The handguard is dark like the rest of the body instead of a pale part that pulled the eye, and the turquoise is two short marks set into the metal like machined inlays rather than a long band down the receiver. The receiver is no longer one rectangular block: it narrows toward the front with cut edges, the magazine curves, and there is a trigger guard. The shape work continues.",
   "notes": {
-    "ar": "شكل البندقية بقى أحسن. المقدمة بقت تضيق ناحية الفوهة بدل ما تكون قالب واحد، وفيها كاتم فوهة بشقوق، والمخزن بقى أنحف وفيه خط علوي على ظهره، والقضيب اللي فوق اتقعد على الجسم بدل ما يكون طاير فوقه. والتركواز بقى أصغر وأدق. ده أول مرحلة في الشكل، والجسم نفسه لسه قطعة واحدة والشغل عليه مكمل.",
-    "en": "The rifle's shape is better. The front narrows toward the muzzle instead of being one slab, it ends in a slotted muzzle device, the stock is slimmer with a top line along it, and the rail sits on the body instead of floating above it. The turquoise is smaller and sharper. This is the first pass at the shape: the receiver itself is still one piece and that work continues."
+    "ar": "البندقية بقت أهدى. اليد اللي قدام بقت غامقة زي باقي البدن بدل ما كانت قطعة فاتحة بتشد العين، والتركواز بقى شرطتين صغيرين محفورين في المعدن بدل ما يكون شريط طويل على طول الجسم. والجسم نفسه مش قطعة مستطيلة واحدة خلاص: وشّه بيضيق ناحية المقدمة وحوافه مشطوفة، والمخزن بقى منحني، وحلقة الزناد بقت موجودة. الشغل على الشكل لسه مكمل.",
+    "en": "The rifle is quieter to look at. The handguard is dark like the rest of the body instead of a pale part that pulled the eye, and the turquoise is two short marks set into the metal like machined inlays rather than a long band down the receiver. The receiver is no longer one rectangular block: it narrows toward the front with cut edges, the magazine curves, and there is a trigger guard. The shape work continues."
   }
 }
