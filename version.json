@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.97",
-  "version_code": 597,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.97.apk",
-  "sha256": "230af750a33b24b4126fa4d7072b64b9a4357d8b59f22d2ffe58689dd255a034",
+  "version_name": "v5.98",
+  "version_code": 598,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.98.apk",
+  "sha256": "571336ec57f939142b373fa2a105e6df0aaf99fdc5d3950a88b50ec3aef9851c",
   "size_bytes": 33756608,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.97.apk",
-  "notes_ar": "تحديث 5.97\n\n• النيتش في الباب الكاذب بقى حفرة حقيقية في اللوحة، بحواف داخلية وظل على حرفه العلوي والطبل واقف جواه\n• لوحة الباب بقت أغمق من الحيطة بدرجتين، والحواجز الجانبية بقت بارزة وبترمي ظل",
-  "notes_en": "Update 5.97\n\n- The offering niche is now a real recess cut through the false door panel, with inset faces, a shadow line on its top edge and the drum standing inside it\n- The door panel sits two value steps under the wall, and the jambs stand proud with a shadow line",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.98.apk",
+  "notes_ar": "تحديث 5.98\n\n• حدود المنطقة بقت باينة على قرب بس، وبتختفي بالمسافة، فمفيش شريط بنفسجي على الأفق ولا بيقطع الأهرامات\n• خط الأرض بتاع الحدود بيمشي مع نفس التلاشي، فالأفق بقى نضيف",
+  "notes_en": "Update 5.98\n\n- The zone boundary reads only up close and fades out with distance, so no violet sheet crosses the horizon or cuts across a landmark\n- The ground line fades with the wall, so the horizon stays clean at range",
   "notes": {
-    "ar": "تحديث 5.97\n\n• النيتش في الباب الكاذب بقى حفرة حقيقية في اللوحة، بحواف داخلية وظل على حرفه العلوي والطبل واقف جواه\n• لوحة الباب بقت أغمق من الحيطة بدرجتين، والحواجز الجانبية بقت بارزة وبترمي ظل",
-    "en": "Update 5.97\n\n- The offering niche is now a real recess cut through the false door panel, with inset faces, a shadow line on its top edge and the drum standing inside it\n- The door panel sits two value steps under the wall, and the jambs stand proud with a shadow line"
+    "ar": "تحديث 5.98\n\n• حدود المنطقة بقت باينة على قرب بس، وبتختفي بالمسافة، فمفيش شريط بنفسجي على الأفق ولا بيقطع الأهرامات\n• خط الأرض بتاع الحدود بيمشي مع نفس التلاشي، فالأفق بقى نضيف",
+    "en": "Update 5.98\n\n- The zone boundary reads only up close and fades out with distance, so no violet sheet crosses the horizon or cuts across a landmark\n- The ground line fades with the wall, so the horizon stays clean at range"
   }
 }
