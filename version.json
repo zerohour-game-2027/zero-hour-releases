@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.65",
-  "version_code": 565,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.65.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.65/ZeroHour-v5.65.apk",
-  "sha256": "07887977d80d0b645228c4d5224e06198edd94611b90bd5a48f1d5a5cb2c8980",
+  "version_name": "v5.66",
+  "version_code": 566,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.66.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.66/ZeroHour-v5.66.apk",
+  "sha256": "2ef8417ad44ad8b0cbbe37b22982e3fefd51e4419c5f16a0f3d88798c1e45e95",
   "size_bytes": 33715648,
   "size": "33.7 MB",
-  "notes_ar": "البندقية بقت في إيدين حد فعلاً. الإيدين والذراعين اتبنوا من جديد: كف بيمسك الحاضن، وكف على المقبض، ورسغ وكُمّ في الاتنين، ومفيش قطع معلّقة في البندقية. وحجمها في الشاشة اتظبط: بقت تاخد حوالي خُمس عرض الشاشة بدل تسعة في المية، ومايلة لجوه شوية عشان تشوف جنب جسم البندقية والسبطانة لسه رايحة على التلت الأوسط. والتصويب بقى نقطة حمرا جوه دايرة على المنظار، كل عنصر منها بحرف أسود عشان يبان على الرمل، والمنظار في نص الشاشة بالظبط. التصميمات التلاتة (الدهبي والمستعمل والمصري) لسه بتتحكم ومش في البيلد ده.",
-  "notes_en": "The rifle is held by hands now. The hands and arms were rebuilt: a palm gripping the handguard, a hand on the grip, a wrist and a cuff on both, and no floating pieces. Its size in frame is set too: it takes about a fifth of the screen width instead of nine percent, canted inward so you see the receiver's flank with the muzzle still running at the centre third. Aiming gives a red dot inside a ring on the optic, every element edged in black so it reads against the sand, with the optic dead centre. The three skin treatments (gold, worn, Egyptian) are still being judged and are not in this build.",
+  "notes_ar": "البندقية بقت بدهب وأسود. الجسم أسود، والخِرَز والخشب دهبي، وفي تركواز مصري على جنب البندقية وعلى دايرة المنظار، فالسلاح بقى ليه شكل مش لون. والدهب بقى معدن حقيقي مش دهان: بيلمع من ناحية الشمس وبيطفي من الناحية التانية، لأن اللمعة بتتحسب من سما الصحرا نفسها اللي البندقية واقفة تحتها. وفي شكل تاني للسلاح (مستعمل، مطفي، فيه خربشة وشغل قديم) موجود في الكود ولسه مش هو الأساسي.",
+  "notes_en": "The rifle is gold and black now. The body is black, the furniture is gold, and there is Egyptian turquoise on the receiver's flank and on the optic's ring, so the weapon has a shape and not just a colour. The gold reads as metal rather than paint: it catches the sun on one side and falls off on the other, because the highlight is built from the desert sky the gun is standing under. A second finish (worn, matte, scratched, used) is in the code and is not the default.",
   "notes": {
-    "ar": "البندقية بقت في إيدين حد فعلاً. الإيدين والذراعين اتبنوا من جديد: كف بيمسك الحاضن، وكف على المقبض، ورسغ وكُمّ في الاتنين، ومفيش قطع معلّقة في البندقية. وحجمها في الشاشة اتظبط: بقت تاخد حوالي خُمس عرض الشاشة بدل تسعة في المية، ومايلة لجوه شوية عشان تشوف جنب جسم البندقية والسبطانة لسه رايحة على التلت الأوسط. والتصويب بقى نقطة حمرا جوه دايرة على المنظار، كل عنصر منها بحرف أسود عشان يبان على الرمل، والمنظار في نص الشاشة بالظبط. التصميمات التلاتة (الدهبي والمستعمل والمصري) لسه بتتحكم ومش في البيلد ده.",
-    "en": "The rifle is held by hands now. The hands and arms were rebuilt: a palm gripping the handguard, a hand on the grip, a wrist and a cuff on both, and no floating pieces. Its size in frame is set too: it takes about a fifth of the screen width instead of nine percent, canted inward so you see the receiver's flank with the muzzle still running at the centre third. Aiming gives a red dot inside a ring on the optic, every element edged in black so it reads against the sand, with the optic dead centre. The three skin treatments (gold, worn, Egyptian) are still being judged and are not in this build."
+    "ar": "البندقية بقت بدهب وأسود. الجسم أسود، والخِرَز والخشب دهبي، وفي تركواز مصري على جنب البندقية وعلى دايرة المنظار، فالسلاح بقى ليه شكل مش لون. والدهب بقى معدن حقيقي مش دهان: بيلمع من ناحية الشمس وبيطفي من الناحية التانية، لأن اللمعة بتتحسب من سما الصحرا نفسها اللي البندقية واقفة تحتها. وفي شكل تاني للسلاح (مستعمل، مطفي، فيه خربشة وشغل قديم) موجود في الكود ولسه مش هو الأساسي.",
+    "en": "The rifle is gold and black now. The body is black, the furniture is gold, and there is Egyptian turquoise on the receiver's flank and on the optic's ring, so the weapon has a shape and not just a colour. The gold reads as metal rather than paint: it catches the sun on one side and falls off on the other, because the highlight is built from the desert sky the gun is standing under. A second finish (worn, matte, scratched, used) is in the code and is not the default."
   }
 }
