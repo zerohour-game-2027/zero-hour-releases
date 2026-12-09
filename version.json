@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.60",
-  "version_code": 560,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.60.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.60/ZeroHour-v5.60.apk",
-  "sha256": "6e1633d5d39d75a080af25e940daf1d17cf9edc369348c3c1f3c68ec3f2fe51d",
-  "size_bytes": 33649582,
+  "version_name": "v5.61",
+  "version_code": 561,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.61.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.61/ZeroHour-v5.61.apk",
+  "sha256": "0233b7bb7841ba494720c316031fd2e07c0bdfbe0249f3a0460f258b0797c2a4",
+  "size_bytes": 33657917,
   "size": "32.1 MB",
-  "notes_ar": "البوت اللي بيتضرب بقى يكسر الخط بدل ما يفضل يمشي ناحية اللي بيضربه. لو مفيش غطا قريب يوصله، بياخد خطوة جانبية سريعة ويرجع شوية لورا لمدة ثانية تقريباً وبعدين يرجع يظبط نفسه، بدل ما يزحف على النار. في القياس: 9 و10 كسرات في الدقيقة على 11 بوت، وكل كسرة بتزقه جنب 0.5 لـ 5.7 متر وبتبعد بينه وبين اللي بيضربه 0.4 لـ 2.3 متر. وفي وضع الانحناء، ظهر البوت بقى مايل لقدام 15 درجة، فبقى شكله نازل ياخد غطا مش قاعد على الهوا.",
-  "notes_en": "A bot that has been shot now breaks the line instead of walking into the fire. When there is no cover within reach it takes a quick lateral step and gives ground for about a second, then re-forms. Measured: 9 and 10 breaks per minute across 11 bots, each one moving him 0.5 to 5.7 m sideways and opening 0.4 to 2.3 m of distance from the shooter. And in the crouch, the torso now leans forward 15 degrees, so he reads as a man going down behind cover instead of a man sitting on air.",
+  "notes_ar": "الخريطة بقى فيها غطا واطي: خطوط أكياس رمل ومتاريس نص الطول على الطرق بين الأماكن، وحول صناديق الغنايم، بارتفاع 1.32 متر. الغطا ده بيخفي البوت وهو قاعد مش وهو واقف، فاللي بيتضرب وبيدور على غطا بقى ينزل وراه. والبوتات بقت تفضّل الغطا الواطي القريب لو في متناولها، مش أول حاجة قريبة منها وبس. وفي القياس: من غير الغطا الواطي 5 قعدات في 27 قرار غطا، ومعاه 13 في 28 قرار، على نفس البذور.",
+  "notes_en": "The map now has low cover: sandbag lines and half-height barriers on the routes between the named places and around the loot crates, 1.32 m tall. That height hides a crouched man and not a standing one, so a bot taking fire goes down behind it. Bots now also prefer a low prop within reach instead of whichever prop happens to be nearest. Measured on the same seeds: without the low cover, 5 crouches in 27 cover decisions; with it, 13 in 28.",
   "notes": {
-    "ar": "البوت اللي بيتضرب بقى يكسر الخط بدل ما يفضل يمشي ناحية اللي بيضربه. لو مفيش غطا قريب يوصله، بياخد خطوة جانبية سريعة ويرجع شوية لورا لمدة ثانية تقريباً وبعدين يرجع يظبط نفسه، بدل ما يزحف على النار. في القياس: 9 و10 كسرات في الدقيقة على 11 بوت، وكل كسرة بتزقه جنب 0.5 لـ 5.7 متر وبتبعد بينه وبين اللي بيضربه 0.4 لـ 2.3 متر. وفي وضع الانحناء، ظهر البوت بقى مايل لقدام 15 درجة، فبقى شكله نازل ياخد غطا مش قاعد على الهوا.",
-    "en": "A bot that has been shot now breaks the line instead of walking into the fire. When there is no cover within reach it takes a quick lateral step and gives ground for about a second, then re-forms. Measured: 9 and 10 breaks per minute across 11 bots, each one moving him 0.5 to 5.7 m sideways and opening 0.4 to 2.3 m of distance from the shooter. And in the crouch, the torso now leans forward 15 degrees, so he reads as a man going down behind cover instead of a man sitting on air."
+    "ar": "الخريطة بقى فيها غطا واطي: خطوط أكياس رمل ومتاريس نص الطول على الطرق بين الأماكن، وحول صناديق الغنايم، بارتفاع 1.32 متر. الغطا ده بيخفي البوت وهو قاعد مش وهو واقف، فاللي بيتضرب وبيدور على غطا بقى ينزل وراه. والبوتات بقت تفضّل الغطا الواطي القريب لو في متناولها، مش أول حاجة قريبة منها وبس. وفي القياس: من غير الغطا الواطي 5 قعدات في 27 قرار غطا، ومعاه 13 في 28 قرار، على نفس البذور.",
+    "en": "The map now has low cover: sandbag lines and half-height barriers on the routes between the named places and around the loot crates, 1.32 m tall. That height hides a crouched man and not a standing one, so a bot taking fire goes down behind it. Bots now also prefer a low prop within reach instead of whichever prop happens to be nearest. Measured on the same seeds: without the low cover, 5 crouches in 27 cover decisions; with it, 13 in 28."
   }
 }
