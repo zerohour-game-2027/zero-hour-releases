@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.04",
-  "version_code": 604,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.04.apk",
-  "sha256": "dc61e950009f29cddde18ac61adc602fbb1f4a9238b877da95c20dc3d1a35e65",
+  "version_name": "v6.05",
+  "version_code": 605,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.05.apk",
+  "sha256": "2faf09cde4e92233e5ff73a51de3dac8ff8d8a2f31a3a3a9ed393910cba80a63",
   "size_bytes": 33756608,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.04.apk",
-  "notes_ar": "تحديث 6.04\n\n• التحديث بقى يقرا آخر إصدار من غير تأخير الكاش، فمش هيقولك مفيش تحديث بعد ما ينزل إصدار جديد\n• أكياس الرمل بقت بلون الخيش، أغمق من الرمل، مش ألواح كريمي باهتة",
-  "notes_en": "Update 6.04\n\n- The updater reads the newest release straight from the repository instead of a cached copy, so it no longer says there is nothing new right after a build goes out\n- Sandbag cover takes a hessian tone a third darker than the sand instead of a pale cream",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.05.apk",
+  "notes_ar": "تحديث 6.05\n\n• السواتر في الأرض المفتوحة (أكياس رمل، حيطة مهدودة، صناديق) بقت أغمق من الرمل مش أفتح منه\n• نفس الكادر: أفتحهم نزل من 165 لـ 108 والرمل 149",
+  "notes_en": "Update 6.05\n\n- The cover in the open ground - sandbag lines, broken walls, crate stacks - now renders darker than the sand instead of paler than it\n- Measured in the same frame: the palest of them dropped from 165 to 108 against sand at 149",
   "notes": {
-    "ar": "تحديث 6.04\n\n• التحديث بقى يقرا آخر إصدار من غير تأخير الكاش، فمش هيقولك مفيش تحديث بعد ما ينزل إصدار جديد\n• أكياس الرمل بقت بلون الخيش، أغمق من الرمل، مش ألواح كريمي باهتة",
-    "en": "Update 6.04\n\n- The updater reads the newest release straight from the repository instead of a cached copy, so it no longer says there is nothing new right after a build goes out\n- Sandbag cover takes a hessian tone a third darker than the sand instead of a pale cream"
+    "ar": "تحديث 6.05\n\n• السواتر في الأرض المفتوحة (أكياس رمل، حيطة مهدودة، صناديق) بقت أغمق من الرمل مش أفتح منه\n• نفس الكادر: أفتحهم نزل من 165 لـ 108 والرمل 149",
+    "en": "Update 6.05\n\n- The cover in the open ground - sandbag lines, broken walls, crate stacks - now renders darker than the sand instead of paler than it\n- Measured in the same frame: the palest of them dropped from 165 to 108 against sand at 149"
   }
 }
