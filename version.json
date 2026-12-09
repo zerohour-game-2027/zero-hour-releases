@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.16",
-  "version_code": 616,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.16.apk",
-  "sha256": "8f7f871960dad4aebea33525eb9503bd3f2200391f805e70694a8641b503c087",
-  "size_bytes": 36500186,
+  "version_name": "v6.17",
+  "version_code": 617,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.17.apk",
+  "sha256": "25fba042584a074b05f3a61553048ef1fd0ee142ffec27269cc9f530b5792153",
+  "size_bytes": 36504433,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.16.apk",
-  "notes_ar": "v6.16\n\n- الشخصية الأنثى تنخفض فعليًا في وضع الكروتش: كانت تقف بينما مساحة إصابتها تنخفض، والآن تلعب حركة الكروتش الخاصة بها\n- التحقق من وضعية الكروتش والموت داخل مباراة حقيقية",
-  "notes_en": "v6.16\n\n- The female character actually crouches: she used to stay standing while her hit volume dropped, and now plays her own crouch clip\n- Crouch and death verified inside a live match",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.17.apk",
+  "notes_ar": "v6.17\n\n- سكن السلاح في شاشة التجهيز: أسود زي ما البندقية بتطلع، وذهبي وفرعوني بيتفتحوا باللعب والرقم تحت كل واحد بيقولك محتاج كام قتلة في ماتش واحد\n- البندقية في يدك بقت بتاخد السكن اللي مختاره، ومحفوظ مع تقدمك",
+  "notes_en": "v6.17\n\n- Weapon skins in the loadout: black is how the gun is issued, gold and Egyptian unlock through play and the number under each says how many kills in one match it asks for\n- The gun in your hands now carries the skin you picked, saved with your progress",
   "notes": {
-    "ar": "v6.16\n\n- الشخصية الأنثى تنخفض فعليًا في وضع الكروتش: كانت تقف بينما مساحة إصابتها تنخفض، والآن تلعب حركة الكروتش الخاصة بها\n- التحقق من وضعية الكروتش والموت داخل مباراة حقيقية",
-    "en": "v6.16\n\n- The female character actually crouches: she used to stay standing while her hit volume dropped, and now plays her own crouch clip\n- Crouch and death verified inside a live match"
+    "ar": "v6.17\n\n- سكن السلاح في شاشة التجهيز: أسود زي ما البندقية بتطلع، وذهبي وفرعوني بيتفتحوا باللعب والرقم تحت كل واحد بيقولك محتاج كام قتلة في ماتش واحد\n- البندقية في يدك بقت بتاخد السكن اللي مختاره، ومحفوظ مع تقدمك",
+    "en": "v6.17\n\n- Weapon skins in the loadout: black is how the gun is issued, gold and Egyptian unlock through play and the number under each says how many kills in one match it asks for\n- The gun in your hands now carries the skin you picked, saved with your progress"
   }
 }
