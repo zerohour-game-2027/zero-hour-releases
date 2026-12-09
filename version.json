@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.03",
-  "version_code": 603,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.03.apk",
-  "sha256": "0012ca093e99980d26ce81107cf66d068f0c21c4459492edad559da8d94ce649",
+  "version_name": "v6.04",
+  "version_code": 604,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.04.apk",
+  "sha256": "dc61e950009f29cddde18ac61adc602fbb1f4a9238b877da95c20dc3d1a35e65",
   "size_bytes": 33756608,
   "size": "32.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.03.apk",
-  "notes_ar": "تحديث 6.03\n\n• الصخور في الأرض المفتوحة بقت على أغمق درجة في سلم الحجر بدل ما تبان باهتة زي الطباشير\n• الصخور والأعمدة المكسورة اللي بين المناطق بطّلت تشيل أفتح قيمة في المشهد",
-  "notes_en": "Update 6.03\n\n- The rocks out in the open ground take the stone ladder's darkest rung instead of reading as pale as chalk\n- The rock fields and broken columns between the places stop carrying the brightest values in the scene",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.04.apk",
+  "notes_ar": "تحديث 6.04\n\n• التحديث بقى يقرا آخر إصدار من غير تأخير الكاش، فمش هيقولك مفيش تحديث بعد ما ينزل إصدار جديد\n• أكياس الرمل بقت بلون الخيش، أغمق من الرمل، مش ألواح كريمي باهتة",
+  "notes_en": "Update 6.04\n\n- The updater reads the newest release straight from the repository instead of a cached copy, so it no longer says there is nothing new right after a build goes out\n- Sandbag cover takes a hessian tone a third darker than the sand instead of a pale cream",
   "notes": {
-    "ar": "تحديث 6.03\n\n• الصخور في الأرض المفتوحة بقت على أغمق درجة في سلم الحجر بدل ما تبان باهتة زي الطباشير\n• الصخور والأعمدة المكسورة اللي بين المناطق بطّلت تشيل أفتح قيمة في المشهد",
-    "en": "Update 6.03\n\n- The rocks out in the open ground take the stone ladder's darkest rung instead of reading as pale as chalk\n- The rock fields and broken columns between the places stop carrying the brightest values in the scene"
+    "ar": "تحديث 6.04\n\n• التحديث بقى يقرا آخر إصدار من غير تأخير الكاش، فمش هيقولك مفيش تحديث بعد ما ينزل إصدار جديد\n• أكياس الرمل بقت بلون الخيش، أغمق من الرمل، مش ألواح كريمي باهتة",
+    "en": "Update 6.04\n\n- The updater reads the newest release straight from the repository instead of a cached copy, so it no longer says there is nothing new right after a build goes out\n- Sandbag cover takes a hessian tone a third darker than the sand instead of a pale cream"
   }
 }
