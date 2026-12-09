@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.86",
-  "version_code": 586,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.86.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.86/ZeroHour-v5.86.apk",
-  "sha256": "0f001c301675c06fab1e0719c3842a748d36dad5273689153605ec15c22fffc7",
+  "version_name": "v5.87",
+  "version_code": 587,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.87.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.87/ZeroHour-v5.87.apk",
+  "sha256": "9a6cd7bff4febc1a4eb32994c6cc18ffbf7cb04f6026926730e8dcccae84bdb0",
   "size_bytes": 33732032,
   "size": "33.7 MB",
-  "notes_ar": "تحديث 5.86\n\n• شريط الأخبار (قتل / أحياء) بقى تحت الخريطة بدل ما كان فوقها\n• تحذير المنطقة بقى تحت البوصلة في نص الشاشة بدل ما كان مكتوب على الخريطة\n• الأزرار ما بتروحش لنص الشاشة لو الجهاز بلّغ عن هامش أمان مش منطقي",
-  "notes_en": "Update 5.86\n\n- The kill and alive strip now sits below the minimap instead of on top of it\n- The zone warning moved under the compass at the top centre, off the map\n- Controls no longer collapse to the middle of the screen when a device reports an impossible safe-area inset",
+  "notes_ar": "تحديث 5.87\n\n• اسم المنطقة وتحذير (اضغط للقفز) خرجوا من نص الشاشة: الاسم بقى تحت شريط المنطقة، والتحذير فوق شريط الصحة\n• وسط الشاشة بقى للتصويب بس، والكابشر بيفشل تلقائيًا لو أي عنصر في الواجهة أو أي لافتة في العالم دخلت النص",
+  "notes_en": "Update 5.87\n\n- The place name and the jump hint are out of the middle of the screen: the name sits under the zone banner, the hint above the health bar\n- The centre of the screen belongs to the reticle alone, and the capture now fails if any HUD element or world label enters it",
   "notes": {
-    "ar": "تحديث 5.86\n\n• شريط الأخبار (قتل / أحياء) بقى تحت الخريطة بدل ما كان فوقها\n• تحذير المنطقة بقى تحت البوصلة في نص الشاشة بدل ما كان مكتوب على الخريطة\n• الأزرار ما بتروحش لنص الشاشة لو الجهاز بلّغ عن هامش أمان مش منطقي",
-    "en": "Update 5.86\n\n- The kill and alive strip now sits below the minimap instead of on top of it\n- The zone warning moved under the compass at the top centre, off the map\n- Controls no longer collapse to the middle of the screen when a device reports an impossible safe-area inset"
+    "ar": "تحديث 5.87\n\n• اسم المنطقة وتحذير (اضغط للقفز) خرجوا من نص الشاشة: الاسم بقى تحت شريط المنطقة، والتحذير فوق شريط الصحة\n• وسط الشاشة بقى للتصويب بس، والكابشر بيفشل تلقائيًا لو أي عنصر في الواجهة أو أي لافتة في العالم دخلت النص",
+    "en": "Update 5.87\n\n- The place name and the jump hint are out of the middle of the screen: the name sits under the zone banner, the hint above the health bar\n- The centre of the screen belongs to the reticle alone, and the capture now fails if any HUD element or world label enters it"
   }
 }
