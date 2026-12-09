@@ -1,15 +1,15 @@
 {
-  "version_name": "v5.71",
-  "version_code": 571,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.71.apk",
-  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.71/ZeroHour-v5.71.apk",
-  "sha256": "2bc7343784da4c1e887ca3e128b68fc2a435ffae7f534e4d52c46f2d7bb76e80",
-  "size_bytes": 33719744,
+  "version_name": "v5.72",
+  "version_code": 572,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v5.72.apk",
+  "apk_url_github": "https://github.com/zerohour-game-2027/zero-hour-releases/releases/download/v5.72/ZeroHour-v5.72.apk",
+  "sha256": "0d511e203ec988b021937cd56b2338d6cb72dfcd9efdc00cc153c9dc56ce2b46",
+  "size_bytes": 33723840,
   "size": "33.7 MB",
-  "notes_ar": "اليد الشمال بقت إيد فعلاً. قبل كده كانت كتلة واحدة محفور فيها خطوط، وكانت بتقرأ كأنها مكعبات مركّبة فوق السلاح. دلوقتي ليها كف وصوابع، كل صباع من تلات أجزاء وكل واحد بيلف على حتة مختلفة، والإبهام على الناحية التانية، والمعصم متوصل بالكم.",
-  "notes_en": "The support hand is an actual hand now. It was one mass with grooves cut into it, which read as cubes stacked over the weapon. It has a palm, four fingers of three tapered segments each wrapping at slightly different angles, a thumb on the far side, and a wrist that meets the sleeve.",
+  "notes_ar": "جسم البندقية بقى له شكل من فوق مش شريط. بيضيق من قدام عند اليد، وأوسع حتة فيه عند بيت المخزن، وبيضيق تاني وهو داخل على الأخشاب. وفتحة القذف بقت على الجنب بحرف بارز فوقها، وبيت المخزن فتحته أوسع من جواه، وفيه حلقة عند مكان ما اليد بتوصل بالجسم.",
+  "notes_en": "The receiver has a shape from above now instead of being a strip. It narrows at the front where the hand meets it, is widest at the magazine well, and narrows again into the stock. There is an ejection port with a lip on the flank, the magazine well opens wider than its throat, and a collar where the handguard meets the body.",
   "notes": {
-    "ar": "اليد الشمال بقت إيد فعلاً. قبل كده كانت كتلة واحدة محفور فيها خطوط، وكانت بتقرأ كأنها مكعبات مركّبة فوق السلاح. دلوقتي ليها كف وصوابع، كل صباع من تلات أجزاء وكل واحد بيلف على حتة مختلفة، والإبهام على الناحية التانية، والمعصم متوصل بالكم.",
-    "en": "The support hand is an actual hand now. It was one mass with grooves cut into it, which read as cubes stacked over the weapon. It has a palm, four fingers of three tapered segments each wrapping at slightly different angles, a thumb on the far side, and a wrist that meets the sleeve."
+    "ar": "جسم البندقية بقى له شكل من فوق مش شريط. بيضيق من قدام عند اليد، وأوسع حتة فيه عند بيت المخزن، وبيضيق تاني وهو داخل على الأخشاب. وفتحة القذف بقت على الجنب بحرف بارز فوقها، وبيت المخزن فتحته أوسع من جواه، وفيه حلقة عند مكان ما اليد بتوصل بالجسم.",
+    "en": "The receiver has a shape from above now instead of being a strip. It narrows at the front where the hand meets it, is widest at the magazine well, and narrows again into the stock. There is an ejection port with a lip on the flank, the magazine well opens wider than its throat, and a collar where the handguard meets the body."
   }
 }
