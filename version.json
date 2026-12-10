@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.02",
-  "version_code": 702,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.02.apk",
-  "sha256": "c04188e91621f0f98078a7f562341717b57a24a6d6cfbab21d0759c72d82fdd5",
+  "version_name": "v7.03",
+  "version_code": 703,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.03.apk",
+  "sha256": "697f4bb503a2087a3d119e0164682f620164aaba4adca7fdffced519402e3592",
   "size_bytes": 36740059,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.02.apk",
-  "notes_ar": "ساعة الصفر v7.02\n\n- الدهبي على الـSMG بقى نفس لون الدهبي على باقي الأسلحة، مش درجة أفتح.\n",
-  "notes_en": "Zero Hour v7.02\n\n- The SMG's gold now matches the gold on the rest of the set instead of reading a paler shade.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.03.apk",
+  "notes_ar": "ساعة الصفر v7.03\n\n- المسدس الجانبي بقى بكل درجات التشطيب زي باقي الأسلحة، ومكانه في الشاشة اتظبط من جديد.\n",
+  "notes_en": "Zero Hour v7.03\n\n- The sidearm pistol now takes the full finish set like the rest of the weapons, and its position in frame is re-solved for the new body.\n",
   "notes": {
-    "ar": "ساعة الصفر v7.02\n\n- الدهبي على الـSMG بقى نفس لون الدهبي على باقي الأسلحة، مش درجة أفتح.\n",
-    "en": "Zero Hour v7.02\n\n- The SMG's gold now matches the gold on the rest of the set instead of reading a paler shade.\n"
+    "ar": "ساعة الصفر v7.03\n\n- المسدس الجانبي بقى بكل درجات التشطيب زي باقي الأسلحة، ومكانه في الشاشة اتظبط من جديد.\n",
+    "en": "Zero Hour v7.03\n\n- The sidearm pistol now takes the full finish set like the rest of the weapons, and its position in frame is re-solved for the new body.\n"
   }
 }
