@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.28",
-  "version_code": 628,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.28.apk",
-  "sha256": "2b93a9b3aaf4dead33f6aabbd5528ae64c526d9b963e20e565b966f88d45a1e3",
-  "size_bytes": 36521167,
+  "version_name": "v6.29",
+  "version_code": 629,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.29.apk",
+  "sha256": "109ca15a995df753fa90b9ccc9d56f9e525029f8288f24d27efda1052eddcf73",
+  "size_bytes": 36525263,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.28.apk",
-  "notes_ar": "v6.28\n\n- القلعة بقى ليها أفق: صف بيوت وثلاث مآذن برة السور، بدل الشريط الفاضي اللي كان بين الرمل والسما\n- مفيش حاجة جديدة جوه الملعب ولا على الأرض اللي بتتحرك عليها",
-  "notes_en": "v6.28\n\n- The Citadel has a horizon now: a field of rooftops and three minarets outside the walls, instead of the bare band where the sand met the sky\n- Nothing new inside the play area or on the ground you move on",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.29.apk",
+  "notes_ar": "v6.29\n\n- أفق القلعة بقى مدينة: بيوت أوطى وأغمق، بسقوف متفاوتة وحوايط وأبراج مية ومآذن، بدل صف الصناديق الفاتحة اللي كان\n- الأرض بقت ممدودة لبعيد في القلعة والسوق وسقارة، فمفيش حافة رمل تقطع السما وانت في الجو",
+  "notes_en": "v6.29\n\n- The Citadel's horizon is a town now: lower, darker rooftops at varied heights with parapets, stair huts and domes, instead of a row of pale boxes\n- The ground now runs out far past the walls on the Citadel, the Market and Saqqara, so no sand edge cuts the skyline from the air",
   "notes": {
-    "ar": "v6.28\n\n- القلعة بقى ليها أفق: صف بيوت وثلاث مآذن برة السور، بدل الشريط الفاضي اللي كان بين الرمل والسما\n- مفيش حاجة جديدة جوه الملعب ولا على الأرض اللي بتتحرك عليها",
-    "en": "v6.28\n\n- The Citadel has a horizon now: a field of rooftops and three minarets outside the walls, instead of the bare band where the sand met the sky\n- Nothing new inside the play area or on the ground you move on"
+    "ar": "v6.29\n\n- أفق القلعة بقى مدينة: بيوت أوطى وأغمق، بسقوف متفاوتة وحوايط وأبراج مية ومآذن، بدل صف الصناديق الفاتحة اللي كان\n- الأرض بقت ممدودة لبعيد في القلعة والسوق وسقارة، فمفيش حافة رمل تقطع السما وانت في الجو",
+    "en": "v6.29\n\n- The Citadel's horizon is a town now: lower, darker rooftops at varied heights with parapets, stair huts and domes, instead of a row of pale boxes\n- The ground now runs out far past the walls on the Citadel, the Market and Saqqara, so no sand edge cuts the skyline from the air"
   }
 }
