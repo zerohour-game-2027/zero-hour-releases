@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.56",
-  "version_code": 656,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.56.apk",
-  "sha256": "c19e690dd05d894ac18d54469e26ea2a45f2137d4fcbb3f3687e3be84fcfca66",
-  "size_bytes": 36305450,
+  "version_name": "v6.57",
+  "version_code": 657,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.57.apk",
+  "sha256": "f38f25a74b735ee8801df488e1b53ebf9888d9f4162f43c6bedc0e59065e28e0",
+  "size_bytes": 36321834,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.56.apk",
-  "notes_ar": "v6.56\n\n- الياقة بقت مقاسة على الرقبة الحقيقية: شعاع من كل نقطة على حرف الياقة على محور الرقبة، وأول ضربة على الجسم، وبعدها 6 مم\n- حرف الياقة العلوي كان بيبان فيه شرائط جلد متقطعة من ورا، اتقفل\n- الياقة بقى ليها بطانة داخلة لجوه 10 مم، فمفيش أي حاجة تبان من فوق\n- الياقة نزلت 8 مم تحت حرف القميص فغطت القص المتقطع بتاعه\n- اتأكدت من قدام ومن ورا ومن اليمين والشمال، والراس ملفوفة 45 درجة يمين وشمال",
-  "notes_en": "v6.56\n\n- The collar is now measured against the real neck: a ray from every point on its top edge toward the neck axis, first hit on the body, then 6 mm out\n- The dashed line of skin that ran along the collar's top edge at the back is closed\n- The collar has a 10 mm lining turned down inside it, so nothing shows through from above\n- The collar now sits 8 mm below the shirt's neckline edge, covering its ragged cut\n- Checked from the front, the back, both sides, and with the head turned 45 degrees each way",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.57.apk",
+  "notes_ar": "v6.57\n\n- الكم بقى مقاس على الدراع نفسه: كل حلقة بتاخد نصف قطر الدراع عندها زائد 8 مم عند الكتف و6 مم عند الرسغ\n- الجلد اللي كان بيبان من الكم عند الكتف والكوع والذراع اتقفل\n- الكم اتقفل من الطرفين بحرف داخل على الدراع، فمفيش فتحة تبان من تحته\n- الكم الشمال كان مربوط بعظام الدراع اليمين، اتصلح\n- اتجرب في وضع التصويب وإعادة التلقيم والجري والانحناء",
+  "notes_en": "v6.57\n\n- The sleeve is fitted to the arm itself: every ring takes the arm's own radius at that point, plus 8 mm at the shoulder and 6 mm at the wrist\n- The skin that showed through the sleeve at the shoulder, the elbow and the forearm is closed\n- Both ends of the sleeve turn inward onto the arm, so there is no open mouth to see up\n- The left sleeve was bound to the right arm's bones; that is fixed\n- Judged in aim, reload, run and crouch",
   "notes": {
-    "ar": "v6.56\n\n- الياقة بقت مقاسة على الرقبة الحقيقية: شعاع من كل نقطة على حرف الياقة على محور الرقبة، وأول ضربة على الجسم، وبعدها 6 مم\n- حرف الياقة العلوي كان بيبان فيه شرائط جلد متقطعة من ورا، اتقفل\n- الياقة بقى ليها بطانة داخلة لجوه 10 مم، فمفيش أي حاجة تبان من فوق\n- الياقة نزلت 8 مم تحت حرف القميص فغطت القص المتقطع بتاعه\n- اتأكدت من قدام ومن ورا ومن اليمين والشمال، والراس ملفوفة 45 درجة يمين وشمال",
-    "en": "v6.56\n\n- The collar is now measured against the real neck: a ray from every point on its top edge toward the neck axis, first hit on the body, then 6 mm out\n- The dashed line of skin that ran along the collar's top edge at the back is closed\n- The collar has a 10 mm lining turned down inside it, so nothing shows through from above\n- The collar now sits 8 mm below the shirt's neckline edge, covering its ragged cut\n- Checked from the front, the back, both sides, and with the head turned 45 degrees each way"
+    "ar": "v6.57\n\n- الكم بقى مقاس على الدراع نفسه: كل حلقة بتاخد نصف قطر الدراع عندها زائد 8 مم عند الكتف و6 مم عند الرسغ\n- الجلد اللي كان بيبان من الكم عند الكتف والكوع والذراع اتقفل\n- الكم اتقفل من الطرفين بحرف داخل على الدراع، فمفيش فتحة تبان من تحته\n- الكم الشمال كان مربوط بعظام الدراع اليمين، اتصلح\n- اتجرب في وضع التصويب وإعادة التلقيم والجري والانحناء",
+    "en": "v6.57\n\n- The sleeve is fitted to the arm itself: every ring takes the arm's own radius at that point, plus 8 mm at the shoulder and 6 mm at the wrist\n- The skin that showed through the sleeve at the shoulder, the elbow and the forearm is closed\n- Both ends of the sleeve turn inward onto the arm, so there is no open mouth to see up\n- The left sleeve was bound to the right arm's bones; that is fixed\n- Judged in aim, reload, run and crouch"
   }
 }
