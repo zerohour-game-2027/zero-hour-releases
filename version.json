@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.40",
-  "version_code": 640,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.40.apk",
-  "sha256": "820ce3daf47778166ea5fa69056e490bdb68bb8520f7765d6f8cd48fe74c6b18",
-  "size_bytes": 36542660,
-  "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.40.apk",
-  "notes_ar": "v6.40\n\n- الصليب على صناديق الدوا بقى أحمر غامق: كان بنفس أحمر صندوق الضماد اللي هو عليه، فما كانش بيبان. دلوقتي بيبان على التلاتة: الضماد والحقيبة والحقيبة الطبية",
-  "notes_en": "v6.40\n\n- The cross on the med crates is a deeper red: it was the same red as the bandage crate it sits on, so it did not read. It reads on all three now: the bandage, the first-aid bag and the medkit",
+  "version_name": "v6.41",
+  "version_code": 641,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.41.apk",
+  "sha256": "00256c2087088ca43984d1d6cdba1d59a98350496322e19f6eba14ea6f66d932",
+  "size_bytes": 36546756,
+  "size": "34.9 MB",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.41.apk",
+  "notes_ar": "v6.41\n\n- لوحة الشنطة بقت بحجم اللي فيها ومتوسطة في الشاشة، مش شريط أسود بعرض الشاشة كلها والكلام كله متكدس في الركن\n- القطع بقت في صف واحد بيبدأ من اليمين وبياخد مساحة متساوية، وبيطول لوحده لما الشنطة تتملى\n- سطر التلميح وزر الإغلاق بقى ليهم صف لوحدهم فوق القطع، فمش بيتحركوا لما القطع تزيد\n- جملة \"مفيش قطع زيادة\" بقت بتظهر بس لما الشنطة فاضية فعلاً، بدل ما كانت تظهر جنب القطع",
+  "notes_en": "v6.41\n\n- The bag panel is now the size of its contents and centred, instead of a black bar across the whole screen with everything crammed into one corner\n- The chips sit in one row that starts from the right with even spacing, and the row grows by itself as the bag fills\n- The hint line and the close button have their own row above the chips, so they do not move when chips are added\n- The \"no spare parts\" line now shows only when the bag really is empty, instead of sitting next to chips",
   "notes": {
-    "ar": "v6.40\n\n- الصليب على صناديق الدوا بقى أحمر غامق: كان بنفس أحمر صندوق الضماد اللي هو عليه، فما كانش بيبان. دلوقتي بيبان على التلاتة: الضماد والحقيبة والحقيبة الطبية",
-    "en": "v6.40\n\n- The cross on the med crates is a deeper red: it was the same red as the bandage crate it sits on, so it did not read. It reads on all three now: the bandage, the first-aid bag and the medkit"
+    "ar": "v6.41\n\n- لوحة الشنطة بقت بحجم اللي فيها ومتوسطة في الشاشة، مش شريط أسود بعرض الشاشة كلها والكلام كله متكدس في الركن\n- القطع بقت في صف واحد بيبدأ من اليمين وبياخد مساحة متساوية، وبيطول لوحده لما الشنطة تتملى\n- سطر التلميح وزر الإغلاق بقى ليهم صف لوحدهم فوق القطع، فمش بيتحركوا لما القطع تزيد\n- جملة \"مفيش قطع زيادة\" بقت بتظهر بس لما الشنطة فاضية فعلاً، بدل ما كانت تظهر جنب القطع",
+    "en": "v6.41\n\n- The bag panel is now the size of its contents and centred, instead of a black bar across the whole screen with everything crammed into one corner\n- The chips sit in one row that starts from the right with even spacing, and the row grows by itself as the bag fills\n- The hint line and the close button have their own row above the chips, so they do not move when chips are added\n- The \"no spare parts\" line now shows only when the bag really is empty, instead of sitting next to chips"
   }
 }
