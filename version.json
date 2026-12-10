@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.20",
-  "version_code": 620,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.20.apk",
-  "sha256": "f497b9217de31f47f44e743261df766adf9795aa822890594f839421ff4b7be9",
+  "version_name": "v6.21",
+  "version_code": 621,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.21.apk",
+  "sha256": "0e6c5073b76a7d3ac99f9a5bc5bef34cd4ecba7f77bd3bba8963a94e7b776da0",
   "size_bytes": 36508529,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.20.apk",
-  "notes_ar": "v6.20\n\n- سقارة: الطريق من نقطة البداية لبوابة الهرم بقى طريق حجري بحيطان على الجنبين ومصاطب ونخل، بدل رمل فاضي والهرم بعيد\n- الصخر اللي كان بيتولد عشوائي كان بينزل في نص الطريق ويحجب نص الشاشة أول ثانية، بقى بعيد عن الممر",
-  "notes_en": "v6.20\n\n- Saqqara: the walk from the spawn to the pyramid gate is a paved path with a low wall on each side, tomb stubs and palms, instead of bare sand with the pyramid far off\n- The randomly scattered boulders used to land in the middle of that path and hide half the screen in the first second; they now stay out of the corridor",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.21.apk",
+  "notes_ar": "v6.21\n\n- الجيزة: أول ما تدخل الماتش بقيت شايف الصرح والأعمدة والهرمين، بدل ما نص الشاشة كان حيطة سودة على بعد متر\n- نقطة البداية اتزحزحت 3.5 متر لبره، لسه على الرمل الفاضي ونفس الاتجاه",
+  "notes_en": "v6.21\n\n- Giza: the first frame of a match now shows the colonnade and both pyramids, instead of half the screen being a wall a metre away\n- The spawn moved 3.5 m out into the open sand, same facing",
   "notes": {
-    "ar": "v6.20\n\n- سقارة: الطريق من نقطة البداية لبوابة الهرم بقى طريق حجري بحيطان على الجنبين ومصاطب ونخل، بدل رمل فاضي والهرم بعيد\n- الصخر اللي كان بيتولد عشوائي كان بينزل في نص الطريق ويحجب نص الشاشة أول ثانية، بقى بعيد عن الممر",
-    "en": "v6.20\n\n- Saqqara: the walk from the spawn to the pyramid gate is a paved path with a low wall on each side, tomb stubs and palms, instead of bare sand with the pyramid far off\n- The randomly scattered boulders used to land in the middle of that path and hide half the screen in the first second; they now stay out of the corridor"
+    "ar": "v6.21\n\n- الجيزة: أول ما تدخل الماتش بقيت شايف الصرح والأعمدة والهرمين، بدل ما نص الشاشة كان حيطة سودة على بعد متر\n- نقطة البداية اتزحزحت 3.5 متر لبره، لسه على الرمل الفاضي ونفس الاتجاه",
+    "en": "v6.21\n\n- Giza: the first frame of a match now shows the colonnade and both pyramids, instead of half the screen being a wall a metre away\n- The spawn moved 3.5 m out into the open sand, same facing"
   }
 }
