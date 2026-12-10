@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.66",
-  "version_code": 666,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.66.apk",
-  "sha256": "263d509b63f13b5cfcfac062f1c86ad0de6b019e0c91f8a11bef443863493459",
-  "size_bytes": 36371127,
-  "size": "34.7 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.66.apk",
-  "notes_ar": "ساعة الصفر v6.66\n\n- طرف الكم العلوي عند الكتف ما بقاش بيتجمع في نقطة: بقى بنفس عرض باقي الكم، فالشريط المسنن الباهت والطية المتكومة اللي كانوا على حرف فتحة الإبط اختفوا.\n- كل حلقة في الكم بقت أوسع من الذراع اللي تحتها بـ ٩ مم على الأقل، فمش بيبان جلد بين القماش والذراع، لا وهي واقفة ولا وهي رافعة السلاح.",
-  "notes_en": "Zero Hour v6.66\n\n- The top of the sleeve no longer collapses to a point at the shoulder. It ends at the same width as the rest of the sleeve, so the pale sawtooth band and the bunched fold of cloth at the armhole edge are gone.\n- Every ring of the sleeve is now at least 9 mm clear of the arm beneath it, so no skin shows between the cloth and the arm, standing or with the weapon raised.",
+  "version_name": "v6.67",
+  "version_code": 667,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.67.apk",
+  "sha256": "d08c43fbcdcaa4b2d5bcceaa8abd6d357fe26fa30adeba57c437a6b849a62c92",
+  "size_bytes": 36518583,
+  "size": "34.8 MB",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.67.apk",
+  "notes_ar": "ساعة الصفر v6.67\n\n- الإيد بقت إيد تاني. سحب الجسم ١٢ مم اللي بيدخّل الجلد تحت الهدوم كان بيتطبق على الصوابع كمان، والصابع سمكه ١٠ مم، فكان بيقلبها جوه بعضها وتبان شظايا برتقالي. السحب بقى بيتخطى أي حتة مفيش هدوم فوقها، فالصوابع رجعت سليمة.\n- الجوانتي بقى متفصّل على الإيد نفسها بدل ما كان صندوق أسود حواليها، فالإيد بقت بتقرا كإيد بجوانتي مش كوباية فاضية.\n- فتحة الكم عند الكتف لسه مقفولة زي 6.66.\n- الكم على الساعد لسه بيبان كوحدات منفصلة والجلد بيبان بينها، وده اللي جاي بعده.",
+  "notes_en": "Zero Hour v6.67\n\n- The hands are hands again. The 12 mm pull that tucks the skin under the clothes was pulling the fingers in too, and a finger is about 10 mm across, so it turned them inside out and they rendered as orange shards. The pull now skips anything with no cloth over it, so the fingers come back whole.\n- The glove is fitted to the hand now instead of being a black box around it, so the hand reads as a gloved hand rather than a hollow cup.\n- The armhole is still closed, as in 6.66.\n- The sleeve along the forearm still reads as separate plates with skin showing between them. That is the next thing.",
   "notes": {
-    "ar": "ساعة الصفر v6.66\n\n- طرف الكم العلوي عند الكتف ما بقاش بيتجمع في نقطة: بقى بنفس عرض باقي الكم، فالشريط المسنن الباهت والطية المتكومة اللي كانوا على حرف فتحة الإبط اختفوا.\n- كل حلقة في الكم بقت أوسع من الذراع اللي تحتها بـ ٩ مم على الأقل، فمش بيبان جلد بين القماش والذراع، لا وهي واقفة ولا وهي رافعة السلاح.",
-    "en": "Zero Hour v6.66\n\n- The top of the sleeve no longer collapses to a point at the shoulder. It ends at the same width as the rest of the sleeve, so the pale sawtooth band and the bunched fold of cloth at the armhole edge are gone.\n- Every ring of the sleeve is now at least 9 mm clear of the arm beneath it, so no skin shows between the cloth and the arm, standing or with the weapon raised."
+    "ar": "ساعة الصفر v6.67\n\n- الإيد بقت إيد تاني. سحب الجسم ١٢ مم اللي بيدخّل الجلد تحت الهدوم كان بيتطبق على الصوابع كمان، والصابع سمكه ١٠ مم، فكان بيقلبها جوه بعضها وتبان شظايا برتقالي. السحب بقى بيتخطى أي حتة مفيش هدوم فوقها، فالصوابع رجعت سليمة.\n- الجوانتي بقى متفصّل على الإيد نفسها بدل ما كان صندوق أسود حواليها، فالإيد بقت بتقرا كإيد بجوانتي مش كوباية فاضية.\n- فتحة الكم عند الكتف لسه مقفولة زي 6.66.\n- الكم على الساعد لسه بيبان كوحدات منفصلة والجلد بيبان بينها، وده اللي جاي بعده.",
+    "en": "Zero Hour v6.67\n\n- The hands are hands again. The 12 mm pull that tucks the skin under the clothes was pulling the fingers in too, and a finger is about 10 mm across, so it turned them inside out and they rendered as orange shards. The pull now skips anything with no cloth over it, so the fingers come back whole.\n- The glove is fitted to the hand now instead of being a black box around it, so the hand reads as a gloved hand rather than a hollow cup.\n- The armhole is still closed, as in 6.66.\n- The sleeve along the forearm still reads as separate plates with skin showing between them. That is the next thing."
   }
 }
