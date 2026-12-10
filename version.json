@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.09",
-  "version_code": 709,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.09.apk",
-  "sha256": "753c6ebcf47a399c2198c290e650ffbdddbe87f81010d70f6eaab9ee0c1cf7e0",
+  "version_name": "v7.10",
+  "version_code": 710,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.10.apk",
+  "sha256": "60932fbef2752254aff1d0ccafae92ba78f2077fa4d10f1c42f51145573ef03c",
   "size_bytes": 36770238,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.09.apk",
-  "notes_ar": "ساعة الصفر v7.09\n\n- الحيطان والأعمدة والصناديق بقى ليها سطح زي الصخر: كل جسم فيه تدرّج لوني، والوشوش اللي تحت أغمق، فالخريطة مش بلوكات مسطحة بلون واحد.\n",
-  "notes_en": "Zero Hour v7.09\n\n- Walls, columns and crates have a surface like the rock now: each body carries a tone gradient and its undersides sit darker, so the map stops reading as flat single-colour blocks.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.10.apk",
+  "notes_ar": "ساعة الصفر v7.10\n\n- الرملة بقى ليها شكل: بقع لون كبيرة وحبيبات على مقاس اليد، والضباب بعيد بقى بيبدأ من مسافات مختلفة في نفس الصورة بدل ما يكون تدرّج واحد، فالأفق بقى له عمق.\n",
+  "notes_en": "Zero Hour v7.10\n\n- The sand has a surface now: broad patches of tone, grain at hand scale, and the distance haze starts at different distances across the same frame instead of one smooth ramp, so the horizon reads with depth.\n",
   "notes": {
-    "ar": "ساعة الصفر v7.09\n\n- الحيطان والأعمدة والصناديق بقى ليها سطح زي الصخر: كل جسم فيه تدرّج لوني، والوشوش اللي تحت أغمق، فالخريطة مش بلوكات مسطحة بلون واحد.\n",
-    "en": "Zero Hour v7.09\n\n- Walls, columns and crates have a surface like the rock now: each body carries a tone gradient and its undersides sit darker, so the map stops reading as flat single-colour blocks.\n"
+    "ar": "ساعة الصفر v7.10\n\n- الرملة بقى ليها شكل: بقع لون كبيرة وحبيبات على مقاس اليد، والضباب بعيد بقى بيبدأ من مسافات مختلفة في نفس الصورة بدل ما يكون تدرّج واحد، فالأفق بقى له عمق.\n",
+    "en": "Zero Hour v7.10\n\n- The sand has a surface now: broad patches of tone, grain at hand scale, and the distance haze starts at different distances across the same frame instead of one smooth ramp, so the horizon reads with depth.\n"
   }
 }
