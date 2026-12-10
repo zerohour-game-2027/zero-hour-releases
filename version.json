@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.37",
-  "version_code": 637,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.37.apk",
-  "sha256": "3ebd0a23c5eea5886768a542cf742e2107f93cf1b6883941934fc75d290773ef",
-  "size_bytes": 36546756,
-  "size": "34.9 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.37.apk",
-  "notes_ar": "v6.37\n\n- إضاءة الحيطة بقت بضوءين بدل أربعة، نفس الشكل بالظبط: وش الحاجة في الضل ٠.١٩٩ بدل ٠.٢٠٨، والأرضية ما اتغيرتش\n- ده عشان اللعبة على الموبايل: عدد الأضواء اللي بتحسب في كل بكسل اتقل للنص",
-  "notes_en": "v6.37\n\n- The wall fill runs on two lights instead of four, with the same look: a shaded face reads 0.199 instead of 0.208, and the ground is unchanged\n- That is for the phone: the number of lights the renderer loops over per pixel is halved",
+  "version_name": "v6.38",
+  "version_code": 638,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.38.apk",
+  "sha256": "bee19ef232a6e3a25f4b32f40a4ea5f6c38b2c05924d462af2a94acf34f53161",
+  "size_bytes": 36542660,
+  "size": "34.8 MB",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.38.apk",
+  "notes_ar": "v6.38\n\n- كل صندوق بقى عليه علامة تقول جواه إيه: صليب أحمر للدوا، درع للدرع، رصاص للذخيرة، بندقية للسلاح، وماسورة للقطعة\n- العلامة على الأربع جهات، وشكلها واضح من ستة متر من غير ما تقرأ حاجة\n- صندوق الذخيرة بقى عليه علامة الرصاص هو كمان",
+  "notes_en": "v6.38\n\n- Every crate carries a badge that says what is inside: a red cross for meds, a shield for armour, cartridges for ammo, a rifle for weapons, a suppressor for attachments\n- The badge is on all four sides and its shape reads from six metres without reading anything\n- The ammo box carries the cartridge badge too",
   "notes": {
-    "ar": "v6.37\n\n- إضاءة الحيطة بقت بضوءين بدل أربعة، نفس الشكل بالظبط: وش الحاجة في الضل ٠.١٩٩ بدل ٠.٢٠٨، والأرضية ما اتغيرتش\n- ده عشان اللعبة على الموبايل: عدد الأضواء اللي بتحسب في كل بكسل اتقل للنص",
-    "en": "v6.37\n\n- The wall fill runs on two lights instead of four, with the same look: a shaded face reads 0.199 instead of 0.208, and the ground is unchanged\n- That is for the phone: the number of lights the renderer loops over per pixel is halved"
+    "ar": "v6.38\n\n- كل صندوق بقى عليه علامة تقول جواه إيه: صليب أحمر للدوا، درع للدرع، رصاص للذخيرة، بندقية للسلاح، وماسورة للقطعة\n- العلامة على الأربع جهات، وشكلها واضح من ستة متر من غير ما تقرأ حاجة\n- صندوق الذخيرة بقى عليه علامة الرصاص هو كمان",
+    "en": "v6.38\n\n- Every crate carries a badge that says what is inside: a red cross for meds, a shield for armour, cartridges for ammo, a rifle for weapons, a suppressor for attachments\n- The badge is on all four sides and its shape reads from six metres without reading anything\n- The ammo box carries the cartridge badge too"
   }
 }
