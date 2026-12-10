@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.54",
-  "version_code": 654,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.54.apk",
-  "sha256": "04b351692e91b40a2bec55fbbbe8182dbd771b3c250589b212105a5112fd5c5c",
-  "size_bytes": 36301354,
+  "version_name": "v6.55",
+  "version_code": 655,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.55.apk",
+  "sha256": "92b08dee2c378de1601e5339ebcd152c15f65d25e201ef383d4c259acc042efe",
+  "size_bytes": 36305450,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.54.apk",
-  "notes_ar": "v6.54\n\n- الإضاءة في معاينة الشخصية بقت نفس إضاءة اللوبي الحقيقية بدل ما كانت مضاعفة أربع مرات، فكل الألوان بقت تتحكم عليها في النور الصح\n- بياض العين رجع للون الطبيعي 0.55 بعد ما كان 0.22 عشان يعوّض الإضاءة الغلط\n- البؤبؤ كبر من 4.4 مم لـ 5.6 مم، يعني 43% من القزحية بدل 34%",
-  "notes_en": "v6.54\n\n- The character preview now uses the lobby's real lighting instead of a rig that multiplied every colour by about four, so colours are judged in the light the game actually uses\n- The sclera is back to a natural 0.55 after being pushed to 0.22 to compensate for that rig\n- The pupil is 5.6 mm now instead of 4.4, which is 43 percent of the iris instead of 34",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.55.apk",
+  "notes_ar": "v6.55\n\n- ياقة واقفة على قميصها، متبنية من حرف فتحة الرقبة الحقيقي وطالعة 19 مم وبتميل لقدام\n- الفتحة السوداء اللي كانت تحت رقبتها اتسدت\n- الياقة مربوطة بنصها للصدر ونصها للرقبة فبتتحرك معاها",
+  "notes_en": "v6.55\n\n- A stand collar on her shirt, built from the shirt's real neckline edge, 19 mm tall and tilted slightly forward\n- The black void under her throat is closed\n- The collar is weighted half to the chest and half to the neck, so it moves with her",
   "notes": {
-    "ar": "v6.54\n\n- الإضاءة في معاينة الشخصية بقت نفس إضاءة اللوبي الحقيقية بدل ما كانت مضاعفة أربع مرات، فكل الألوان بقت تتحكم عليها في النور الصح\n- بياض العين رجع للون الطبيعي 0.55 بعد ما كان 0.22 عشان يعوّض الإضاءة الغلط\n- البؤبؤ كبر من 4.4 مم لـ 5.6 مم، يعني 43% من القزحية بدل 34%",
-    "en": "v6.54\n\n- The character preview now uses the lobby's real lighting instead of a rig that multiplied every colour by about four, so colours are judged in the light the game actually uses\n- The sclera is back to a natural 0.55 after being pushed to 0.22 to compensate for that rig\n- The pupil is 5.6 mm now instead of 4.4, which is 43 percent of the iris instead of 34"
+    "ar": "v6.55\n\n- ياقة واقفة على قميصها، متبنية من حرف فتحة الرقبة الحقيقي وطالعة 19 مم وبتميل لقدام\n- الفتحة السوداء اللي كانت تحت رقبتها اتسدت\n- الياقة مربوطة بنصها للصدر ونصها للرقبة فبتتحرك معاها",
+    "en": "v6.55\n\n- A stand collar on her shirt, built from the shirt's real neckline edge, 19 mm tall and tilted slightly forward\n- The black void under her throat is closed\n- The collar is weighted half to the chest and half to the neck, so it moves with her"
   }
 }
