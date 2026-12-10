@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.48",
-  "version_code": 648,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.48.apk",
-  "sha256": "5f733869644de17714cd89faa203629b18f483ad2ccffdc9b098ad4ae6836c49",
-  "size_bytes": 36244010,
+  "version_name": "v6.49",
+  "version_code": 649,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.49.apk",
+  "sha256": "07095a5fcf53ee0c635a4180d1f08c53c18d7520b7b85a094172f8e92e684398",
+  "size_bytes": 36248106,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.48.apk",
-  "notes_ar": "v6.48\n\n- إصلاح داخلي في حدود مجسمات الشخصية: كان ممكن تختفي من الكاميرا في زوايا معينة، ودلوقتي لأ\n- الهيلمت والدروع زي ما هي",
-  "notes_en": "v6.48\n\n- Internal fix to the character's mesh bounds: she could be culled out of view at certain camera angles, and now she cannot\n- Helmet and gear unchanged",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.49.apk",
+  "notes_ar": "v6.49\n\n- الدروع بقت بشريطين على الكتف: نازلين من فوق الصدر على الكتف ورايحين للظهر، بدل الشرطين اللي كانوا واقفين جنب رقبتها زي هوائيين\n- الهيلمت زي ما هو",
+  "notes_en": "v6.49\n\n- The vest has real shoulder straps now: they run from the top of the chest plate over each shoulder and down onto the back panel, instead of the two olive posts that stood beside her neck like antennae\n- Helmet unchanged",
   "notes": {
-    "ar": "v6.48\n\n- إصلاح داخلي في حدود مجسمات الشخصية: كان ممكن تختفي من الكاميرا في زوايا معينة، ودلوقتي لأ\n- الهيلمت والدروع زي ما هي",
-    "en": "v6.48\n\n- Internal fix to the character's mesh bounds: she could be culled out of view at certain camera angles, and now she cannot\n- Helmet and gear unchanged"
+    "ar": "v6.49\n\n- الدروع بقت بشريطين على الكتف: نازلين من فوق الصدر على الكتف ورايحين للظهر، بدل الشرطين اللي كانوا واقفين جنب رقبتها زي هوائيين\n- الهيلمت زي ما هو",
+    "en": "v6.49\n\n- The vest has real shoulder straps now: they run from the top of the chest plate over each shoulder and down onto the back panel, instead of the two olive posts that stood beside her neck like antennae\n- Helmet unchanged"
   }
 }
