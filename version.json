@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.27",
-  "version_code": 627,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.27.apk",
-  "sha256": "a14667bedeaf8de8d70f44c28f2923f3d6fe07420a5e2e0830d07d627f66b215",
+  "version_name": "v6.28",
+  "version_code": 628,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.28.apk",
+  "sha256": "2b93a9b3aaf4dead33f6aabbd5528ae64c526d9b963e20e565b966f88d45a1e3",
   "size_bytes": 36521167,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.27.apk",
-  "notes_ar": "v6.27\n\n- صندوق أخبار القتل بقى على قد الكلام اللي جواه بالظبط بهامش صغير متساوي، بدل المستطيل الرمادي الكبير اللي كان فاضي حوالين السطرين\n- نفس التعتيم ونفس الحواف المدورة، فالسطر لسه مقروء على الرمل الفاتح",
-  "notes_en": "v6.27\n\n- The kill feed's backdrop now fits its own lines with a small even margin, instead of a fixed grey slab with empty space around two short lines\n- Same dark fill, same alpha and rounded corners, so the lines still read over bright sand",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.28.apk",
+  "notes_ar": "v6.28\n\n- القلعة بقى ليها أفق: صف بيوت وثلاث مآذن برة السور، بدل الشريط الفاضي اللي كان بين الرمل والسما\n- مفيش حاجة جديدة جوه الملعب ولا على الأرض اللي بتتحرك عليها",
+  "notes_en": "v6.28\n\n- The Citadel has a horizon now: a field of rooftops and three minarets outside the walls, instead of the bare band where the sand met the sky\n- Nothing new inside the play area or on the ground you move on",
   "notes": {
-    "ar": "v6.27\n\n- صندوق أخبار القتل بقى على قد الكلام اللي جواه بالظبط بهامش صغير متساوي، بدل المستطيل الرمادي الكبير اللي كان فاضي حوالين السطرين\n- نفس التعتيم ونفس الحواف المدورة، فالسطر لسه مقروء على الرمل الفاتح",
-    "en": "v6.27\n\n- The kill feed's backdrop now fits its own lines with a small even margin, instead of a fixed grey slab with empty space around two short lines\n- Same dark fill, same alpha and rounded corners, so the lines still read over bright sand"
+    "ar": "v6.28\n\n- القلعة بقى ليها أفق: صف بيوت وثلاث مآذن برة السور، بدل الشريط الفاضي اللي كان بين الرمل والسما\n- مفيش حاجة جديدة جوه الملعب ولا على الأرض اللي بتتحرك عليها",
+    "en": "v6.28\n\n- The Citadel has a horizon now: a field of rooftops and three minarets outside the walls, instead of the bare band where the sand met the sky\n- Nothing new inside the play area or on the ground you move on"
   }
 }
