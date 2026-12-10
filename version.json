@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.61",
-  "version_code": 661,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.61.apk",
-  "sha256": "1dafce22e8d856c7312d0eb98ce3cbbc97b03ebfa765120352cc32b13e125e8e",
-  "size_bytes": 36330167,
-  "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.61.apk",
-  "notes_ar": "v6.61\n\n- الخوذة بقت متلبسة على الراس: حرفها السفلي متقاط على الجمجمة مش قص مستقيم، فمفيش هواء تحتها من ورا\n- زاد حزام عند قاعدة الخوذة بيغطي حرفها وأول الحرف الأمامي\n- الحرف الأمامي بقى هلال مش طبق: طرفيه بيخلصوا على راسها عند الصدغين فمفيش طرف حر\n- الحرف بيخرج من الحزام وسمكه 6 مم عند الجذر وبيرق لـ 1.5 عند الطرف",
-  "notes_en": "v6.61\n\n- The cap sits on her head now: its lower edge is fitted to the skull instead of being a straight cut, so there is no air under it at the back\n- A band at the base of the crown covers its edge and the root of the bill\n- The bill is a crescent, not a plate: its ends land on her head at the temples, so no end is free\n- The bill leaves the band 6 mm thick at the root and thins to 1.5 mm at the rim",
+  "version_name": "v6.62",
+  "version_code": 662,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.62.apk",
+  "sha256": "5eb16fa6204dd4978f8b7dfeda7555e5086aa8c8afa91e35106d8d31ce8e8bf0",
+  "size_bytes": 36334263,
+  "size": "34.7 MB",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.62.apk",
+  "notes_ar": "ساعة الصفر v6.62\n\n- الكاب اترفع ١٢ مم على رأسها، فالحاجب رجع يبان تحت الكاب والقنطرة بقت بتنزل على عينيها زي كاب حقيقي.\n- القنطرة مايلة ١٥ درجة، وطرفها بيقف على خط الحاجب مش فوقه ومش على عينيها.\n- أطراف القنطرة بتختفي جوه راسها عند الصدغين، فما بقاش فيه أي سن مدبب طالع بره شكلها.\n- الحد السفلي للباند بقى خط نضيف من غير تعريجات.\n- شاشة المعاينة بقت بترسم نفس الجسم اللي اللعبة بترسمه، بعد ما كانت بترسمه أكبر ١٢ مم.",
+  "notes_en": "Zero Hour v6.62\n\n- The cap sits 12 mm higher on her head, so her brow is back under the visor and the visor comes down over her eyes the way a cap does.\n- The visor falls at 15 degrees and its front edge finishes on her brow line, not above it and not across her eyes.\n- The visor's ends now finish inside her head at the temples, so there is no pointed tab sticking out past her outline.\n- The band's bottom edge is a clean line all the way round.\n- The preview now draws the same body the game draws, after showing one 12 mm larger.",
   "notes": {
-    "ar": "v6.61\n\n- الخوذة بقت متلبسة على الراس: حرفها السفلي متقاط على الجمجمة مش قص مستقيم، فمفيش هواء تحتها من ورا\n- زاد حزام عند قاعدة الخوذة بيغطي حرفها وأول الحرف الأمامي\n- الحرف الأمامي بقى هلال مش طبق: طرفيه بيخلصوا على راسها عند الصدغين فمفيش طرف حر\n- الحرف بيخرج من الحزام وسمكه 6 مم عند الجذر وبيرق لـ 1.5 عند الطرف",
-    "en": "v6.61\n\n- The cap sits on her head now: its lower edge is fitted to the skull instead of being a straight cut, so there is no air under it at the back\n- A band at the base of the crown covers its edge and the root of the bill\n- The bill is a crescent, not a plate: its ends land on her head at the temples, so no end is free\n- The bill leaves the band 6 mm thick at the root and thins to 1.5 mm at the rim"
+    "ar": "ساعة الصفر v6.62\n\n- الكاب اترفع ١٢ مم على رأسها، فالحاجب رجع يبان تحت الكاب والقنطرة بقت بتنزل على عينيها زي كاب حقيقي.\n- القنطرة مايلة ١٥ درجة، وطرفها بيقف على خط الحاجب مش فوقه ومش على عينيها.\n- أطراف القنطرة بتختفي جوه راسها عند الصدغين، فما بقاش فيه أي سن مدبب طالع بره شكلها.\n- الحد السفلي للباند بقى خط نضيف من غير تعريجات.\n- شاشة المعاينة بقت بترسم نفس الجسم اللي اللعبة بترسمه، بعد ما كانت بترسمه أكبر ١٢ مم.",
+    "en": "Zero Hour v6.62\n\n- The cap sits 12 mm higher on her head, so her brow is back under the visor and the visor comes down over her eyes the way a cap does.\n- The visor falls at 15 degrees and its front edge finishes on her brow line, not above it and not across her eyes.\n- The visor's ends now finish inside her head at the temples, so there is no pointed tab sticking out past her outline.\n- The band's bottom edge is a clean line all the way round.\n- The preview now draws the same body the game draws, after showing one 12 mm larger."
   }
 }
