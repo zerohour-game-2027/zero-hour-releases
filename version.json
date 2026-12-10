@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.36",
-  "version_code": 636,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.36.apk",
-  "sha256": "3919c06c183cb9046cc0d5957388b604e8f290fdd3098853e498f68c46328932",
-  "size_bytes": 36542660,
-  "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.36.apk",
-  "notes_ar": "v6.36\n\n- الحيطة والأسطح الرأسية بقت بتاخد نصيبها من الإضاءة: كان فيه ضوء بينزل من فوق بس، فكل حيطة وكيس رمل في الضل كان بيطلع أسود. القلعة كانت أسوأ واحدة لأنها كلها حيطة\n- الأرضية زي ما هي بالظبط في كل الخرايب: القلعة والخان والسوق والجيزة والسقارة. اللي اتغيّر هو الرأسي بس\n- شلنا اللمعة الصناعية اللي كانت في أكياس الرمل في ٦.٣٥، بقت بتنوّر زي أي حاجة تانية في الخريطة",
-  "notes_en": "v6.36\n\n- Walls and vertical faces get their share of the light now: the fill came from straight above only, so every wall and sandbag in shade went black. The citadel was worst because it is all wall\n- The ground is untouched on every map: citadel, khan, market, giza, saqqara. Only vertical surfaces moved\n- The self-lit term the sandbags carried in 6.35 is gone, they are lit like everything else on the map",
+  "version_name": "v6.37",
+  "version_code": 637,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.37.apk",
+  "sha256": "3ebd0a23c5eea5886768a542cf742e2107f93cf1b6883941934fc75d290773ef",
+  "size_bytes": 36546756,
+  "size": "34.9 MB",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.37.apk",
+  "notes_ar": "v6.37\n\n- إضاءة الحيطة بقت بضوءين بدل أربعة، نفس الشكل بالظبط: وش الحاجة في الضل ٠.١٩٩ بدل ٠.٢٠٨، والأرضية ما اتغيرتش\n- ده عشان اللعبة على الموبايل: عدد الأضواء اللي بتحسب في كل بكسل اتقل للنص",
+  "notes_en": "v6.37\n\n- The wall fill runs on two lights instead of four, with the same look: a shaded face reads 0.199 instead of 0.208, and the ground is unchanged\n- That is for the phone: the number of lights the renderer loops over per pixel is halved",
   "notes": {
-    "ar": "v6.36\n\n- الحيطة والأسطح الرأسية بقت بتاخد نصيبها من الإضاءة: كان فيه ضوء بينزل من فوق بس، فكل حيطة وكيس رمل في الضل كان بيطلع أسود. القلعة كانت أسوأ واحدة لأنها كلها حيطة\n- الأرضية زي ما هي بالظبط في كل الخرايب: القلعة والخان والسوق والجيزة والسقارة. اللي اتغيّر هو الرأسي بس\n- شلنا اللمعة الصناعية اللي كانت في أكياس الرمل في ٦.٣٥، بقت بتنوّر زي أي حاجة تانية في الخريطة",
-    "en": "v6.36\n\n- Walls and vertical faces get their share of the light now: the fill came from straight above only, so every wall and sandbag in shade went black. The citadel was worst because it is all wall\n- The ground is untouched on every map: citadel, khan, market, giza, saqqara. Only vertical surfaces moved\n- The self-lit term the sandbags carried in 6.35 is gone, they are lit like everything else on the map"
+    "ar": "v6.37\n\n- إضاءة الحيطة بقت بضوءين بدل أربعة، نفس الشكل بالظبط: وش الحاجة في الضل ٠.١٩٩ بدل ٠.٢٠٨، والأرضية ما اتغيرتش\n- ده عشان اللعبة على الموبايل: عدد الأضواء اللي بتحسب في كل بكسل اتقل للنص",
+    "en": "v6.37\n\n- The wall fill runs on two lights instead of four, with the same look: a shaded face reads 0.199 instead of 0.208, and the ground is unchanged\n- That is for the phone: the number of lights the renderer loops over per pixel is halved"
   }
 }
