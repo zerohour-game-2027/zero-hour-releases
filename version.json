@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.42",
-  "version_code": 642,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.42.apk",
-  "sha256": "7f6240d8c2f02e1cbead78dd5e16418a7505c4dad980328587a3f30dd91f6843",
+  "version_name": "v6.43",
+  "version_code": 643,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.43.apk",
+  "sha256": "ef9fbb7c7f3dde27c8d0f63fc679064aacfb1f7a3bcbdb6479d0266b000fd56f",
   "size_bytes": 36227268,
   "size": "34.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.42.apk",
-  "notes_ar": "v6.42\n\n- سترة الشخصية من قدام بقت درع سليم: كان فيه فراغ غامق في نص الصدر والقميص بيبان منه، دلوقتي اللوح الأمامي قطعة واحدة بلون السترة وبارزة عن القميص شوية\n- اللوح بقى أعرض شوية وواصل لغاية الحزام، فمفيش قميص بيطلع من تحت السترة",
-  "notes_en": "v6.42\n\n- The character's vest front is a solid plate now: there was a dark cavity across the chest with the shirt showing through it, and the front is one piece in the vest's own colour, sitting proud of the shirt\n- The plate is a little wider and reaches down to the belt, so no shirt shows under the vest",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.43.apk",
+  "notes_ar": "v6.43\n\n- التلات جيوب اللي كانت مستخبية ورا الدرع الأمامي رجعت على وش السترة، بقت في الصف تحت عند الحزام\n- كتافتين الكتف بقوا لازقين في حد الدرع من فوق، مش طايرين فوقه بمسافة والقميص بينهم",
+  "notes_en": "v6.43\n\n- The three pouches that were hidden behind the front plate are back on the face of the vest, in the row at the belt\n- The two shoulder tabs now land on the plate's top edge instead of floating above it with shirt between them",
   "notes": {
-    "ar": "v6.42\n\n- سترة الشخصية من قدام بقت درع سليم: كان فيه فراغ غامق في نص الصدر والقميص بيبان منه، دلوقتي اللوح الأمامي قطعة واحدة بلون السترة وبارزة عن القميص شوية\n- اللوح بقى أعرض شوية وواصل لغاية الحزام، فمفيش قميص بيطلع من تحت السترة",
-    "en": "v6.42\n\n- The character's vest front is a solid plate now: there was a dark cavity across the chest with the shirt showing through it, and the front is one piece in the vest's own colour, sitting proud of the shirt\n- The plate is a little wider and reaches down to the belt, so no shirt shows under the vest"
+    "ar": "v6.43\n\n- التلات جيوب اللي كانت مستخبية ورا الدرع الأمامي رجعت على وش السترة، بقت في الصف تحت عند الحزام\n- كتافتين الكتف بقوا لازقين في حد الدرع من فوق، مش طايرين فوقه بمسافة والقميص بينهم",
+    "en": "v6.43\n\n- The three pouches that were hidden behind the front plate are back on the face of the vest, in the row at the belt\n- The two shoulder tabs now land on the plate's top edge instead of floating above it with shirt between them"
   }
 }
