@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.39",
-  "version_code": 639,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.39.apk",
-  "sha256": "ed692c04f39adaf7eccbd543f1d14939c0322053fd9fdb905a7f8bc0d78ab250",
+  "version_name": "v6.40",
+  "version_code": 640,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.40.apk",
+  "sha256": "820ce3daf47778166ea5fa69056e490bdb68bb8520f7765d6f8cd48fe74c6b18",
   "size_bytes": 36542660,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.39.apk",
-  "notes_ar": "v6.39\n\n- علامة الدرع بقت درع بجد: كتفين مستقيمين وحرفين في النص، بعدين بتنزّل لتحت لحد الطرف. كانت بتقرا قلب\n- علامة السلاح اتشالت منها القطعة اللي كانت بتخليها تقرا زائد، وبقت ماسورة وخلفية ومخزن كبير\n- صندوق الذخيرة بطّل يطلع أبيض من قوة الإضاءة، رجع ذهبي زي باقي الصناديق",
-  "notes_en": "v6.39\n\n- The armour badge is a shield now: flat shoulders with corners across the top, then the taper down to the point. It was reading as a heart\n- The rifle badge dropped the part that made it read as a plus: a barrel, a stock and one larger magazine\n- The ammo box is no longer blown white by its own glow, it is gold like the other crates again",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.40.apk",
+  "notes_ar": "v6.40\n\n- الصليب على صناديق الدوا بقى أحمر غامق: كان بنفس أحمر صندوق الضماد اللي هو عليه، فما كانش بيبان. دلوقتي بيبان على التلاتة: الضماد والحقيبة والحقيبة الطبية",
+  "notes_en": "v6.40\n\n- The cross on the med crates is a deeper red: it was the same red as the bandage crate it sits on, so it did not read. It reads on all three now: the bandage, the first-aid bag and the medkit",
   "notes": {
-    "ar": "v6.39\n\n- علامة الدرع بقت درع بجد: كتفين مستقيمين وحرفين في النص، بعدين بتنزّل لتحت لحد الطرف. كانت بتقرا قلب\n- علامة السلاح اتشالت منها القطعة اللي كانت بتخليها تقرا زائد، وبقت ماسورة وخلفية ومخزن كبير\n- صندوق الذخيرة بطّل يطلع أبيض من قوة الإضاءة، رجع ذهبي زي باقي الصناديق",
-    "en": "v6.39\n\n- The armour badge is a shield now: flat shoulders with corners across the top, then the taper down to the point. It was reading as a heart\n- The rifle badge dropped the part that made it read as a plus: a barrel, a stock and one larger magazine\n- The ammo box is no longer blown white by its own glow, it is gold like the other crates again"
+    "ar": "v6.40\n\n- الصليب على صناديق الدوا بقى أحمر غامق: كان بنفس أحمر صندوق الضماد اللي هو عليه، فما كانش بيبان. دلوقتي بيبان على التلاتة: الضماد والحقيبة والحقيبة الطبية",
+    "en": "v6.40\n\n- The cross on the med crates is a deeper red: it was the same red as the bandage crate it sits on, so it did not read. It reads on all three now: the bandage, the first-aid bag and the medkit"
   }
 }
