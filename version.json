@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.60",
-  "version_code": 660,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.60.apk",
-  "sha256": "724b22c215c44db0d56fa89a4d50ad057c7f29b2b50eb318b8e767828896faa7",
-  "size_bytes": 36325930,
+  "version_name": "v6.61",
+  "version_code": 661,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.61.apk",
+  "sha256": "1dafce22e8d856c7312d0eb98ce3cbbc97b03ebfa765120352cc32b13e125e8e",
+  "size_bytes": 36330167,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.60.apk",
-  "notes_ar": "v6.60\n\n- حرف الكاب بقى سمكه 5 مم في النص وبيرق بس في آخر 15 مم، فمش شريط لاصق\n- طرفي الحرف بينزلوا ويختفوا تحت حافة الخوذة، فمفيش أطراف باينة\n- الحرف بقى فوق حافة الخوذة فبيغطي القص المستقيم اللي كان باين من قدام\n- الخوذة بقت كرة ناعمة مش مضلعة",
-  "notes_en": "v6.60\n\n- The cap's bill is 5 mm thick through the middle and only thins in its last 15 mm, so it is not a strip of tape\n- Both ends of the bill drop away and disappear under the helmet's rim, so no end is visible\n- The bill now sits above the helmet's bottom edge and covers the straight cut that showed at the front\n- The helmet dome is a smooth ball instead of a faceted one",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.61.apk",
+  "notes_ar": "v6.61\n\n- الخوذة بقت متلبسة على الراس: حرفها السفلي متقاط على الجمجمة مش قص مستقيم، فمفيش هواء تحتها من ورا\n- زاد حزام عند قاعدة الخوذة بيغطي حرفها وأول الحرف الأمامي\n- الحرف الأمامي بقى هلال مش طبق: طرفيه بيخلصوا على راسها عند الصدغين فمفيش طرف حر\n- الحرف بيخرج من الحزام وسمكه 6 مم عند الجذر وبيرق لـ 1.5 عند الطرف",
+  "notes_en": "v6.61\n\n- The cap sits on her head now: its lower edge is fitted to the skull instead of being a straight cut, so there is no air under it at the back\n- A band at the base of the crown covers its edge and the root of the bill\n- The bill is a crescent, not a plate: its ends land on her head at the temples, so no end is free\n- The bill leaves the band 6 mm thick at the root and thins to 1.5 mm at the rim",
   "notes": {
-    "ar": "v6.60\n\n- حرف الكاب بقى سمكه 5 مم في النص وبيرق بس في آخر 15 مم، فمش شريط لاصق\n- طرفي الحرف بينزلوا ويختفوا تحت حافة الخوذة، فمفيش أطراف باينة\n- الحرف بقى فوق حافة الخوذة فبيغطي القص المستقيم اللي كان باين من قدام\n- الخوذة بقت كرة ناعمة مش مضلعة",
-    "en": "v6.60\n\n- The cap's bill is 5 mm thick through the middle and only thins in its last 15 mm, so it is not a strip of tape\n- Both ends of the bill drop away and disappear under the helmet's rim, so no end is visible\n- The bill now sits above the helmet's bottom edge and covers the straight cut that showed at the front\n- The helmet dome is a smooth ball instead of a faceted one"
+    "ar": "v6.61\n\n- الخوذة بقت متلبسة على الراس: حرفها السفلي متقاط على الجمجمة مش قص مستقيم، فمفيش هواء تحتها من ورا\n- زاد حزام عند قاعدة الخوذة بيغطي حرفها وأول الحرف الأمامي\n- الحرف الأمامي بقى هلال مش طبق: طرفيه بيخلصوا على راسها عند الصدغين فمفيش طرف حر\n- الحرف بيخرج من الحزام وسمكه 6 مم عند الجذر وبيرق لـ 1.5 عند الطرف",
+    "en": "v6.61\n\n- The cap sits on her head now: its lower edge is fitted to the skull instead of being a straight cut, so there is no air under it at the back\n- A band at the base of the crown covers its edge and the root of the bill\n- The bill is a crescent, not a plate: its ends land on her head at the temples, so no end is free\n- The bill leaves the band 6 mm thick at the root and thins to 1.5 mm at the rim"
   }
 }
