@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.94",
-  "version_code": 694,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.94.apk",
-  "sha256": "2d1bb0b25ef9697ed6cf97c6a5a63328f03179370ba7ffe33d804d50d5508fed",
-  "size_bytes": 36727075,
+  "version_name": "v6.95",
+  "version_code": 695,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.95.apk",
+  "sha256": "add9251e253e6194cd841d958d5e4795c3a129359929f028540ae9767736c7db",
+  "size_bytes": 36731171,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.94.apk",
-  "notes_ar": "ساعة الصفر v6.94\n\n- الپانل الكبير في السلاح بقى بياخد لون الدهبي المخصص له بدل ما يتجاهله: ده كان بيأثر على 112 سطح من 116 في البندقية، وعشان كده أي تعديل على الپانل قبل كده مكانش بيفرق.\n- الپانل اتظبط على قياس مش على تخمين: متوسط أحمر 163.8، ومفيش بكسلات قريبة من الأبيض، ودرجة اللون زي الدهبي بالظبط.\n- الرملة بقى لها درجة پانل خاصة بيها، عشان كانت طالعة أسطع من الدهبي اللي جنبها.\n",
-  "notes_en": "Zero Hour v6.94\n\n- The big panel on the weapon now takes the gold it was given instead of silently dropping it: that affected 112 of the rifle's 116 surfaces, which is why every earlier panel change made no difference.\n- The panel was solved to a measurement, not guessed: 163.8 mean red, no near-white pixels, and the same hue as the gold around it.\n- Desert now has its own panel value, because the sand was measuring brighter than the gold beside it.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.95.apk",
+  "notes_ar": "ساعة الصفر v6.95\n\n- الـSMG بقى بياخد الدهبي والرملة على جسمه الكبير زي البندقية: الجسم كان متسجل على الدرجة الافتراضية، يعني أكبر سطح في السلاح مكانش ليه قرار أصلاً.\n- الرملة بقت أسطع من الكحلي على الـSMG بدل ما كانت أغمق منه.\n- الدهبي هو الأسطع في الطقم على السلاح.\n",
+  "notes_en": "Zero Hour v6.95\n\n- The SMG now takes gold and sand on its main body the way the rifle does: the body was sitting on the fallback bucket, so the largest surface on the weapon had no decision made about it.\n- Desert now reads brighter than navy on the SMG instead of darker.\n- Gold is the brightest finish in the set on this weapon.\n",
   "notes": {
-    "ar": "ساعة الصفر v6.94\n\n- الپانل الكبير في السلاح بقى بياخد لون الدهبي المخصص له بدل ما يتجاهله: ده كان بيأثر على 112 سطح من 116 في البندقية، وعشان كده أي تعديل على الپانل قبل كده مكانش بيفرق.\n- الپانل اتظبط على قياس مش على تخمين: متوسط أحمر 163.8، ومفيش بكسلات قريبة من الأبيض، ودرجة اللون زي الدهبي بالظبط.\n- الرملة بقى لها درجة پانل خاصة بيها، عشان كانت طالعة أسطع من الدهبي اللي جنبها.\n",
-    "en": "Zero Hour v6.94\n\n- The big panel on the weapon now takes the gold it was given instead of silently dropping it: that affected 112 of the rifle's 116 surfaces, which is why every earlier panel change made no difference.\n- The panel was solved to a measurement, not guessed: 163.8 mean red, no near-white pixels, and the same hue as the gold around it.\n- Desert now has its own panel value, because the sand was measuring brighter than the gold beside it.\n"
+    "ar": "ساعة الصفر v6.95\n\n- الـSMG بقى بياخد الدهبي والرملة على جسمه الكبير زي البندقية: الجسم كان متسجل على الدرجة الافتراضية، يعني أكبر سطح في السلاح مكانش ليه قرار أصلاً.\n- الرملة بقت أسطع من الكحلي على الـSMG بدل ما كانت أغمق منه.\n- الدهبي هو الأسطع في الطقم على السلاح.\n",
+    "en": "Zero Hour v6.95\n\n- The SMG now takes gold and sand on its main body the way the rifle does: the body was sitting on the fallback bucket, so the largest surface on the weapon had no decision made about it.\n- Desert now reads brighter than navy on the SMG instead of darker.\n- Gold is the brightest finish in the set on this weapon.\n"
   }
 }
