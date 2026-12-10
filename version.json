@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.44",
-  "version_code": 644,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.44.apk",
-  "sha256": "b732cd95ce65b2f4ddc8da1d726b12cd444df792b7051d580424a91c9f69b9c3",
-  "size_bytes": 36231722,
+  "version_name": "v6.45",
+  "version_code": 645,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.45.apk",
+  "sha256": "da132d06969aa8f4f65f84ad7be26f5f7ef1934b232dc87b7ea5301741c1f9f7",
+  "size_bytes": 36235818,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.44.apk",
-  "notes_ar": "v6.44\n\n- وش الشخصية بقى يبان صح: العينين والأنف والبق كانوا متلخبطين في كتلة غامقة، والسبب كان خطوة داخلية بتضغط الجسم جوه الهدوم وكانت بتضغط الوش كمان. دلوقتي الوش سليم وبلون واحد من الدقن للرقبة\n- الهيلمت بقى مش مغطي على العينين",
-  "notes_en": "v6.44\n\n- The character's face reads properly now: the eyes, nose and mouth were collapsing into a dark lump because an internal step that pulls the body in under the clothes was pulling the face in too. The face is clean and one skin tone from the chin to the neck\n- The helmet no longer covers her eyes",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.45.apk",
+  "notes_ar": "v6.45\n\n- دراعات الشخصية بقت مظبوطة: كانت بتتنى جوه جسمها في أي حركة، ودلوقتي بتنزل على جنبها وبتتحرك مع المشي والجري والقرفصاء زي الجندي بالظبط\n- الهيلمت والدروع زي ما هي، والباقي جاي بعدها",
+  "notes_en": "v6.45\n\n- The character's arms are correct now: they used to fold into her torso in every animation, and now they hang at her sides and swing with walk, run and crouch the same way the game's soldier does\n- Helmet and gear unchanged; the rest of the character pass follows",
   "notes": {
-    "ar": "v6.44\n\n- وش الشخصية بقى يبان صح: العينين والأنف والبق كانوا متلخبطين في كتلة غامقة، والسبب كان خطوة داخلية بتضغط الجسم جوه الهدوم وكانت بتضغط الوش كمان. دلوقتي الوش سليم وبلون واحد من الدقن للرقبة\n- الهيلمت بقى مش مغطي على العينين",
-    "en": "v6.44\n\n- The character's face reads properly now: the eyes, nose and mouth were collapsing into a dark lump because an internal step that pulls the body in under the clothes was pulling the face in too. The face is clean and one skin tone from the chin to the neck\n- The helmet no longer covers her eyes"
+    "ar": "v6.45\n\n- دراعات الشخصية بقت مظبوطة: كانت بتتنى جوه جسمها في أي حركة، ودلوقتي بتنزل على جنبها وبتتحرك مع المشي والجري والقرفصاء زي الجندي بالظبط\n- الهيلمت والدروع زي ما هي، والباقي جاي بعدها",
+    "en": "v6.45\n\n- The character's arms are correct now: they used to fold into her torso in every animation, and now they hang at her sides and swing with walk, run and crouch the same way the game's soldier does\n- Helmet and gear unchanged; the rest of the character pass follows"
   }
 }
