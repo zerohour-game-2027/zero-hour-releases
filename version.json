@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.35",
-  "version_code": 635,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.35.apk",
-  "sha256": "b895f02719f258f818748604e700d3885329e62bc98f909ba8d2b7f0cfe2a373",
-  "size_bytes": 36533455,
+  "version_name": "v6.36",
+  "version_code": 636,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.36.apk",
+  "sha256": "3919c06c183cb9046cc0d5957388b604e8f290fdd3098853e498f68c46328932",
+  "size_bytes": 36542660,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.35.apk",
-  "notes_ar": "v6.35\n\n- أكياس الرمل بقت بتبان أكياس: كانت وشوشها الجانبية سودا لأن الشمس مش بتيجي عليها، دلوقتي ليها لمعة خفيفة من لونها بتبيّن الصفوف والحبيبات\n- نفس التعديل على أكياس الرمل في باقي الخرايب، عشان يفضلوا نفس الحاجة",
-  "notes_en": "v6.35\n\n- The sandbags read as bags now: their side faces were black because the sun never lands on them, and they carry a small self-lit term in their own tan so the rows and the grain show\n- The same term on the sandbag lines in the open maps, so the two builders stay one object",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.36.apk",
+  "notes_ar": "v6.36\n\n- الحيطة والأسطح الرأسية بقت بتاخد نصيبها من الإضاءة: كان فيه ضوء بينزل من فوق بس، فكل حيطة وكيس رمل في الضل كان بيطلع أسود. القلعة كانت أسوأ واحدة لأنها كلها حيطة\n- الأرضية زي ما هي بالظبط في كل الخرايب: القلعة والخان والسوق والجيزة والسقارة. اللي اتغيّر هو الرأسي بس\n- شلنا اللمعة الصناعية اللي كانت في أكياس الرمل في ٦.٣٥، بقت بتنوّر زي أي حاجة تانية في الخريطة",
+  "notes_en": "v6.36\n\n- Walls and vertical faces get their share of the light now: the fill came from straight above only, so every wall and sandbag in shade went black. The citadel was worst because it is all wall\n- The ground is untouched on every map: citadel, khan, market, giza, saqqara. Only vertical surfaces moved\n- The self-lit term the sandbags carried in 6.35 is gone, they are lit like everything else on the map",
   "notes": {
-    "ar": "v6.35\n\n- أكياس الرمل بقت بتبان أكياس: كانت وشوشها الجانبية سودا لأن الشمس مش بتيجي عليها، دلوقتي ليها لمعة خفيفة من لونها بتبيّن الصفوف والحبيبات\n- نفس التعديل على أكياس الرمل في باقي الخرايب، عشان يفضلوا نفس الحاجة",
-    "en": "v6.35\n\n- The sandbags read as bags now: their side faces were black because the sun never lands on them, and they carry a small self-lit term in their own tan so the rows and the grain show\n- The same term on the sandbag lines in the open maps, so the two builders stay one object"
+    "ar": "v6.36\n\n- الحيطة والأسطح الرأسية بقت بتاخد نصيبها من الإضاءة: كان فيه ضوء بينزل من فوق بس، فكل حيطة وكيس رمل في الضل كان بيطلع أسود. القلعة كانت أسوأ واحدة لأنها كلها حيطة\n- الأرضية زي ما هي بالظبط في كل الخرايب: القلعة والخان والسوق والجيزة والسقارة. اللي اتغيّر هو الرأسي بس\n- شلنا اللمعة الصناعية اللي كانت في أكياس الرمل في ٦.٣٥، بقت بتنوّر زي أي حاجة تانية في الخريطة",
+    "en": "v6.36\n\n- Walls and vertical faces get their share of the light now: the fill came from straight above only, so every wall and sandbag in shade went black. The citadel was worst because it is all wall\n- The ground is untouched on every map: citadel, khan, market, giza, saqqara. Only vertical surfaces moved\n- The self-lit term the sandbags carried in 6.35 is gone, they are lit like everything else on the map"
   }
 }
