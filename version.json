@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.10",
-  "version_code": 710,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.10.apk",
-  "sha256": "60932fbef2752254aff1d0ccafae92ba78f2077fa4d10f1c42f51145573ef03c",
-  "size_bytes": 36770238,
+  "version_name": "v7.11",
+  "version_code": 711,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.11.apk",
+  "sha256": "d30c5bd8a10ac0ddf540624aa1423769c60502ad543d3954719d694453641554",
+  "size_bytes": 36774334,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.10.apk",
-  "notes_ar": "ساعة الصفر v7.10\n\n- الرملة بقى ليها شكل: بقع لون كبيرة وحبيبات على مقاس اليد، والضباب بعيد بقى بيبدأ من مسافات مختلفة في نفس الصورة بدل ما يكون تدرّج واحد، فالأفق بقى له عمق.\n",
-  "notes_en": "Zero Hour v7.10\n\n- The sand has a surface now: broad patches of tone, grain at hand scale, and the distance haze starts at different distances across the same frame instead of one smooth ramp, so the horizon reads with depth.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.11.apk",
+  "notes_ar": "ساعة الصفر v7.11\n\n- حجر المباني اللي كان لسه على الماتيريال القديم اتنقل على شيدر الحجر: بقى ياخد الإضاءة زي باقي الحجر بدل ما يفضل فاتح، مع إنه محتفظ بملمس الرملة.\n",
+  "notes_en": "Zero Hour v7.11\n\n- The building stone that was still on the old material is on the stone shader now: it takes light the way the rest of the stone does instead of staying pale, and it keeps its sand texture.\n",
   "notes": {
-    "ar": "ساعة الصفر v7.10\n\n- الرملة بقى ليها شكل: بقع لون كبيرة وحبيبات على مقاس اليد، والضباب بعيد بقى بيبدأ من مسافات مختلفة في نفس الصورة بدل ما يكون تدرّج واحد، فالأفق بقى له عمق.\n",
-    "en": "Zero Hour v7.10\n\n- The sand has a surface now: broad patches of tone, grain at hand scale, and the distance haze starts at different distances across the same frame instead of one smooth ramp, so the horizon reads with depth.\n"
+    "ar": "ساعة الصفر v7.11\n\n- حجر المباني اللي كان لسه على الماتيريال القديم اتنقل على شيدر الحجر: بقى ياخد الإضاءة زي باقي الحجر بدل ما يفضل فاتح، مع إنه محتفظ بملمس الرملة.\n",
+    "en": "Zero Hour v7.11\n\n- The building stone that was still on the old material is on the stone shader now: it takes light the way the rest of the stone does instead of staying pale, and it keeps its sand texture.\n"
   }
 }
