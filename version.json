@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.98",
-  "version_code": 698,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.98.apk",
-  "sha256": "eca128048023e57f5e9362a0fe3ae71cbbc998ab060fe97cf36ec560d3a9cc0b",
+  "version_name": "v6.99",
+  "version_code": 699,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.99.apk",
+  "sha256": "76ad6a755b3cab629be13dd10fad4411a4fe4287a3d86c584285537e91b28166",
   "size_bytes": 36740059,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.98.apk",
-  "notes_ar": "ساعة الصفر v6.98\n\n- البندقية التقيلة (Heavy Rifle) بقت متظبطة بكل الدرجات: الدهبي والرملة والكحلي والمستعمل.\n- الدهبي هو الأسطع، والرملة أسطع من الكحلي.\n",
-  "notes_en": "Zero Hour v6.98\n\n- The Heavy Rifle is set up with the full finish set: gold, desert, navy, worn and the rest.\n- Gold is the brightest finish, and desert reads above navy.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.99.apk",
+  "notes_ar": "ساعة الصفر v6.99\n\n- الشوزن الأوتوماتيك بقت متظبطة بكل الدرجات، ومكانها في الشاشة اتظبط.\n- الدهبي هو الأسطع، والرملة أسطع من الكحلي.\n",
+  "notes_en": "Zero Hour v6.99\n\n- The Auto Shotgun is set up with the full finish set, and its position in frame is fixed.\n- Gold is the brightest finish, and desert reads above navy.\n",
   "notes": {
-    "ar": "ساعة الصفر v6.98\n\n- البندقية التقيلة (Heavy Rifle) بقت متظبطة بكل الدرجات: الدهبي والرملة والكحلي والمستعمل.\n- الدهبي هو الأسطع، والرملة أسطع من الكحلي.\n",
-    "en": "Zero Hour v6.98\n\n- The Heavy Rifle is set up with the full finish set: gold, desert, navy, worn and the rest.\n- Gold is the brightest finish, and desert reads above navy.\n"
+    "ar": "ساعة الصفر v6.99\n\n- الشوزن الأوتوماتيك بقت متظبطة بكل الدرجات، ومكانها في الشاشة اتظبط.\n- الدهبي هو الأسطع، والرملة أسطع من الكحلي.\n",
+    "en": "Zero Hour v6.99\n\n- The Auto Shotgun is set up with the full finish set, and its position in frame is fixed.\n- Gold is the brightest finish, and desert reads above navy.\n"
   }
 }
