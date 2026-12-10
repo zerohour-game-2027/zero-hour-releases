@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.99",
-  "version_code": 699,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.99.apk",
-  "sha256": "76ad6a755b3cab629be13dd10fad4411a4fe4287a3d86c584285537e91b28166",
+  "version_name": "v7.00",
+  "version_code": 700,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.00.apk",
+  "sha256": "a1ab26a5d5d0ce44a2ef63a904f3fd3dd2437bcedf14d60b81919c96722eb170",
   "size_bytes": 36740059,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.99.apk",
-  "notes_ar": "ساعة الصفر v6.99\n\n- الشوزن الأوتوماتيك بقت متظبطة بكل الدرجات، ومكانها في الشاشة اتظبط.\n- الدهبي هو الأسطع، والرملة أسطع من الكحلي.\n",
-  "notes_en": "Zero Hour v6.99\n\n- The Auto Shotgun is set up with the full finish set, and its position in frame is fixed.\n- Gold is the brightest finish, and desert reads above navy.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.00.apk",
+  "notes_ar": "ساعة الصفر v7.00\n\n- القناصة بقت متظبطة بكل الدرجات، ومكانها في الشاشة اتظبط.\n- الدهبي هو الأسطع، والرملة أسطع من الكحلي، ومصر أغمق درجة.\n",
+  "notes_en": "Zero Hour v7.00\n\n- The Sniper is set up with the full finish set, and its position in frame is fixed.\n- Gold is the brightest finish, desert reads above navy, and Egypt is the darkest.\n",
   "notes": {
-    "ar": "ساعة الصفر v6.99\n\n- الشوزن الأوتوماتيك بقت متظبطة بكل الدرجات، ومكانها في الشاشة اتظبط.\n- الدهبي هو الأسطع، والرملة أسطع من الكحلي.\n",
-    "en": "Zero Hour v6.99\n\n- The Auto Shotgun is set up with the full finish set, and its position in frame is fixed.\n- Gold is the brightest finish, and desert reads above navy.\n"
+    "ar": "ساعة الصفر v7.00\n\n- القناصة بقت متظبطة بكل الدرجات، ومكانها في الشاشة اتظبط.\n- الدهبي هو الأسطع، والرملة أسطع من الكحلي، ومصر أغمق درجة.\n",
+    "en": "Zero Hour v7.00\n\n- The Sniper is set up with the full finish set, and its position in frame is fixed.\n- Gold is the brightest finish, desert reads above navy, and Egypt is the darkest.\n"
   }
 }
