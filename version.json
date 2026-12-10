@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.43",
-  "version_code": 643,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.43.apk",
-  "sha256": "ef9fbb7c7f3dde27c8d0f63fc679064aacfb1f7a3bcbdb6479d0266b000fd56f",
-  "size_bytes": 36227268,
-  "size": "34.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.43.apk",
-  "notes_ar": "v6.43\n\n- التلات جيوب اللي كانت مستخبية ورا الدرع الأمامي رجعت على وش السترة، بقت في الصف تحت عند الحزام\n- كتافتين الكتف بقوا لازقين في حد الدرع من فوق، مش طايرين فوقه بمسافة والقميص بينهم",
-  "notes_en": "v6.43\n\n- The three pouches that were hidden behind the front plate are back on the face of the vest, in the row at the belt\n- The two shoulder tabs now land on the plate's top edge instead of floating above it with shirt between them",
+  "version_name": "v6.44",
+  "version_code": 644,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.44.apk",
+  "sha256": "b732cd95ce65b2f4ddc8da1d726b12cd444df792b7051d580424a91c9f69b9c3",
+  "size_bytes": 36231722,
+  "size": "34.6 MB",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.44.apk",
+  "notes_ar": "v6.44\n\n- وش الشخصية بقى يبان صح: العينين والأنف والبق كانوا متلخبطين في كتلة غامقة، والسبب كان خطوة داخلية بتضغط الجسم جوه الهدوم وكانت بتضغط الوش كمان. دلوقتي الوش سليم وبلون واحد من الدقن للرقبة\n- الهيلمت بقى مش مغطي على العينين",
+  "notes_en": "v6.44\n\n- The character's face reads properly now: the eyes, nose and mouth were collapsing into a dark lump because an internal step that pulls the body in under the clothes was pulling the face in too. The face is clean and one skin tone from the chin to the neck\n- The helmet no longer covers her eyes",
   "notes": {
-    "ar": "v6.43\n\n- التلات جيوب اللي كانت مستخبية ورا الدرع الأمامي رجعت على وش السترة، بقت في الصف تحت عند الحزام\n- كتافتين الكتف بقوا لازقين في حد الدرع من فوق، مش طايرين فوقه بمسافة والقميص بينهم",
-    "en": "v6.43\n\n- The three pouches that were hidden behind the front plate are back on the face of the vest, in the row at the belt\n- The two shoulder tabs now land on the plate's top edge instead of floating above it with shirt between them"
+    "ar": "v6.44\n\n- وش الشخصية بقى يبان صح: العينين والأنف والبق كانوا متلخبطين في كتلة غامقة، والسبب كان خطوة داخلية بتضغط الجسم جوه الهدوم وكانت بتضغط الوش كمان. دلوقتي الوش سليم وبلون واحد من الدقن للرقبة\n- الهيلمت بقى مش مغطي على العينين",
+    "en": "v6.44\n\n- The character's face reads properly now: the eyes, nose and mouth were collapsing into a dark lump because an internal step that pulls the body in under the clothes was pulling the face in too. The face is clean and one skin tone from the chin to the neck\n- The helmet no longer covers her eyes"
   }
 }
