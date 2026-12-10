@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.89",
-  "version_code": 689,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.89.apk",
-  "sha256": "3ece8deb3121e49e88e0b41d56559128f44cce8160834bc21b7a647b032ebd9a",
+  "version_name": "v6.90",
+  "version_code": 690,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.90.apk",
+  "sha256": "db293fe4ad8039d8f1781cc00c04366cc9909391dee16c11227aa52d5d3c2b7b",
   "size_bytes": 36722979,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.89.apk",
-  "notes_ar": "ساعة الصفر v6.89\n\n- اللبس اللي اخترته (ليلة القاهرة) كان بيتشال لما اللاعب يختار جسم مختلف عن جسم اللبس، واللعبة كانت بتحطه في لبس افتراضي فاتح. دلوقتي لبسك بيلبس زي ما هو مهما كان الجسم.\n- شلت التلوين المؤقت اللي كان بيحاول يغمّق اللبس الفاتح، لأنه كان بيغطي على المشكلة بدل ما يحلها.\n",
-  "notes_en": "Zero Hour v6.89\n\n- The outfit you picked (Cairo Night) was being dropped whenever the body you picked was not the one the outfit was written for, and the game put you in a pale default instead. Your saved outfit now applies whatever body you play.\n- The temporary tint that was trying to darken that pale default is gone, because it was hiding the cause instead of fixing it.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.90.apk",
+  "notes_ar": "ساعة الصفر v6.90\n\n- الرشاش الخفيف بقى بنفس طريقة بناء السلاح التانية: نفس الشكل اللي في إيدك بالظبط، مش موديل مستورد. اتشال منه الموديل القديم اللي كان بيغير شكله في إيد اللاعب.\n",
+  "notes_en": "Zero Hour v6.90\n\n- The SMG is now built by the same gun builder as the rifle, so what other players see in your hands is the same gun you see. The old imported model it used to show is gone.\n",
   "notes": {
-    "ar": "ساعة الصفر v6.89\n\n- اللبس اللي اخترته (ليلة القاهرة) كان بيتشال لما اللاعب يختار جسم مختلف عن جسم اللبس، واللعبة كانت بتحطه في لبس افتراضي فاتح. دلوقتي لبسك بيلبس زي ما هو مهما كان الجسم.\n- شلت التلوين المؤقت اللي كان بيحاول يغمّق اللبس الفاتح، لأنه كان بيغطي على المشكلة بدل ما يحلها.\n",
-    "en": "Zero Hour v6.89\n\n- The outfit you picked (Cairo Night) was being dropped whenever the body you picked was not the one the outfit was written for, and the game put you in a pale default instead. Your saved outfit now applies whatever body you play.\n- The temporary tint that was trying to darken that pale default is gone, because it was hiding the cause instead of fixing it.\n"
+    "ar": "ساعة الصفر v6.90\n\n- الرشاش الخفيف بقى بنفس طريقة بناء السلاح التانية: نفس الشكل اللي في إيدك بالظبط، مش موديل مستورد. اتشال منه الموديل القديم اللي كان بيغير شكله في إيد اللاعب.\n",
+    "en": "Zero Hour v6.90\n\n- The SMG is now built by the same gun builder as the rifle, so what other players see in your hands is the same gun you see. The old imported model it used to show is gone.\n"
   }
 }
