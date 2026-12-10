@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.47",
-  "version_code": 647,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.47.apk",
-  "sha256": "2d4b6ac44655af0241eb04fd7d88c882e340c6cdf55d787c37d34c1073a86f84",
+  "version_name": "v6.48",
+  "version_code": 648,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.48.apk",
+  "sha256": "5f733869644de17714cd89faa203629b18f483ad2ccffdc9b098ad4ae6836c49",
   "size_bytes": 36244010,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.47.apk",
-  "notes_ar": "v6.47\n\n- الهيلمت بقى أصغر وبيقع أعلى على الدماغ، والعينين بقت واضحة من تحته بدل ما كانت في ضله\n- باقي الدروع زي ما هي",
-  "notes_en": "v6.47\n\n- The helmet is smaller and sits higher on her skull, and her eyes are clear under the brim instead of sitting in its shadow\n- The rest of the gear is unchanged",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.48.apk",
+  "notes_ar": "v6.48\n\n- إصلاح داخلي في حدود مجسمات الشخصية: كان ممكن تختفي من الكاميرا في زوايا معينة، ودلوقتي لأ\n- الهيلمت والدروع زي ما هي",
+  "notes_en": "v6.48\n\n- Internal fix to the character's mesh bounds: she could be culled out of view at certain camera angles, and now she cannot\n- Helmet and gear unchanged",
   "notes": {
-    "ar": "v6.47\n\n- الهيلمت بقى أصغر وبيقع أعلى على الدماغ، والعينين بقت واضحة من تحته بدل ما كانت في ضله\n- باقي الدروع زي ما هي",
-    "en": "v6.47\n\n- The helmet is smaller and sits higher on her skull, and her eyes are clear under the brim instead of sitting in its shadow\n- The rest of the gear is unchanged"
+    "ar": "v6.48\n\n- إصلاح داخلي في حدود مجسمات الشخصية: كان ممكن تختفي من الكاميرا في زوايا معينة، ودلوقتي لأ\n- الهيلمت والدروع زي ما هي",
+    "en": "v6.48\n\n- Internal fix to the character's mesh bounds: she could be culled out of view at certain camera angles, and now she cannot\n- Helmet and gear unchanged"
   }
 }
