@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.24",
-  "version_code": 624,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.24.apk",
-  "sha256": "8613620744178a624f6fbcc44043f42c9861015c11c85b5721aefbebd6818cfe",
+  "version_name": "v6.25",
+  "version_code": 625,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.25.apk",
+  "sha256": "a13fa9042e9ad8d94b6e2b558853b22d3aa1649489b821ba3a5e0caa778bc431",
   "size_bytes": 36517071,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.24.apk",
-  "notes_ar": "v6.24\n\n- باتل رويال: الخصم اللي على بعد 9 متر كان بيتلون أحمر بلون الفريق التاني وبيبان زي لعبة بلاستيك، بقى بلونه الطبيعي كعسكري\n- لون الفريق الأخضر/الأحمر فضل زي ما هو في ماتش الفريقين، اللي اتغير باتل رويال بس لأنه مفيهوش حلفاء",
-  "notes_en": "v6.24\n\n- Battle Royale: an enemy 9 m away was painted the enemy-team red and read as a pink toy; in BR a combatant now keeps his own colours\n- Team green/red is unchanged in the team match; only BR changed, because BR has no allies",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.25.apk",
+  "notes_ar": "v6.25\n\n- الرصاص المتتبع بقى أرفع وأخفت وأقصر: كان شريط أصفر منوّر بيتسحب على الرمل، بقى زي رصاصة بتعدي في الهوا\n- الإضاءة والتأثير على الطلقة نفسها زي ما هي، المقاتلة ما اتغيرتش",
+  "notes_en": "v6.25\n\n- Tracers are thinner, dimmer and shorter: a lit yellow band dragged across the sand is now a round passing overhead\n- The shot itself and the firefight are unchanged",
   "notes": {
-    "ar": "v6.24\n\n- باتل رويال: الخصم اللي على بعد 9 متر كان بيتلون أحمر بلون الفريق التاني وبيبان زي لعبة بلاستيك، بقى بلونه الطبيعي كعسكري\n- لون الفريق الأخضر/الأحمر فضل زي ما هو في ماتش الفريقين، اللي اتغير باتل رويال بس لأنه مفيهوش حلفاء",
-    "en": "v6.24\n\n- Battle Royale: an enemy 9 m away was painted the enemy-team red and read as a pink toy; in BR a combatant now keeps his own colours\n- Team green/red is unchanged in the team match; only BR changed, because BR has no allies"
+    "ar": "v6.25\n\n- الرصاص المتتبع بقى أرفع وأخفت وأقصر: كان شريط أصفر منوّر بيتسحب على الرمل، بقى زي رصاصة بتعدي في الهوا\n- الإضاءة والتأثير على الطلقة نفسها زي ما هي، المقاتلة ما اتغيرتش",
+    "en": "v6.25\n\n- Tracers are thinner, dimmer and shorter: a lit yellow band dragged across the sand is now a round passing overhead\n- The shot itself and the firefight are unchanged"
   }
 }
