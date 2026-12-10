@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.22",
-  "version_code": 622,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.22.apk",
-  "sha256": "4b88a75d471a8022551bbbaf82463959d971df9b13809c91d5354e201ae1abf5",
+  "version_name": "v6.23",
+  "version_code": 623,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.23.apk",
+  "sha256": "8a9e703876586bcc6654014e872b75ec8bc4f8264c7d6e1eda361e4616350263",
   "size_bytes": 36517071,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.22.apk",
-  "notes_ar": "v6.22\n\n- جسمها كان بيبان من تحت الهدوم: جلد بلون البرتقان عند الركب والسمانة والكعبين والكوعين، وكان أوضح وقت الجري\n- اتصلح: الجسم اتسحب 12 مم لجوه تحت الهدوم، والعدة واللبس زي ما هما",
-  "notes_en": "v6.22\n\n- Her body was pushing through the clothes: skin showing at the knees, the shins, the heels and the elbows, worst while running\n- Fixed by pulling the body 12 mm inward under the cloth; the kit and the clothes are unchanged",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.23.apk",
+  "notes_ar": "v6.23\n\n- القلعة: أكياس الرمل اللي في أول الشاشة كانت كتل مصمتة بلا تفاصيل، بقت بخشونة الرمل وكل صف مزحلق عن اللي تحته زي ما الكيس بيتحط فوق الكيس\n- الأدوات اللي بنقيس بيها بس: كاميرا تقدر تسمّي كل جسم في الكادر لوحدها قبل الدمج",
+  "notes_en": "v6.23\n\n- Citadel: the sandbag stacks in the opening frame were smooth featureless blocks; they now carry the sand grain, and each row sits slightly off the one under it the way a bag sits on a bag\n- Measurement tooling only: a dev dump that names every prop in the frame individually, before the draw-call merge",
   "notes": {
-    "ar": "v6.22\n\n- جسمها كان بيبان من تحت الهدوم: جلد بلون البرتقان عند الركب والسمانة والكعبين والكوعين، وكان أوضح وقت الجري\n- اتصلح: الجسم اتسحب 12 مم لجوه تحت الهدوم، والعدة واللبس زي ما هما",
-    "en": "v6.22\n\n- Her body was pushing through the clothes: skin showing at the knees, the shins, the heels and the elbows, worst while running\n- Fixed by pulling the body 12 mm inward under the cloth; the kit and the clothes are unchanged"
+    "ar": "v6.23\n\n- القلعة: أكياس الرمل اللي في أول الشاشة كانت كتل مصمتة بلا تفاصيل، بقت بخشونة الرمل وكل صف مزحلق عن اللي تحته زي ما الكيس بيتحط فوق الكيس\n- الأدوات اللي بنقيس بيها بس: كاميرا تقدر تسمّي كل جسم في الكادر لوحدها قبل الدمج",
+    "en": "v6.23\n\n- Citadel: the sandbag stacks in the opening frame were smooth featureless blocks; they now carry the sand grain, and each row sits slightly off the one under it the way a bag sits on a bag\n- Measurement tooling only: a dev dump that names every prop in the frame individually, before the draw-call merge"
   }
 }
