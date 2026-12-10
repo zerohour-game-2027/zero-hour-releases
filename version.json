@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.58",
-  "version_code": 658,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.58.apk",
-  "sha256": "dd726dcf832a577dd2892a42f243d3e4643e5c9e95148504740acefab7c2de8d",
-  "size_bytes": 36325930,
+  "version_name": "v6.59",
+  "version_code": 659,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.59.apk",
+  "sha256": "f5fcde562622128960e29c450327a54766c72c4e537a9531f6dfec70bc5ad810",
+  "size_bytes": 36321834,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.58.apk",
-  "notes_ar": "v6.58\n\n- حرف الكاب بقى رفيع 3 مم بدل 19 مم، وطالع لقدام زي أي كاب وبينزل على الجنبين\n- الحرف ماشي على حرف الخوذة بالظبط ومربوط بعظمة الراس\n- تحت الحرف تقويسة خفيفة بدل ما كان لوح مستوي\n- اللمعة اللي كانت على الحرف من تحت اختفت",
-  "notes_en": "v6.58\n\n- The cap's brim is 3 mm thin instead of 19 mm, projecting forward like a real cap and sweeping down at the sides\n- The brim follows the helmet's own rim and is bound to the head bone\n- The underside has a shallow curve instead of being a flat slab\n- The flat highlight that sat under the old brim is gone",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.59.apk",
+  "notes_ar": "v6.59\n\n- حرف الكاب بقى حرف عسكري: 130 درجة بس قدام، وبيخلص عند الصدغين\n- طوله 60 مم من النص بدل 95، وباين 20 درجة لتحت فبيظلل العين\n- سمكه 4.5 مم عند الجذر وبيبقى 1.5 عند الطرف، وطرفه مدور مش مقصوص\n- طرفه بيرتفع شوية عند الجناب فمش بيبان كرف\n- الخوذة نفسها اتنعمت نرملها فبقت كرة ناعمة مش مضلعة",
+  "notes_en": "v6.59\n\n- The cap's bill is a military visor now: 130 degrees across the front only, ending at the temples\n- 60 mm of projection at the centre instead of 95, angled down 20 degrees so it shades the eyes\n- 4.5 mm thick at the root tapering to 1.5 mm at the rim, with a rolled edge instead of a cut one\n- The outer corners curl up slightly, so it does not read as a shelf\n- The helmet dome's normals are smoothed, so it is a smooth ball instead of a faceted one",
   "notes": {
-    "ar": "v6.58\n\n- حرف الكاب بقى رفيع 3 مم بدل 19 مم، وطالع لقدام زي أي كاب وبينزل على الجنبين\n- الحرف ماشي على حرف الخوذة بالظبط ومربوط بعظمة الراس\n- تحت الحرف تقويسة خفيفة بدل ما كان لوح مستوي\n- اللمعة اللي كانت على الحرف من تحت اختفت",
-    "en": "v6.58\n\n- The cap's brim is 3 mm thin instead of 19 mm, projecting forward like a real cap and sweeping down at the sides\n- The brim follows the helmet's own rim and is bound to the head bone\n- The underside has a shallow curve instead of being a flat slab\n- The flat highlight that sat under the old brim is gone"
+    "ar": "v6.59\n\n- حرف الكاب بقى حرف عسكري: 130 درجة بس قدام، وبيخلص عند الصدغين\n- طوله 60 مم من النص بدل 95، وباين 20 درجة لتحت فبيظلل العين\n- سمكه 4.5 مم عند الجذر وبيبقى 1.5 عند الطرف، وطرفه مدور مش مقصوص\n- طرفه بيرتفع شوية عند الجناب فمش بيبان كرف\n- الخوذة نفسها اتنعمت نرملها فبقت كرة ناعمة مش مضلعة",
+    "en": "v6.59\n\n- The cap's bill is a military visor now: 130 degrees across the front only, ending at the temples\n- 60 mm of projection at the centre instead of 95, angled down 20 degrees so it shades the eyes\n- 4.5 mm thick at the root tapering to 1.5 mm at the rim, with a rolled edge instead of a cut one\n- The outer corners curl up slightly, so it does not read as a shelf\n- The helmet dome's normals are smoothed, so it is a smooth ball instead of a faceted one"
   }
 }
