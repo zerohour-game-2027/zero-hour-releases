@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.18",
-  "version_code": 618,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.18.apk",
-  "sha256": "66e7363b22e71adbb1bb844ef78d6667bdd10191a72da21548aa146bb406fc42",
+  "version_name": "v6.19",
+  "version_code": 619,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.19.apk",
+  "sha256": "4c60b9bc845a72bd94f44c8219e96c9f356cf822420434f5971c848759ade381",
   "size_bytes": 36508529,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.18.apk",
-  "notes_ar": "v6.18\n\n- سكنين جداد للسلاح: صحراوي (بيتفتح عند 12 قتلة في ماتش) وبحري (عند 20)، مع الذهبي والفرعوني اللي كانوا موجودين\n- كل سكن ليه لونه على البندقية نفسها في إيدك، مش على الورق",
-  "notes_en": "v6.18\n\n- Two new weapon skins: Desert (unlocks at 12 kills in one match) and Navy (at 20), alongside the gold and Egyptian ones\n- Each skin carries its own colour on the gun in your hands, not on paper",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.19.apk",
+  "notes_ar": "v6.19\n\n- السكن الفرعوني على المسدس: الشرائح الفيروزية كانت معلقة في الهوا حوالين السلاح لأن مكانها محسوب على الرشاش، بقت تطلع على الرشاش بس والسكن بيلوّن باقي الأسلحة من غيرها\n- تغيير السكن مش بيسيب بقايا السكن اللي قبله على السلاح",
+  "notes_en": "v6.19\n\n- The Egyptian skin on the pistol: its turquoise strips were hanging in the air beside the gun because their offsets were measured on the rifle; they now appear on the rifle only and every other weapon takes the colour without them\n- Switching skins no longer leaves the previous skin's parts on the gun",
   "notes": {
-    "ar": "v6.18\n\n- سكنين جداد للسلاح: صحراوي (بيتفتح عند 12 قتلة في ماتش) وبحري (عند 20)، مع الذهبي والفرعوني اللي كانوا موجودين\n- كل سكن ليه لونه على البندقية نفسها في إيدك، مش على الورق",
-    "en": "v6.18\n\n- Two new weapon skins: Desert (unlocks at 12 kills in one match) and Navy (at 20), alongside the gold and Egyptian ones\n- Each skin carries its own colour on the gun in your hands, not on paper"
+    "ar": "v6.19\n\n- السكن الفرعوني على المسدس: الشرائح الفيروزية كانت معلقة في الهوا حوالين السلاح لأن مكانها محسوب على الرشاش، بقت تطلع على الرشاش بس والسكن بيلوّن باقي الأسلحة من غيرها\n- تغيير السكن مش بيسيب بقايا السكن اللي قبله على السلاح",
+    "en": "v6.19\n\n- The Egyptian skin on the pistol: its turquoise strips were hanging in the air beside the gun because their offsets were measured on the rifle; they now appear on the rifle only and every other weapon takes the colour without them\n- Switching skins no longer leaves the previous skin's parts on the gun"
   }
 }
