@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.65",
-  "version_code": 665,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.65.apk",
-  "sha256": "81316fe8a9fac5c781d91c87199c27a7dafb7a0b6e7050346d6892448b660fda",
-  "size_bytes": 36346551,
+  "version_name": "v6.66",
+  "version_code": 666,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.66.apk",
+  "sha256": "263d509b63f13b5cfcfac062f1c86ad0de6b019e0c91f8a11bef443863493459",
+  "size_bytes": 36371127,
   "size": "34.7 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.65.apk",
-  "notes_ar": "ساعة الصفر v6.65\n\n- نرملات الياقة بقت محسوبة من أوجه الياقة نفسها، بعد ما كانت كلها أفقية من غير أي ميل لفوق أو لتحت.\n- الفتحة السودة اللي كانت بين الياقة والكتف اختفت، والياقة بقت بلونها العسكري الطبيعي.\n- الشرطة اللي كانت بتطلع على الياقة الصبح اختفت هي كمان، لأن سببها كان نفس الخطأ.",
-  "notes_en": "Zero Hour v6.65\n\n- The collar's normals are now taken from its own faces, after every one of them was horizontal with no tilt up or down.\n- The black notch between the collar and the shoulder is gone, and the collar reads in its own military colour.\n- The salmon dashes that were showing on the collar this morning are gone too, because they had the same cause.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.66.apk",
+  "notes_ar": "ساعة الصفر v6.66\n\n- طرف الكم العلوي عند الكتف ما بقاش بيتجمع في نقطة: بقى بنفس عرض باقي الكم، فالشريط المسنن الباهت والطية المتكومة اللي كانوا على حرف فتحة الإبط اختفوا.\n- كل حلقة في الكم بقت أوسع من الذراع اللي تحتها بـ ٩ مم على الأقل، فمش بيبان جلد بين القماش والذراع، لا وهي واقفة ولا وهي رافعة السلاح.",
+  "notes_en": "Zero Hour v6.66\n\n- The top of the sleeve no longer collapses to a point at the shoulder. It ends at the same width as the rest of the sleeve, so the pale sawtooth band and the bunched fold of cloth at the armhole edge are gone.\n- Every ring of the sleeve is now at least 9 mm clear of the arm beneath it, so no skin shows between the cloth and the arm, standing or with the weapon raised.",
   "notes": {
-    "ar": "ساعة الصفر v6.65\n\n- نرملات الياقة بقت محسوبة من أوجه الياقة نفسها، بعد ما كانت كلها أفقية من غير أي ميل لفوق أو لتحت.\n- الفتحة السودة اللي كانت بين الياقة والكتف اختفت، والياقة بقت بلونها العسكري الطبيعي.\n- الشرطة اللي كانت بتطلع على الياقة الصبح اختفت هي كمان، لأن سببها كان نفس الخطأ.",
-    "en": "Zero Hour v6.65\n\n- The collar's normals are now taken from its own faces, after every one of them was horizontal with no tilt up or down.\n- The black notch between the collar and the shoulder is gone, and the collar reads in its own military colour.\n- The salmon dashes that were showing on the collar this morning are gone too, because they had the same cause."
+    "ar": "ساعة الصفر v6.66\n\n- طرف الكم العلوي عند الكتف ما بقاش بيتجمع في نقطة: بقى بنفس عرض باقي الكم، فالشريط المسنن الباهت والطية المتكومة اللي كانوا على حرف فتحة الإبط اختفوا.\n- كل حلقة في الكم بقت أوسع من الذراع اللي تحتها بـ ٩ مم على الأقل، فمش بيبان جلد بين القماش والذراع، لا وهي واقفة ولا وهي رافعة السلاح.",
+    "en": "Zero Hour v6.66\n\n- The top of the sleeve no longer collapses to a point at the shoulder. It ends at the same width as the rest of the sleeve, so the pale sawtooth band and the bunched fold of cloth at the armhole edge are gone.\n- Every ring of the sleeve is now at least 9 mm clear of the arm beneath it, so no skin shows between the cloth and the arm, standing or with the weapon raised."
   }
 }
