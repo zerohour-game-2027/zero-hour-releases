@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.90",
-  "version_code": 690,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.90.apk",
-  "sha256": "db293fe4ad8039d8f1781cc00c04366cc9909391dee16c11227aa52d5d3c2b7b",
-  "size_bytes": 36722979,
+  "version_name": "v6.91",
+  "version_code": 691,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.91.apk",
+  "sha256": "37951d51b375f6ff690349a85871b01200a50d7e681abb2b10454312e023c424",
+  "size_bytes": 36727075,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.90.apk",
-  "notes_ar": "ساعة الصفر v6.90\n\n- الرشاش الخفيف بقى بنفس طريقة بناء السلاح التانية: نفس الشكل اللي في إيدك بالظبط، مش موديل مستورد. اتشال منه الموديل القديم اللي كان بيغير شكله في إيد اللاعب.\n",
-  "notes_en": "Zero Hour v6.90\n\n- The SMG is now built by the same gun builder as the rifle, so what other players see in your hands is the same gun you see. The old imported model it used to show is gone.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.91.apk",
+  "notes_ar": "ساعة الصفر v6.91\n\n- الصحراوي رجع رملي: كان طلع فاتح لدرجة الكريم، ودلوقتي بقى رملي مطفي زي الأرض اللي هو واقف عليها.\n- الدهبي بقى أسطع: كان قريب من لون السلاح العادي، ودلوقتي هو الأسطع في اللعبة بفرق واضح.\n- البحري والنحاسي والأسود زي ما هم.\n",
+  "notes_en": "Zero Hour v6.91\n\n- Desert is sand again: the first pass had gone so pale it read as cream, and it is back to a matte sand that sits with the ground it stands on.\n- Gold is brighter: it had come within a few points of an unskinned weapon, and it is now clearly the brightest thing on the gun.\n- Navy, copper and black are unchanged.\n",
   "notes": {
-    "ar": "ساعة الصفر v6.90\n\n- الرشاش الخفيف بقى بنفس طريقة بناء السلاح التانية: نفس الشكل اللي في إيدك بالظبط، مش موديل مستورد. اتشال منه الموديل القديم اللي كان بيغير شكله في إيد اللاعب.\n",
-    "en": "Zero Hour v6.90\n\n- The SMG is now built by the same gun builder as the rifle, so what other players see in your hands is the same gun you see. The old imported model it used to show is gone.\n"
+    "ar": "ساعة الصفر v6.91\n\n- الصحراوي رجع رملي: كان طلع فاتح لدرجة الكريم، ودلوقتي بقى رملي مطفي زي الأرض اللي هو واقف عليها.\n- الدهبي بقى أسطع: كان قريب من لون السلاح العادي، ودلوقتي هو الأسطع في اللعبة بفرق واضح.\n- البحري والنحاسي والأسود زي ما هم.\n",
+    "en": "Zero Hour v6.91\n\n- Desert is sand again: the first pass had gone so pale it read as cream, and it is back to a matte sand that sits with the ground it stands on.\n- Gold is brighter: it had come within a few points of an unskinned weapon, and it is now clearly the brightest thing on the gun.\n- Navy, copper and black are unchanged.\n"
   }
 }
