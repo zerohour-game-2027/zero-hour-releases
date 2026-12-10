@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.93",
-  "version_code": 693,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.93.apk",
-  "sha256": "9e16f2243788e3b16a48552d672fe48cc0fe25772b77f1cba6111de2b04257ed",
+  "version_name": "v6.94",
+  "version_code": 694,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.94.apk",
+  "sha256": "2d1bb0b25ef9697ed6cf97c6a5a63328f03179370ba7ffe33d804d50d5508fed",
   "size_bytes": 36727075,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.93.apk",
-  "notes_ar": "ساعة الصفر v6.93\n\n- الدهبي بقى أسطع من المستعمل بفرق واضح: قبل كده كان المستعمل بيسبقه، ودلوقتي الدهبي هو الأسطع في الطقم على السلاح كله، مش على جزء منه بس.\n- لون الدهبي زي ما هو، اللي زاد هو اللمعان.\n",
-  "notes_en": "Zero Hour v6.93\n\n- Gold is clearly brighter than worn now: worn used to measure above it, and gold is the brightest finish on the whole weapon, not just on part of it.\n- The hue is unchanged; what moved is how much light it throws back.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.94.apk",
+  "notes_ar": "ساعة الصفر v6.94\n\n- الپانل الكبير في السلاح بقى بياخد لون الدهبي المخصص له بدل ما يتجاهله: ده كان بيأثر على 112 سطح من 116 في البندقية، وعشان كده أي تعديل على الپانل قبل كده مكانش بيفرق.\n- الپانل اتظبط على قياس مش على تخمين: متوسط أحمر 163.8، ومفيش بكسلات قريبة من الأبيض، ودرجة اللون زي الدهبي بالظبط.\n- الرملة بقى لها درجة پانل خاصة بيها، عشان كانت طالعة أسطع من الدهبي اللي جنبها.\n",
+  "notes_en": "Zero Hour v6.94\n\n- The big panel on the weapon now takes the gold it was given instead of silently dropping it: that affected 112 of the rifle's 116 surfaces, which is why every earlier panel change made no difference.\n- The panel was solved to a measurement, not guessed: 163.8 mean red, no near-white pixels, and the same hue as the gold around it.\n- Desert now has its own panel value, because the sand was measuring brighter than the gold beside it.\n",
   "notes": {
-    "ar": "ساعة الصفر v6.93\n\n- الدهبي بقى أسطع من المستعمل بفرق واضح: قبل كده كان المستعمل بيسبقه، ودلوقتي الدهبي هو الأسطع في الطقم على السلاح كله، مش على جزء منه بس.\n- لون الدهبي زي ما هو، اللي زاد هو اللمعان.\n",
-    "en": "Zero Hour v6.93\n\n- Gold is clearly brighter than worn now: worn used to measure above it, and gold is the brightest finish on the whole weapon, not just on part of it.\n- The hue is unchanged; what moved is how much light it throws back.\n"
+    "ar": "ساعة الصفر v6.94\n\n- الپانل الكبير في السلاح بقى بياخد لون الدهبي المخصص له بدل ما يتجاهله: ده كان بيأثر على 112 سطح من 116 في البندقية، وعشان كده أي تعديل على الپانل قبل كده مكانش بيفرق.\n- الپانل اتظبط على قياس مش على تخمين: متوسط أحمر 163.8، ومفيش بكسلات قريبة من الأبيض، ودرجة اللون زي الدهبي بالظبط.\n- الرملة بقى لها درجة پانل خاصة بيها، عشان كانت طالعة أسطع من الدهبي اللي جنبها.\n",
+    "en": "Zero Hour v6.94\n\n- The big panel on the weapon now takes the gold it was given instead of silently dropping it: that affected 112 of the rifle's 116 surfaces, which is why every earlier panel change made no difference.\n- The panel was solved to a measurement, not guessed: 163.8 mean red, no near-white pixels, and the same hue as the gold around it.\n- Desert now has its own panel value, because the sand was measuring brighter than the gold beside it.\n"
   }
 }
