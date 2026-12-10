@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.52",
-  "version_code": 652,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.52.apk",
-  "sha256": "71d82f4bf5ef501cfdf8e80e825956e938cafd0d85867ef566bc307cf3a6fe6c",
-  "size_bytes": 36289066,
+  "version_name": "v6.53",
+  "version_code": 653,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.53.apk",
+  "sha256": "fb9513a5e6c2c3cb0f656bc161066a3d8921b492266325816810621537dba82d",
+  "size_bytes": 36301354,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.52.apk",
-  "notes_ar": "v6.52\n\n- عيون حقيقية: بياض العين والقزحية والبؤبؤ وأجفان فوق وتحت، كلها جديدة ومربوطة بعظمة الرأس\n- القزحية 9.7 مم والبؤبؤ 4 مم، والبريق الأبيض اللي كان بيمسح النظر اتشال\n- تجويف العين ورا الكرة اتسد، فما بقى يبان الوردي من زوايا العين\n- رقم قطع تقليص الجلد بقى ثابت في الكود وبيتطبع مرة واحدة عند التحميل",
-  "notes_en": "v6.52\n\n- Real eyes: sclera, iris, pupil, and upper and lower lids, all new geometry bound to the Head bone\n- The iris is 9.7 mm and the pupil 4 mm, and the hard white specular that blanked the gaze is gone\n- The socket behind each eyeball is closed, so the pink interior no longer shows at the corners\n- The face shrink cutoff is a named constant now and prints once at load",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.53.apk",
+  "notes_ar": "v6.53\n\n- العين بقت داكنة من بعيد: بياض العين اتغمق والقزحية كبرت لـ 12.5 مم فما بقى فيه شرايين بيضاء في الوش\n- القزحية بقى ليها حرف غامق حوالينها، وفيها نقطة ضوء صغيرة ناعمة فوق وناحية برة\n- خط رموش رفيع على حرف الجفن العلوي",
+  "notes_en": "v6.53\n\n- The eye reads dark at distance now: the sclera is much darker and the iris is 12.5 mm, so there are no white slivers left in the face\n- The iris has a dark limbal ring and a small soft catchlight up and to the outside\n- A thin lash line along the upper lid margin",
   "notes": {
-    "ar": "v6.52\n\n- عيون حقيقية: بياض العين والقزحية والبؤبؤ وأجفان فوق وتحت، كلها جديدة ومربوطة بعظمة الرأس\n- القزحية 9.7 مم والبؤبؤ 4 مم، والبريق الأبيض اللي كان بيمسح النظر اتشال\n- تجويف العين ورا الكرة اتسد، فما بقى يبان الوردي من زوايا العين\n- رقم قطع تقليص الجلد بقى ثابت في الكود وبيتطبع مرة واحدة عند التحميل",
-    "en": "v6.52\n\n- Real eyes: sclera, iris, pupil, and upper and lower lids, all new geometry bound to the Head bone\n- The iris is 9.7 mm and the pupil 4 mm, and the hard white specular that blanked the gaze is gone\n- The socket behind each eyeball is closed, so the pink interior no longer shows at the corners\n- The face shrink cutoff is a named constant now and prints once at load"
+    "ar": "v6.53\n\n- العين بقت داكنة من بعيد: بياض العين اتغمق والقزحية كبرت لـ 12.5 مم فما بقى فيه شرايين بيضاء في الوش\n- القزحية بقى ليها حرف غامق حوالينها، وفيها نقطة ضوء صغيرة ناعمة فوق وناحية برة\n- خط رموش رفيع على حرف الجفن العلوي",
+    "en": "v6.53\n\n- The eye reads dark at distance now: the sclera is much darker and the iris is 12.5 mm, so there are no white slivers left in the face\n- The iris has a dark limbal ring and a small soft catchlight up and to the outside\n- A thin lash line along the upper lid margin"
   }
 }
