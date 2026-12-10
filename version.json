@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.26",
-  "version_code": 626,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.26.apk",
-  "sha256": "5b1e2f6a751ef7384295b08e5d0e648ceb5e25e04ef0c3646a373b2bd4590738",
-  "size_bytes": 36517071,
+  "version_name": "v6.27",
+  "version_code": 627,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.27.apk",
+  "sha256": "a14667bedeaf8de8d70f44c28f2923f3d6fe07420a5e2e0830d07d627f66b215",
+  "size_bytes": 36521167,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.26.apk",
-  "notes_ar": "v6.26\n\n- علامة الإصابة بقت حمرة على حواف الشاشة بس، بدل ما كانت تصبغ الكادر كله: السما كانت بتبقى بنفسجي والرمل أحمر والمنظر يبان زي المغرب\n- الإحساس بالإصابة زي ما هو، الوسط والسما والرمل رجعوا لألوانهم",
-  "notes_en": "v6.26\n\n- The hurt flash is now red at the screen edges only, instead of recolouring the whole frame: the sky used to go purple and the sand red, and the map read as dusk\n- The damage feedback is still there; the centre, the sky and the sand keep their own colour",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.27.apk",
+  "notes_ar": "v6.27\n\n- صندوق أخبار القتل بقى على قد الكلام اللي جواه بالظبط بهامش صغير متساوي، بدل المستطيل الرمادي الكبير اللي كان فاضي حوالين السطرين\n- نفس التعتيم ونفس الحواف المدورة، فالسطر لسه مقروء على الرمل الفاتح",
+  "notes_en": "v6.27\n\n- The kill feed's backdrop now fits its own lines with a small even margin, instead of a fixed grey slab with empty space around two short lines\n- Same dark fill, same alpha and rounded corners, so the lines still read over bright sand",
   "notes": {
-    "ar": "v6.26\n\n- علامة الإصابة بقت حمرة على حواف الشاشة بس، بدل ما كانت تصبغ الكادر كله: السما كانت بتبقى بنفسجي والرمل أحمر والمنظر يبان زي المغرب\n- الإحساس بالإصابة زي ما هو، الوسط والسما والرمل رجعوا لألوانهم",
-    "en": "v6.26\n\n- The hurt flash is now red at the screen edges only, instead of recolouring the whole frame: the sky used to go purple and the sand red, and the map read as dusk\n- The damage feedback is still there; the centre, the sky and the sand keep their own colour"
+    "ar": "v6.27\n\n- صندوق أخبار القتل بقى على قد الكلام اللي جواه بالظبط بهامش صغير متساوي، بدل المستطيل الرمادي الكبير اللي كان فاضي حوالين السطرين\n- نفس التعتيم ونفس الحواف المدورة، فالسطر لسه مقروء على الرمل الفاتح",
+    "en": "v6.27\n\n- The kill feed's backdrop now fits its own lines with a small even margin, instead of a fixed grey slab with empty space around two short lines\n- Same dark fill, same alpha and rounded corners, so the lines still read over bright sand"
   }
 }
