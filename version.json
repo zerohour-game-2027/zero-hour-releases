@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.32",
-  "version_code": 632,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.32.apk",
-  "sha256": "9b53fb7d93d2ff7b8ddc6b7858ab7b133cd1ae7bb008c6b52468ab2ff9aa2fba",
-  "size_bytes": 36525263,
+  "version_name": "v6.33",
+  "version_code": 633,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.33.apk",
+  "sha256": "2866b7a114b730d818555e4a1775729ac6eff3969546e96933173a28ad7c2b6d",
+  "size_bytes": 36529359,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.32.apk",
-  "notes_ar": "v6.32\n\n- قباب القلعة بقت رصاص حقيقي: رمادي مخضر مطفي بحبيبات حجر، بدل الكرة الخضرا اللامعة\n- نفس القباب في الجامع والمآذن وبيوت البلد، كلها بنفس المادة",
-  "notes_en": "v6.32\n\n- The Citadel's domes are lead now: a matte grey-green with stone grain, instead of a glossy mint ball\n- The same domes on the mosque, the minarets and the town roofs all take the one material",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.33.apk",
+  "notes_ar": "v6.33\n\n- صناديق الذخيرة والإسعاف والدرع بقت على الأرض: كانت كلها طايرة ٣٠ سم فوق البلاط\n- الأدوية بقت بثلاث ألوان تفرّقها: شريط ضماد أحمر، حقيبة إسعاف برتقالي، حقيبة طبية أصفر\n- وهج صندوق الدرع بيكبر مع المستوى، تفرّقه من بعيد\n- الأخذ بقى محتاج طريق مفتوح: الصندوق مش بيتاخد من ورا حيطة حتى لو المسافة قريبة",
+  "notes_en": "v6.33\n\n- Ammo, med and armour crates sit on the ground now: every one of them floated 30 cm above the paving\n- The three meds are told apart by colour: a red bandage, an orange first-aid bag, a yellow medkit\n- An armour crate's glow grows with its level, so you can read it from further away\n- Taking a crate needs a clear way to it now: one cannot be picked up through a wall, however close",
   "notes": {
-    "ar": "v6.32\n\n- قباب القلعة بقت رصاص حقيقي: رمادي مخضر مطفي بحبيبات حجر، بدل الكرة الخضرا اللامعة\n- نفس القباب في الجامع والمآذن وبيوت البلد، كلها بنفس المادة",
-    "en": "v6.32\n\n- The Citadel's domes are lead now: a matte grey-green with stone grain, instead of a glossy mint ball\n- The same domes on the mosque, the minarets and the town roofs all take the one material"
+    "ar": "v6.33\n\n- صناديق الذخيرة والإسعاف والدرع بقت على الأرض: كانت كلها طايرة ٣٠ سم فوق البلاط\n- الأدوية بقت بثلاث ألوان تفرّقها: شريط ضماد أحمر، حقيبة إسعاف برتقالي، حقيبة طبية أصفر\n- وهج صندوق الدرع بيكبر مع المستوى، تفرّقه من بعيد\n- الأخذ بقى محتاج طريق مفتوح: الصندوق مش بيتاخد من ورا حيطة حتى لو المسافة قريبة",
+    "en": "v6.33\n\n- Ammo, med and armour crates sit on the ground now: every one of them floated 30 cm above the paving\n- The three meds are told apart by colour: a red bandage, an orange first-aid bag, a yellow medkit\n- An armour crate's glow grows with its level, so you can read it from further away\n- Taking a crate needs a clear way to it now: one cannot be picked up through a wall, however close"
   }
 }
