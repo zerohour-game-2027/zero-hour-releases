@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.95",
-  "version_code": 695,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.95.apk",
-  "sha256": "add9251e253e6194cd841d958d5e4795c3a129359929f028540ae9767736c7db",
+  "version_name": "v6.96",
+  "version_code": 696,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.96.apk",
+  "sha256": "da724b5543953d6402c1c72d22b193ae14717d5ca3528667de4057c92b6a1830",
   "size_bytes": 36731171,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.95.apk",
-  "notes_ar": "ساعة الصفر v6.95\n\n- الـSMG بقى بياخد الدهبي والرملة على جسمه الكبير زي البندقية: الجسم كان متسجل على الدرجة الافتراضية، يعني أكبر سطح في السلاح مكانش ليه قرار أصلاً.\n- الرملة بقت أسطع من الكحلي على الـSMG بدل ما كانت أغمق منه.\n- الدهبي هو الأسطع في الطقم على السلاح.\n",
-  "notes_en": "Zero Hour v6.95\n\n- The SMG now takes gold and sand on its main body the way the rifle does: the body was sitting on the fallback bucket, so the largest surface on the weapon had no decision made about it.\n- Desert now reads brighter than navy on the SMG instead of darker.\n- Gold is the brightest finish in the set on this weapon.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.96.apk",
+  "notes_ar": "ساعة الصفر v6.96\n\n- الرشاش الثقيل (LMG) بقى متظبط زي الباقي: الدهبي والرملة والكحلي والمستعمل كلهم بيشتغلوا عليه صح.\n- الدهبي هو الأسطع، والرملة أسطع من الكحلي.\n",
+  "notes_en": "Zero Hour v6.96\n\n- The LMG is set up with the full finish set now: gold, desert, navy, worn and the rest all land on it correctly.\n- Gold is the brightest, and desert reads above navy.\n",
   "notes": {
-    "ar": "ساعة الصفر v6.95\n\n- الـSMG بقى بياخد الدهبي والرملة على جسمه الكبير زي البندقية: الجسم كان متسجل على الدرجة الافتراضية، يعني أكبر سطح في السلاح مكانش ليه قرار أصلاً.\n- الرملة بقت أسطع من الكحلي على الـSMG بدل ما كانت أغمق منه.\n- الدهبي هو الأسطع في الطقم على السلاح.\n",
-    "en": "Zero Hour v6.95\n\n- The SMG now takes gold and sand on its main body the way the rifle does: the body was sitting on the fallback bucket, so the largest surface on the weapon had no decision made about it.\n- Desert now reads brighter than navy on the SMG instead of darker.\n- Gold is the brightest finish in the set on this weapon.\n"
+    "ar": "ساعة الصفر v6.96\n\n- الرشاش الثقيل (LMG) بقى متظبط زي الباقي: الدهبي والرملة والكحلي والمستعمل كلهم بيشتغلوا عليه صح.\n- الدهبي هو الأسطع، والرملة أسطع من الكحلي.\n",
+    "en": "Zero Hour v6.96\n\n- The LMG is set up with the full finish set now: gold, desert, navy, worn and the rest all land on it correctly.\n- Gold is the brightest, and desert reads above navy.\n"
   }
 }
