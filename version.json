@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.59",
-  "version_code": 659,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.59.apk",
-  "sha256": "f5fcde562622128960e29c450327a54766c72c4e537a9531f6dfec70bc5ad810",
-  "size_bytes": 36321834,
+  "version_name": "v6.60",
+  "version_code": 660,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.60.apk",
+  "sha256": "724b22c215c44db0d56fa89a4d50ad057c7f29b2b50eb318b8e767828896faa7",
+  "size_bytes": 36325930,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.59.apk",
-  "notes_ar": "v6.59\n\n- حرف الكاب بقى حرف عسكري: 130 درجة بس قدام، وبيخلص عند الصدغين\n- طوله 60 مم من النص بدل 95، وباين 20 درجة لتحت فبيظلل العين\n- سمكه 4.5 مم عند الجذر وبيبقى 1.5 عند الطرف، وطرفه مدور مش مقصوص\n- طرفه بيرتفع شوية عند الجناب فمش بيبان كرف\n- الخوذة نفسها اتنعمت نرملها فبقت كرة ناعمة مش مضلعة",
-  "notes_en": "v6.59\n\n- The cap's bill is a military visor now: 130 degrees across the front only, ending at the temples\n- 60 mm of projection at the centre instead of 95, angled down 20 degrees so it shades the eyes\n- 4.5 mm thick at the root tapering to 1.5 mm at the rim, with a rolled edge instead of a cut one\n- The outer corners curl up slightly, so it does not read as a shelf\n- The helmet dome's normals are smoothed, so it is a smooth ball instead of a faceted one",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.60.apk",
+  "notes_ar": "v6.60\n\n- حرف الكاب بقى سمكه 5 مم في النص وبيرق بس في آخر 15 مم، فمش شريط لاصق\n- طرفي الحرف بينزلوا ويختفوا تحت حافة الخوذة، فمفيش أطراف باينة\n- الحرف بقى فوق حافة الخوذة فبيغطي القص المستقيم اللي كان باين من قدام\n- الخوذة بقت كرة ناعمة مش مضلعة",
+  "notes_en": "v6.60\n\n- The cap's bill is 5 mm thick through the middle and only thins in its last 15 mm, so it is not a strip of tape\n- Both ends of the bill drop away and disappear under the helmet's rim, so no end is visible\n- The bill now sits above the helmet's bottom edge and covers the straight cut that showed at the front\n- The helmet dome is a smooth ball instead of a faceted one",
   "notes": {
-    "ar": "v6.59\n\n- حرف الكاب بقى حرف عسكري: 130 درجة بس قدام، وبيخلص عند الصدغين\n- طوله 60 مم من النص بدل 95، وباين 20 درجة لتحت فبيظلل العين\n- سمكه 4.5 مم عند الجذر وبيبقى 1.5 عند الطرف، وطرفه مدور مش مقصوص\n- طرفه بيرتفع شوية عند الجناب فمش بيبان كرف\n- الخوذة نفسها اتنعمت نرملها فبقت كرة ناعمة مش مضلعة",
-    "en": "v6.59\n\n- The cap's bill is a military visor now: 130 degrees across the front only, ending at the temples\n- 60 mm of projection at the centre instead of 95, angled down 20 degrees so it shades the eyes\n- 4.5 mm thick at the root tapering to 1.5 mm at the rim, with a rolled edge instead of a cut one\n- The outer corners curl up slightly, so it does not read as a shelf\n- The helmet dome's normals are smoothed, so it is a smooth ball instead of a faceted one"
+    "ar": "v6.60\n\n- حرف الكاب بقى سمكه 5 مم في النص وبيرق بس في آخر 15 مم، فمش شريط لاصق\n- طرفي الحرف بينزلوا ويختفوا تحت حافة الخوذة، فمفيش أطراف باينة\n- الحرف بقى فوق حافة الخوذة فبيغطي القص المستقيم اللي كان باين من قدام\n- الخوذة بقت كرة ناعمة مش مضلعة",
+    "en": "v6.60\n\n- The cap's bill is 5 mm thick through the middle and only thins in its last 15 mm, so it is not a strip of tape\n- Both ends of the bill drop away and disappear under the helmet's rim, so no end is visible\n- The bill now sits above the helmet's bottom edge and covers the straight cut that showed at the front\n- The helmet dome is a smooth ball instead of a faceted one"
   }
 }
