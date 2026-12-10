@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.38",
-  "version_code": 638,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.38.apk",
-  "sha256": "bee19ef232a6e3a25f4b32f40a4ea5f6c38b2c05924d462af2a94acf34f53161",
+  "version_name": "v6.39",
+  "version_code": 639,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.39.apk",
+  "sha256": "ed692c04f39adaf7eccbd543f1d14939c0322053fd9fdb905a7f8bc0d78ab250",
   "size_bytes": 36542660,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.38.apk",
-  "notes_ar": "v6.38\n\n- كل صندوق بقى عليه علامة تقول جواه إيه: صليب أحمر للدوا، درع للدرع، رصاص للذخيرة، بندقية للسلاح، وماسورة للقطعة\n- العلامة على الأربع جهات، وشكلها واضح من ستة متر من غير ما تقرأ حاجة\n- صندوق الذخيرة بقى عليه علامة الرصاص هو كمان",
-  "notes_en": "v6.38\n\n- Every crate carries a badge that says what is inside: a red cross for meds, a shield for armour, cartridges for ammo, a rifle for weapons, a suppressor for attachments\n- The badge is on all four sides and its shape reads from six metres without reading anything\n- The ammo box carries the cartridge badge too",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.39.apk",
+  "notes_ar": "v6.39\n\n- علامة الدرع بقت درع بجد: كتفين مستقيمين وحرفين في النص، بعدين بتنزّل لتحت لحد الطرف. كانت بتقرا قلب\n- علامة السلاح اتشالت منها القطعة اللي كانت بتخليها تقرا زائد، وبقت ماسورة وخلفية ومخزن كبير\n- صندوق الذخيرة بطّل يطلع أبيض من قوة الإضاءة، رجع ذهبي زي باقي الصناديق",
+  "notes_en": "v6.39\n\n- The armour badge is a shield now: flat shoulders with corners across the top, then the taper down to the point. It was reading as a heart\n- The rifle badge dropped the part that made it read as a plus: a barrel, a stock and one larger magazine\n- The ammo box is no longer blown white by its own glow, it is gold like the other crates again",
   "notes": {
-    "ar": "v6.38\n\n- كل صندوق بقى عليه علامة تقول جواه إيه: صليب أحمر للدوا، درع للدرع، رصاص للذخيرة، بندقية للسلاح، وماسورة للقطعة\n- العلامة على الأربع جهات، وشكلها واضح من ستة متر من غير ما تقرأ حاجة\n- صندوق الذخيرة بقى عليه علامة الرصاص هو كمان",
-    "en": "v6.38\n\n- Every crate carries a badge that says what is inside: a red cross for meds, a shield for armour, cartridges for ammo, a rifle for weapons, a suppressor for attachments\n- The badge is on all four sides and its shape reads from six metres without reading anything\n- The ammo box carries the cartridge badge too"
+    "ar": "v6.39\n\n- علامة الدرع بقت درع بجد: كتفين مستقيمين وحرفين في النص، بعدين بتنزّل لتحت لحد الطرف. كانت بتقرا قلب\n- علامة السلاح اتشالت منها القطعة اللي كانت بتخليها تقرا زائد، وبقت ماسورة وخلفية ومخزن كبير\n- صندوق الذخيرة بطّل يطلع أبيض من قوة الإضاءة، رجع ذهبي زي باقي الصناديق",
+    "en": "v6.39\n\n- The armour badge is a shield now: flat shoulders with corners across the top, then the taper down to the point. It was reading as a heart\n- The rifle badge dropped the part that made it read as a plus: a barrel, a stock and one larger magazine\n- The ammo box is no longer blown white by its own glow, it is gold like the other crates again"
   }
 }
