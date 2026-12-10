@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.21",
-  "version_code": 621,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.21.apk",
-  "sha256": "0e6c5073b76a7d3ac99f9a5bc5bef34cd4ecba7f77bd3bba8963a94e7b776da0",
-  "size_bytes": 36508529,
+  "version_name": "v6.22",
+  "version_code": 622,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.22.apk",
+  "sha256": "4b88a75d471a8022551bbbaf82463959d971df9b13809c91d5354e201ae1abf5",
+  "size_bytes": 36517071,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.21.apk",
-  "notes_ar": "v6.21\n\n- الجيزة: أول ما تدخل الماتش بقيت شايف الصرح والأعمدة والهرمين، بدل ما نص الشاشة كان حيطة سودة على بعد متر\n- نقطة البداية اتزحزحت 3.5 متر لبره، لسه على الرمل الفاضي ونفس الاتجاه",
-  "notes_en": "v6.21\n\n- Giza: the first frame of a match now shows the colonnade and both pyramids, instead of half the screen being a wall a metre away\n- The spawn moved 3.5 m out into the open sand, same facing",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.22.apk",
+  "notes_ar": "v6.22\n\n- جسمها كان بيبان من تحت الهدوم: جلد بلون البرتقان عند الركب والسمانة والكعبين والكوعين، وكان أوضح وقت الجري\n- اتصلح: الجسم اتسحب 12 مم لجوه تحت الهدوم، والعدة واللبس زي ما هما",
+  "notes_en": "v6.22\n\n- Her body was pushing through the clothes: skin showing at the knees, the shins, the heels and the elbows, worst while running\n- Fixed by pulling the body 12 mm inward under the cloth; the kit and the clothes are unchanged",
   "notes": {
-    "ar": "v6.21\n\n- الجيزة: أول ما تدخل الماتش بقيت شايف الصرح والأعمدة والهرمين، بدل ما نص الشاشة كان حيطة سودة على بعد متر\n- نقطة البداية اتزحزحت 3.5 متر لبره، لسه على الرمل الفاضي ونفس الاتجاه",
-    "en": "v6.21\n\n- Giza: the first frame of a match now shows the colonnade and both pyramids, instead of half the screen being a wall a metre away\n- The spawn moved 3.5 m out into the open sand, same facing"
+    "ar": "v6.22\n\n- جسمها كان بيبان من تحت الهدوم: جلد بلون البرتقان عند الركب والسمانة والكعبين والكوعين، وكان أوضح وقت الجري\n- اتصلح: الجسم اتسحب 12 مم لجوه تحت الهدوم، والعدة واللبس زي ما هما",
+    "en": "v6.22\n\n- Her body was pushing through the clothes: skin showing at the knees, the shins, the heels and the elbows, worst while running\n- Fixed by pulling the body 12 mm inward under the cloth; the kit and the clothes are unchanged"
   }
 }
