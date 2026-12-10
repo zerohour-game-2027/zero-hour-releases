@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.87",
-  "version_code": 687,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.87.apk",
-  "sha256": "be6e46b46a74fc1dca51640a5b93f9fe4119a258a6bd94c06de3811f2064d909",
+  "version_name": "v6.88",
+  "version_code": 688,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.88.apk",
+  "sha256": "e80678f2d2a807ec111804d87f740e6de90423bc2a89871d31222b3769f0fe49",
   "size_bytes": 36722979,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.87.apk",
-  "notes_ar": "ساعة الصفر v6.87\n\n- الألوان الستة بقت عيلة واحدة: الدهبي هو الأصفر الساطع الوحيد في اللعبة، والفرعوني بقى نحاسي غامق مش دهبي باهت.\n- الصحراوي بقى رملة فاتحة مطفية، مش معدن: اللمعة اتفتحت والانعكاس قل، فمش بيبان نحاس ولا دهب.\n- المستعمل بقى زيتوني وهو أغمق واحد في الستة.\n- البحري والأسود زي ما هم، ومنظر الشخص الأول متغيرش.\n",
-  "notes_en": "Zero Hour v6.87\n\n- The six finishes are one family now: gold is the only bright yellow in the game, and the egyptian finish is deep copper instead of a pale gold.\n- Desert is pale matte sand and not metal: the highlight spreads and the reflection drops, so it no longer reads as brass.\n- Worn is olive and the darkest of the set.\n- Navy and black are unchanged, and the first-person look is untouched.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.88.apk",
+  "notes_ar": "ساعة الصفر v6.88\n\n- الصحراوي كان فاتح زيادة لدرجة إنه بقى أبيض تقريبًا وأشد من الدهبي. نزل: دلوقتي ٨٩ والدهبي ١٢٠، فدهبي هو الأسطع في اللعبة.\n- الفرعوني رجع فيه لمحة نحاس: كان أحمر صافي من غير أي أخضر.\n- الدهبي والأسود والبحري والمستعمل زي ما هم.\n",
+  "notes_en": "Zero Hour v6.88\n\n- Desert had gone too pale: it measured near white and brighter than the gold. It is down to 89 against the gold's 120, so gold is the brightest thing on the weapon.\n- Egyptian gets its copper back: it was measuring as pure red with no green in it.\n- Gold, black, navy and worn are unchanged.\n",
   "notes": {
-    "ar": "ساعة الصفر v6.87\n\n- الألوان الستة بقت عيلة واحدة: الدهبي هو الأصفر الساطع الوحيد في اللعبة، والفرعوني بقى نحاسي غامق مش دهبي باهت.\n- الصحراوي بقى رملة فاتحة مطفية، مش معدن: اللمعة اتفتحت والانعكاس قل، فمش بيبان نحاس ولا دهب.\n- المستعمل بقى زيتوني وهو أغمق واحد في الستة.\n- البحري والأسود زي ما هم، ومنظر الشخص الأول متغيرش.\n",
-    "en": "Zero Hour v6.87\n\n- The six finishes are one family now: gold is the only bright yellow in the game, and the egyptian finish is deep copper instead of a pale gold.\n- Desert is pale matte sand and not metal: the highlight spreads and the reflection drops, so it no longer reads as brass.\n- Worn is olive and the darkest of the set.\n- Navy and black are unchanged, and the first-person look is untouched.\n"
+    "ar": "ساعة الصفر v6.88\n\n- الصحراوي كان فاتح زيادة لدرجة إنه بقى أبيض تقريبًا وأشد من الدهبي. نزل: دلوقتي ٨٩ والدهبي ١٢٠، فدهبي هو الأسطع في اللعبة.\n- الفرعوني رجع فيه لمحة نحاس: كان أحمر صافي من غير أي أخضر.\n- الدهبي والأسود والبحري والمستعمل زي ما هم.\n",
+    "en": "Zero Hour v6.88\n\n- Desert had gone too pale: it measured near white and brighter than the gold. It is down to 89 against the gold's 120, so gold is the brightest thing on the weapon.\n- Egyptian gets its copper back: it was measuring as pure red with no green in it.\n- Gold, black, navy and worn are unchanged.\n"
   }
 }
