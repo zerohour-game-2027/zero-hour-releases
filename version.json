@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.80",
-  "version_code": 680,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.80.apk",
-  "sha256": "7eb2abf347c67a3115de4d066995136e9227c851cf23ea5a218af2db1999d05b",
-  "size_bytes": 36673703,
+  "version_name": "v6.81",
+  "version_code": 681,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.81.apk",
+  "sha256": "68c2ea5b9223d8504d340e88719052d4ec009488f459007e87584c241b826ec2",
+  "size_bytes": 36696637,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.80.apk",
-  "notes_ar": "ساعة الصفر v6.80\n\n- النسخة دي مفيش فيها تغيير ظاهر.\n",
-  "notes_en": "Zero Hour v6.80\n\n- This build has no visible change.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.81.apk",
+  "notes_ar": "ساعة الصفر v6.81\n\n- الذهب على السلاح بقى معدن مش دهان. الشريط الدهبي كان لون واحد ثابت على طوله وعرضه (متوسط ١٦٥ من ٢٥٥) وكان أفتح حاجة في الكادر (١٩٦)، وده اللي كان بيخليه شكله ستيكر لازق. دلوقتي بياخد قيمته من النور: حرف لامع بيلمع من الشمس، والحواف بتبقى غامقة، والأسود حواليه بقى فيه انعكاس برضه بدل ما يكون لون واحد. المتوسط نزل لـ ١٤٢ وأعلى نقطة فيه بقت لمعة مش سطح كامل.\n- الأرقام في الواجهة كلها بقت شكل واحد (123): «٢٤ لاعب» بقت «24 لاعب»، و«٥ د» بقت «5 د».\n- سطر الرتبة فوق بقى «مشير · 73,230 نقطة» بدل رقم خمس خانات لوحده، وفيه فاصل ووحدة.\n",
+  "notes_en": "Zero Hour v6.81\n\n- The gold on the weapon reads as metal now, not paint. The gold band held one constant value along its whole length and width (mean 165 of 255) and was the brightest thing in the frame (196), which is what made it look like a sticker. It takes its value from the light now: a highlight along its crown, dark at the edges, and the black around it carries a reflection instead of one flat tone. Its mean is 142 and its brightest point is a glint rather than a whole surface.\n- Every numeral in the UI is one style (123) now: ٢٤ لاعب reads 24 لاعب, and ٥ د reads 5 د.\n- The rank line reads «مشير · 73,230 نقطة» instead of a bare five-digit number, with a separator and a unit.\n",
   "notes": {
-    "ar": "ساعة الصفر v6.80\n\n- النسخة دي مفيش فيها تغيير ظاهر.\n",
-    "en": "Zero Hour v6.80\n\n- This build has no visible change.\n"
+    "ar": "ساعة الصفر v6.81\n\n- الذهب على السلاح بقى معدن مش دهان. الشريط الدهبي كان لون واحد ثابت على طوله وعرضه (متوسط ١٦٥ من ٢٥٥) وكان أفتح حاجة في الكادر (١٩٦)، وده اللي كان بيخليه شكله ستيكر لازق. دلوقتي بياخد قيمته من النور: حرف لامع بيلمع من الشمس، والحواف بتبقى غامقة، والأسود حواليه بقى فيه انعكاس برضه بدل ما يكون لون واحد. المتوسط نزل لـ ١٤٢ وأعلى نقطة فيه بقت لمعة مش سطح كامل.\n- الأرقام في الواجهة كلها بقت شكل واحد (123): «٢٤ لاعب» بقت «24 لاعب»، و«٥ د» بقت «5 د».\n- سطر الرتبة فوق بقى «مشير · 73,230 نقطة» بدل رقم خمس خانات لوحده، وفيه فاصل ووحدة.\n",
+    "en": "Zero Hour v6.81\n\n- The gold on the weapon reads as metal now, not paint. The gold band held one constant value along its whole length and width (mean 165 of 255) and was the brightest thing in the frame (196), which is what made it look like a sticker. It takes its value from the light now: a highlight along its crown, dark at the edges, and the black around it carries a reflection instead of one flat tone. Its mean is 142 and its brightest point is a glint rather than a whole surface.\n- Every numeral in the UI is one style (123) now: ٢٤ لاعب reads 24 لاعب, and ٥ د reads 5 د.\n- The rank line reads «مشير · 73,230 نقطة» instead of a bare five-digit number, with a separator and a unit.\n"
   }
 }
