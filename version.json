@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.11",
-  "version_code": 711,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.11.apk",
-  "sha256": "d30c5bd8a10ac0ddf540624aa1423769c60502ad543d3954719d694453641554",
+  "version_name": "v7.12",
+  "version_code": 712,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.12.apk",
+  "sha256": "553fdd52be90291cf161df8eabfedff2bb3872d5a4ab4d5ebd37ca03e794dcbc",
   "size_bytes": 36774334,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.11.apk",
-  "notes_ar": "ساعة الصفر v7.11\n\n- حجر المباني اللي كان لسه على الماتيريال القديم اتنقل على شيدر الحجر: بقى ياخد الإضاءة زي باقي الحجر بدل ما يفضل فاتح، مع إنه محتفظ بملمس الرملة.\n",
-  "notes_en": "Zero Hour v7.11\n\n- The building stone that was still on the old material is on the stone shader now: it takes light the way the rest of the stone does instead of staying pale, and it keeps its sand texture.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.12.apk",
+  "notes_ar": "ساعة الصفر v7.12\n\n- أكياس الرمل والقباب على المباني اتنقلت على شيدر الحجر: بقت أغمق شوية وبتاخد الإضاءة زي باقي الحجر، ومعاها حبيبات الرملة.\n",
+  "notes_en": "Zero Hour v7.12\n\n- Sandbag lines and building domes are on the stone shader now: slightly darker and lit like the rest of the stone, with the sand grain kept on the bags.\n",
   "notes": {
-    "ar": "ساعة الصفر v7.11\n\n- حجر المباني اللي كان لسه على الماتيريال القديم اتنقل على شيدر الحجر: بقى ياخد الإضاءة زي باقي الحجر بدل ما يفضل فاتح، مع إنه محتفظ بملمس الرملة.\n",
-    "en": "Zero Hour v7.11\n\n- The building stone that was still on the old material is on the stone shader now: it takes light the way the rest of the stone does instead of staying pale, and it keeps its sand texture.\n"
+    "ar": "ساعة الصفر v7.12\n\n- أكياس الرمل والقباب على المباني اتنقلت على شيدر الحجر: بقت أغمق شوية وبتاخد الإضاءة زي باقي الحجر، ومعاها حبيبات الرملة.\n",
+    "en": "Zero Hour v7.12\n\n- Sandbag lines and building domes are on the stone shader now: slightly darker and lit like the rest of the stone, with the sand grain kept on the bags.\n"
   }
 }
