@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.45",
-  "version_code": 645,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.45.apk",
-  "sha256": "da132d06969aa8f4f65f84ad7be26f5f7ef1934b232dc87b7ea5301741c1f9f7",
-  "size_bytes": 36235818,
+  "version_name": "v6.46",
+  "version_code": 646,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.46.apk",
+  "sha256": "4a522011d3af27be8ef203f89dc36babfa3212c73f09350322c9bf232e9cf36d",
+  "size_bytes": 36244010,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.45.apk",
-  "notes_ar": "v6.45\n\n- دراعات الشخصية بقت مظبوطة: كانت بتتنى جوه جسمها في أي حركة، ودلوقتي بتنزل على جنبها وبتتحرك مع المشي والجري والقرفصاء زي الجندي بالظبط\n- الهيلمت والدروع زي ما هي، والباقي جاي بعدها",
-  "notes_en": "v6.45\n\n- The character's arms are correct now: they used to fold into her torso in every animation, and now they hang at her sides and swing with walk, run and crouch the same way the game's soldier does\n- Helmet and gear unchanged; the rest of the character pass follows",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.46.apk",
+  "notes_ar": "v6.46\n\n- صوابع إيد الشخصية بقت بتقفل، ودلوقتي بتقدر تمسك السلاح بدل ما كانت مفرودة على بعضها\n- الهيلمت والدروع زي ما هي",
+  "notes_en": "v6.46\n\n- The character's fingers close now, so the hand can grip a weapon instead of staying splayed open\n- Helmet and gear unchanged",
   "notes": {
-    "ar": "v6.45\n\n- دراعات الشخصية بقت مظبوطة: كانت بتتنى جوه جسمها في أي حركة، ودلوقتي بتنزل على جنبها وبتتحرك مع المشي والجري والقرفصاء زي الجندي بالظبط\n- الهيلمت والدروع زي ما هي، والباقي جاي بعدها",
-    "en": "v6.45\n\n- The character's arms are correct now: they used to fold into her torso in every animation, and now they hang at her sides and swing with walk, run and crouch the same way the game's soldier does\n- Helmet and gear unchanged; the rest of the character pass follows"
+    "ar": "v6.46\n\n- صوابع إيد الشخصية بقت بتقفل، ودلوقتي بتقدر تمسك السلاح بدل ما كانت مفرودة على بعضها\n- الهيلمت والدروع زي ما هي",
+    "en": "v6.46\n\n- The character's fingers close now, so the hand can grip a weapon instead of staying splayed open\n- Helmet and gear unchanged"
   }
 }
