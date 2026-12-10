@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.88",
-  "version_code": 688,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.88.apk",
-  "sha256": "e80678f2d2a807ec111804d87f740e6de90423bc2a89871d31222b3769f0fe49",
+  "version_name": "v6.89",
+  "version_code": 689,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.89.apk",
+  "sha256": "3ece8deb3121e49e88e0b41d56559128f44cce8160834bc21b7a647b032ebd9a",
   "size_bytes": 36722979,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.88.apk",
-  "notes_ar": "ساعة الصفر v6.88\n\n- الصحراوي كان فاتح زيادة لدرجة إنه بقى أبيض تقريبًا وأشد من الدهبي. نزل: دلوقتي ٨٩ والدهبي ١٢٠، فدهبي هو الأسطع في اللعبة.\n- الفرعوني رجع فيه لمحة نحاس: كان أحمر صافي من غير أي أخضر.\n- الدهبي والأسود والبحري والمستعمل زي ما هم.\n",
-  "notes_en": "Zero Hour v6.88\n\n- Desert had gone too pale: it measured near white and brighter than the gold. It is down to 89 against the gold's 120, so gold is the brightest thing on the weapon.\n- Egyptian gets its copper back: it was measuring as pure red with no green in it.\n- Gold, black, navy and worn are unchanged.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.89.apk",
+  "notes_ar": "ساعة الصفر v6.89\n\n- اللبس اللي اخترته (ليلة القاهرة) كان بيتشال لما اللاعب يختار جسم مختلف عن جسم اللبس، واللعبة كانت بتحطه في لبس افتراضي فاتح. دلوقتي لبسك بيلبس زي ما هو مهما كان الجسم.\n- شلت التلوين المؤقت اللي كان بيحاول يغمّق اللبس الفاتح، لأنه كان بيغطي على المشكلة بدل ما يحلها.\n",
+  "notes_en": "Zero Hour v6.89\n\n- The outfit you picked (Cairo Night) was being dropped whenever the body you picked was not the one the outfit was written for, and the game put you in a pale default instead. Your saved outfit now applies whatever body you play.\n- The temporary tint that was trying to darken that pale default is gone, because it was hiding the cause instead of fixing it.\n",
   "notes": {
-    "ar": "ساعة الصفر v6.88\n\n- الصحراوي كان فاتح زيادة لدرجة إنه بقى أبيض تقريبًا وأشد من الدهبي. نزل: دلوقتي ٨٩ والدهبي ١٢٠، فدهبي هو الأسطع في اللعبة.\n- الفرعوني رجع فيه لمحة نحاس: كان أحمر صافي من غير أي أخضر.\n- الدهبي والأسود والبحري والمستعمل زي ما هم.\n",
-    "en": "Zero Hour v6.88\n\n- Desert had gone too pale: it measured near white and brighter than the gold. It is down to 89 against the gold's 120, so gold is the brightest thing on the weapon.\n- Egyptian gets its copper back: it was measuring as pure red with no green in it.\n- Gold, black, navy and worn are unchanged.\n"
+    "ar": "ساعة الصفر v6.89\n\n- اللبس اللي اخترته (ليلة القاهرة) كان بيتشال لما اللاعب يختار جسم مختلف عن جسم اللبس، واللعبة كانت بتحطه في لبس افتراضي فاتح. دلوقتي لبسك بيلبس زي ما هو مهما كان الجسم.\n- شلت التلوين المؤقت اللي كان بيحاول يغمّق اللبس الفاتح، لأنه كان بيغطي على المشكلة بدل ما يحلها.\n",
+    "en": "Zero Hour v6.89\n\n- The outfit you picked (Cairo Night) was being dropped whenever the body you picked was not the one the outfit was written for, and the game put you in a pale default instead. Your saved outfit now applies whatever body you play.\n- The temporary tint that was trying to darken that pale default is gone, because it was hiding the cause instead of fixing it.\n"
   }
 }
