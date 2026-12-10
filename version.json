@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.64",
-  "version_code": 664,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.64.apk",
-  "sha256": "a6f674863c7ea3c159de13dc3fbc06f1fbad478c97e737a44ae6de217cd4cf61",
+  "version_name": "v6.65",
+  "version_code": 665,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.65.apk",
+  "sha256": "81316fe8a9fac5c781d91c87199c27a7dafb7a0b6e7050346d6892448b660fda",
   "size_bytes": 36346551,
   "size": "34.7 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.64.apk",
-  "notes_ar": "ساعة الصفر v6.64\n\n- كم السُستة بقى قطعة واحدة من فتحة الكتف لحد الكُم، بدل ما كان فيه قطعة زيادة على الكتف.\n- الكتف بقى مغطى بالكامل، ومفيش جلد باين من فوق الكُم في وضع الجري ولا في وضع إعادة التذخير.\n- نهاية الكم من ناحية الكتف بقت مقفولة على قوس ناعم جوه الجسم، فما بقاش فيه طية قماش متكوّمة على الكتف.",
-  "notes_en": "Zero Hour v6.64\n\n- The sleeve is one piece from the armhole to the cuff instead of having an extra piece sitting on the shoulder.\n- The shoulder is fully covered, with no skin showing above the sleeve in Run or in Reload.\n- The sleeve's inboard end now closes on a smooth curve inside her body, so the fold of cloth bunched at the top of the shoulder is gone.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.65.apk",
+  "notes_ar": "ساعة الصفر v6.65\n\n- نرملات الياقة بقت محسوبة من أوجه الياقة نفسها، بعد ما كانت كلها أفقية من غير أي ميل لفوق أو لتحت.\n- الفتحة السودة اللي كانت بين الياقة والكتف اختفت، والياقة بقت بلونها العسكري الطبيعي.\n- الشرطة اللي كانت بتطلع على الياقة الصبح اختفت هي كمان، لأن سببها كان نفس الخطأ.",
+  "notes_en": "Zero Hour v6.65\n\n- The collar's normals are now taken from its own faces, after every one of them was horizontal with no tilt up or down.\n- The black notch between the collar and the shoulder is gone, and the collar reads in its own military colour.\n- The salmon dashes that were showing on the collar this morning are gone too, because they had the same cause.",
   "notes": {
-    "ar": "ساعة الصفر v6.64\n\n- كم السُستة بقى قطعة واحدة من فتحة الكتف لحد الكُم، بدل ما كان فيه قطعة زيادة على الكتف.\n- الكتف بقى مغطى بالكامل، ومفيش جلد باين من فوق الكُم في وضع الجري ولا في وضع إعادة التذخير.\n- نهاية الكم من ناحية الكتف بقت مقفولة على قوس ناعم جوه الجسم، فما بقاش فيه طية قماش متكوّمة على الكتف.",
-    "en": "Zero Hour v6.64\n\n- The sleeve is one piece from the armhole to the cuff instead of having an extra piece sitting on the shoulder.\n- The shoulder is fully covered, with no skin showing above the sleeve in Run or in Reload.\n- The sleeve's inboard end now closes on a smooth curve inside her body, so the fold of cloth bunched at the top of the shoulder is gone."
+    "ar": "ساعة الصفر v6.65\n\n- نرملات الياقة بقت محسوبة من أوجه الياقة نفسها، بعد ما كانت كلها أفقية من غير أي ميل لفوق أو لتحت.\n- الفتحة السودة اللي كانت بين الياقة والكتف اختفت، والياقة بقت بلونها العسكري الطبيعي.\n- الشرطة اللي كانت بتطلع على الياقة الصبح اختفت هي كمان، لأن سببها كان نفس الخطأ.",
+    "en": "Zero Hour v6.65\n\n- The collar's normals are now taken from its own faces, after every one of them was horizontal with no tilt up or down.\n- The black notch between the collar and the shoulder is gone, and the collar reads in its own military colour.\n- The salmon dashes that were showing on the collar this morning are gone too, because they had the same cause."
   }
 }
