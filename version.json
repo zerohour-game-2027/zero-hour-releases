@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.49",
-  "version_code": 649,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.49.apk",
-  "sha256": "07095a5fcf53ee0c635a4180d1f08c53c18d7520b7b85a094172f8e92e684398",
-  "size_bytes": 36248106,
+  "version_name": "v6.50",
+  "version_code": 650,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.50.apk",
+  "sha256": "f1b66f3c42c1664624d1a0f6f5536bc4cdee0bc87fa33c847e1ef51d625db7ab",
+  "size_bytes": 36252202,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.49.apk",
-  "notes_ar": "v6.49\n\n- الدروع بقت بشريطين على الكتف: نازلين من فوق الصدر على الكتف ورايحين للظهر، بدل الشرطين اللي كانوا واقفين جنب رقبتها زي هوائيين\n- الهيلمت زي ما هو",
-  "notes_en": "v6.49\n\n- The vest has real shoulder straps now: they run from the top of the chest plate over each shoulder and down onto the back panel, instead of the two olive posts that stood beside her neck like antennae\n- Helmet unchanged",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.50.apk",
+  "notes_ar": "v6.50\n\n- الشخصية بقت بكم طويل: الإيد بقت مغطية من الكتف لحد الجوانتي، ومفيش جلد عريان على الدراع\n- شرايط الكتف زي ما هي",
+  "notes_en": "v6.50\n\n- She has long sleeves now: the arm is covered from the shoulder down to the glove, with no bare forearm left showing\n- Shoulder straps unchanged",
   "notes": {
-    "ar": "v6.49\n\n- الدروع بقت بشريطين على الكتف: نازلين من فوق الصدر على الكتف ورايحين للظهر، بدل الشرطين اللي كانوا واقفين جنب رقبتها زي هوائيين\n- الهيلمت زي ما هو",
-    "en": "v6.49\n\n- The vest has real shoulder straps now: they run from the top of the chest plate over each shoulder and down onto the back panel, instead of the two olive posts that stood beside her neck like antennae\n- Helmet unchanged"
+    "ar": "v6.50\n\n- الشخصية بقت بكم طويل: الإيد بقت مغطية من الكتف لحد الجوانتي، ومفيش جلد عريان على الدراع\n- شرايط الكتف زي ما هي",
+    "en": "v6.50\n\n- She has long sleeves now: the arm is covered from the shoulder down to the glove, with no bare forearm left showing\n- Shoulder straps unchanged"
   }
 }
