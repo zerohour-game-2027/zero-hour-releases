@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.29",
-  "version_code": 629,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.29.apk",
-  "sha256": "109ca15a995df753fa90b9ccc9d56f9e525029f8288f24d27efda1052eddcf73",
+  "version_name": "v6.30",
+  "version_code": 630,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.30.apk",
+  "sha256": "d6ea3cfb6dc805791816e7157c5b2c6345782601da283ba400c46310f052b164",
   "size_bytes": 36525263,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.29.apk",
-  "notes_ar": "v6.29\n\n- أفق القلعة بقى مدينة: بيوت أوطى وأغمق، بسقوف متفاوتة وحوايط وأبراج مية ومآذن، بدل صف الصناديق الفاتحة اللي كان\n- الأرض بقت ممدودة لبعيد في القلعة والسوق وسقارة، فمفيش حافة رمل تقطع السما وانت في الجو",
-  "notes_en": "v6.29\n\n- The Citadel's horizon is a town now: lower, darker rooftops at varied heights with parapets, stair huts and domes, instead of a row of pale boxes\n- The ground now runs out far past the walls on the Citadel, the Market and Saqqara, so no sand edge cuts the skyline from the air",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.30.apk",
+  "notes_ar": "v6.30\n\n- أفق القلعة بقى مدينة: أحياء من بيوت على حواف ضيقة بدل صناديق متفرقة على الرمل، وجبل ومجموعة جوامع بمآذن عالية ورا البلد\n- الرمل بقى ممدود لآخر الأفق في القلعة والسوق وسقارة، فمفيش حافة رمل تقطع السما وانت في الجو",
+  "notes_en": "v6.30\n\n- The Citadel's horizon is a town now: blocks of houses on narrow lanes instead of scattered boxes on open sand, with a ridge and a mosque cluster with tall minarets behind it\n- The sand runs to the horizon on the Citadel, the Market and Saqqara, so no sand edge cuts the sky from the air",
   "notes": {
-    "ar": "v6.29\n\n- أفق القلعة بقى مدينة: بيوت أوطى وأغمق، بسقوف متفاوتة وحوايط وأبراج مية ومآذن، بدل صف الصناديق الفاتحة اللي كان\n- الأرض بقت ممدودة لبعيد في القلعة والسوق وسقارة، فمفيش حافة رمل تقطع السما وانت في الجو",
-    "en": "v6.29\n\n- The Citadel's horizon is a town now: lower, darker rooftops at varied heights with parapets, stair huts and domes, instead of a row of pale boxes\n- The ground now runs out far past the walls on the Citadel, the Market and Saqqara, so no sand edge cuts the skyline from the air"
+    "ar": "v6.30\n\n- أفق القلعة بقى مدينة: أحياء من بيوت على حواف ضيقة بدل صناديق متفرقة على الرمل، وجبل ومجموعة جوامع بمآذن عالية ورا البلد\n- الرمل بقى ممدود لآخر الأفق في القلعة والسوق وسقارة، فمفيش حافة رمل تقطع السما وانت في الجو",
+    "en": "v6.30\n\n- The Citadel's horizon is a town now: blocks of houses on narrow lanes instead of scattered boxes on open sand, with a ridge and a mosque cluster with tall minarets behind it\n- The sand runs to the horizon on the Citadel, the Market and Saqqara, so no sand edge cuts the sky from the air"
   }
 }
