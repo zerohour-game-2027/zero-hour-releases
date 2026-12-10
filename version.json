@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.08",
-  "version_code": 708,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.08.apk",
-  "sha256": "d11818713b1fb1bc0c9554d7d05a01c41ca8b2bff570314e512833d30bdcd479",
+  "version_name": "v7.09",
+  "version_code": 709,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.09.apk",
+  "sha256": "753c6ebcf47a399c2198c290e650ffbdddbe87f81010d70f6eaab9ee0c1cf7e0",
   "size_bytes": 36770238,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.08.apk",
-  "notes_ar": "ساعة الصفر v7.08\n\n- الصخر بقى ليه سطح مش لون واحد: الشقوق بين الوشوش بقت أغمق، والحواف البارزة أفتح، وفي بقع لون كبيرة على الصخرة كلها، فبقت شبه الحجر بدل ما تكون طين مصبوب.\n",
-  "notes_en": "Zero Hour v7.08\n\n- Rock has a surface now instead of one flat tan: crevices between facets read darker, exposed edges lighter, and broad patches of tone run across each boulder, so it looks like stone rather than poured clay.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.09.apk",
+  "notes_ar": "ساعة الصفر v7.09\n\n- الحيطان والأعمدة والصناديق بقى ليها سطح زي الصخر: كل جسم فيه تدرّج لوني، والوشوش اللي تحت أغمق، فالخريطة مش بلوكات مسطحة بلون واحد.\n",
+  "notes_en": "Zero Hour v7.09\n\n- Walls, columns and crates have a surface like the rock now: each body carries a tone gradient and its undersides sit darker, so the map stops reading as flat single-colour blocks.\n",
   "notes": {
-    "ar": "ساعة الصفر v7.08\n\n- الصخر بقى ليه سطح مش لون واحد: الشقوق بين الوشوش بقت أغمق، والحواف البارزة أفتح، وفي بقع لون كبيرة على الصخرة كلها، فبقت شبه الحجر بدل ما تكون طين مصبوب.\n",
-    "en": "Zero Hour v7.08\n\n- Rock has a surface now instead of one flat tan: crevices between facets read darker, exposed edges lighter, and broad patches of tone run across each boulder, so it looks like stone rather than poured clay.\n"
+    "ar": "ساعة الصفر v7.09\n\n- الحيطان والأعمدة والصناديق بقى ليها سطح زي الصخر: كل جسم فيه تدرّج لوني، والوشوش اللي تحت أغمق، فالخريطة مش بلوكات مسطحة بلون واحد.\n",
+    "en": "Zero Hour v7.09\n\n- Walls, columns and crates have a surface like the rock now: each body carries a tone gradient and its undersides sit darker, so the map stops reading as flat single-colour blocks.\n"
   }
 }
