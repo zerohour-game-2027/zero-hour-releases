@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.62",
-  "version_code": 662,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.62.apk",
-  "sha256": "5eb16fa6204dd4978f8b7dfeda7555e5086aa8c8afa91e35106d8d31ce8e8bf0",
+  "version_name": "v6.63",
+  "version_code": 663,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.63.apk",
+  "sha256": "d7496d05b84f9d2be1a6148e32a0c19f2d538fcd51b27641f40dbee49082fe54",
   "size_bytes": 36334263,
   "size": "34.7 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.62.apk",
-  "notes_ar": "ساعة الصفر v6.62\n\n- الكاب اترفع ١٢ مم على رأسها، فالحاجب رجع يبان تحت الكاب والقنطرة بقت بتنزل على عينيها زي كاب حقيقي.\n- القنطرة مايلة ١٥ درجة، وطرفها بيقف على خط الحاجب مش فوقه ومش على عينيها.\n- أطراف القنطرة بتختفي جوه راسها عند الصدغين، فما بقاش فيه أي سن مدبب طالع بره شكلها.\n- الحد السفلي للباند بقى خط نضيف من غير تعريجات.\n- شاشة المعاينة بقت بترسم نفس الجسم اللي اللعبة بترسمه، بعد ما كانت بترسمه أكبر ١٢ مم.",
-  "notes_en": "Zero Hour v6.62\n\n- The cap sits 12 mm higher on her head, so her brow is back under the visor and the visor comes down over her eyes the way a cap does.\n- The visor falls at 15 degrees and its front edge finishes on her brow line, not above it and not across her eyes.\n- The visor's ends now finish inside her head at the temples, so there is no pointed tab sticking out past her outline.\n- The band's bottom edge is a clean line all the way round.\n- The preview now draws the same body the game draws, after showing one 12 mm larger.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.63.apk",
+  "notes_ar": "ساعة الصفر v6.63\n\n- حرف الكاب رجع مكانه بالظبط زي v6.61، ماشي على شكل جمجمتها من غير أي خطوة.\n- الباند بقى أطول لفوق ١٢ مم (٣٠ مم)، وطالعه جوه الكاب مش واقف جنبه.\n- الفتحة المربعة اللي كانت في ضهر الكاب اختفت، وضهر الكاب بقى نضيف من الجنب.\n- القنطرة زي ما هي: طرفها على خط الحاجب وعينيها باينة تحتها.",
+  "notes_en": "Zero Hour v6.63\n\n- The crown's edge is back exactly where it was in v6.61, following her skull with no step.\n- The band is 12 mm taller upward, 30 mm in all, and it rises into the crown instead of sitting beside it.\n- The square notch at the back of the crown is gone, and the back of the cap is clean in profile.\n- The visor is unchanged: its front edge finishes on her brow with her eyes clear under it.",
   "notes": {
-    "ar": "ساعة الصفر v6.62\n\n- الكاب اترفع ١٢ مم على رأسها، فالحاجب رجع يبان تحت الكاب والقنطرة بقت بتنزل على عينيها زي كاب حقيقي.\n- القنطرة مايلة ١٥ درجة، وطرفها بيقف على خط الحاجب مش فوقه ومش على عينيها.\n- أطراف القنطرة بتختفي جوه راسها عند الصدغين، فما بقاش فيه أي سن مدبب طالع بره شكلها.\n- الحد السفلي للباند بقى خط نضيف من غير تعريجات.\n- شاشة المعاينة بقت بترسم نفس الجسم اللي اللعبة بترسمه، بعد ما كانت بترسمه أكبر ١٢ مم.",
-    "en": "Zero Hour v6.62\n\n- The cap sits 12 mm higher on her head, so her brow is back under the visor and the visor comes down over her eyes the way a cap does.\n- The visor falls at 15 degrees and its front edge finishes on her brow line, not above it and not across her eyes.\n- The visor's ends now finish inside her head at the temples, so there is no pointed tab sticking out past her outline.\n- The band's bottom edge is a clean line all the way round.\n- The preview now draws the same body the game draws, after showing one 12 mm larger."
+    "ar": "ساعة الصفر v6.63\n\n- حرف الكاب رجع مكانه بالظبط زي v6.61، ماشي على شكل جمجمتها من غير أي خطوة.\n- الباند بقى أطول لفوق ١٢ مم (٣٠ مم)، وطالعه جوه الكاب مش واقف جنبه.\n- الفتحة المربعة اللي كانت في ضهر الكاب اختفت، وضهر الكاب بقى نضيف من الجنب.\n- القنطرة زي ما هي: طرفها على خط الحاجب وعينيها باينة تحتها.",
+    "en": "Zero Hour v6.63\n\n- The crown's edge is back exactly where it was in v6.61, following her skull with no step.\n- The band is 12 mm taller upward, 30 mm in all, and it rises into the crown instead of sitting beside it.\n- The square notch at the back of the crown is gone, and the back of the cap is clean in profile.\n- The visor is unchanged: its front edge finishes on her brow with her eyes clear under it."
   }
 }
