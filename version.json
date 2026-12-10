@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.25",
-  "version_code": 625,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.25.apk",
-  "sha256": "a13fa9042e9ad8d94b6e2b558853b22d3aa1649489b821ba3a5e0caa778bc431",
+  "version_name": "v6.26",
+  "version_code": 626,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.26.apk",
+  "sha256": "5b1e2f6a751ef7384295b08e5d0e648ceb5e25e04ef0c3646a373b2bd4590738",
   "size_bytes": 36517071,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.25.apk",
-  "notes_ar": "v6.25\n\n- الرصاص المتتبع بقى أرفع وأخفت وأقصر: كان شريط أصفر منوّر بيتسحب على الرمل، بقى زي رصاصة بتعدي في الهوا\n- الإضاءة والتأثير على الطلقة نفسها زي ما هي، المقاتلة ما اتغيرتش",
-  "notes_en": "v6.25\n\n- Tracers are thinner, dimmer and shorter: a lit yellow band dragged across the sand is now a round passing overhead\n- The shot itself and the firefight are unchanged",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.26.apk",
+  "notes_ar": "v6.26\n\n- علامة الإصابة بقت حمرة على حواف الشاشة بس، بدل ما كانت تصبغ الكادر كله: السما كانت بتبقى بنفسجي والرمل أحمر والمنظر يبان زي المغرب\n- الإحساس بالإصابة زي ما هو، الوسط والسما والرمل رجعوا لألوانهم",
+  "notes_en": "v6.26\n\n- The hurt flash is now red at the screen edges only, instead of recolouring the whole frame: the sky used to go purple and the sand red, and the map read as dusk\n- The damage feedback is still there; the centre, the sky and the sand keep their own colour",
   "notes": {
-    "ar": "v6.25\n\n- الرصاص المتتبع بقى أرفع وأخفت وأقصر: كان شريط أصفر منوّر بيتسحب على الرمل، بقى زي رصاصة بتعدي في الهوا\n- الإضاءة والتأثير على الطلقة نفسها زي ما هي، المقاتلة ما اتغيرتش",
-    "en": "v6.25\n\n- Tracers are thinner, dimmer and shorter: a lit yellow band dragged across the sand is now a round passing overhead\n- The shot itself and the firefight are unchanged"
+    "ar": "v6.26\n\n- علامة الإصابة بقت حمرة على حواف الشاشة بس، بدل ما كانت تصبغ الكادر كله: السما كانت بتبقى بنفسجي والرمل أحمر والمنظر يبان زي المغرب\n- الإحساس بالإصابة زي ما هو، الوسط والسما والرمل رجعوا لألوانهم",
+    "en": "v6.26\n\n- The hurt flash is now red at the screen edges only, instead of recolouring the whole frame: the sky used to go purple and the sand red, and the map read as dusk\n- The damage feedback is still there; the centre, the sky and the sand keep their own colour"
   }
 }
