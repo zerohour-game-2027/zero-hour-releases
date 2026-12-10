@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.05",
-  "version_code": 705,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.05.apk",
-  "sha256": "fa41145c7cbccfec9e800f3f8af1dcf42480851c6ec035c17fe7500bf3de1be8",
+  "version_name": "v7.06",
+  "version_code": 706,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.06.apk",
+  "sha256": "09b07836502b9103ad487886c5452322b006eb697a1711f039547ba441739c48",
   "size_bytes": 36762046,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.05.apk",
-  "notes_ar": "ساعة الصفر v7.05\n\n- درجة الشمس على الحجر اتظبطت بالقياس: الصخر بقى أغمق من الرملة اللي جانبه بشويّة، بدل ما يكون أسطع منها بالضعف.\n",
-  "notes_en": "Zero Hour v7.05\n\n- The sun's weight on stone is set by measurement now: rock reads slightly darker than the sand beside it instead of twice as bright.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.06.apk",
+  "notes_ar": "ساعة الصفر v7.06\n\n- الصخور بقت مكسّرة ومش متكررة: كل صخرة اتحركت حجارتها عن شكل الكورة وبقى ليها وشوش وحواف مختلفة، فمفيش صخرتين زي بعض في الخريطة.\n",
+  "notes_en": "Zero Hour v7.06\n\n- Rocks are broken up and no two alike: every rock is pushed off its own sphere, so it has facets and an uneven outline instead of one smooth ball repeated across the map.\n",
   "notes": {
-    "ar": "ساعة الصفر v7.05\n\n- درجة الشمس على الحجر اتظبطت بالقياس: الصخر بقى أغمق من الرملة اللي جانبه بشويّة، بدل ما يكون أسطع منها بالضعف.\n",
-    "en": "Zero Hour v7.05\n\n- The sun's weight on stone is set by measurement now: rock reads slightly darker than the sand beside it instead of twice as bright.\n"
+    "ar": "ساعة الصفر v7.06\n\n- الصخور بقت مكسّرة ومش متكررة: كل صخرة اتحركت حجارتها عن شكل الكورة وبقى ليها وشوش وحواف مختلفة، فمفيش صخرتين زي بعض في الخريطة.\n",
+    "en": "Zero Hour v7.06\n\n- Rocks are broken up and no two alike: every rock is pushed off its own sphere, so it has facets and an uneven outline instead of one smooth ball repeated across the map.\n"
   }
 }
