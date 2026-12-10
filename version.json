@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.51",
-  "version_code": 651,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.51.apk",
-  "sha256": "4b5a5b72330c945c05efd3f4deba371de0775974d0b3dcc73dea3efa49014ff2",
-  "size_bytes": 36252202,
+  "version_name": "v6.52",
+  "version_code": 652,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.52.apk",
+  "sha256": "71d82f4bf5ef501cfdf8e80e825956e938cafd0d85867ef566bc307cf3a6fe6c",
+  "size_bytes": 36289066,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.51.apk",
-  "notes_ar": "v6.51\n\n- شرايط الكتف بقت رفيعة وبتمشي على الكتف نفسه مش طايرة فوقه، وفيها إبزيم عند الصدر\n- الشرطين اللي كانوا واقفين جنب رقبتها اتشالوا فعلا المرة دي\n- الكم بقى قطعة واحدة من الكتف للجوانتي بدل ما كان فيه حرف بارز في نص الدراع",
-  "notes_en": "v6.51\n\n- The shoulder straps are thin now and follow the shoulder instead of arcing over it, with a buckle where each one meets the chest plate\n- The two olive posts beside her neck are actually gone this time\n- The sleeve is one piece from shoulder to glove instead of a hard ridge halfway down the arm",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.52.apk",
+  "notes_ar": "v6.52\n\n- عيون حقيقية: بياض العين والقزحية والبؤبؤ وأجفان فوق وتحت، كلها جديدة ومربوطة بعظمة الرأس\n- القزحية 9.7 مم والبؤبؤ 4 مم، والبريق الأبيض اللي كان بيمسح النظر اتشال\n- تجويف العين ورا الكرة اتسد، فما بقى يبان الوردي من زوايا العين\n- رقم قطع تقليص الجلد بقى ثابت في الكود وبيتطبع مرة واحدة عند التحميل",
+  "notes_en": "v6.52\n\n- Real eyes: sclera, iris, pupil, and upper and lower lids, all new geometry bound to the Head bone\n- The iris is 9.7 mm and the pupil 4 mm, and the hard white specular that blanked the gaze is gone\n- The socket behind each eyeball is closed, so the pink interior no longer shows at the corners\n- The face shrink cutoff is a named constant now and prints once at load",
   "notes": {
-    "ar": "v6.51\n\n- شرايط الكتف بقت رفيعة وبتمشي على الكتف نفسه مش طايرة فوقه، وفيها إبزيم عند الصدر\n- الشرطين اللي كانوا واقفين جنب رقبتها اتشالوا فعلا المرة دي\n- الكم بقى قطعة واحدة من الكتف للجوانتي بدل ما كان فيه حرف بارز في نص الدراع",
-    "en": "v6.51\n\n- The shoulder straps are thin now and follow the shoulder instead of arcing over it, with a buckle where each one meets the chest plate\n- The two olive posts beside her neck are actually gone this time\n- The sleeve is one piece from shoulder to glove instead of a hard ridge halfway down the arm"
+    "ar": "v6.52\n\n- عيون حقيقية: بياض العين والقزحية والبؤبؤ وأجفان فوق وتحت، كلها جديدة ومربوطة بعظمة الرأس\n- القزحية 9.7 مم والبؤبؤ 4 مم، والبريق الأبيض اللي كان بيمسح النظر اتشال\n- تجويف العين ورا الكرة اتسد، فما بقى يبان الوردي من زوايا العين\n- رقم قطع تقليص الجلد بقى ثابت في الكود وبيتطبع مرة واحدة عند التحميل",
+    "en": "v6.52\n\n- Real eyes: sclera, iris, pupil, and upper and lower lids, all new geometry bound to the Head bone\n- The iris is 9.7 mm and the pupil 4 mm, and the hard white specular that blanked the gaze is gone\n- The socket behind each eyeball is closed, so the pink interior no longer shows at the corners\n- The face shrink cutoff is a named constant now and prints once at load"
   }
 }
