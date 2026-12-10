@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.34",
-  "version_code": 634,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.34.apk",
-  "sha256": "0d62f0cc5b9ce41cb29a9d961a840c23f219a29ea72e1140d1ef37e4817872b4",
+  "version_name": "v6.35",
+  "version_code": 635,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.35.apk",
+  "sha256": "b895f02719f258f818748604e700d3885329e62bc98f909ba8d2b7f0cfe2a373",
   "size_bytes": 36533455,
   "size": "34.8 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.34.apk",
-  "notes_ar": "v6.34\n\n- أكياس الرمل في القلعة كانت بتطلع سودا زي مربعات مش منوّرة: إضاءة القلعة كانت عُشر إضاءة الخرايب، فأي حاجة في الضل كانت بتقع للأسود. رفعناها\n- أكياس الرمل بقت بلون رمل أفتح، وباين فيها الصفوف والحبيبات بدل ما تكون كتلة سودا\n- نفس الحاجة بتنطبق على الكراتين والجند في الضل، مش الأكياس بس",
-  "notes_en": "v6.34\n\n- The citadel's sandbags rendered as black slabs: its ambient was a tenth of the sand maps', so anything in shade fell to black. Lifted it\n- The sandbags are a lighter bag tan now, with their rows and grain readable instead of a black mass\n- The same fix reaches the crates and the soldiers in shade, not only the bags",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.35.apk",
+  "notes_ar": "v6.35\n\n- أكياس الرمل بقت بتبان أكياس: كانت وشوشها الجانبية سودا لأن الشمس مش بتيجي عليها، دلوقتي ليها لمعة خفيفة من لونها بتبيّن الصفوف والحبيبات\n- نفس التعديل على أكياس الرمل في باقي الخرايب، عشان يفضلوا نفس الحاجة",
+  "notes_en": "v6.35\n\n- The sandbags read as bags now: their side faces were black because the sun never lands on them, and they carry a small self-lit term in their own tan so the rows and the grain show\n- The same term on the sandbag lines in the open maps, so the two builders stay one object",
   "notes": {
-    "ar": "v6.34\n\n- أكياس الرمل في القلعة كانت بتطلع سودا زي مربعات مش منوّرة: إضاءة القلعة كانت عُشر إضاءة الخرايب، فأي حاجة في الضل كانت بتقع للأسود. رفعناها\n- أكياس الرمل بقت بلون رمل أفتح، وباين فيها الصفوف والحبيبات بدل ما تكون كتلة سودا\n- نفس الحاجة بتنطبق على الكراتين والجند في الضل، مش الأكياس بس",
-    "en": "v6.34\n\n- The citadel's sandbags rendered as black slabs: its ambient was a tenth of the sand maps', so anything in shade fell to black. Lifted it\n- The sandbags are a lighter bag tan now, with their rows and grain readable instead of a black mass\n- The same fix reaches the crates and the soldiers in shade, not only the bags"
+    "ar": "v6.35\n\n- أكياس الرمل بقت بتبان أكياس: كانت وشوشها الجانبية سودا لأن الشمس مش بتيجي عليها، دلوقتي ليها لمعة خفيفة من لونها بتبيّن الصفوف والحبيبات\n- نفس التعديل على أكياس الرمل في باقي الخرايب، عشان يفضلوا نفس الحاجة",
+    "en": "v6.35\n\n- The sandbags read as bags now: their side faces were black because the sun never lands on them, and they carry a small self-lit term in their own tan so the rows and the grain show\n- The same term on the sandbag lines in the open maps, so the two builders stay one object"
   }
 }
