@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.46",
-  "version_code": 646,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.46.apk",
-  "sha256": "4a522011d3af27be8ef203f89dc36babfa3212c73f09350322c9bf232e9cf36d",
+  "version_name": "v6.47",
+  "version_code": 647,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.47.apk",
+  "sha256": "2d4b6ac44655af0241eb04fd7d88c882e340c6cdf55d787c37d34c1073a86f84",
   "size_bytes": 36244010,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.46.apk",
-  "notes_ar": "v6.46\n\n- صوابع إيد الشخصية بقت بتقفل، ودلوقتي بتقدر تمسك السلاح بدل ما كانت مفرودة على بعضها\n- الهيلمت والدروع زي ما هي",
-  "notes_en": "v6.46\n\n- The character's fingers close now, so the hand can grip a weapon instead of staying splayed open\n- Helmet and gear unchanged",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.47.apk",
+  "notes_ar": "v6.47\n\n- الهيلمت بقى أصغر وبيقع أعلى على الدماغ، والعينين بقت واضحة من تحته بدل ما كانت في ضله\n- باقي الدروع زي ما هي",
+  "notes_en": "v6.47\n\n- The helmet is smaller and sits higher on her skull, and her eyes are clear under the brim instead of sitting in its shadow\n- The rest of the gear is unchanged",
   "notes": {
-    "ar": "v6.46\n\n- صوابع إيد الشخصية بقت بتقفل، ودلوقتي بتقدر تمسك السلاح بدل ما كانت مفرودة على بعضها\n- الهيلمت والدروع زي ما هي",
-    "en": "v6.46\n\n- The character's fingers close now, so the hand can grip a weapon instead of staying splayed open\n- Helmet and gear unchanged"
+    "ar": "v6.47\n\n- الهيلمت بقى أصغر وبيقع أعلى على الدماغ، والعينين بقت واضحة من تحته بدل ما كانت في ضله\n- باقي الدروع زي ما هي",
+    "en": "v6.47\n\n- The helmet is smaller and sits higher on her skull, and her eyes are clear under the brim instead of sitting in its shadow\n- The rest of the gear is unchanged"
   }
 }
