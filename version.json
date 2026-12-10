@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.07",
-  "version_code": 707,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.07.apk",
-  "sha256": "494418e78d21fed499e301b823c179aaa715a1e03a66be208bfcb192ec280a5f",
-  "size_bytes": 36766142,
+  "version_name": "v7.08",
+  "version_code": 708,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.08.apk",
+  "sha256": "d11818713b1fb1bc0c9554d7d05a01c41ca8b2bff570314e512833d30bdcd479",
+  "size_bytes": 36770238,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.07.apk",
-  "notes_ar": "ساعة الصفر v7.07\n\n- الصخور بقت صخور حقيقية: كل صخرة بتتبني في اللعبة من كرة متقسمة ومتكسّرة بثلاث طبقات من العشوائية، فبقى ليها وشوش وحواف من كل ناحية ومفيش صخرتين زي بعض.\n",
-  "notes_en": "Zero Hour v7.07\n\n- Rocks are real rocks now: each one is built in game from a subdivided sphere pushed out by three layers of noise, so it has facets and a broken edge in every direction and no two are alike.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.08.apk",
+  "notes_ar": "ساعة الصفر v7.08\n\n- الصخر بقى ليه سطح مش لون واحد: الشقوق بين الوشوش بقت أغمق، والحواف البارزة أفتح، وفي بقع لون كبيرة على الصخرة كلها، فبقت شبه الحجر بدل ما تكون طين مصبوب.\n",
+  "notes_en": "Zero Hour v7.08\n\n- Rock has a surface now instead of one flat tan: crevices between facets read darker, exposed edges lighter, and broad patches of tone run across each boulder, so it looks like stone rather than poured clay.\n",
   "notes": {
-    "ar": "ساعة الصفر v7.07\n\n- الصخور بقت صخور حقيقية: كل صخرة بتتبني في اللعبة من كرة متقسمة ومتكسّرة بثلاث طبقات من العشوائية، فبقى ليها وشوش وحواف من كل ناحية ومفيش صخرتين زي بعض.\n",
-    "en": "Zero Hour v7.07\n\n- Rocks are real rocks now: each one is built in game from a subdivided sphere pushed out by three layers of noise, so it has facets and a broken edge in every direction and no two are alike.\n"
+    "ar": "ساعة الصفر v7.08\n\n- الصخر بقى ليه سطح مش لون واحد: الشقوق بين الوشوش بقت أغمق، والحواف البارزة أفتح، وفي بقع لون كبيرة على الصخرة كلها، فبقت شبه الحجر بدل ما تكون طين مصبوب.\n",
+    "en": "Zero Hour v7.08\n\n- Rock has a surface now instead of one flat tan: crevices between facets read darker, exposed edges lighter, and broad patches of tone run across each boulder, so it looks like stone rather than poured clay.\n"
   }
 }
