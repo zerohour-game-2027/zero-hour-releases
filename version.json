@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.01",
-  "version_code": 701,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.01.apk",
-  "sha256": "d8c5748c4c0520be22a8b13e65497faa77548c51266057fe3e0a3aa69da41328",
+  "version_name": "v7.02",
+  "version_code": 702,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.02.apk",
+  "sha256": "c04188e91621f0f98078a7f562341717b57a24a6d6cfbab21d0759c72d82fdd5",
   "size_bytes": 36740059,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.01.apk",
-  "notes_ar": "ساعة الصفر v7.01\n\n- الشوزن العادي والأوتوماتيك: الدهبي بقى دهبي حقيقي مش أبيض، والأخشاب بقت بتبان درجاتها.\n- الألوان التانية زي ما هي.\n",
-  "notes_en": "Zero Hour v7.01\n\n- Both shotguns: the gold is gold again instead of going to white, and the woodwork shows its shading.\n- The other finishes are unchanged.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.02.apk",
+  "notes_ar": "ساعة الصفر v7.02\n\n- الدهبي على الـSMG بقى نفس لون الدهبي على باقي الأسلحة، مش درجة أفتح.\n",
+  "notes_en": "Zero Hour v7.02\n\n- The SMG's gold now matches the gold on the rest of the set instead of reading a paler shade.\n",
   "notes": {
-    "ar": "ساعة الصفر v7.01\n\n- الشوزن العادي والأوتوماتيك: الدهبي بقى دهبي حقيقي مش أبيض، والأخشاب بقت بتبان درجاتها.\n- الألوان التانية زي ما هي.\n",
-    "en": "Zero Hour v7.01\n\n- Both shotguns: the gold is gold again instead of going to white, and the woodwork shows its shading.\n- The other finishes are unchanged.\n"
+    "ar": "ساعة الصفر v7.02\n\n- الدهبي على الـSMG بقى نفس لون الدهبي على باقي الأسلحة، مش درجة أفتح.\n",
+    "en": "Zero Hour v7.02\n\n- The SMG's gold now matches the gold on the rest of the set instead of reading a paler shade.\n"
   }
 }
