@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.55",
-  "version_code": 655,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.55.apk",
-  "sha256": "92b08dee2c378de1601e5339ebcd152c15f65d25e201ef383d4c259acc042efe",
+  "version_name": "v6.56",
+  "version_code": 656,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.56.apk",
+  "sha256": "c19e690dd05d894ac18d54469e26ea2a45f2137d4fcbb3f3687e3be84fcfca66",
   "size_bytes": 36305450,
   "size": "34.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.55.apk",
-  "notes_ar": "v6.55\n\n- ياقة واقفة على قميصها، متبنية من حرف فتحة الرقبة الحقيقي وطالعة 19 مم وبتميل لقدام\n- الفتحة السوداء اللي كانت تحت رقبتها اتسدت\n- الياقة مربوطة بنصها للصدر ونصها للرقبة فبتتحرك معاها",
-  "notes_en": "v6.55\n\n- A stand collar on her shirt, built from the shirt's real neckline edge, 19 mm tall and tilted slightly forward\n- The black void under her throat is closed\n- The collar is weighted half to the chest and half to the neck, so it moves with her",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.56.apk",
+  "notes_ar": "v6.56\n\n- الياقة بقت مقاسة على الرقبة الحقيقية: شعاع من كل نقطة على حرف الياقة على محور الرقبة، وأول ضربة على الجسم، وبعدها 6 مم\n- حرف الياقة العلوي كان بيبان فيه شرائط جلد متقطعة من ورا، اتقفل\n- الياقة بقى ليها بطانة داخلة لجوه 10 مم، فمفيش أي حاجة تبان من فوق\n- الياقة نزلت 8 مم تحت حرف القميص فغطت القص المتقطع بتاعه\n- اتأكدت من قدام ومن ورا ومن اليمين والشمال، والراس ملفوفة 45 درجة يمين وشمال",
+  "notes_en": "v6.56\n\n- The collar is now measured against the real neck: a ray from every point on its top edge toward the neck axis, first hit on the body, then 6 mm out\n- The dashed line of skin that ran along the collar's top edge at the back is closed\n- The collar has a 10 mm lining turned down inside it, so nothing shows through from above\n- The collar now sits 8 mm below the shirt's neckline edge, covering its ragged cut\n- Checked from the front, the back, both sides, and with the head turned 45 degrees each way",
   "notes": {
-    "ar": "v6.55\n\n- ياقة واقفة على قميصها، متبنية من حرف فتحة الرقبة الحقيقي وطالعة 19 مم وبتميل لقدام\n- الفتحة السوداء اللي كانت تحت رقبتها اتسدت\n- الياقة مربوطة بنصها للصدر ونصها للرقبة فبتتحرك معاها",
-    "en": "v6.55\n\n- A stand collar on her shirt, built from the shirt's real neckline edge, 19 mm tall and tilted slightly forward\n- The black void under her throat is closed\n- The collar is weighted half to the chest and half to the neck, so it moves with her"
+    "ar": "v6.56\n\n- الياقة بقت مقاسة على الرقبة الحقيقية: شعاع من كل نقطة على حرف الياقة على محور الرقبة، وأول ضربة على الجسم، وبعدها 6 مم\n- حرف الياقة العلوي كان بيبان فيه شرائط جلد متقطعة من ورا، اتقفل\n- الياقة بقى ليها بطانة داخلة لجوه 10 مم، فمفيش أي حاجة تبان من فوق\n- الياقة نزلت 8 مم تحت حرف القميص فغطت القص المتقطع بتاعه\n- اتأكدت من قدام ومن ورا ومن اليمين والشمال، والراس ملفوفة 45 درجة يمين وشمال",
+    "en": "v6.56\n\n- The collar is now measured against the real neck: a ray from every point on its top edge toward the neck axis, first hit on the body, then 6 mm out\n- The dashed line of skin that ran along the collar's top edge at the back is closed\n- The collar has a 10 mm lining turned down inside it, so nothing shows through from above\n- The collar now sits 8 mm below the shirt's neckline edge, covering its ragged cut\n- Checked from the front, the back, both sides, and with the head turned 45 degrees each way"
   }
 }
