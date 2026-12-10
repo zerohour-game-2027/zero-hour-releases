@@ -1,15 +1,15 @@
 {
-  "version_name": "v6.96",
-  "version_code": 696,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.96.apk",
-  "sha256": "da724b5543953d6402c1c72d22b193ae14717d5ca3528667de4057c92b6a1830",
-  "size_bytes": 36731171,
+  "version_name": "v6.97",
+  "version_code": 697,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.97.apk",
+  "sha256": "d6688c672845cbd71b34932cbc3883a383e2b5df7e86d104f5179d6c6634f1f4",
+  "size_bytes": 36735605,
   "size": "35.0 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.96.apk",
-  "notes_ar": "ساعة الصفر v6.96\n\n- الرشاش الثقيل (LMG) بقى متظبط زي الباقي: الدهبي والرملة والكحلي والمستعمل كلهم بيشتغلوا عليه صح.\n- الدهبي هو الأسطع، والرملة أسطع من الكحلي.\n",
-  "notes_en": "Zero Hour v6.96\n\n- The LMG is set up with the full finish set now: gold, desert, navy, worn and the rest all land on it correctly.\n- Gold is the brightest, and desert reads above navy.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v6.97.apk",
+  "notes_ar": "ساعة الصفر v6.97\n\n- إضاءة السلاح كانت قوية زيادة، وأكبر سطح فيه كان بياخد لونه من الإضاءة دي تقريباً بالكامل، عشان كده الدهبي كان بيبان باهت. الإضاءة اتخفضت للنص والپانل بقى دهبي مش كريمي.\n- الدهبي لسه الأسطع في الطقم.\n",
+  "notes_en": "Zero Hour v6.97\n\n- The weapon's own fill light was too hot, and the largest surface on the gun was getting almost all of its colour from that light, which is why the gold read washed out. The fill is halved and the panel now reads gold rather than cream.\n- Gold is still the brightest finish in the set.\n",
   "notes": {
-    "ar": "ساعة الصفر v6.96\n\n- الرشاش الثقيل (LMG) بقى متظبط زي الباقي: الدهبي والرملة والكحلي والمستعمل كلهم بيشتغلوا عليه صح.\n- الدهبي هو الأسطع، والرملة أسطع من الكحلي.\n",
-    "en": "Zero Hour v6.96\n\n- The LMG is set up with the full finish set now: gold, desert, navy, worn and the rest all land on it correctly.\n- Gold is the brightest, and desert reads above navy.\n"
+    "ar": "ساعة الصفر v6.97\n\n- إضاءة السلاح كانت قوية زيادة، وأكبر سطح فيه كان بياخد لونه من الإضاءة دي تقريباً بالكامل، عشان كده الدهبي كان بيبان باهت. الإضاءة اتخفضت للنص والپانل بقى دهبي مش كريمي.\n- الدهبي لسه الأسطع في الطقم.\n",
+    "en": "Zero Hour v6.97\n\n- The weapon's own fill light was too hot, and the largest surface on the gun was getting almost all of its colour from that light, which is why the gold read washed out. The fill is halved and the panel now reads gold rather than cream.\n- Gold is still the brightest finish in the set.\n"
   }
 }
