@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.25",
-  "version_code": 725,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.25.apk",
-  "sha256": "2307731469b68c222f3f874932d57402958b4518284645c222b836cabc70a5c5",
-  "size_bytes": 36821128,
+  "version_name": "v7.26",
+  "version_code": 726,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.26.apk",
+  "sha256": "6615659ba156513dfcf666132867a0c1a3883e3b32dcb97dd6b0737d44d07456",
+  "size_bytes": 36846533,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.25.apk",
-  "notes_ar": "الأداء: حركة إيد الشخصيات بقت بتتحسب للشخصيات اللي قريبة منك واللي في الكادر بس، مش لكل واحد في الملعب. قبل كده كل شخصية كانت بتتحسب كل فريم، وده كان ممكن يتقّل اللعبة على الموبايل. اللي بعيد أو بره الكادر بيحتفظ بحركته زي ما هي لحد ما يبان تاني.",
-  "notes_en": "Performance: the character hand pose is now worked out only for characters near you and in view, instead of every character on the field every frame, which is what could cost frames on a phone. A character that is far away or off screen keeps the pose it already has until it comes back into view.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.26.apk",
+  "notes_ar": "قايمة الأسلحة في الشاشة: اسم السلاح وعدد الطلقات بقى بينهم نقطة بدل المسافة، لأن المسافة كانت بتتقري شرطة سفلية فاسم السلاح كان بيبان زي كود الملف (Pistol_12) بدل ما يكون اسم يقراه اللاعب.",
+  "notes_en": "Weapon slot plates: the weapon name and its round count are now separated by a dot instead of a gap, because at phone size the gap read as an underscore and the plate looked like a file id (Pistol_12) rather than a name a player should read.",
   "notes": {
-    "ar": "الأداء: حركة إيد الشخصيات بقت بتتحسب للشخصيات اللي قريبة منك واللي في الكادر بس، مش لكل واحد في الملعب. قبل كده كل شخصية كانت بتتحسب كل فريم، وده كان ممكن يتقّل اللعبة على الموبايل. اللي بعيد أو بره الكادر بيحتفظ بحركته زي ما هي لحد ما يبان تاني.",
-    "en": "Performance: the character hand pose is now worked out only for characters near you and in view, instead of every character on the field every frame, which is what could cost frames on a phone. A character that is far away or off screen keeps the pose it already has until it comes back into view."
+    "ar": "قايمة الأسلحة في الشاشة: اسم السلاح وعدد الطلقات بقى بينهم نقطة بدل المسافة، لأن المسافة كانت بتتقري شرطة سفلية فاسم السلاح كان بيبان زي كود الملف (Pistol_12) بدل ما يكون اسم يقراه اللاعب.",
+    "en": "Weapon slot plates: the weapon name and its round count are now separated by a dot instead of a gap, because at phone size the gap read as an underscore and the plate looked like a file id (Pistol_12) rather than a name a player should read."
   }
 }
