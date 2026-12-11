@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.37",
-  "version_code": 737,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.37.apk",
-  "sha256": "06620ee4b510f84e13a2a2e7c12b22cd0649ed985d4895afcd4f512f6656ccc4",
+  "version_name": "v7.38",
+  "version_code": 738,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.38.apk",
+  "sha256": "172a3fede1c89870629ac7b8afe2b25e8fc967248bfedf1585f8783352529ff1",
   "size_bytes": 36995175,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.37.apk",
-  "notes_ar": "السلاح في وضع الوقوف اتحرك لتحت اليمين: بقى في الركن السفلي اليمين وبيخرج من الحرفين السفلي واليمين زي سلاح متمسك بإيد، ووسط الشاشة فضى تماماً فمفيش حاجة على خط النشان. الفوهة بعدت عن خط النص من 6 لـ18 بالمئة من عرض الشاشة. وضع التصويب زي ما هو والنشان على النص بالظبط، والدنيا باينة فوق السلاح. وكرتونة الذخيرة والسترة بقوا أغمق شوية عشان ما يبقاش في حاجة على الأرض أسطع من الأرض اللي هي عليها.",
-  "notes_en": "The weapon at the hip moved down and right: it now sits in the lower right corner and leaves the frame through the bottom and right edges the way a held weapon does, and the middle of the screen is empty, so nothing crosses the sightline. The muzzle moved from 6 to 18 percent of the frame width off the centre line. The sights pose is unchanged with the sight dead on the centre and the world visible above the gun. The ammo brick and the armour crate are a little darker so nothing on the ground outshines the ground it sits on.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.38.apk",
+  "notes_ar": "وضع التصويب بقى أعرض: القطعة بقت من 12 لـ17 بالمئة من عرض الشاشة بدل ما كانت عصاية سودة، والدهبي على جنابها بان. القفاز والذراع بقوا أفتح شوية فاليد بقت تبان كإيد مش كتلة غامقة، والذراع اليمين لسه خارجة من تحت الشاشة زي ما هي. والنشان لسه على النص بالظبط.",
+  "notes_en": "The sights are wider now: the weapon reads from 12 to 17 percent of the frame width instead of a black stick, and the gold on its flanks shows. The glove and sleeve are lighter, so the hand reads as a hand instead of a dark mass, and the right forearm still runs out of the bottom edge. The sight is still dead on the centre line.",
   "notes": {
-    "ar": "السلاح في وضع الوقوف اتحرك لتحت اليمين: بقى في الركن السفلي اليمين وبيخرج من الحرفين السفلي واليمين زي سلاح متمسك بإيد، ووسط الشاشة فضى تماماً فمفيش حاجة على خط النشان. الفوهة بعدت عن خط النص من 6 لـ18 بالمئة من عرض الشاشة. وضع التصويب زي ما هو والنشان على النص بالظبط، والدنيا باينة فوق السلاح. وكرتونة الذخيرة والسترة بقوا أغمق شوية عشان ما يبقاش في حاجة على الأرض أسطع من الأرض اللي هي عليها.",
-    "en": "The weapon at the hip moved down and right: it now sits in the lower right corner and leaves the frame through the bottom and right edges the way a held weapon does, and the middle of the screen is empty, so nothing crosses the sightline. The muzzle moved from 6 to 18 percent of the frame width off the centre line. The sights pose is unchanged with the sight dead on the centre and the world visible above the gun. The ammo brick and the armour crate are a little darker so nothing on the ground outshines the ground it sits on."
+    "ar": "وضع التصويب بقى أعرض: القطعة بقت من 12 لـ17 بالمئة من عرض الشاشة بدل ما كانت عصاية سودة، والدهبي على جنابها بان. القفاز والذراع بقوا أفتح شوية فاليد بقت تبان كإيد مش كتلة غامقة، والذراع اليمين لسه خارجة من تحت الشاشة زي ما هي. والنشان لسه على النص بالظبط.",
+    "en": "The sights are wider now: the weapon reads from 12 to 17 percent of the frame width instead of a black stick, and the gold on its flanks shows. The glove and sleeve are lighter, so the hand reads as a hand instead of a dark mass, and the right forearm still runs out of the bottom edge. The sight is still dead on the centre line."
   }
 }
