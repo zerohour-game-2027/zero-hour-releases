@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.90",
-  "version_code": 790,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.90.apk",
-  "sha256": "87b959f11ce64dbe8478c964da80e7a5a13d37ca64d865a4a88067265b2f9c21",
+  "version_name": "v7.91",
+  "version_code": 791,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.91.apk",
+  "sha256": "e33ee3261ba48bc16ad8dffce5162b192179d24dc867eb9533f0155727c2a3e7",
   "size_bytes": 37164116,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.90.apk",
-  "notes_ar": "أرض خان بقت ذهبي زي الصحرا المفتوحة بدل الكريمي الفاتح اللي كان أفتح أرض في اللعبة. الحوطة لسه محتفظة بتدرج ألوانها: الحوائط أفتح حاجة في الكادر.",
-  "notes_en": "The khan courtyard's ground is desert gold now instead of the pale cream that was the lightest ground in the game. The courtyard keeps its tone ladder: the walls are still the lightest thing in the frame.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.91.apk",
+  "notes_ar": "حوائط خان بقت حجر دافي بدل الأبيض اللي كان بيلمع في الشمس، ولسه هي أفتح حاجة في الكادر فوق الأرض الذهبي.",
+  "notes_en": "The khan courtyard's walls read as warm stone now instead of white, and they are still the lightest thing in the frame above the gold ground.",
   "notes": {
-    "ar": "أرض خان بقت ذهبي زي الصحرا المفتوحة بدل الكريمي الفاتح اللي كان أفتح أرض في اللعبة. الحوطة لسه محتفظة بتدرج ألوانها: الحوائط أفتح حاجة في الكادر.",
-    "en": "The khan courtyard's ground is desert gold now instead of the pale cream that was the lightest ground in the game. The courtyard keeps its tone ladder: the walls are still the lightest thing in the frame."
+    "ar": "حوائط خان بقت حجر دافي بدل الأبيض اللي كان بيلمع في الشمس، ولسه هي أفتح حاجة في الكادر فوق الأرض الذهبي.",
+    "en": "The khan courtyard's walls read as warm stone now instead of white, and they are still the lightest thing in the frame above the gold ground."
   }
 }
