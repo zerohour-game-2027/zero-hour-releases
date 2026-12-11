@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.58",
-  "version_code": 758,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.58.apk",
-  "sha256": "2f2de60135aa67a0c6ac16ef0aefaa3c5ed4984e95f31321f24df27032047ba8",
-  "size_bytes": 37069659,
+  "version_name": "v7.59",
+  "version_code": 759,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.59.apk",
+  "sha256": "cdc01efeac71d048f29d76b5c50aa7884572bfe3904a231394b4868decfbc8cd",
+  "size_bytes": 37069993,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.58.apk",
-  "notes_ar": "نص السلاح اللي كان بيطلع أسود من غير أي شكل بقى فيه تفاصيل: كل الأجزاء اللي كانت مش متسجلة في خامة السلاح بقت متسجلة، وأي وش مابيوصلوش لا شمس ولا سما بقى له حد أدنى بسيط بدل ما يبقى أسود خالص. الدهبي زي ما هو.",
-  "notes_en": "The dark half of the rifle has its form back: every part of the weapon is now registered with the finish, and a face that takes neither sun nor sky keeps a small unlit floor instead of going pure black. The gold trim is untouched.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.59.apk",
+  "notes_ar": "كل حاجة في المكان بقت تلمس الأرض: الحيطة والقوالب والجرار بيغمقوا في آخر عشرين سنتي فوق الأرض ويرجعوا لونهم الطبيعي بعد كده، فالظل بيتبع الشكل مش ملزوق تحته. مفيش أي تكلفة على السرعة.",
+  "notes_en": "Everything in the place touches the ground now: walls, blocks and jars darken through the last 20 cm above their base and return to their own value above it, so the darkening follows the geometry instead of sitting under it. It costs nothing at run time.",
   "notes": {
-    "ar": "نص السلاح اللي كان بيطلع أسود من غير أي شكل بقى فيه تفاصيل: كل الأجزاء اللي كانت مش متسجلة في خامة السلاح بقت متسجلة، وأي وش مابيوصلوش لا شمس ولا سما بقى له حد أدنى بسيط بدل ما يبقى أسود خالص. الدهبي زي ما هو.",
-    "en": "The dark half of the rifle has its form back: every part of the weapon is now registered with the finish, and a face that takes neither sun nor sky keeps a small unlit floor instead of going pure black. The gold trim is untouched."
+    "ar": "كل حاجة في المكان بقت تلمس الأرض: الحيطة والقوالب والجرار بيغمقوا في آخر عشرين سنتي فوق الأرض ويرجعوا لونهم الطبيعي بعد كده، فالظل بيتبع الشكل مش ملزوق تحته. مفيش أي تكلفة على السرعة.",
+    "en": "Everything in the place touches the ground now: walls, blocks and jars darken through the last 20 cm above their base and return to their own value above it, so the darkening follows the geometry instead of sitting under it. It costs nothing at run time."
   }
 }
