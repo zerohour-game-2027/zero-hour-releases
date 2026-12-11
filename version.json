@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.52",
-  "version_code": 752,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.52.apk",
-  "sha256": "77b1ecc41fd9d49e6038d8857419bc1492d5694b7095b91b21b35984c0331607",
+  "version_name": "v7.53",
+  "version_code": 753,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.53.apk",
+  "sha256": "b576c383d20c919629663e0ef7bcceff371965aa1a89c8b5158d11b7eab93fda",
   "size_bytes": 37039245,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.52.apk",
-  "notes_ar": "الرقمين بقوا جوه زرايرهم: عدد قنابل جوه دايرة القنبلة، وعدد طلقات المسدس جوه دايرة تبديل السلاح، من غير أي إطار أو كبسولة حواليهم. ونوع القنبلة بقى زرار صغير لازق في القنبلة من ناحية اليمين من غير أي فراغ بينهم، وشكله هو اللي بيقول النوع.",
-  "notes_en": "Both counts now sit inside their own buttons: the grenade count inside the grenade disc, the sidearm rounds inside the swap disc, with no plate or pill outline around either. The grenade type is a small chip stuck to the grenade button's right edge with no gap between them, and its shape carries the type.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.53.apk",
+  "notes_ar": "الشيب اللي جنب زرار القنبلة مبقى فيه قنبلة تانية زيها، بقى فيه سهم دائري دهبي معناه اضغط تغيّر. زرار القنبلة نفسه هو اللي بيعرض نوع القنبلة اللي معاك، والشيب بيقول بس إن فيه تغيير.",
+  "notes_en": "The chip beside the grenade button no longer draws a second grenade. It carries a gold circular arrow that means tap to change. The grenade button itself shows the type you are holding, so the disc says what you have and the chip says tap to change.",
   "notes": {
-    "ar": "الرقمين بقوا جوه زرايرهم: عدد قنابل جوه دايرة القنبلة، وعدد طلقات المسدس جوه دايرة تبديل السلاح، من غير أي إطار أو كبسولة حواليهم. ونوع القنبلة بقى زرار صغير لازق في القنبلة من ناحية اليمين من غير أي فراغ بينهم، وشكله هو اللي بيقول النوع.",
-    "en": "Both counts now sit inside their own buttons: the grenade count inside the grenade disc, the sidearm rounds inside the swap disc, with no plate or pill outline around either. The grenade type is a small chip stuck to the grenade button's right edge with no gap between them, and its shape carries the type."
+    "ar": "الشيب اللي جنب زرار القنبلة مبقى فيه قنبلة تانية زيها، بقى فيه سهم دائري دهبي معناه اضغط تغيّر. زرار القنبلة نفسه هو اللي بيعرض نوع القنبلة اللي معاك، والشيب بيقول بس إن فيه تغيير.",
+    "en": "The chip beside the grenade button no longer draws a second grenade. It carries a gold circular arrow that means tap to change. The grenade button itself shows the type you are holding, so the disc says what you have and the chip says tap to change."
   }
 }
