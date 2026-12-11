@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.35",
-  "version_code": 735,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.35.apk",
-  "sha256": "818fba00a6474bdc2c48e19d883ce5be3fe117922c3a41754923d4dd5621ba87",
-  "size_bytes": 36947673,
-  "size": "35.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.35.apk",
-  "notes_ar": "الحيطان بقت طوب طيني أوكر بدل الأحمر التراكوتا، والسقف من تحت بقى غامق زي ما المفروض، فالدهبي على السلاح بقى هو اللون السخن الوحيد. الرمل رجع له شوية دفء مع إنه فاضل فاتح، والأعمدة بقت بتتضاء بنفس طريقة باقي الحجر وبقى عليها لمعة حجر مشطوف.",
-  "notes_en": "Walls are ochre-brown mudbrick now instead of terracotta red, and the arch underside reads dark the way an underside should, so the gold on the weapon is the only hot colour in the frame. The sand got a little of its warmth back and is still pale, and the columns are lit the same way as the rest of the stone, with the sheen of dressed limestone.",
+  "version_name": "v7.36",
+  "version_code": 736,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.36.apk",
+  "sha256": "0a66b47b308cdd10e02fb0cf247b419f3a7fff38fa0d6ece4fd18f26fb692107",
+  "size_bytes": 36982549,
+  "size": "35.3 MB",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.36.apk",
+  "notes_ar": "كراتين الغنيمة بقت بجسم مش بينوّر: الوهج اللي كان عليها اتشال، فبقت قاعدة في المشهد زي أي جسم مش لمبة. الكرتين البنفسجي (الملحمي) بقى برقوقي غامق أهدى، والقطع بقت لها علامة ترس بدل الدايرة السودا اللي كانت بتقول إسعافات. كل نوع غنيمة بقى له علامته: مسدس للسلاح، ترس للقطع، رصاص للذخيرة، درع للسترة والخوذة، وصليب أحمر للإسعافات.",
+  "notes_en": "Loot crates are objects now, not lights: the glow is gone, so they sit in the scene instead of glowing out of it. The epic crate is a deep plum instead of bright violet, and weapon parts have their own gear mark instead of a black disc that read as a first-aid sign. Every loot type carries a different mark: a pistol for weapons, a gear for parts, bullets for ammo, a shield for armour, and a red cross for medical.",
   "notes": {
-    "ar": "الحيطان بقت طوب طيني أوكر بدل الأحمر التراكوتا، والسقف من تحت بقى غامق زي ما المفروض، فالدهبي على السلاح بقى هو اللون السخن الوحيد. الرمل رجع له شوية دفء مع إنه فاضل فاتح، والأعمدة بقت بتتضاء بنفس طريقة باقي الحجر وبقى عليها لمعة حجر مشطوف.",
-    "en": "Walls are ochre-brown mudbrick now instead of terracotta red, and the arch underside reads dark the way an underside should, so the gold on the weapon is the only hot colour in the frame. The sand got a little of its warmth back and is still pale, and the columns are lit the same way as the rest of the stone, with the sheen of dressed limestone."
+    "ar": "كراتين الغنيمة بقت بجسم مش بينوّر: الوهج اللي كان عليها اتشال، فبقت قاعدة في المشهد زي أي جسم مش لمبة. الكرتين البنفسجي (الملحمي) بقى برقوقي غامق أهدى، والقطع بقت لها علامة ترس بدل الدايرة السودا اللي كانت بتقول إسعافات. كل نوع غنيمة بقى له علامته: مسدس للسلاح، ترس للقطع، رصاص للذخيرة، درع للسترة والخوذة، وصليب أحمر للإسعافات.",
+    "en": "Loot crates are objects now, not lights: the glow is gone, so they sit in the scene instead of glowing out of it. The epic crate is a deep plum instead of bright violet, and weapon parts have their own gear mark instead of a black disc that read as a first-aid sign. Every loot type carries a different mark: a pistol for weapons, a gear for parts, bullets for ammo, a shield for armour, and a red cross for medical."
   }
 }
