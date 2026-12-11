@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.31",
-  "version_code": 731,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.31.apk",
-  "sha256": "bfa37ab0c30366589883ae7e6b00d652e92a78dc91fbe8f722e256629e9a2929",
-  "size_bytes": 36873058,
+  "version_name": "v7.32",
+  "version_code": 732,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.32.apk",
+  "sha256": "c0b52198c8e1d28d264ea5f5521d390a51fa47da1f3d5cbcdab037b0cd70d118",
+  "size_bytes": 36885409,
   "size": "35.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.31.apk",
-  "notes_ar": "الصوت اتنظم: بقى فيه ميكسات منفصلة للسلاح والانفجارات والواجهة والجو، وفيه ليميتر على الميكس النهائي وضاغط على السلاح، فصوت الرصاص مش بيتقفل لما تنفجر قنبلة في نفس اللحظة. وفي الرشاش الآلي، أول طلقة بتاخد صوتها كامل، وبعدها كل طلقة جديدة بتقصّر ذيل اللي قبلها عشان الطلقات تفضل مسموعة واحدة واحدة.",
-  "notes_en": "Audio now runs on its own buses: weapons, impacts, interface and ambience, with a compressor on weapons and a limiter on the master, so a grenade going off at the same moment as a shot no longer clips the mix. In sustained fire the first shot keeps its full tail and each following round shortens the one before it, so every shot stays audible instead of the burst turning into a wall.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.32.apk",
+  "notes_ar": "الإصابة في العدو بقت محسوسة: صوت مختلف عن الضرب في الحيطة، أغمق وأثقل، ومن غير غبار. والعسكري اللي بتضربه بيميل لحظة الضربة (حوالي ٧ درجات) ويرجع مكانه بالظبط، وعلامة الإصابة زي ما هي.",
+  "notes_en": "Hitting an enemy now feels different from hitting a wall: a duller, heavier impact with no dust, and the soldier you hit leans for a moment (about 7 degrees) before settling back exactly where he was. The hit marker is unchanged.",
   "notes": {
-    "ar": "الصوت اتنظم: بقى فيه ميكسات منفصلة للسلاح والانفجارات والواجهة والجو، وفيه ليميتر على الميكس النهائي وضاغط على السلاح، فصوت الرصاص مش بيتقفل لما تنفجر قنبلة في نفس اللحظة. وفي الرشاش الآلي، أول طلقة بتاخد صوتها كامل، وبعدها كل طلقة جديدة بتقصّر ذيل اللي قبلها عشان الطلقات تفضل مسموعة واحدة واحدة.",
-    "en": "Audio now runs on its own buses: weapons, impacts, interface and ambience, with a compressor on weapons and a limiter on the master, so a grenade going off at the same moment as a shot no longer clips the mix. In sustained fire the first shot keeps its full tail and each following round shortens the one before it, so every shot stays audible instead of the burst turning into a wall."
+    "ar": "الإصابة في العدو بقت محسوسة: صوت مختلف عن الضرب في الحيطة، أغمق وأثقل، ومن غير غبار. والعسكري اللي بتضربه بيميل لحظة الضربة (حوالي ٧ درجات) ويرجع مكانه بالظبط، وعلامة الإصابة زي ما هي.",
+    "en": "Hitting an enemy now feels different from hitting a wall: a duller, heavier impact with no dust, and the soldier you hit leans for a moment (about 7 degrees) before settling back exactly where he was. The hit marker is unchanged."
   }
 }
