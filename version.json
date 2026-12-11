@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.49",
-  "version_code": 749,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.49.apk",
-  "sha256": "60fb60f65068cbbc3d7198a9a551dc77f7d35efdd166a60fbeaa4db61f71b4da",
-  "size_bytes": 37034803,
+  "version_name": "v7.50",
+  "version_code": 750,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.50.apk",
+  "sha256": "b5fdb810141a9714d146b9b0dcb4a9f9f93c1817ee5562d52972190b80ae35f8",
+  "size_bytes": 37039245,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.49.apk",
-  "notes_ar": "الخريطة الصغيرة بقت تتقري من نظرة: الخلفية بقت لوح غامق دافي مش مربع أسود شفاف، الإطار أبيض واضح، وخطوط التقسيم بانت، وكل نقطة من نقط الأماكن بقى ليها حلقة غامقة حواليها وبقت أكبر شوية، ومثلث اللاعب بقى عليه حد غامق.",
-  "notes_en": "The minimap reads at a glance now: the panel is a warm dark surface instead of a translucent near-black square, the frame is a crisp white line, the grid shows, every place dot has a dark ring under it and is bigger, and the player's mark has a dark outline.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.50.apk",
+  "notes_ar": "الشريط الأخضر بقى أهدى (تشبع ٠.٣٠ بدل ٠.٤٦) ولسه أخضر. اسم السلاح اللي كان مكتوب صغير اتشال. عدد طلقات المسدس بقى رقم لوحده فوق زرار تبديل السلاح بحجم يتقري. كلمة نوع القنبلة اتشالت وبقى شكل الأيقونة هو اللي بيقول النوع: قنبلة انفجارية، أو علبة دخان، أو وميض. وزرارين فوق وتحت بقوا زوج واحد متطابق.",
+  "notes_en": "The green bar is quieter now, saturation 0.30 instead of 0.46, and still green. The weapon name that was set too small is gone. The sidearm's rounds are a number alone above the swap button, at a size that reads. The grenade type's word is gone and the icon's shape says it instead: frag, smoke canister or flash. And the up and down buttons are a matched pair now.",
   "notes": {
-    "ar": "الخريطة الصغيرة بقت تتقري من نظرة: الخلفية بقت لوح غامق دافي مش مربع أسود شفاف، الإطار أبيض واضح، وخطوط التقسيم بانت، وكل نقطة من نقط الأماكن بقى ليها حلقة غامقة حواليها وبقت أكبر شوية، ومثلث اللاعب بقى عليه حد غامق.",
-    "en": "The minimap reads at a glance now: the panel is a warm dark surface instead of a translucent near-black square, the frame is a crisp white line, the grid shows, every place dot has a dark ring under it and is bigger, and the player's mark has a dark outline."
+    "ar": "الشريط الأخضر بقى أهدى (تشبع ٠.٣٠ بدل ٠.٤٦) ولسه أخضر. اسم السلاح اللي كان مكتوب صغير اتشال. عدد طلقات المسدس بقى رقم لوحده فوق زرار تبديل السلاح بحجم يتقري. كلمة نوع القنبلة اتشالت وبقى شكل الأيقونة هو اللي بيقول النوع: قنبلة انفجارية، أو علبة دخان، أو وميض. وزرارين فوق وتحت بقوا زوج واحد متطابق.",
+    "en": "The green bar is quieter now, saturation 0.30 instead of 0.46, and still green. The weapon name that was set too small is gone. The sidearm's rounds are a number alone above the swap button, at a size that reads. The grenade type's word is gone and the icon's shape says it instead: frag, smoke canister or flash. And the up and down buttons are a matched pair now."
   }
 }
