@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.73",
-  "version_code": 773,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.73.apk",
-  "sha256": "953e8480d8efbcf6c020bfbac429eef80f40e8332bcb7afb993f373446004e82",
-  "size_bytes": 37133529,
+  "version_name": "v7.74",
+  "version_code": 774,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.74.apk",
+  "sha256": "29ded8f64d461ff5559709d3c0610bcb987cdab7e8e8ff44e50d81ce7a61687c",
+  "size_bytes": 37137967,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.73.apk",
-  "notes_ar": "طقم الجندي الأساسي بقى رملي وجلد غامق بدل الأزرق الرمادي، والنحاس الدهبي بقى لمسة واحدة على العُدد. الفرق واضح في شاشة البداية.",
-  "notes_en": "The base outfit is sand and dark leather instead of grey-blue, with a single brass-gold accent on the fittings. It shows on the first screen.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.74.apk",
+  "notes_ar": "لبس الجندي بقى رملي أدفأ وأغمق شوية فبقى داخل في المشهد مش واقف عليه.",
+  "notes_en": "The soldier's sand cloth is a shade warmer and darker, so he sits in the scene instead of on it.",
   "notes": {
-    "ar": "طقم الجندي الأساسي بقى رملي وجلد غامق بدل الأزرق الرمادي، والنحاس الدهبي بقى لمسة واحدة على العُدد. الفرق واضح في شاشة البداية.",
-    "en": "The base outfit is sand and dark leather instead of grey-blue, with a single brass-gold accent on the fittings. It shows on the first screen."
+    "ar": "لبس الجندي بقى رملي أدفأ وأغمق شوية فبقى داخل في المشهد مش واقف عليه.",
+    "en": "The soldier's sand cloth is a shade warmer and darker, so he sits in the scene instead of on it."
   }
 }
