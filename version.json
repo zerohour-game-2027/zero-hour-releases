@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.16",
-  "version_code": 716,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.16.apk",
-  "sha256": "ed4dc5cbd7efd95228dbfca30b068f88dddba9c0bcd27161e56824d6c4ac6ff5",
+  "version_name": "v7.17",
+  "version_code": 717,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.17.apk",
+  "sha256": "a0fa132f6080fb2c0774f32d1d623976046a20cb9511814fe50159f4892d2d82",
   "size_bytes": 36791064,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.16.apk",
-  "notes_ar": "الحارة بقى ليها اسم. الاسم بيظهر لما تدخلها، وليها نقطة على الخريطة الصغيرة زي الأهرامات والسوق والآبار والكثبان وجرن النخل، والسوق والآبار مش هتتبني فوقها حصن تاني.",
-  "notes_en": "The village has a name. «الحارة / The Village» shows when you walk into it, and it has its own dot on the minimap beside the Pyramids, the Palm Grove, the Market, the Dunes and the Wells. Nothing else was built on top of it.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.17.apk",
+  "notes_ar": "الصخرة. صخرة كبيرة على الخريطة، أعلى من أي حيطة أو سطح، تتشال منها على الأفق وانت في نص الخريطة، ومعاها حجر صغير حوالين رجلها. اسمها «الصخرة» وبيظهر لما تقرب منها، وليها نقطة على الخريطة الصغيرة زي باقي الأماكن.",
+  "notes_en": "The Rock. A big outcrop on the map, taller than any wall or roof, standing on the skyline from the middle of the map with a skirt of boulders round its base. It is named «الصخرة / The Rock», the name shows when you come up to it, and it has its own dot on the minimap with the other places.",
   "notes": {
-    "ar": "الحارة بقى ليها اسم. الاسم بيظهر لما تدخلها، وليها نقطة على الخريطة الصغيرة زي الأهرامات والسوق والآبار والكثبان وجرن النخل، والسوق والآبار مش هتتبني فوقها حصن تاني.",
-    "en": "The village has a name. «الحارة / The Village» shows when you walk into it, and it has its own dot on the minimap beside the Pyramids, the Palm Grove, the Market, the Dunes and the Wells. Nothing else was built on top of it."
+    "ar": "الصخرة. صخرة كبيرة على الخريطة، أعلى من أي حيطة أو سطح، تتشال منها على الأفق وانت في نص الخريطة، ومعاها حجر صغير حوالين رجلها. اسمها «الصخرة» وبيظهر لما تقرب منها، وليها نقطة على الخريطة الصغيرة زي باقي الأماكن.",
+    "en": "The Rock. A big outcrop on the map, taller than any wall or roof, standing on the skyline from the middle of the map with a skirt of boulders round its base. It is named «الصخرة / The Rock», the name shows when you come up to it, and it has its own dot on the minimap with the other places."
   }
 }
