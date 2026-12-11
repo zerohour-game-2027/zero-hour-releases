@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.86",
-  "version_code": 786,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.86.apk",
-  "sha256": "d35bd94ec56797223c8b20cbf78387e82b38ca35a7751935b3d3f31d581862a4",
+  "version_name": "v7.87",
+  "version_code": 787,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.87.apk",
+  "sha256": "b522c2fb4714831d97260a10e568733d4ae0cc8df611d346c6dce65ce93ca300",
   "size_bytes": 37155558,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.86.apk",
-  "notes_ar": "حيطان الحوش بقى فيها فواصل رأسية بين البلوكات، متبادلة مدّة عن مدّة زي البنا الحقيقي، فالحيطة بقت حجر مترصّ مش وش مسطّح بخطين.",
-  "notes_en": "The compound walls have vertical joints between the blocks now, staggered course to course the way stone is actually laid, so a wall reads as coursed masonry rather than a flat face with two lines on it.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.87.apk",
+  "notes_ar": "الفواصل الرأسية في حيطان الحوش بقت أرفع وأقرب للون الحجر، فبقت تبان فواصل بين بلوكات مش خروق في الحيطة.",
+  "notes_en": "The vertical joints in the compound walls are narrower and closer to the stone's own tone, so they read as joints between blocks rather than as slots in the wall.",
   "notes": {
-    "ar": "حيطان الحوش بقى فيها فواصل رأسية بين البلوكات، متبادلة مدّة عن مدّة زي البنا الحقيقي، فالحيطة بقت حجر مترصّ مش وش مسطّح بخطين.",
-    "en": "The compound walls have vertical joints between the blocks now, staggered course to course the way stone is actually laid, so a wall reads as coursed masonry rather than a flat face with two lines on it."
+    "ar": "الفواصل الرأسية في حيطان الحوش بقت أرفع وأقرب للون الحجر، فبقت تبان فواصل بين بلوكات مش خروق في الحيطة.",
+    "en": "The vertical joints in the compound walls are narrower and closer to the stone's own tone, so they read as joints between blocks rather than as slots in the wall."
   }
 }
