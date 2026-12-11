@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.66",
-  "version_code": 766,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.66.apk",
-  "sha256": "ce834a03496dc7baa57e0fd3bec50abf712fbe1efd22162c2bc400aa4573ae3e",
+  "version_name": "v7.67",
+  "version_code": 767,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.67.apk",
+  "sha256": "9291b7ec18743f45bd03b1810c8d9c452dbe297b133a2575407176f753a857be",
   "size_bytes": 37102761,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.66.apk",
-  "notes_ar": "مفيش أي تغيير في الشكل. النسخة دي بتخلي تجهيز الخريطة يخلص بنفس الطريقة كل مرة، فاللعبة بتفتح بنفس الشكل ونفس السرعة على كل جهاز مهما كان بطيء في أول ثانية.",
-  "notes_en": "No change to the look. This build makes the map setup finish the same way every time, so the game opens with the same look and the same cost on every device however slow its first second is.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.67.apk",
+  "notes_ar": "أرضية الحوش بقت ليها ملمس حجر حقيقي بدل ما كانت لون سادة، ودرجة لونها زي ما هي بالظبط. الفواصل بين البلاط زي ما هي.",
+  "notes_en": "The compound floor now has a real stone grain instead of being a flat colour, and its tone is exactly what it was. The joints between the slabs are unchanged.",
   "notes": {
-    "ar": "مفيش أي تغيير في الشكل. النسخة دي بتخلي تجهيز الخريطة يخلص بنفس الطريقة كل مرة، فاللعبة بتفتح بنفس الشكل ونفس السرعة على كل جهاز مهما كان بطيء في أول ثانية.",
-    "en": "No change to the look. This build makes the map setup finish the same way every time, so the game opens with the same look and the same cost on every device however slow its first second is."
+    "ar": "أرضية الحوش بقت ليها ملمس حجر حقيقي بدل ما كانت لون سادة، ودرجة لونها زي ما هي بالظبط. الفواصل بين البلاط زي ما هي.",
+    "en": "The compound floor now has a real stone grain instead of being a flat colour, and its tone is exactly what it was. The joints between the slabs are unchanged."
   }
 }
