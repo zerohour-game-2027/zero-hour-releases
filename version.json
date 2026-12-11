@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.93",
-  "version_code": 793,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.93.apk",
-  "sha256": "a948335f648fda5e38866ff27a513fcd9a64d49984255bb64bc6311dcf5343f2",
+  "version_name": "v7.94",
+  "version_code": 794,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.94.apk",
+  "sha256": "f0fdd9ba2d5d5370915e505b6a320c04dd195fc55d74d2e804e66a4e7b17dd40",
   "size_bytes": 37173020,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.93.apk",
-  "notes_ar": "علامة التصويب بقت نقطة حمرا صغيرة بدل حلقة كبيرة كانت بتغطي الهدف. بقت تحطها على الهدف بدل ما تستخبى وراها.",
-  "notes_en": "The aiming mark is a small red dot now instead of a big ring that covered the target. You can put it on what you are shooting instead of losing it behind the sight.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.94.apk",
+  "notes_ar": "صورة التصويب بقت واضحة: جوّه المنظار بقى غامق والنقطة الحمرا صغيرة وبتلمع، فتقدر تشوفها في الشمس وفي الضل.",
+  "notes_en": "The sight picture is readable now: the inside of the optic is dark and the red dot is a small bright mark you can find against bright sand and against shade.",
   "notes": {
-    "ar": "علامة التصويب بقت نقطة حمرا صغيرة بدل حلقة كبيرة كانت بتغطي الهدف. بقت تحطها على الهدف بدل ما تستخبى وراها.",
-    "en": "The aiming mark is a small red dot now instead of a big ring that covered the target. You can put it on what you are shooting instead of losing it behind the sight."
+    "ar": "صورة التصويب بقت واضحة: جوّه المنظار بقى غامق والنقطة الحمرا صغيرة وبتلمع، فتقدر تشوفها في الشمس وفي الضل.",
+    "en": "The sight picture is readable now: the inside of the optic is dark and the red dot is a small bright mark you can find against bright sand and against shade."
   }
 }
