@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.68",
-  "version_code": 768,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.68.apk",
-  "sha256": "8b5d6308c6c15fc4c9e3ad24db4c166dc7b35972196f5ea403aefa66ac31c646",
-  "size_bytes": 37107203,
+  "version_name": "v7.69",
+  "version_code": 769,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.69.apk",
+  "sha256": "512a5a80606e4a790780b627f470c7537105391387883d3d775ae5ea431213ca",
+  "size_bytes": 37116437,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.68.apk",
-  "notes_ar": "أسماء اللاعبين بقت تبان من مسافة أبعد بكتير، تقدر تعرف مين اللي قدامك قبل ما تقرب. الشكل العام زي ما هو.",
-  "notes_en": "Player names now read from much further away, so you can tell who is in front of you before you close the distance. Nothing else about the look changed.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.69.apk",
+  "notes_ar": "شريط تعبئة الذخيرة: لوحة الذخيرة بقت بتعدّ التعبئة بنفسها وبترسم شريط دهبي تحت السطر، فبقت تعرف إن السلاح بيتعبّى بدل ما تفتكر إن الزرار مش شغال.",
+  "notes_en": "Reload bar: the ammo panel now counts the reload down itself and draws a gold fill on a dark track under its line, so a reload reads as happening instead of the fire button feeling dead.",
   "notes": {
-    "ar": "أسماء اللاعبين بقت تبان من مسافة أبعد بكتير، تقدر تعرف مين اللي قدامك قبل ما تقرب. الشكل العام زي ما هو.",
-    "en": "Player names now read from much further away, so you can tell who is in front of you before you close the distance. Nothing else about the look changed."
+    "ar": "شريط تعبئة الذخيرة: لوحة الذخيرة بقت بتعدّ التعبئة بنفسها وبترسم شريط دهبي تحت السطر، فبقت تعرف إن السلاح بيتعبّى بدل ما تفتكر إن الزرار مش شغال.",
+    "en": "Reload bar: the ammo panel now counts the reload down itself and draws a gold fill on a dark track under its line, so a reload reads as happening instead of the fire button feeling dead."
   }
 }
