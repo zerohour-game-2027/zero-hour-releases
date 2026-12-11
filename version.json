@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.30",
-  "version_code": 730,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.30.apk",
-  "sha256": "0a6d447fa68b5917e5d94b8667f91d1bbac00dc1c3f9f30ab22b68060bd59c9f",
-  "size_bytes": 36863806,
+  "version_name": "v7.31",
+  "version_code": 731,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.31.apk",
+  "sha256": "bfa37ab0c30366589883ae7e6b00d652e92a78dc91fbe8f722e256629e9a2929",
+  "size_bytes": 36873058,
   "size": "35.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.30.apk",
-  "notes_ar": "غبار الرصاصة بقى شكله تراب فعلاً: تلات قطع غبار مختلفة الحجم بتطلع من مكان الضربة، لونها غامق مش منوّر، فمش بتبان كأنها نور على الحيطة. ولسه باين من مسافة ٤٠ متر.",
-  "notes_en": "The impact puff now reads as dust: three lumps of different sizes thrown from the hit, dark enough that they can never look like a light on the wall, and still legible at 40 metres.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.31.apk",
+  "notes_ar": "الصوت اتنظم: بقى فيه ميكسات منفصلة للسلاح والانفجارات والواجهة والجو، وفيه ليميتر على الميكس النهائي وضاغط على السلاح، فصوت الرصاص مش بيتقفل لما تنفجر قنبلة في نفس اللحظة. وفي الرشاش الآلي، أول طلقة بتاخد صوتها كامل، وبعدها كل طلقة جديدة بتقصّر ذيل اللي قبلها عشان الطلقات تفضل مسموعة واحدة واحدة.",
+  "notes_en": "Audio now runs on its own buses: weapons, impacts, interface and ambience, with a compressor on weapons and a limiter on the master, so a grenade going off at the same moment as a shot no longer clips the mix. In sustained fire the first shot keeps its full tail and each following round shortens the one before it, so every shot stays audible instead of the burst turning into a wall.",
   "notes": {
-    "ar": "غبار الرصاصة بقى شكله تراب فعلاً: تلات قطع غبار مختلفة الحجم بتطلع من مكان الضربة، لونها غامق مش منوّر، فمش بتبان كأنها نور على الحيطة. ولسه باين من مسافة ٤٠ متر.",
-    "en": "The impact puff now reads as dust: three lumps of different sizes thrown from the hit, dark enough that they can never look like a light on the wall, and still legible at 40 metres."
+    "ar": "الصوت اتنظم: بقى فيه ميكسات منفصلة للسلاح والانفجارات والواجهة والجو، وفيه ليميتر على الميكس النهائي وضاغط على السلاح، فصوت الرصاص مش بيتقفل لما تنفجر قنبلة في نفس اللحظة. وفي الرشاش الآلي، أول طلقة بتاخد صوتها كامل، وبعدها كل طلقة جديدة بتقصّر ذيل اللي قبلها عشان الطلقات تفضل مسموعة واحدة واحدة.",
+    "en": "Audio now runs on its own buses: weapons, impacts, interface and ambience, with a compressor on weapons and a limiter on the master, so a grenade going off at the same moment as a shot no longer clips the mix. In sustained fire the first shot keeps its full tail and each following round shortens the one before it, so every shot stays audible instead of the burst turning into a wall."
   }
 }
