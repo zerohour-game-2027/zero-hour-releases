@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.26",
-  "version_code": 726,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.26.apk",
-  "sha256": "6615659ba156513dfcf666132867a0c1a3883e3b32dcb97dd6b0737d44d07456",
-  "size_bytes": 36846533,
+  "version_name": "v7.27",
+  "version_code": 727,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.27.apk",
+  "sha256": "11511249e753cd15a8489df1f4ae785eff701f2719f9577a1759983fd1ef0d09",
+  "size_bytes": 36846392,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.26.apk",
-  "notes_ar": "قايمة الأسلحة في الشاشة: اسم السلاح وعدد الطلقات بقى بينهم نقطة بدل المسافة، لأن المسافة كانت بتتقري شرطة سفلية فاسم السلاح كان بيبان زي كود الملف (Pistol_12) بدل ما يكون اسم يقراه اللاعب.",
-  "notes_en": "Weapon slot plates: the weapon name and its round count are now separated by a dot instead of a gap, because at phone size the gap read as an underscore and the plate looked like a file id (Pistol_12) rather than a name a player should read.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.27.apk",
+  "notes_ar": "البندقية بقت أسود بذهبي: خطين ذهبيين رفيعين على حواف جسم السلاح، وذهبي على القواعد وبرج التصويب، مع إبقاء الجسم أسود. لمعة الذهب اتظبطت تبقى معدن مش لون أصفر باهت.",
+  "notes_en": "The rifle now reads as a black gun with gold on it: two thin gold inlay lines along the receiver's edges, gold on the sight mounts and turrets, body still black. The gold's warmth and sheen were rebalanced so it reads as metal rather than brass paint.",
   "notes": {
-    "ar": "قايمة الأسلحة في الشاشة: اسم السلاح وعدد الطلقات بقى بينهم نقطة بدل المسافة، لأن المسافة كانت بتتقري شرطة سفلية فاسم السلاح كان بيبان زي كود الملف (Pistol_12) بدل ما يكون اسم يقراه اللاعب.",
-    "en": "Weapon slot plates: the weapon name and its round count are now separated by a dot instead of a gap, because at phone size the gap read as an underscore and the plate looked like a file id (Pistol_12) rather than a name a player should read."
+    "ar": "البندقية بقت أسود بذهبي: خطين ذهبيين رفيعين على حواف جسم السلاح، وذهبي على القواعد وبرج التصويب، مع إبقاء الجسم أسود. لمعة الذهب اتظبطت تبقى معدن مش لون أصفر باهت.",
+    "en": "The rifle now reads as a black gun with gold on it: two thin gold inlay lines along the receiver's edges, gold on the sight mounts and turrets, body still black. The gold's warmth and sheen were rebalanced so it reads as metal rather than brass paint."
   }
 }
