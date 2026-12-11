@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.36",
-  "version_code": 736,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.36.apk",
-  "sha256": "0a66b47b308cdd10e02fb0cf247b419f3a7fff38fa0d6ece4fd18f26fb692107",
-  "size_bytes": 36982549,
+  "version_name": "v7.37",
+  "version_code": 737,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.37.apk",
+  "sha256": "06620ee4b510f84e13a2a2e7c12b22cd0649ed985d4895afcd4f512f6656ccc4",
+  "size_bytes": 36995175,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.36.apk",
-  "notes_ar": "كراتين الغنيمة بقت بجسم مش بينوّر: الوهج اللي كان عليها اتشال، فبقت قاعدة في المشهد زي أي جسم مش لمبة. الكرتين البنفسجي (الملحمي) بقى برقوقي غامق أهدى، والقطع بقت لها علامة ترس بدل الدايرة السودا اللي كانت بتقول إسعافات. كل نوع غنيمة بقى له علامته: مسدس للسلاح، ترس للقطع، رصاص للذخيرة، درع للسترة والخوذة، وصليب أحمر للإسعافات.",
-  "notes_en": "Loot crates are objects now, not lights: the glow is gone, so they sit in the scene instead of glowing out of it. The epic crate is a deep plum instead of bright violet, and weapon parts have their own gear mark instead of a black disc that read as a first-aid sign. Every loot type carries a different mark: a pistol for weapons, a gear for parts, bullets for ammo, a shield for armour, and a red cross for medical.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.37.apk",
+  "notes_ar": "السلاح في وضع الوقوف اتحرك لتحت اليمين: بقى في الركن السفلي اليمين وبيخرج من الحرفين السفلي واليمين زي سلاح متمسك بإيد، ووسط الشاشة فضى تماماً فمفيش حاجة على خط النشان. الفوهة بعدت عن خط النص من 6 لـ18 بالمئة من عرض الشاشة. وضع التصويب زي ما هو والنشان على النص بالظبط، والدنيا باينة فوق السلاح. وكرتونة الذخيرة والسترة بقوا أغمق شوية عشان ما يبقاش في حاجة على الأرض أسطع من الأرض اللي هي عليها.",
+  "notes_en": "The weapon at the hip moved down and right: it now sits in the lower right corner and leaves the frame through the bottom and right edges the way a held weapon does, and the middle of the screen is empty, so nothing crosses the sightline. The muzzle moved from 6 to 18 percent of the frame width off the centre line. The sights pose is unchanged with the sight dead on the centre and the world visible above the gun. The ammo brick and the armour crate are a little darker so nothing on the ground outshines the ground it sits on.",
   "notes": {
-    "ar": "كراتين الغنيمة بقت بجسم مش بينوّر: الوهج اللي كان عليها اتشال، فبقت قاعدة في المشهد زي أي جسم مش لمبة. الكرتين البنفسجي (الملحمي) بقى برقوقي غامق أهدى، والقطع بقت لها علامة ترس بدل الدايرة السودا اللي كانت بتقول إسعافات. كل نوع غنيمة بقى له علامته: مسدس للسلاح، ترس للقطع، رصاص للذخيرة، درع للسترة والخوذة، وصليب أحمر للإسعافات.",
-    "en": "Loot crates are objects now, not lights: the glow is gone, so they sit in the scene instead of glowing out of it. The epic crate is a deep plum instead of bright violet, and weapon parts have their own gear mark instead of a black disc that read as a first-aid sign. Every loot type carries a different mark: a pistol for weapons, a gear for parts, bullets for ammo, a shield for armour, and a red cross for medical."
+    "ar": "السلاح في وضع الوقوف اتحرك لتحت اليمين: بقى في الركن السفلي اليمين وبيخرج من الحرفين السفلي واليمين زي سلاح متمسك بإيد، ووسط الشاشة فضى تماماً فمفيش حاجة على خط النشان. الفوهة بعدت عن خط النص من 6 لـ18 بالمئة من عرض الشاشة. وضع التصويب زي ما هو والنشان على النص بالظبط، والدنيا باينة فوق السلاح. وكرتونة الذخيرة والسترة بقوا أغمق شوية عشان ما يبقاش في حاجة على الأرض أسطع من الأرض اللي هي عليها.",
+    "en": "The weapon at the hip moved down and right: it now sits in the lower right corner and leaves the frame through the bottom and right edges the way a held weapon does, and the middle of the screen is empty, so nothing crosses the sightline. The muzzle moved from 6 to 18 percent of the frame width off the centre line. The sights pose is unchanged with the sight dead on the centre and the world visible above the gun. The ammo brick and the armour crate are a little darker so nothing on the ground outshines the ground it sits on."
   }
 }
