@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.92",
-  "version_code": 792,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.92.apk",
-  "sha256": "a2f7d3f493b3e2333fad9cd97b05dd98ba093fa3408485b4da3a6b8527a92333",
-  "size_bytes": 37164116,
-  "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.92.apk",
-  "notes_ar": "خان بقى فيه نطاق ألوان: السما بتحتفظ بالأزرق فوق وبتدفى عند الأفق، والأرض بقت ذهبي بحبيبات مش سطوع أبيض. نسبة البكسلات المحروقة نزلت من 39% لـ 6%.",
-  "notes_en": "The khan courtyard has range now: the sky keeps its blue at the top and warms at the horizon, and the ground reads as gold with grain instead of blowing out. The share of clipped pixels drops from 39 percent to 6.",
+  "version_name": "v7.93",
+  "version_code": 793,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.93.apk",
+  "sha256": "a948335f648fda5e38866ff27a513fcd9a64d49984255bb64bc6311dcf5343f2",
+  "size_bytes": 37173020,
+  "size": "35.5 MB",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.93.apk",
+  "notes_ar": "علامة التصويب بقت نقطة حمرا صغيرة بدل حلقة كبيرة كانت بتغطي الهدف. بقت تحطها على الهدف بدل ما تستخبى وراها.",
+  "notes_en": "The aiming mark is a small red dot now instead of a big ring that covered the target. You can put it on what you are shooting instead of losing it behind the sight.",
   "notes": {
-    "ar": "خان بقى فيه نطاق ألوان: السما بتحتفظ بالأزرق فوق وبتدفى عند الأفق، والأرض بقت ذهبي بحبيبات مش سطوع أبيض. نسبة البكسلات المحروقة نزلت من 39% لـ 6%.",
-    "en": "The khan courtyard has range now: the sky keeps its blue at the top and warms at the horizon, and the ground reads as gold with grain instead of blowing out. The share of clipped pixels drops from 39 percent to 6."
+    "ar": "علامة التصويب بقت نقطة حمرا صغيرة بدل حلقة كبيرة كانت بتغطي الهدف. بقت تحطها على الهدف بدل ما تستخبى وراها.",
+    "en": "The aiming mark is a small red dot now instead of a big ring that covered the target. You can put it on what you are shooting instead of losing it behind the sight."
   }
 }
