@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.45",
-  "version_code": 745,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.45.apk",
-  "sha256": "0b467159ac45b8a18c0b1bb98f05e15ee3d07143779a396bfb9cadd8771e4488",
-  "size_bytes": 37026281,
+  "version_name": "v7.46",
+  "version_code": 746,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.46.apk",
+  "sha256": "eb8693d837ca6a4a758a6700e2f5a99569c4853e04a7f8151e4380cf5ffbf7d9",
+  "size_bytes": 37030377,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.45.apk",
-  "notes_ar": "عدسة المنظار بقت تتحس كزجاج مش كقرص أزرق. كانت زرقا مشبعة شفافة ٣٥ في المية، ودلوقتي زجاج غامق مائل للبرودة فيه انعكاسين صغيرين للسما، واحد فوق شمال وواحد تحت يمين، بعيدين عن نقطة التصويب عشان مفيش حاجة لامعة تقعد على النقطة.",
-  "notes_en": "The optic's glass reads as glass now, not a blue disc. It was a saturated blue at 35 percent opacity; it is a dark cool-tinted lens with two small sky reflections on it, one up and left and one down and right, both clear of the aim point so nothing bright sits on the dot.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.46.apk",
+  "notes_ar": "انعكاس عدسة المنظار بقى لمعة واحدة رقيقة ماشية على حرف العدسة الشمال فوق وبتختفي من الطرفين، بدل نقطتين فاتحتين كانوا بيتقروا كوساخ على الزجاج.",
+  "notes_en": "The optic's reflection is one soft highlight now, following the upper-left curve of the lens and fading to nothing at both ends, instead of two pale discs that read as dirt on the glass.",
   "notes": {
-    "ar": "عدسة المنظار بقت تتحس كزجاج مش كقرص أزرق. كانت زرقا مشبعة شفافة ٣٥ في المية، ودلوقتي زجاج غامق مائل للبرودة فيه انعكاسين صغيرين للسما، واحد فوق شمال وواحد تحت يمين، بعيدين عن نقطة التصويب عشان مفيش حاجة لامعة تقعد على النقطة.",
-    "en": "The optic's glass reads as glass now, not a blue disc. It was a saturated blue at 35 percent opacity; it is a dark cool-tinted lens with two small sky reflections on it, one up and left and one down and right, both clear of the aim point so nothing bright sits on the dot."
+    "ar": "انعكاس عدسة المنظار بقى لمعة واحدة رقيقة ماشية على حرف العدسة الشمال فوق وبتختفي من الطرفين، بدل نقطتين فاتحتين كانوا بيتقروا كوساخ على الزجاج.",
+    "en": "The optic's reflection is one soft highlight now, following the upper-left curve of the lens and fading to nothing at both ends, instead of two pale discs that read as dirt on the glass."
   }
 }
