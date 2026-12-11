@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.13",
-  "version_code": 713,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.13.apk",
-  "sha256": "8b664aac5bca2ac5f4bf2f9fd7f7ae950d406e36e466b98974dd0b33d228a4a8",
-  "size_bytes": 36774334,
+  "version_name": "v7.14",
+  "version_code": 714,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.14.apk",
+  "sha256": "f053bccef83b5c3e108c690930c7381dde9ceb26ad6116b7490c78f1b35f655e",
+  "size_bytes": 36786968,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.13.apk",
-  "notes_ar": "ساعة الصفر v7.13\n\n- إصلاح: أغطية الأسوار الغامقة وعضادات البوابات والعتب في المباني (السوق، الآبار وباقي الأماكن) كانت ما بتتبنيش بعد التحديث اللي فات. رجعت تظهر تاني.\n",
-  "notes_en": "Zero Hour v7.13\n\n- Fix: the dark wall caps, gate jambs and lintels on the compounds (market, wells and the other places) stopped being built in the last update. They are back.\n",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.14.apk",
+  "notes_ar": "حاجات في الساحات. الحصون الخمسة كان فيها حيطة وبوابة وقاعة وأرض فاضية؛ دلوقتي فيها صناديق خشب مرصوصة على الحيطة جوه البوابة، وقلل فخار حوالين البير وفي الأركان، وشكاير محطوطة على حيطة القاعة، وردام وحجر مكسور عند رجل الحيطة بيقل ناحية نص الساحة. وأرض الحارة اتعلّمت: ردام على خطوط الحيطة اللي هتتبني، وصناديق وشكاير وفخار محطوطين في نصها.",
+  "notes_en": "Clutter in the courtyards. The five compounds had walls, a gate, a hall and bare sand between them. Now crates stack along the wall inside each gate, clay jars gather round the well and in the shaded corners, sacks lean on the hall, and rubble lies at the foot of every wall, thinning toward the middle of the yard. The village ground is marked too: rubble along the lines its first walls will run on, with crate stacks, sacks and jars set down inside it.",
   "notes": {
-    "ar": "ساعة الصفر v7.13\n\n- إصلاح: أغطية الأسوار الغامقة وعضادات البوابات والعتب في المباني (السوق، الآبار وباقي الأماكن) كانت ما بتتبنيش بعد التحديث اللي فات. رجعت تظهر تاني.\n",
-    "en": "Zero Hour v7.13\n\n- Fix: the dark wall caps, gate jambs and lintels on the compounds (market, wells and the other places) stopped being built in the last update. They are back.\n"
+    "ar": "حاجات في الساحات. الحصون الخمسة كان فيها حيطة وبوابة وقاعة وأرض فاضية؛ دلوقتي فيها صناديق خشب مرصوصة على الحيطة جوه البوابة، وقلل فخار حوالين البير وفي الأركان، وشكاير محطوطة على حيطة القاعة، وردام وحجر مكسور عند رجل الحيطة بيقل ناحية نص الساحة. وأرض الحارة اتعلّمت: ردام على خطوط الحيطة اللي هتتبني، وصناديق وشكاير وفخار محطوطين في نصها.",
+    "en": "Clutter in the courtyards. The five compounds had walls, a gate, a hall and bare sand between them. Now crates stack along the wall inside each gate, clay jars gather round the well and in the shaded corners, sacks lean on the hall, and rubble lies at the foot of every wall, thinning toward the middle of the yard. The village ground is marked too: rubble along the lines its first walls will run on, with crate stacks, sacks and jars set down inside it."
   }
 }
