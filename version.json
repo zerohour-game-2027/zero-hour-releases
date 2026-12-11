@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.85",
-  "version_code": 785,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.85.apk",
-  "sha256": "0dd0054ddbe6d9854ea33957073d0e7df0b936bf3fdd430b916f8b6821d059ca",
+  "version_name": "v7.86",
+  "version_code": 786,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.86.apk",
+  "sha256": "d35bd94ec56797223c8b20cbf78387e82b38ca35a7751935b3d3f31d581862a4",
   "size_bytes": 37155558,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.85.apk",
-  "notes_ar": "حيطان البيوت في الحارة بقت مدرّجة كمان: مدّتين أفقيّة على الوش، والمدّة بتقف عند الباب مش بتعدّي عليه، فوش البيت مش سطح واحد.",
-  "notes_en": "The village house walls are coursed too: two horizontal courses on the face, stopping at the doorway instead of crossing it, so a house wall is no longer one flat surface.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.86.apk",
+  "notes_ar": "حيطان الحوش بقى فيها فواصل رأسية بين البلوكات، متبادلة مدّة عن مدّة زي البنا الحقيقي، فالحيطة بقت حجر مترصّ مش وش مسطّح بخطين.",
+  "notes_en": "The compound walls have vertical joints between the blocks now, staggered course to course the way stone is actually laid, so a wall reads as coursed masonry rather than a flat face with two lines on it.",
   "notes": {
-    "ar": "حيطان البيوت في الحارة بقت مدرّجة كمان: مدّتين أفقيّة على الوش، والمدّة بتقف عند الباب مش بتعدّي عليه، فوش البيت مش سطح واحد.",
-    "en": "The village house walls are coursed too: two horizontal courses on the face, stopping at the doorway instead of crossing it, so a house wall is no longer one flat surface."
+    "ar": "حيطان الحوش بقى فيها فواصل رأسية بين البلوكات، متبادلة مدّة عن مدّة زي البنا الحقيقي، فالحيطة بقت حجر مترصّ مش وش مسطّح بخطين.",
+    "en": "The compound walls have vertical joints between the blocks now, staggered course to course the way stone is actually laid, so a wall reads as coursed masonry rather than a flat face with two lines on it."
   }
 }
