@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.27",
-  "version_code": 727,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.27.apk",
-  "sha256": "11511249e753cd15a8489df1f4ae785eff701f2719f9577a1759983fd1ef0d09",
-  "size_bytes": 36846392,
+  "version_name": "v7.28",
+  "version_code": 728,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.28.apk",
+  "sha256": "e91c5cac4a58f43c8d3e1b0b23729b72b267d8a4a8229dc66bdc5c1fac014f55",
+  "size_bytes": 36850822,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.27.apk",
-  "notes_ar": "البندقية بقت أسود بذهبي: خطين ذهبيين رفيعين على حواف جسم السلاح، وذهبي على القواعد وبرج التصويب، مع إبقاء الجسم أسود. لمعة الذهب اتظبطت تبقى معدن مش لون أصفر باهت.",
-  "notes_en": "The rifle now reads as a black gun with gold on it: two thin gold inlay lines along the receiver's edges, gold on the sight mounts and turrets, body still black. The gold's warmth and sheen were rebalanced so it reads as metal rather than brass paint.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.28.apk",
+  "notes_ar": "إحساس السلاح اتظبط: الارتداد بقى بيتراكم مع كل طلقة وانت ماسك الزناد، وبيرجع لمكانه بالظبط بعد ما تسيب الزناد في أقل من نص ثانية. الكاميرا بقت بتهز أقل من السلاح، فيه تنفس خفيف وانته واقف، والتصويب أسرع وبيستقر على النقطة بدل ما يهز.",
+  "notes_en": "Weapon feel: recoil now climbs shot by shot while the trigger is held and returns exactly to where it started within about half a second of release. The camera kicks less than the gun, the weapon breathes slightly at rest, and the aim transition is faster and settles onto the reticle instead of arriving at full speed.",
   "notes": {
-    "ar": "البندقية بقت أسود بذهبي: خطين ذهبيين رفيعين على حواف جسم السلاح، وذهبي على القواعد وبرج التصويب، مع إبقاء الجسم أسود. لمعة الذهب اتظبطت تبقى معدن مش لون أصفر باهت.",
-    "en": "The rifle now reads as a black gun with gold on it: two thin gold inlay lines along the receiver's edges, gold on the sight mounts and turrets, body still black. The gold's warmth and sheen were rebalanced so it reads as metal rather than brass paint."
+    "ar": "إحساس السلاح اتظبط: الارتداد بقى بيتراكم مع كل طلقة وانت ماسك الزناد، وبيرجع لمكانه بالظبط بعد ما تسيب الزناد في أقل من نص ثانية. الكاميرا بقت بتهز أقل من السلاح، فيه تنفس خفيف وانته واقف، والتصويب أسرع وبيستقر على النقطة بدل ما يهز.",
+    "en": "Weapon feel: recoil now climbs shot by shot while the trigger is held and returns exactly to where it started within about half a second of release. The camera kicks less than the gun, the weapon breathes slightly at rest, and the aim transition is faster and settles onto the reticle instead of arriving at full speed."
   }
 }
