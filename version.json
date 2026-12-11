@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.20",
-  "version_code": 720,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.20.apk",
-  "sha256": "a316fecfa03b2c0395edd790d86f8de569f4e4c333db01df31e1361ac8c8b4b9",
-  "size_bytes": 36799256,
+  "version_name": "v7.21",
+  "version_code": 721,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.21.apk",
+  "sha256": "be28d835ae1749bc1623929a95a5ff021909f9827860b7fe242a50a6c76a868e",
+  "size_bytes": 36816682,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.20.apk",
-  "notes_ar": "أسقف القاعات: السطح بقى جوّه حيطة حجرية أعلى منه بشبر، وحواف السطح بقى فيها شريط خشب غامق وعروق تحته، والسقف نفسه بقى على إضاءة الأدوات فمش بقى أفتح حاجة في المبنى. القاعة بقت تتقري كقاعة مسقوفة مش بلاطة محطوطة فوق حيطة.",
-  "notes_en": "Hall roofs: the roof plane now sits inside a stone parapet a step above it, the eave carries a dark timber edge band with joists under it, and the roof itself takes the map's prop lighting so it is no longer the brightest surface on the building. A hall reads as a roofed room instead of a slab lying on a wall.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.21.apk",
+  "notes_ar": "إيد الزناد: صوابع الإيد اليمين بقت بتقفل على مقبض المسدس في الماتش بدل ما كانت مفتوحة. الأنيميشن اللي بيتشغّل على الشخصيات مافيهوش أي حركة للصوابع، فكانت الإيد ماسكة البندقية بكف مفتوح. دلوقتي الصوابع بتلف على المقبض في كل شخصية في الملعب، مش البطل بس.",
+  "notes_en": "Trigger hand: the right hand's fingers now close around the pistol grip in the match instead of staying open. The animation every character runs carries no finger tracks, so the hand was holding the rifle with an open palm. The fingers now wrap the grip on every character in the match, not only the player.",
   "notes": {
-    "ar": "أسقف القاعات: السطح بقى جوّه حيطة حجرية أعلى منه بشبر، وحواف السطح بقى فيها شريط خشب غامق وعروق تحته، والسقف نفسه بقى على إضاءة الأدوات فمش بقى أفتح حاجة في المبنى. القاعة بقت تتقري كقاعة مسقوفة مش بلاطة محطوطة فوق حيطة.",
-    "en": "Hall roofs: the roof plane now sits inside a stone parapet a step above it, the eave carries a dark timber edge band with joists under it, and the roof itself takes the map's prop lighting so it is no longer the brightest surface on the building. A hall reads as a roofed room instead of a slab lying on a wall."
+    "ar": "إيد الزناد: صوابع الإيد اليمين بقت بتقفل على مقبض المسدس في الماتش بدل ما كانت مفتوحة. الأنيميشن اللي بيتشغّل على الشخصيات مافيهوش أي حركة للصوابع، فكانت الإيد ماسكة البندقية بكف مفتوح. دلوقتي الصوابع بتلف على المقبض في كل شخصية في الملعب، مش البطل بس.",
+    "en": "Trigger hand: the right hand's fingers now close around the pistol grip in the match instead of staying open. The animation every character runs carries no finger tracks, so the hand was holding the rifle with an open palm. The fingers now wrap the grip on every character in the match, not only the player."
   }
 }
