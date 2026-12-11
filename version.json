@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.83",
-  "version_code": 783,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.83.apk",
-  "sha256": "3d0585043165e735b7534c4771433739a0d84575a87a408b2890cc97f121790e",
+  "version_name": "v7.84",
+  "version_code": 784,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.84.apk",
+  "sha256": "d9a1c85e09b41c9b863c6c4672cc2072e822c38a29c4283cacec4d5c6911cbad",
   "size_bytes": 37155558,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.83.apk",
-  "notes_ar": "الحوش المسوّر بقى له برجين في الأركان أعلى من الحيطة، فشكله مش مستطيل مسطّح على الرملة: بقى باين إنه مكان متحصّن له أركان.",
-  "notes_en": "The walled compound has two corner towers standing above the wall line, so it is no longer a flat rectangle on the sand: it reads as a defended place with corners.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.84.apk",
+  "notes_ar": "حيطان الحوش بقت مدرّجة بحجر: تلات مدّات أفقية بين القاعدة والكرنيش، فوش الحيطة مش سطح واحد مقطوع من بلوكة واحدة.",
+  "notes_en": "The compound walls are coursed now: three horizontal courses between the plinth and the cornice, so a wall face is no longer one surface cut from a single block.",
   "notes": {
-    "ar": "الحوش المسوّر بقى له برجين في الأركان أعلى من الحيطة، فشكله مش مستطيل مسطّح على الرملة: بقى باين إنه مكان متحصّن له أركان.",
-    "en": "The walled compound has two corner towers standing above the wall line, so it is no longer a flat rectangle on the sand: it reads as a defended place with corners."
+    "ar": "حيطان الحوش بقت مدرّجة بحجر: تلات مدّات أفقية بين القاعدة والكرنيش، فوش الحيطة مش سطح واحد مقطوع من بلوكة واحدة.",
+    "en": "The compound walls are coursed now: three horizontal courses between the plinth and the cornice, so a wall face is no longer one surface cut from a single block."
   }
 }
