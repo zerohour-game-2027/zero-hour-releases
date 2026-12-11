@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.82",
-  "version_code": 782,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.82.apk",
-  "sha256": "8d99f01835be30012699bdc50a93b422e9da2448f22c3671d5041eabac7bbbb7",
+  "version_name": "v7.83",
+  "version_code": 783,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.83.apk",
+  "sha256": "3d0585043165e735b7534c4771433739a0d84575a87a408b2890cc97f121790e",
   "size_bytes": 37155558,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.82.apk",
-  "notes_ar": "الحارة بقى فيها بيتين بدور تاني: السقف مش مستوى واحد زي الأول، وفيه شبابيك، فالبنا بيبان مبني على مراحل مش بلوك واحد.",
-  "notes_en": "Two houses in the village now have a second storey: the roofline is no longer one flat level, and there are windows, so a building reads as built up in stages rather than as one block.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.83.apk",
+  "notes_ar": "الحوش المسوّر بقى له برجين في الأركان أعلى من الحيطة، فشكله مش مستطيل مسطّح على الرملة: بقى باين إنه مكان متحصّن له أركان.",
+  "notes_en": "The walled compound has two corner towers standing above the wall line, so it is no longer a flat rectangle on the sand: it reads as a defended place with corners.",
   "notes": {
-    "ar": "الحارة بقى فيها بيتين بدور تاني: السقف مش مستوى واحد زي الأول، وفيه شبابيك، فالبنا بيبان مبني على مراحل مش بلوك واحد.",
-    "en": "Two houses in the village now have a second storey: the roofline is no longer one flat level, and there are windows, so a building reads as built up in stages rather than as one block."
+    "ar": "الحوش المسوّر بقى له برجين في الأركان أعلى من الحيطة، فشكله مش مستطيل مسطّح على الرملة: بقى باين إنه مكان متحصّن له أركان.",
+    "en": "The walled compound has two corner towers standing above the wall line, so it is no longer a flat rectangle on the sand: it reads as a defended place with corners."
   }
 }
