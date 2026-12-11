@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.55",
-  "version_code": 755,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.55.apk",
-  "sha256": "e4fbb32e5ab6b579553896c87e93fe984bf6399c32de346d1c332497f0f3e51b",
-  "size_bytes": 37056699,
+  "version_name": "v7.56",
+  "version_code": 756,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.56.apk",
+  "sha256": "e0604aba5d4d02727be65331481c59f1a08e9101c189d5eca8b929224c0bbcb4",
+  "size_bytes": 37061133,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.55.apk",
-  "notes_ar": "آخر رقم كان لسه واقف فوق سطر الوقت في شريط الاتجاهات اتشال، فبقى الوقت لوحده على الشمال والشرطة بتبدأ بعده.",
-  "notes_en": "The last stray scale numeral that still sat over the clock's line in the compass strip is gone, so the clock has its band to itself and the scale starts after it.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.56.apk",
+  "notes_ar": "وميض الطلقة بقى بيبان فعلاً. كان بيعيش 0.03 ثانية، أقصر من الفريم نفسه، فماكانش بيتشاف خالص. بقى 0.075 ثانية وفيه ضوء بينور السلاح والأرض حواليه، وحجمه بقى أكبر. وارتداد البندقية بقى يبدأ في نفس فريم الطلقة ويرجع بسرعة ويعدّي نقطة الراحة شوية وبعدين يستقر.",
+  "notes_en": "The muzzle flash now actually shows. It lived 0.03 s, shorter than a frame, so it was never drawn; it lasts 0.075 s now, with a light that puts brightness on the weapon and the ground around it, and the burst itself is bigger. The rifle's kick now rises on the shot frame, comes back fast, passes slightly through the rest point and settles.",
   "notes": {
-    "ar": "آخر رقم كان لسه واقف فوق سطر الوقت في شريط الاتجاهات اتشال، فبقى الوقت لوحده على الشمال والشرطة بتبدأ بعده.",
-    "en": "The last stray scale numeral that still sat over the clock's line in the compass strip is gone, so the clock has its band to itself and the scale starts after it."
+    "ar": "وميض الطلقة بقى بيبان فعلاً. كان بيعيش 0.03 ثانية، أقصر من الفريم نفسه، فماكانش بيتشاف خالص. بقى 0.075 ثانية وفيه ضوء بينور السلاح والأرض حواليه، وحجمه بقى أكبر. وارتداد البندقية بقى يبدأ في نفس فريم الطلقة ويرجع بسرعة ويعدّي نقطة الراحة شوية وبعدين يستقر.",
+    "en": "The muzzle flash now actually shows. It lived 0.03 s, shorter than a frame, so it was never drawn; it lasts 0.075 s now, with a light that puts brightness on the weapon and the ground around it, and the burst itself is bigger. The rifle's kick now rises on the shot frame, comes back fast, passes slightly through the rest point and settles."
   }
 }
