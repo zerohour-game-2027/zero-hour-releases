@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.70",
-  "version_code": 770,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.70.apk",
-  "sha256": "f0c9cec65fe0d17cfc0d83d47d295859572d5073bc6fc88352676e703fd28dd9",
-  "size_bytes": 37116437,
+  "version_name": "v7.71",
+  "version_code": 771,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.71.apk",
+  "sha256": "eddc1e234144a1c52513d9ac168efef7796ca320454ce8c7da2086ee1a31c73f",
+  "size_bytes": 37133529,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.70.apk",
-  "notes_ar": "شريط تعبئة الذخيرة: لوحة الذخيرة بقت بتعدّ التعبئة بنفسها وبترسم شريط دهبي تحت السطر، فبقت تعرف إن السلاح بيتعبّى بدل ما تفتكر إن الزرار مش شغال.",
-  "notes_en": "Reload bar: the ammo panel now counts the reload down itself and draws a gold fill on a dark track under its line, so a reload reads as happening instead of the fire button feeling dead.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.71.apk",
+  "notes_ar": "مؤشر الأداء: من الإعدادات تقدر تشغّل قراءة بتوريك سرعة الإطار بالمللي ثانية وعدد نداءات الرسم في اللحظة اللي انت فيها. مقفول افتراضياً.",
+  "notes_en": "Perf readout: a settings row that shows frame time in milliseconds and the draw calls for the pose you are in. Off by default.",
   "notes": {
-    "ar": "شريط تعبئة الذخيرة: لوحة الذخيرة بقت بتعدّ التعبئة بنفسها وبترسم شريط دهبي تحت السطر، فبقت تعرف إن السلاح بيتعبّى بدل ما تفتكر إن الزرار مش شغال.",
-    "en": "Reload bar: the ammo panel now counts the reload down itself and draws a gold fill on a dark track under its line, so a reload reads as happening instead of the fire button feeling dead."
+    "ar": "مؤشر الأداء: من الإعدادات تقدر تشغّل قراءة بتوريك سرعة الإطار بالمللي ثانية وعدد نداءات الرسم في اللحظة اللي انت فيها. مقفول افتراضياً.",
+    "en": "Perf readout: a settings row that shows frame time in milliseconds and the draw calls for the pose you are in. Off by default."
   }
 }
