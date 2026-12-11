@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.64",
-  "version_code": 764,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.64.apk",
-  "sha256": "a5f45c5a4e97845e0201c42d580cf88fc8708c3b5c49f73b1914c504e168ace7",
-  "size_bytes": 37098665,
+  "version_name": "v7.65",
+  "version_code": 765,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.65.apk",
+  "sha256": "8f8214b5ceba50f96443499e102e1f9cf91de5495eb966e2809eb313fa42ac85",
+  "size_bytes": 37102761,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.64.apk",
-  "notes_ar": "مفيش أي تغيير في الشكل أو اللعب. النسخة دي فيها عدادات أداء مخفية بنستخدمها لو اللعبة حسيت إنها بطيئة على تليفونك: اضغط أربع ضغطات سريعة في الركن الشمال فوق، وهتظهر أرقام صغيرة، وأربع ضغطات تاني تخفيها.",
-  "notes_en": "No change to the look or the play. This build carries hidden performance counters for when a device feels slow: four quick taps in the top-left corner show a few numbers, four more hide them.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.65.apk",
+  "notes_ar": "الهوا بقى باين في المسافة: ضباب خفيف يبدأ بعد أول ستة أمتار، فالحوش اللي تحت رجلك زي ما هو والسما زي ما هي، والمiddle distance بقى فيه عمق بدل ما كان حاد زي القريب.",
+  "notes_en": "The air now reads at distance: a light haze that starts six metres out, so the yard at your feet and the sky are exactly as they were, and the middle distance has depth instead of being as crisp as the foreground.",
   "notes": {
-    "ar": "مفيش أي تغيير في الشكل أو اللعب. النسخة دي فيها عدادات أداء مخفية بنستخدمها لو اللعبة حسيت إنها بطيئة على تليفونك: اضغط أربع ضغطات سريعة في الركن الشمال فوق، وهتظهر أرقام صغيرة، وأربع ضغطات تاني تخفيها.",
-    "en": "No change to the look or the play. This build carries hidden performance counters for when a device feels slow: four quick taps in the top-left corner show a few numbers, four more hide them."
+    "ar": "الهوا بقى باين في المسافة: ضباب خفيف يبدأ بعد أول ستة أمتار، فالحوش اللي تحت رجلك زي ما هو والسما زي ما هي، والمiddle distance بقى فيه عمق بدل ما كان حاد زي القريب.",
+    "en": "The air now reads at distance: a light haze that starts six metres out, so the yard at your feet and the sky are exactly as they were, and the middle distance has depth instead of being as crisp as the foreground."
   }
 }
