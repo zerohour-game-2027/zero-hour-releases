@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.78",
-  "version_code": 778,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.78.apk",
-  "sha256": "1739d196f0d0d1a9647100edc0d2c69f14cceb68ca4431c5c8152a1146598b8a",
-  "size_bytes": 37142566,
+  "version_name": "v7.79",
+  "version_code": 779,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.79.apk",
+  "sha256": "dbe895f866655d30b9d45f2e0b2cc47cec91460ae04770e9167d3153e2a06cbd",
+  "size_bytes": 37146662,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.78.apk",
-  "notes_ar": "الدهبي في السكن الأسطوري بقى أعرض شوية على الماسورة والحدود، فبقى باين وهو في إيدك مش بس في القائمة.",
-  "notes_en": "The legendary gold band is a step wider along the barrel and the edges, so it reads in your hands and not only in the menu.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.79.apk",
+  "notes_ar": "قائمة الإعدادات بقت أهدى: الصفوف بقت سطوح غامقة بخط رفيع من فوق وظل تحتها، والدهبي بقى على البروز والخلفية بدل ما كان إطار حوالين كل صف.",
+  "notes_en": "The settings list is calmer: rows are dark surfaces with a lit top edge and a shadow, and the gold is an accent on the frame instead of an outline around every row.",
   "notes": {
-    "ar": "الدهبي في السكن الأسطوري بقى أعرض شوية على الماسورة والحدود، فبقى باين وهو في إيدك مش بس في القائمة.",
-    "en": "The legendary gold band is a step wider along the barrel and the edges, so it reads in your hands and not only in the menu."
+    "ar": "قائمة الإعدادات بقت أهدى: الصفوف بقت سطوح غامقة بخط رفيع من فوق وظل تحتها، والدهبي بقى على البروز والخلفية بدل ما كان إطار حوالين كل صف.",
+    "en": "The settings list is calmer: rows are dark surfaces with a lit top edge and a shadow, and the gold is an accent on the frame instead of an outline around every row."
   }
 }
