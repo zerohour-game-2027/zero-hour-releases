@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.50",
-  "version_code": 750,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.50.apk",
-  "sha256": "b5fdb810141a9714d146b9b0dcb4a9f9f93c1817ee5562d52972190b80ae35f8",
+  "version_name": "v7.51",
+  "version_code": 751,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.51.apk",
+  "sha256": "8970611ee113c236d7106d0b55b247d592bd35f8a64730c224105f41e11e9a01",
   "size_bytes": 37039245,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.50.apk",
-  "notes_ar": "الشريط الأخضر بقى أهدى (تشبع ٠.٣٠ بدل ٠.٤٦) ولسه أخضر. اسم السلاح اللي كان مكتوب صغير اتشال. عدد طلقات المسدس بقى رقم لوحده فوق زرار تبديل السلاح بحجم يتقري. كلمة نوع القنبلة اتشالت وبقى شكل الأيقونة هو اللي بيقول النوع: قنبلة انفجارية، أو علبة دخان، أو وميض. وزرارين فوق وتحت بقوا زوج واحد متطابق.",
-  "notes_en": "The green bar is quieter now, saturation 0.30 instead of 0.46, and still green. The weapon name that was set too small is gone. The sidearm's rounds are a number alone above the swap button, at a size that reads. The grenade type's word is gone and the icon's shape says it instead: frag, smoke canister or flash. And the up and down buttons are a matched pair now.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.51.apk",
+  "notes_ar": "الكبسولة اللي كان فيها اسم نوع القنبلة اتشالت، وبقى فيه رقمين بس في الركن: عدد قنابل على زرار القنبلة، وعدد طلقات المسدس على زرار تبديل السلاح، وكل رقم على زراره. نوع القنبلة بقى شكله هو اللي بيقول نوعها من غير كلام.",
+  "notes_en": "The pill that carried the grenade type's name is gone. Two numbers are left in that corner, each sitting on the control it belongs to: the grenade count on the grenade button, the sidearm's rounds on the swap button. The grenade type is carried by the shape of the button's own icon, with no words.",
   "notes": {
-    "ar": "الشريط الأخضر بقى أهدى (تشبع ٠.٣٠ بدل ٠.٤٦) ولسه أخضر. اسم السلاح اللي كان مكتوب صغير اتشال. عدد طلقات المسدس بقى رقم لوحده فوق زرار تبديل السلاح بحجم يتقري. كلمة نوع القنبلة اتشالت وبقى شكل الأيقونة هو اللي بيقول النوع: قنبلة انفجارية، أو علبة دخان، أو وميض. وزرارين فوق وتحت بقوا زوج واحد متطابق.",
-    "en": "The green bar is quieter now, saturation 0.30 instead of 0.46, and still green. The weapon name that was set too small is gone. The sidearm's rounds are a number alone above the swap button, at a size that reads. The grenade type's word is gone and the icon's shape says it instead: frag, smoke canister or flash. And the up and down buttons are a matched pair now."
+    "ar": "الكبسولة اللي كان فيها اسم نوع القنبلة اتشالت، وبقى فيه رقمين بس في الركن: عدد قنابل على زرار القنبلة، وعدد طلقات المسدس على زرار تبديل السلاح، وكل رقم على زراره. نوع القنبلة بقى شكله هو اللي بيقول نوعها من غير كلام.",
+    "en": "The pill that carried the grenade type's name is gone. Two numbers are left in that corner, each sitting on the control it belongs to: the grenade count on the grenade button, the sidearm's rounds on the swap button. The grenade type is carried by the shape of the button's own icon, with no words."
   }
 }
