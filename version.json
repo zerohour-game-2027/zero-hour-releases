@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.89",
-  "version_code": 789,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.89.apk",
-  "sha256": "362d29df1c0c3177e9dce2d25cbdfb39aa5e96c14d7d9a582a6cc96f363aa687",
+  "version_name": "v7.90",
+  "version_code": 790,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.90.apk",
+  "sha256": "87b959f11ce64dbe8478c964da80e7a5a13d37ca64d865a4a88067265b2f9c21",
   "size_bytes": 37164116,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.89.apk",
-  "notes_ar": "بقى فيه طريق فاضي في نص الخريطة: شلنا الأغطية المتفرقة من وسطه وحطينا الكتلة على الجانبين، فبقى فيه خط تمشي فيه بدل ما يكون حقل صناديق متساوي.",
-  "notes_en": "A clear lane now runs down the middle of the map: the scattered cover is gone from it and the mass sits on both edges, so there is a route to fight along instead of an even field of boxes.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.90.apk",
+  "notes_ar": "أرض خان بقت ذهبي زي الصحرا المفتوحة بدل الكريمي الفاتح اللي كان أفتح أرض في اللعبة. الحوطة لسه محتفظة بتدرج ألوانها: الحوائط أفتح حاجة في الكادر.",
+  "notes_en": "The khan courtyard's ground is desert gold now instead of the pale cream that was the lightest ground in the game. The courtyard keeps its tone ladder: the walls are still the lightest thing in the frame.",
   "notes": {
-    "ar": "بقى فيه طريق فاضي في نص الخريطة: شلنا الأغطية المتفرقة من وسطه وحطينا الكتلة على الجانبين، فبقى فيه خط تمشي فيه بدل ما يكون حقل صناديق متساوي.",
-    "en": "A clear lane now runs down the middle of the map: the scattered cover is gone from it and the mass sits on both edges, so there is a route to fight along instead of an even field of boxes."
+    "ar": "أرض خان بقت ذهبي زي الصحرا المفتوحة بدل الكريمي الفاتح اللي كان أفتح أرض في اللعبة. الحوطة لسه محتفظة بتدرج ألوانها: الحوائط أفتح حاجة في الكادر.",
+    "en": "The khan courtyard's ground is desert gold now instead of the pale cream that was the lightest ground in the game. The courtyard keeps its tone ladder: the walls are still the lightest thing in the frame."
   }
 }
