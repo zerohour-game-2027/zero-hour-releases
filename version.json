@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.40",
-  "version_code": 740,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.40.apk",
-  "sha256": "0a51dbca6ab43b9c70fee9ecf3a8ef44c011efb7975111e7cd72fb4007a54070",
-  "size_bytes": 36995175,
+  "version_name": "v7.41",
+  "version_code": 741,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.41.apk",
+  "sha256": "a1d4e8533298214fad0c35c6539af2a7f51bab853ab3c70172eca8e241354e33",
+  "size_bytes": 36999617,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.40.apk",
-  "notes_ar": "الإيد بقت باينة على القبضة: الكف والزند بقوا كتلة واحدة متوصلة، والصوابع بتلف على القبضة بدل ما كانت ألواح منفصلة، والإبهام على الناحية اللي إنت شايفها. الإيد نزلت لتحت وجوه شوية فالمفاصل وبقت تحت خط جسم السلاح زي ما المفروض.",
-  "notes_en": "The hand shows on the grip now: palm and forearm are one continuous form, the fingers wrap the grip instead of sitting as separate plates, and the thumb is on the side you can see. The grip hand moved down and out so the knuckles sit below the receiver's line.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.41.apk",
+  "notes_ar": "علامة زر التصويب اتغيرت: بقت صورة منظار (أنبوبة بعين وشقب) بدل الدايرة اللي كانت بتشبه النشان، فبقى في الشاشة نشان واحد بس. زر الضرب زي ما هو، رصاصة بلهب دهبي.",
+  "notes_en": "The aim button's mark changed: it is an optic tube now instead of the ring that looked like a reticle, so there is only one crosshair on the screen. The fire button is unchanged, a bullet with a gold flame.",
   "notes": {
-    "ar": "الإيد بقت باينة على القبضة: الكف والزند بقوا كتلة واحدة متوصلة، والصوابع بتلف على القبضة بدل ما كانت ألواح منفصلة، والإبهام على الناحية اللي إنت شايفها. الإيد نزلت لتحت وجوه شوية فالمفاصل وبقت تحت خط جسم السلاح زي ما المفروض.",
-    "en": "The hand shows on the grip now: palm and forearm are one continuous form, the fingers wrap the grip instead of sitting as separate plates, and the thumb is on the side you can see. The grip hand moved down and out so the knuckles sit below the receiver's line."
+    "ar": "علامة زر التصويب اتغيرت: بقت صورة منظار (أنبوبة بعين وشقب) بدل الدايرة اللي كانت بتشبه النشان، فبقى في الشاشة نشان واحد بس. زر الضرب زي ما هو، رصاصة بلهب دهبي.",
+    "en": "The aim button's mark changed: it is an optic tube now instead of the ring that looked like a reticle, so there is only one crosshair on the screen. The fire button is unchanged, a bullet with a gold flame."
   }
 }
