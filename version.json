@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.32",
-  "version_code": 732,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.32.apk",
-  "sha256": "c0b52198c8e1d28d264ea5f5521d390a51fa47da1f3d5cbcdab037b0cd70d118",
-  "size_bytes": 36885409,
+  "version_name": "v7.33",
+  "version_code": 733,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.33.apk",
+  "sha256": "a5dcf9652b547f74307a076bd7c3e0e0d418e4496f6482d598fa5d738c99b0f9",
+  "size_bytes": 36938777,
   "size": "35.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.32.apk",
-  "notes_ar": "الإصابة في العدو بقت محسوسة: صوت مختلف عن الضرب في الحيطة، أغمق وأثقل، ومن غير غبار. والعسكري اللي بتضربه بيميل لحظة الضربة (حوالي ٧ درجات) ويرجع مكانه بالظبط، وعلامة الإصابة زي ما هي.",
-  "notes_en": "Hitting an enemy now feels different from hitting a wall: a duller, heavier impact with no dust, and the soldier you hit leans for a moment (about 7 degrees) before settling back exactly where he was. The hit marker is unchanged.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.33.apk",
+  "notes_ar": "أسماء اللاعبين فوق راسهم بقت مقروءة بالعربي: الحروف متوصلة ومرتبة صح، وحجم الاسم بيكبر مع القرب ويصغر مع البعد لحد ما يختفي، والقوس البرتقالي فوق الاسم بيفضل موجود بعد كده. ومفيش اسم بيظهر لو صاحبه واقف ورا حيطة، ومفيش اسمين بيلزقوا في بعض. كمان الظل: الأرض اللي في الضل كانت سودة تقريبًا (٥ من ٢٥٥)، دلوقتي بقت بني واضح (٤١) مقابل ١٥٧ في الشمس، فالأمبير والدم بتوعك بقوا مقروئين على الأرض.",
+  "notes_en": "Names above players now read properly in Arabic: joined letters, correct order, a plate that grows as you close in and shrinks with distance until it fades, with the chevron still marking the man after that. No name shows for someone standing behind a wall, and no two plates touch. Shadows too: ground in shade was almost black (5 of 255) and now reads as brown sand (41) against 157 in the sun, so the ammo counter and the health bar sit on something readable.",
   "notes": {
-    "ar": "الإصابة في العدو بقت محسوسة: صوت مختلف عن الضرب في الحيطة، أغمق وأثقل، ومن غير غبار. والعسكري اللي بتضربه بيميل لحظة الضربة (حوالي ٧ درجات) ويرجع مكانه بالظبط، وعلامة الإصابة زي ما هي.",
-    "en": "Hitting an enemy now feels different from hitting a wall: a duller, heavier impact with no dust, and the soldier you hit leans for a moment (about 7 degrees) before settling back exactly where he was. The hit marker is unchanged."
+    "ar": "أسماء اللاعبين فوق راسهم بقت مقروءة بالعربي: الحروف متوصلة ومرتبة صح، وحجم الاسم بيكبر مع القرب ويصغر مع البعد لحد ما يختفي، والقوس البرتقالي فوق الاسم بيفضل موجود بعد كده. ومفيش اسم بيظهر لو صاحبه واقف ورا حيطة، ومفيش اسمين بيلزقوا في بعض. كمان الظل: الأرض اللي في الضل كانت سودة تقريبًا (٥ من ٢٥٥)، دلوقتي بقت بني واضح (٤١) مقابل ١٥٧ في الشمس، فالأمبير والدم بتوعك بقوا مقروئين على الأرض.",
+    "en": "Names above players now read properly in Arabic: joined letters, correct order, a plate that grows as you close in and shrinks with distance until it fades, with the chevron still marking the man after that. No name shows for someone standing behind a wall, and no two plates touch. Shadows too: ground in shade was almost black (5 of 255) and now reads as brown sand (41) against 157 in the sun, so the ammo counter and the health bar sit on something readable."
   }
 }
