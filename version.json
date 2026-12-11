@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.60",
-  "version_code": 760,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.60.apk",
-  "sha256": "a88284bd69f28d8c80dca10f8e62ed74c7430dfd2f980d05219eae742e9cef3a",
-  "size_bytes": 37082281,
+  "version_name": "v7.61",
+  "version_code": 761,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.61.apk",
+  "sha256": "a85ea33ad250bf187d14c2a1de83c022dae9316dc2ed7c676b403ef426c6b93b",
+  "size_bytes": 37094569,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.60.apk",
-  "notes_ar": "أداء أفضل: خامات أقل في الخريطة، فالخريطة ترسل للهاتف عملا أقل كل إطار. الشكل كما هو تماما، والظل عند الأرض كما هو. لا شيء تغير في اللعبة، فقط صار الحمل أخف.",
-  "notes_en": "Better performance: fewer materials in the map, so the phone has less work to do every frame. The look is unchanged, including the contact shadows at the ground. Nothing about the game plays differently; it just carries less.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.61.apk",
+  "notes_ar": "أداء أخف: أجزاء السلاح الثابتة بقت قطعة واحدة بدل عشرات القطع، فالهاتف بيرسمها بخطوات أقل. الشكل زي ما هو بالحرف، والذهب زي ما هو، واليد والمخزن والفلاش ما تغيروش.",
+  "notes_en": "Lighter frame: the weapon's fixed parts are now one piece per material instead of dozens, so the phone draws them in fewer steps. The look is unchanged to the pixel, the gold is exact, and the hands, the magazine and the muzzle flash are untouched.",
   "notes": {
-    "ar": "أداء أفضل: خامات أقل في الخريطة، فالخريطة ترسل للهاتف عملا أقل كل إطار. الشكل كما هو تماما، والظل عند الأرض كما هو. لا شيء تغير في اللعبة، فقط صار الحمل أخف.",
-    "en": "Better performance: fewer materials in the map, so the phone has less work to do every frame. The look is unchanged, including the contact shadows at the ground. Nothing about the game plays differently; it just carries less."
+    "ar": "أداء أخف: أجزاء السلاح الثابتة بقت قطعة واحدة بدل عشرات القطع، فالهاتف بيرسمها بخطوات أقل. الشكل زي ما هو بالحرف، والذهب زي ما هو، واليد والمخزن والفلاش ما تغيروش.",
+    "en": "Lighter frame: the weapon's fixed parts are now one piece per material instead of dozens, so the phone draws them in fewer steps. The look is unchanged to the pixel, the gold is exact, and the hands, the magazine and the muzzle flash are untouched."
   }
 }
