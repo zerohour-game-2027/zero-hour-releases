@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.22",
-  "version_code": 722,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.22.apk",
-  "sha256": "4c99bf4ae6451b71c6cac829be25c334ead162bdec0e542cfdb8257585707750",
+  "version_name": "v7.23",
+  "version_code": 723,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.23.apk",
+  "sha256": "70f6d6c8a5dcf313a54fb9f7d9777e6123ca49d1567cc9fcc40ff6c5b2b94284",
   "size_bytes": 36816682,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.22.apk",
-  "notes_ar": "إيد الشمال: الكف بقى بيلمس واقي الإيد فعلاً بدل ما يقف تحته بمسافة. الحساب كان بيرجع الرسغ مسافة كف كامل ورا النقطة، فالكف كان بيقع ٤٤ مللي قبل البندقية؛ دلوقتي النقطة اللي بيتقفل عليها الكف هي نفسها اللي بيتحسب عليها، والكف والصوابع بقت ملتفة على واقي الإيد. الصوابع بقت بتتقفل في الماتش على الإيدين الاتنين، مش إيد الزناد بس.",
-  "notes_en": "Left hand: the palm now sits on the handguard instead of stopping short of it. The solve was backing the wrist off by a whole hand length from the point it holds, which left the palm 44 mm short of the weapon; the point the palm closes on is now the point it is solved to, and the palm and fingers wrap the handguard. Both hands' fingers are posed in the match now, not only the trigger hand.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.23.apk",
+  "notes_ar": "إيد الشمال بقت بتلف حوالين واقي الإيد: الرسغ بقى ورا النقطة اللي بيمسكها والكف بيتقفل عليها، فالصوابع بقت بتعدي فوق الماسورة وتنزل الناحية التانية بدل ما كانت بتلف في الهوا تحتها. اللفة دي هي اللي بتخلي البندقية تعدي جوّه إيدك مش إن إيدك تتحط جنبها.",
+  "notes_en": "The support hand now wraps the handguard: the wrist stays behind the point it holds and the palm closes on it, so the fingers pass over the tube and come down the far side instead of curling in the air under it. That roll is what puts the weapon through the hand rather than the hand beside it.",
   "notes": {
-    "ar": "إيد الشمال: الكف بقى بيلمس واقي الإيد فعلاً بدل ما يقف تحته بمسافة. الحساب كان بيرجع الرسغ مسافة كف كامل ورا النقطة، فالكف كان بيقع ٤٤ مللي قبل البندقية؛ دلوقتي النقطة اللي بيتقفل عليها الكف هي نفسها اللي بيتحسب عليها، والكف والصوابع بقت ملتفة على واقي الإيد. الصوابع بقت بتتقفل في الماتش على الإيدين الاتنين، مش إيد الزناد بس.",
-    "en": "Left hand: the palm now sits on the handguard instead of stopping short of it. The solve was backing the wrist off by a whole hand length from the point it holds, which left the palm 44 mm short of the weapon; the point the palm closes on is now the point it is solved to, and the palm and fingers wrap the handguard. Both hands' fingers are posed in the match now, not only the trigger hand."
+    "ar": "إيد الشمال بقت بتلف حوالين واقي الإيد: الرسغ بقى ورا النقطة اللي بيمسكها والكف بيتقفل عليها، فالصوابع بقت بتعدي فوق الماسورة وتنزل الناحية التانية بدل ما كانت بتلف في الهوا تحتها. اللفة دي هي اللي بتخلي البندقية تعدي جوّه إيدك مش إن إيدك تتحط جنبها.",
+    "en": "The support hand now wraps the handguard: the wrist stays behind the point it holds and the palm closes on it, so the fingers pass over the tube and come down the far side instead of curling in the air under it. That roll is what puts the weapon through the hand rather than the hand beside it."
   }
 }
