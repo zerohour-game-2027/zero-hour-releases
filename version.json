@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.38",
-  "version_code": 738,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.38.apk",
-  "sha256": "172a3fede1c89870629ac7b8afe2b25e8fc967248bfedf1585f8783352529ff1",
+  "version_name": "v7.39",
+  "version_code": 739,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.39.apk",
+  "sha256": "c1dbb5a4e48a6636abc04ab9b6a7e9518d98391460d97221481af8ad541c8c3a",
   "size_bytes": 36995175,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.38.apk",
-  "notes_ar": "وضع التصويب بقى أعرض: القطعة بقت من 12 لـ17 بالمئة من عرض الشاشة بدل ما كانت عصاية سودة، والدهبي على جنابها بان. القفاز والذراع بقوا أفتح شوية فاليد بقت تبان كإيد مش كتلة غامقة، والذراع اليمين لسه خارجة من تحت الشاشة زي ما هي. والنشان لسه على النص بالظبط.",
-  "notes_en": "The sights are wider now: the weapon reads from 12 to 17 percent of the frame width instead of a black stick, and the gold on its flanks shows. The glove and sleeve are lighter, so the hand reads as a hand instead of a dark mass, and the right forearm still runs out of the bottom edge. The sight is still dead on the centre line.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.39.apk",
+  "notes_ar": "اليد بقت تبان أحسن: النور اللي بيضوي السلاح بقى من ورا الكاميرا وفوقها، فالوشوش اللي إنت شايفها هي اللي بتنوّر، والصوابع بانت على القبضة. وجسم السلاح في وضع التصويب بقى له لون متوسط بدل ما كان كتل سودة، فشكله بان والحلقات الدهبي لسه زي ما هي.",
+  "notes_en": "The hand reads better now: the weapon's own fill comes from behind and above the camera, so the faces you actually look at are the lit ones, and the fingers show on the grip. The receiver body at the sights has a mid-tone instead of being a stack of black blocks, so its form reads, and the gold rails are untouched.",
   "notes": {
-    "ar": "وضع التصويب بقى أعرض: القطعة بقت من 12 لـ17 بالمئة من عرض الشاشة بدل ما كانت عصاية سودة، والدهبي على جنابها بان. القفاز والذراع بقوا أفتح شوية فاليد بقت تبان كإيد مش كتلة غامقة، والذراع اليمين لسه خارجة من تحت الشاشة زي ما هي. والنشان لسه على النص بالظبط.",
-    "en": "The sights are wider now: the weapon reads from 12 to 17 percent of the frame width instead of a black stick, and the gold on its flanks shows. The glove and sleeve are lighter, so the hand reads as a hand instead of a dark mass, and the right forearm still runs out of the bottom edge. The sight is still dead on the centre line."
+    "ar": "اليد بقت تبان أحسن: النور اللي بيضوي السلاح بقى من ورا الكاميرا وفوقها، فالوشوش اللي إنت شايفها هي اللي بتنوّر، والصوابع بانت على القبضة. وجسم السلاح في وضع التصويب بقى له لون متوسط بدل ما كان كتل سودة، فشكله بان والحلقات الدهبي لسه زي ما هي.",
+    "en": "The hand reads better now: the weapon's own fill comes from behind and above the camera, so the faces you actually look at are the lit ones, and the fingers show on the grip. The receiver body at the sights has a mid-tone instead of being a stack of black blocks, so its form reads, and the gold rails are untouched."
   }
 }
