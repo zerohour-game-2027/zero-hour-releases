@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.65",
-  "version_code": 765,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.65.apk",
-  "sha256": "8f8214b5ceba50f96443499e102e1f9cf91de5495eb966e2809eb313fa42ac85",
+  "version_name": "v7.66",
+  "version_code": 766,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.66.apk",
+  "sha256": "ce834a03496dc7baa57e0fd3bec50abf712fbe1efd22162c2bc400aa4573ae3e",
   "size_bytes": 37102761,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.65.apk",
-  "notes_ar": "الهوا بقى باين في المسافة: ضباب خفيف يبدأ بعد أول ستة أمتار، فالحوش اللي تحت رجلك زي ما هو والسما زي ما هي، والمiddle distance بقى فيه عمق بدل ما كان حاد زي القريب.",
-  "notes_en": "The air now reads at distance: a light haze that starts six metres out, so the yard at your feet and the sky are exactly as they were, and the middle distance has depth instead of being as crisp as the foreground.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.66.apk",
+  "notes_ar": "مفيش أي تغيير في الشكل. النسخة دي بتخلي تجهيز الخريطة يخلص بنفس الطريقة كل مرة، فاللعبة بتفتح بنفس الشكل ونفس السرعة على كل جهاز مهما كان بطيء في أول ثانية.",
+  "notes_en": "No change to the look. This build makes the map setup finish the same way every time, so the game opens with the same look and the same cost on every device however slow its first second is.",
   "notes": {
-    "ar": "الهوا بقى باين في المسافة: ضباب خفيف يبدأ بعد أول ستة أمتار، فالحوش اللي تحت رجلك زي ما هو والسما زي ما هي، والمiddle distance بقى فيه عمق بدل ما كان حاد زي القريب.",
-    "en": "The air now reads at distance: a light haze that starts six metres out, so the yard at your feet and the sky are exactly as they were, and the middle distance has depth instead of being as crisp as the foreground."
+    "ar": "مفيش أي تغيير في الشكل. النسخة دي بتخلي تجهيز الخريطة يخلص بنفس الطريقة كل مرة، فاللعبة بتفتح بنفس الشكل ونفس السرعة على كل جهاز مهما كان بطيء في أول ثانية.",
+    "en": "No change to the look. This build makes the map setup finish the same way every time, so the game opens with the same look and the same cost on every device however slow its first second is."
   }
 }
