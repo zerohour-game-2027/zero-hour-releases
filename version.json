@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.79",
-  "version_code": 779,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.79.apk",
-  "sha256": "dbe895f866655d30b9d45f2e0b2cc47cec91460ae04770e9167d3153e2a06cbd",
+  "version_name": "v7.80",
+  "version_code": 780,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.80.apk",
+  "sha256": "2fc149964ddef528a819537f6aad8b2d9d827b5ebcd6fe05c6247c8c5b25177a",
   "size_bytes": 37146662,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.79.apk",
-  "notes_ar": "قائمة الإعدادات بقت أهدى: الصفوف بقت سطوح غامقة بخط رفيع من فوق وظل تحتها، والدهبي بقى على البروز والخلفية بدل ما كان إطار حوالين كل صف.",
-  "notes_en": "The settings list is calmer: rows are dark surfaces with a lit top edge and a shadow, and the gold is an accent on the frame instead of an outline around every row.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.80.apk",
+  "notes_ar": "صفوف الإعدادات رجّعنا لها الحد، بس بلون دافي غامق مش دهبي، فبقت تبان أزرار تتدوس من غير ما كل صف يزعّق. الدهبي بقى على الإطار والبروز بس.",
+  "notes_en": "The settings rows have their edge back, in a warm dark tone rather than gold, so they read as buttons again without every row shouting. The gold stays on the frame and the hover.",
   "notes": {
-    "ar": "قائمة الإعدادات بقت أهدى: الصفوف بقت سطوح غامقة بخط رفيع من فوق وظل تحتها، والدهبي بقى على البروز والخلفية بدل ما كان إطار حوالين كل صف.",
-    "en": "The settings list is calmer: rows are dark surfaces with a lit top edge and a shadow, and the gold is an accent on the frame instead of an outline around every row."
+    "ar": "صفوف الإعدادات رجّعنا لها الحد، بس بلون دافي غامق مش دهبي، فبقت تبان أزرار تتدوس من غير ما كل صف يزعّق. الدهبي بقى على الإطار والبروز بس.",
+    "en": "The settings rows have their edge back, in a warm dark tone rather than gold, so they read as buttons again without every row shouting. The gold stays on the frame and the hover."
   }
 }
