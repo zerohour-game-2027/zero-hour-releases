@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.24",
-  "version_code": 724,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.24.apk",
-  "sha256": "5873e539aaba50da95333a43464426a6995c2e4ff7c88bb17cb08c89bd86d191",
+  "version_name": "v7.25",
+  "version_code": 725,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.25.apk",
+  "sha256": "2307731469b68c222f3f874932d57402958b4518284645c222b836cabc70a5c5",
   "size_bytes": 36821128,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.24.apk",
-  "notes_ar": "إيدين البوتات: البوتات بقت بتمسك السلاح بإيديها الاتنين زي اللاعب بالظبط، مش بإيد واحدة والثانية مرمية جنبها. كان الحل بتاع الإيد الشمال متوصل بجسم اللاعب بس، فكل بوت في الملعب كان ماشي بالأنيميشن اللي مفيهاش قفل للصوابع - والإيد كانت بتنزل جنب البطن. دلوقتي كل شخصية في الملعب ليها حسابها الخاص.",
-  "notes_en": "Bots' hands: bots now hold their weapon with both hands, the same way the player does, instead of one hand with the other hanging at their side. The support-hand solve was only ever wired to the player's own body, so every bot in a match ran on the animation alone, which carries no finger pose, and the free hand dropped to the belly. Every character on the field now gets its own solve.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.25.apk",
+  "notes_ar": "الأداء: حركة إيد الشخصيات بقت بتتحسب للشخصيات اللي قريبة منك واللي في الكادر بس، مش لكل واحد في الملعب. قبل كده كل شخصية كانت بتتحسب كل فريم، وده كان ممكن يتقّل اللعبة على الموبايل. اللي بعيد أو بره الكادر بيحتفظ بحركته زي ما هي لحد ما يبان تاني.",
+  "notes_en": "Performance: the character hand pose is now worked out only for characters near you and in view, instead of every character on the field every frame, which is what could cost frames on a phone. A character that is far away or off screen keeps the pose it already has until it comes back into view.",
   "notes": {
-    "ar": "إيدين البوتات: البوتات بقت بتمسك السلاح بإيديها الاتنين زي اللاعب بالظبط، مش بإيد واحدة والثانية مرمية جنبها. كان الحل بتاع الإيد الشمال متوصل بجسم اللاعب بس، فكل بوت في الملعب كان ماشي بالأنيميشن اللي مفيهاش قفل للصوابع - والإيد كانت بتنزل جنب البطن. دلوقتي كل شخصية في الملعب ليها حسابها الخاص.",
-    "en": "Bots' hands: bots now hold their weapon with both hands, the same way the player does, instead of one hand with the other hanging at their side. The support-hand solve was only ever wired to the player's own body, so every bot in a match ran on the animation alone, which carries no finger pose, and the free hand dropped to the belly. Every character on the field now gets its own solve."
+    "ar": "الأداء: حركة إيد الشخصيات بقت بتتحسب للشخصيات اللي قريبة منك واللي في الكادر بس، مش لكل واحد في الملعب. قبل كده كل شخصية كانت بتتحسب كل فريم، وده كان ممكن يتقّل اللعبة على الموبايل. اللي بعيد أو بره الكادر بيحتفظ بحركته زي ما هي لحد ما يبان تاني.",
+    "en": "Performance: the character hand pose is now worked out only for characters near you and in view, instead of every character on the field every frame, which is what could cost frames on a phone. A character that is far away or off screen keeps the pose it already has until it comes back into view."
   }
 }
