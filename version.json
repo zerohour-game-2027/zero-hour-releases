@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.72",
-  "version_code": 772,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.72.apk",
-  "sha256": "905c62a40a20cace352ef646145e2cc44b2509b6ca5999d1fa77ad666a75b7f5",
+  "version_name": "v7.73",
+  "version_code": 773,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.73.apk",
+  "sha256": "953e8480d8efbcf6c020bfbac429eef80f40e8332bcb7afb993f373446004e82",
   "size_bytes": 37133529,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.72.apk",
-  "notes_ar": "الجندي في القائمة الرئيسية بقى واقف مواجه الكاميرا ومسلّح، وإضاءة دافئة من ورا بتفصله عن الرمل، فبقى شكله بطل مش مجند.",
-  "notes_en": "The soldier on the main menu now stands facing the camera at the ready, with a warm rim light separating him from the sand, so he reads as a hero rather than a recruit.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.73.apk",
+  "notes_ar": "طقم الجندي الأساسي بقى رملي وجلد غامق بدل الأزرق الرمادي، والنحاس الدهبي بقى لمسة واحدة على العُدد. الفرق واضح في شاشة البداية.",
+  "notes_en": "The base outfit is sand and dark leather instead of grey-blue, with a single brass-gold accent on the fittings. It shows on the first screen.",
   "notes": {
-    "ar": "الجندي في القائمة الرئيسية بقى واقف مواجه الكاميرا ومسلّح، وإضاءة دافئة من ورا بتفصله عن الرمل، فبقى شكله بطل مش مجند.",
-    "en": "The soldier on the main menu now stands facing the camera at the ready, with a warm rim light separating him from the sand, so he reads as a hero rather than a recruit."
+    "ar": "طقم الجندي الأساسي بقى رملي وجلد غامق بدل الأزرق الرمادي، والنحاس الدهبي بقى لمسة واحدة على العُدد. الفرق واضح في شاشة البداية.",
+    "en": "The base outfit is sand and dark leather instead of grey-blue, with a single brass-gold accent on the fittings. It shows on the first screen."
   }
 }
