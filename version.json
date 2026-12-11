@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.33",
-  "version_code": 733,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.33.apk",
-  "sha256": "a5dcf9652b547f74307a076bd7c3e0e0d418e4496f6482d598fa5d738c99b0f9",
-  "size_bytes": 36938777,
+  "version_name": "v7.34",
+  "version_code": 734,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.34.apk",
+  "sha256": "35eaafaed4398dfa2e60641efdb8a4da3bfa5e61de3ea75582691caf5ffff8fd",
+  "size_bytes": 36943227,
   "size": "35.2 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.33.apk",
-  "notes_ar": "أسماء اللاعبين فوق راسهم بقت مقروءة بالعربي: الحروف متوصلة ومرتبة صح، وحجم الاسم بيكبر مع القرب ويصغر مع البعد لحد ما يختفي، والقوس البرتقالي فوق الاسم بيفضل موجود بعد كده. ومفيش اسم بيظهر لو صاحبه واقف ورا حيطة، ومفيش اسمين بيلزقوا في بعض. كمان الظل: الأرض اللي في الضل كانت سودة تقريبًا (٥ من ٢٥٥)، دلوقتي بقت بني واضح (٤١) مقابل ١٥٧ في الشمس، فالأمبير والدم بتوعك بقوا مقروئين على الأرض.",
-  "notes_en": "Names above players now read properly in Arabic: joined letters, correct order, a plate that grows as you close in and shrinks with distance until it fades, with the chevron still marking the man after that. No name shows for someone standing behind a wall, and no two plates touch. Shadows too: ground in shade was almost black (5 of 255) and now reads as brown sand (41) against 157 in the sun, so the ammo counter and the health bar sit on something readable.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.34.apk",
+  "notes_ar": "العالم مبقاش لون واحد. الرمل بقى فاتح ومائل للبرودة، والحيطان بقت طوب طيني أحمر أهدى، والصناديق خشب غامق ودافي، والأعمدة حجر جيري فاتح بارد عليه لمعة خفيفة، والهرم فاضل أفتح وأبرد حاجة في الأفق. النتيجة إن الدهبي على السلاح وفي الواجهة بقى اللون السخن الوحيد في الصورة، فبقى بيبان.",
+  "notes_en": "The world is no longer one tan. The sand is pale and a shade cool, walls are duller red mudbrick, crates are dark warm wood, columns are pale cool limestone with a light sheen, and the pyramid stays the palest, coolest thing on the horizon. The gold on the weapon and in the HUD is now the only hot colour in the frame, so it reads.",
   "notes": {
-    "ar": "أسماء اللاعبين فوق راسهم بقت مقروءة بالعربي: الحروف متوصلة ومرتبة صح، وحجم الاسم بيكبر مع القرب ويصغر مع البعد لحد ما يختفي، والقوس البرتقالي فوق الاسم بيفضل موجود بعد كده. ومفيش اسم بيظهر لو صاحبه واقف ورا حيطة، ومفيش اسمين بيلزقوا في بعض. كمان الظل: الأرض اللي في الضل كانت سودة تقريبًا (٥ من ٢٥٥)، دلوقتي بقت بني واضح (٤١) مقابل ١٥٧ في الشمس، فالأمبير والدم بتوعك بقوا مقروئين على الأرض.",
-    "en": "Names above players now read properly in Arabic: joined letters, correct order, a plate that grows as you close in and shrinks with distance until it fades, with the chevron still marking the man after that. No name shows for someone standing behind a wall, and no two plates touch. Shadows too: ground in shade was almost black (5 of 255) and now reads as brown sand (41) against 157 in the sun, so the ammo counter and the health bar sit on something readable."
+    "ar": "العالم مبقاش لون واحد. الرمل بقى فاتح ومائل للبرودة، والحيطان بقت طوب طيني أحمر أهدى، والصناديق خشب غامق ودافي، والأعمدة حجر جيري فاتح بارد عليه لمعة خفيفة، والهرم فاضل أفتح وأبرد حاجة في الأفق. النتيجة إن الدهبي على السلاح وفي الواجهة بقى اللون السخن الوحيد في الصورة، فبقى بيبان.",
+    "en": "The world is no longer one tan. The sand is pale and a shade cool, walls are duller red mudbrick, crates are dark warm wood, columns are pale cool limestone with a light sheen, and the pyramid stays the palest, coolest thing on the horizon. The gold on the weapon and in the HUD is now the only hot colour in the frame, so it reads."
   }
 }
