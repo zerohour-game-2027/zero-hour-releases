@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.43",
-  "version_code": 743,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.43.apk",
-  "sha256": "895cad695a641a87e254f397ef083f509f2fea9d5c7aa86cfff37f44a531f373",
-  "size_bytes": 37017397,
+  "version_name": "v7.44",
+  "version_code": 744,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.44.apk",
+  "sha256": "f5331dd36302f23171788c718dde519b13c52b5337fa8948792a7c6f41dd61c9",
+  "size_bytes": 37026281,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.43.apk",
-  "notes_ar": "علامة التصويب بقت باينة على أي خلفية فاتحة: الحد الغامق تحت كل شرطة بقى أوسع، والشرطات أطول، والمركز بقى دايرة غامقة فيها النقطة الدهبي بدل حلقة رقيقة. اتقاس على نفس الكادر قبل وبعد: أغمق بكسل جوه العلامة 1.4 والخلفية اللي وراه 118.5، يعني الحد بيفصل 117 درجة عن أفتح حاجة وراه.",
-  "notes_en": "The aiming mark holds against a bright background now: the dark edge under each arm is wider, the arms are longer, and the centre is a dark disc with the gold dot in it instead of a thin ring. Measured on the same frame before and after: the darkest pixel inside the mark is 1.4 against a background of 118.5, so the edge separates 117 luminance from the brightest thing behind it.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.44.apk",
+  "notes_ar": "ضهر السلاح وقت التصويب بقى أسود زي باقي السلاح. كان بيتقري كسلم من درجات رمادية فاتحة: القياس قال إن الدرجات دي كانت 137 لـ180 والجسم كله 20 لـ45، ودلوقتي بقت من 0 لـ51. السبب إن وشوش السلاح اللي بتبص للسما كانت بتعكس السما، فالrail وفتحاته وضهر الريسهيفر بقوا بلون أغمج بمعدن أقل وخشونة أعلى، والقضيب بقى فيه خمس فتحات قدام المنظار بدل تسعة تحته.",
+  "notes_en": "The back of the weapon at the sights is black like the rest of it. It used to read as a staircase of light grey treads: those bands measured 137 to 180 luminance against a body at 20 to 45, and they measure 0 to 51 now. The cause was the black finish mirroring the sky off any face turned upward, so the rail, its slots and the receiver rear now draw with less metal, more roughness and less sky, and the rail carries five slots forward of the sight instead of nine under it.",
   "notes": {
-    "ar": "علامة التصويب بقت باينة على أي خلفية فاتحة: الحد الغامق تحت كل شرطة بقى أوسع، والشرطات أطول، والمركز بقى دايرة غامقة فيها النقطة الدهبي بدل حلقة رقيقة. اتقاس على نفس الكادر قبل وبعد: أغمق بكسل جوه العلامة 1.4 والخلفية اللي وراه 118.5، يعني الحد بيفصل 117 درجة عن أفتح حاجة وراه.",
-    "en": "The aiming mark holds against a bright background now: the dark edge under each arm is wider, the arms are longer, and the centre is a dark disc with the gold dot in it instead of a thin ring. Measured on the same frame before and after: the darkest pixel inside the mark is 1.4 against a background of 118.5, so the edge separates 117 luminance from the brightest thing behind it."
+    "ar": "ضهر السلاح وقت التصويب بقى أسود زي باقي السلاح. كان بيتقري كسلم من درجات رمادية فاتحة: القياس قال إن الدرجات دي كانت 137 لـ180 والجسم كله 20 لـ45، ودلوقتي بقت من 0 لـ51. السبب إن وشوش السلاح اللي بتبص للسما كانت بتعكس السما، فالrail وفتحاته وضهر الريسهيفر بقوا بلون أغمج بمعدن أقل وخشونة أعلى، والقضيب بقى فيه خمس فتحات قدام المنظار بدل تسعة تحته.",
+    "en": "The back of the weapon at the sights is black like the rest of it. It used to read as a staircase of light grey treads: those bands measured 137 to 180 luminance against a body at 20 to 45, and they measure 0 to 51 now. The cause was the black finish mirroring the sky off any face turned upward, so the rail, its slots and the receiver rear now draw with less metal, more roughness and less sky, and the rail carries five slots forward of the sight instead of nine under it."
   }
 }
