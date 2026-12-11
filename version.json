@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.47",
-  "version_code": 747,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.47.apk",
-  "sha256": "5b45adad7fe33a271eb6e5a14402f0ed9373c56cd8b728d42745a11f4a688145",
+  "version_name": "v7.48",
+  "version_code": 748,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.48.apk",
+  "sha256": "b2377aaa04349fcbb905684f885a202bf3e05da51c3b9549adda21827ce8bbd6",
   "size_bytes": 37034803,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.47.apk",
-  "notes_ar": "شريط الصحة اتنقل من النص تحت لبرة السلاح لمكانه فوق شمال تحت الأزرار الدايرة، فبقى بعيد عن السلاح في التلات وضعات. الأخضر بقى أغمق وأهدى (درجة ١٠٥ بدل ١١٦ وتشبع ٠.٤٦ بدل ٠.٦٥) وبقى داخل الپاليت بتاعة الصحرا، لسه أخضر وواضح.",
-  "notes_en": "The health bar has moved off the middle of the screen, where the weapon rose into it at the sights, to the top left under the round buttons: clear of the weapon in all three poses. The green is deeper and quieter now, hue 105 instead of 116 at saturation 0.46 instead of 0.65, so it sits in the desert palette and still reads as green.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.48.apk",
+  "notes_ar": "حيطان الحوطة بقى ليها قاعدة حجرية غامقة حوالين كل ضلع، ٥٢ سم وبارزة ١١ سم عن الوشين، فالوش مبقاش درجة واحدة من الأرض للسقف. القياس: على الوش اللي في الضل كان ٤٣ لـ٤٥ وبقى ١٦ عند القاعدة، وعلى الوش اللي في الشمس ١٤٥ بقى ١٠٠.",
+  "notes_en": "Every compound wall has a dark stone plinth course at its foot now: 52 cm tall and 11 cm proud of both faces, so the wall is no longer one value from the ground to the cap. Measured: the shadowed face went from 43 to 45 down to 16 at the base, and the sunlit face from 145 to 100.",
   "notes": {
-    "ar": "شريط الصحة اتنقل من النص تحت لبرة السلاح لمكانه فوق شمال تحت الأزرار الدايرة، فبقى بعيد عن السلاح في التلات وضعات. الأخضر بقى أغمق وأهدى (درجة ١٠٥ بدل ١١٦ وتشبع ٠.٤٦ بدل ٠.٦٥) وبقى داخل الپاليت بتاعة الصحرا، لسه أخضر وواضح.",
-    "en": "The health bar has moved off the middle of the screen, where the weapon rose into it at the sights, to the top left under the round buttons: clear of the weapon in all three poses. The green is deeper and quieter now, hue 105 instead of 116 at saturation 0.46 instead of 0.65, so it sits in the desert palette and still reads as green."
+    "ar": "حيطان الحوطة بقى ليها قاعدة حجرية غامقة حوالين كل ضلع، ٥٢ سم وبارزة ١١ سم عن الوشين، فالوش مبقاش درجة واحدة من الأرض للسقف. القياس: على الوش اللي في الضل كان ٤٣ لـ٤٥ وبقى ١٦ عند القاعدة، وعلى الوش اللي في الشمس ١٤٥ بقى ١٠٠.",
+    "en": "Every compound wall has a dark stone plinth course at its foot now: 52 cm tall and 11 cm proud of both faces, so the wall is no longer one value from the ground to the cap. Measured: the shadowed face went from 43 to 45 down to 16 at the base, and the sunlit face from 145 to 100."
   }
 }
