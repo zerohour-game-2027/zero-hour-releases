@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.28",
-  "version_code": 728,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.28.apk",
-  "sha256": "e91c5cac4a58f43c8d3e1b0b23729b72b267d8a4a8229dc66bdc5c1fac014f55",
-  "size_bytes": 36850822,
-  "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.28.apk",
-  "notes_ar": "إحساس السلاح اتظبط: الارتداد بقى بيتراكم مع كل طلقة وانت ماسك الزناد، وبيرجع لمكانه بالظبط بعد ما تسيب الزناد في أقل من نص ثانية. الكاميرا بقت بتهز أقل من السلاح، فيه تنفس خفيف وانته واقف، والتصويب أسرع وبيستقر على النقطة بدل ما يهز.",
-  "notes_en": "Weapon feel: recoil now climbs shot by shot while the trigger is held and returns exactly to where it started within about half a second of release. The camera kicks less than the gun, the weapon breathes slightly at rest, and the aim transition is faster and settles onto the reticle instead of arriving at full speed.",
+  "version_name": "v7.29",
+  "version_code": 729,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.29.apk",
+  "sha256": "ae6309a70b07c5fdd03b36c60cb3a8dd2eae18fd980570cdc147e09673f4b33b",
+  "size_bytes": 36863806,
+  "size": "35.2 MB",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.29.apk",
+  "notes_ar": "فلاش الطلقة اتعاد من الأول: بقى شكل لسان لهب قصير وعريض عند فوهة الماسورة بدل بقعة ضوء، ونوره بقى واقع على الماسورة والسلاح بس ومش بينور الحيطة ولا السقف ولا بيغيّر لون السلاح. وعلامة الرصاصة اللي بتضرب في الحيطة بقت غبار واضح تشوفه من بعيد، وعلامة الإصابة بقت أربع شرطات صغيرة حوالين النقطة ومش بتغطيها، وأثر الرصاصة بيظهر في طلقة من كل تلاتة. وشريط \"التقطت سلاح\" بقى على خلفية غامقة فوق شريط الصحة، مش فوق زرار الإطلاق.",
+  "notes_en": "Muzzle flash rebuilt: a short wide flame at the crown instead of a bright smear, and its light now falls on the barrel and the gun only, so it no longer lifts the wall or the ceiling and no longer turns the gun pale. Where the round lands there is a dust puff you can see at distance, hits are confirmed by four small ticks around the reticle instead of an X across it, and the tracer rides one round in three. The pickup notice now sits on its own dark plate above the health bar instead of across the fire button.",
   "notes": {
-    "ar": "إحساس السلاح اتظبط: الارتداد بقى بيتراكم مع كل طلقة وانت ماسك الزناد، وبيرجع لمكانه بالظبط بعد ما تسيب الزناد في أقل من نص ثانية. الكاميرا بقت بتهز أقل من السلاح، فيه تنفس خفيف وانته واقف، والتصويب أسرع وبيستقر على النقطة بدل ما يهز.",
-    "en": "Weapon feel: recoil now climbs shot by shot while the trigger is held and returns exactly to where it started within about half a second of release. The camera kicks less than the gun, the weapon breathes slightly at rest, and the aim transition is faster and settles onto the reticle instead of arriving at full speed."
+    "ar": "فلاش الطلقة اتعاد من الأول: بقى شكل لسان لهب قصير وعريض عند فوهة الماسورة بدل بقعة ضوء، ونوره بقى واقع على الماسورة والسلاح بس ومش بينور الحيطة ولا السقف ولا بيغيّر لون السلاح. وعلامة الرصاصة اللي بتضرب في الحيطة بقت غبار واضح تشوفه من بعيد، وعلامة الإصابة بقت أربع شرطات صغيرة حوالين النقطة ومش بتغطيها، وأثر الرصاصة بيظهر في طلقة من كل تلاتة. وشريط \"التقطت سلاح\" بقى على خلفية غامقة فوق شريط الصحة، مش فوق زرار الإطلاق.",
+    "en": "Muzzle flash rebuilt: a short wide flame at the crown instead of a bright smear, and its light now falls on the barrel and the gun only, so it no longer lifts the wall or the ceiling and no longer turns the gun pale. Where the round lands there is a dust puff you can see at distance, hits are confirmed by four small ticks around the reticle instead of an X across it, and the tracer rides one round in three. The pickup notice now sits on its own dark plate above the health bar instead of across the fire button."
   }
 }
