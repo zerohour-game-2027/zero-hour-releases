@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.95",
-  "version_code": 795,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.95.apk",
-  "sha256": "8cf77551e87428ccf212bb3530a50b5ba1e1812d70bc3f65f2fb68fd0c0e1177",
-  "size_bytes": 37173020,
+  "version_name": "v7.96",
+  "version_code": 796,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.96.apk",
+  "sha256": "2aa2c446a4c81e8581f591d3a43863bec69a66f26750e25351bed934cb92ccdf",
+  "size_bytes": 37190760,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.95.apk",
-  "notes_ar": "النقطة الحمرا بقت حمرا فعلاً مش نقطة بيضة، وفيه هالة خفيفة حواليها فتبان في الشمس وفي الضل.",
-  "notes_en": "The aiming dot is a real red now instead of a white speck, with a soft halo so it reads against bright sand and against shade.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.96.apk",
+  "notes_ar": "منظار السلاح بقى أسود. البدن كان بيطلع عملة رمادية مطفية مهما غيّرنا لونه، لأن السطح اللي بيقابل الكاميرا مش واخد شمس ولا سما. دلوقتي بياخد نفس إضاءة السلاح على لون أغمق، فالمنظار أسود وباين شكله، والحلية الذهبية زي ما هي.",
+  "notes_en": "The optic housing is black now. It kept coming out as a flat grey coin whatever colour we gave it, because the face turned at the camera takes neither the sun nor the sky. It takes the gun's own lighting on a darker colour now, so the housing reads black with its shape, and the gold collar is unchanged.",
   "notes": {
-    "ar": "النقطة الحمرا بقت حمرا فعلاً مش نقطة بيضة، وفيه هالة خفيفة حواليها فتبان في الشمس وفي الضل.",
-    "en": "The aiming dot is a real red now instead of a white speck, with a soft halo so it reads against bright sand and against shade."
+    "ar": "منظار السلاح بقى أسود. البدن كان بيطلع عملة رمادية مطفية مهما غيّرنا لونه، لأن السطح اللي بيقابل الكاميرا مش واخد شمس ولا سما. دلوقتي بياخد نفس إضاءة السلاح على لون أغمق، فالمنظار أسود وباين شكله، والحلية الذهبية زي ما هي.",
+    "en": "The optic housing is black now. It kept coming out as a flat grey coin whatever colour we gave it, because the face turned at the camera takes neither the sun nor the sky. It takes the gun's own lighting on a darker colour now, so the housing reads black with its shape, and the gold collar is unchanged."
   }
 }
