@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.17",
-  "version_code": 717,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.17.apk",
-  "sha256": "a0fa132f6080fb2c0774f32d1d623976046a20cb9511814fe50159f4892d2d82",
-  "size_bytes": 36791064,
+  "version_name": "v7.18",
+  "version_code": 718,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.18.apk",
+  "sha256": "0c2bb35f2665cd69c31aeef67a9b8720b0ef61ed5f8efd5714573fd124e3c9a4",
+  "size_bytes": 36795160,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.17.apk",
-  "notes_ar": "الصخرة. صخرة كبيرة على الخريطة، أعلى من أي حيطة أو سطح، تتشال منها على الأفق وانت في نص الخريطة، ومعاها حجر صغير حوالين رجلها. اسمها «الصخرة» وبيظهر لما تقرب منها، وليها نقطة على الخريطة الصغيرة زي باقي الأماكن.",
-  "notes_en": "The Rock. A big outcrop on the map, taller than any wall or roof, standing on the skyline from the middle of the map with a skirt of boulders round its base. It is named «الصخرة / The Rock», the name shows when you come up to it, and it has its own dot on the minimap with the other places.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.18.apk",
+  "notes_ar": "تغطية الميدان: الصناديق الشاحبة اللي كانت واقفة في الفراغ بقت بتاخد إضاءة الأدوات نفسها، فصارت على قيمة الرمل بدل ما تكون أفتح من السما. والعربية المحطّمة اتبنت من جديد: مقدمة مطبوقة وكابينة مزحلقة وعجلات مكشوفة، بقت تتقري كعربية مش كصندوق.",
+  "notes_en": "Field cover: the pale blank blocks standing in the open now take the map's own prop lighting, so they sit at the sand's value instead of reading brighter than the sky. The wrecked vehicle was rebuilt - bent nose, shifted cabin, exposed wheels - and reads as a wreck rather than a cube.",
   "notes": {
-    "ar": "الصخرة. صخرة كبيرة على الخريطة، أعلى من أي حيطة أو سطح، تتشال منها على الأفق وانت في نص الخريطة، ومعاها حجر صغير حوالين رجلها. اسمها «الصخرة» وبيظهر لما تقرب منها، وليها نقطة على الخريطة الصغيرة زي باقي الأماكن.",
-    "en": "The Rock. A big outcrop on the map, taller than any wall or roof, standing on the skyline from the middle of the map with a skirt of boulders round its base. It is named «الصخرة / The Rock», the name shows when you come up to it, and it has its own dot on the minimap with the other places."
+    "ar": "تغطية الميدان: الصناديق الشاحبة اللي كانت واقفة في الفراغ بقت بتاخد إضاءة الأدوات نفسها، فصارت على قيمة الرمل بدل ما تكون أفتح من السما. والعربية المحطّمة اتبنت من جديد: مقدمة مطبوقة وكابينة مزحلقة وعجلات مكشوفة، بقت تتقري كعربية مش كصندوق.",
+    "en": "Field cover: the pale blank blocks standing in the open now take the map's own prop lighting, so they sit at the sand's value instead of reading brighter than the sky. The wrecked vehicle was rebuilt - bent nose, shifted cabin, exposed wheels - and reads as a wreck rather than a cube."
   }
 }
