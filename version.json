@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.76",
-  "version_code": 776,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.76.apk",
-  "sha256": "433d2f31f4c1caf917cc84fb16a1105dd8f8d582161c1a700128fa8fb3a47434",
+  "version_name": "v7.77",
+  "version_code": 777,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.77.apk",
+  "sha256": "d523aa9874ae747e7061978885abe66e6d8234f7327f2781673e9a2eea50766a",
   "size_bytes": 37142566,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.76.apk",
-  "notes_ar": "سلاح الخصوم بقى بنفس خامة سلاحك: معدن غامق بدل اللون الفاتح اللي كان شكله بلاستيك.",
-  "notes_en": "The weapon in an opponent's hands now wears the same finish as yours: dark metal instead of the pale plastic-looking default.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.77.apk",
+  "notes_ar": "السكن الذهبي بقى دهب حقيقي: الجسم برونز غامق والدهب لمعة على الحدود، بدل ما كان السلاح كله برتقالي.",
+  "notes_en": "The gold skin reads as metal now: a dark bronze body with gold catching the edges, instead of an orange gun.",
   "notes": {
-    "ar": "سلاح الخصوم بقى بنفس خامة سلاحك: معدن غامق بدل اللون الفاتح اللي كان شكله بلاستيك.",
-    "en": "The weapon in an opponent's hands now wears the same finish as yours: dark metal instead of the pale plastic-looking default."
+    "ar": "السكن الذهبي بقى دهب حقيقي: الجسم برونز غامق والدهب لمعة على الحدود، بدل ما كان السلاح كله برتقالي.",
+    "en": "The gold skin reads as metal now: a dark bronze body with gold catching the edges, instead of an orange gun."
   }
 }
