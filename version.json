@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.46",
-  "version_code": 746,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.46.apk",
-  "sha256": "eb8693d837ca6a4a758a6700e2f5a99569c4853e04a7f8151e4380cf5ffbf7d9",
-  "size_bytes": 37030377,
+  "version_name": "v7.47",
+  "version_code": 747,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.47.apk",
+  "sha256": "5b45adad7fe33a271eb6e5a14402f0ed9373c56cd8b728d42745a11f4a688145",
+  "size_bytes": 37034803,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.46.apk",
-  "notes_ar": "انعكاس عدسة المنظار بقى لمعة واحدة رقيقة ماشية على حرف العدسة الشمال فوق وبتختفي من الطرفين، بدل نقطتين فاتحتين كانوا بيتقروا كوساخ على الزجاج.",
-  "notes_en": "The optic's reflection is one soft highlight now, following the upper-left curve of the lens and fading to nothing at both ends, instead of two pale discs that read as dirt on the glass.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.47.apk",
+  "notes_ar": "شريط الصحة اتنقل من النص تحت لبرة السلاح لمكانه فوق شمال تحت الأزرار الدايرة، فبقى بعيد عن السلاح في التلات وضعات. الأخضر بقى أغمق وأهدى (درجة ١٠٥ بدل ١١٦ وتشبع ٠.٤٦ بدل ٠.٦٥) وبقى داخل الپاليت بتاعة الصحرا، لسه أخضر وواضح.",
+  "notes_en": "The health bar has moved off the middle of the screen, where the weapon rose into it at the sights, to the top left under the round buttons: clear of the weapon in all three poses. The green is deeper and quieter now, hue 105 instead of 116 at saturation 0.46 instead of 0.65, so it sits in the desert palette and still reads as green.",
   "notes": {
-    "ar": "انعكاس عدسة المنظار بقى لمعة واحدة رقيقة ماشية على حرف العدسة الشمال فوق وبتختفي من الطرفين، بدل نقطتين فاتحتين كانوا بيتقروا كوساخ على الزجاج.",
-    "en": "The optic's reflection is one soft highlight now, following the upper-left curve of the lens and fading to nothing at both ends, instead of two pale discs that read as dirt on the glass."
+    "ar": "شريط الصحة اتنقل من النص تحت لبرة السلاح لمكانه فوق شمال تحت الأزرار الدايرة، فبقى بعيد عن السلاح في التلات وضعات. الأخضر بقى أغمق وأهدى (درجة ١٠٥ بدل ١١٦ وتشبع ٠.٤٦ بدل ٠.٦٥) وبقى داخل الپاليت بتاعة الصحرا، لسه أخضر وواضح.",
+    "en": "The health bar has moved off the middle of the screen, where the weapon rose into it at the sights, to the top left under the round buttons: clear of the weapon in all three poses. The green is deeper and quieter now, hue 105 instead of 116 at saturation 0.46 instead of 0.65, so it sits in the desert palette and still reads as green."
   }
 }
