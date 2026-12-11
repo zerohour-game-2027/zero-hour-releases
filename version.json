@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.61",
-  "version_code": 761,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.61.apk",
-  "sha256": "a85ea33ad250bf187d14c2a1de83c022dae9316dc2ed7c676b403ef426c6b93b",
+  "version_name": "v7.62",
+  "version_code": 762,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.62.apk",
+  "sha256": "49ea240fa2346105fdfb3d0137309d9289519197bb9d95afc2d4fa6ed2960712",
   "size_bytes": 37094569,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.61.apk",
-  "notes_ar": "أداء أخف: أجزاء السلاح الثابتة بقت قطعة واحدة بدل عشرات القطع، فالهاتف بيرسمها بخطوات أقل. الشكل زي ما هو بالحرف، والذهب زي ما هو، واليد والمخزن والفلاش ما تغيروش.",
-  "notes_en": "Lighter frame: the weapon's fixed parts are now one piece per material instead of dozens, so the phone draws them in fewer steps. The look is unchanged to the pixel, the gold is exact, and the hands, the magazine and the muzzle flash are untouched.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.62.apk",
+  "notes_ar": "أداء أخف تاني: الخريطة بقت بتترسم بخطوات أقل بكتير، حوالي 300 خطوة رسم أقل كل إطار. الشكل زي ما هو، مفيش أي فرق في الصورة.",
+  "notes_en": "Lighter again: the map is drawn in far fewer steps, about 300 fewer draw calls every frame. The look is unchanged; the frame is identical to the previous build.",
   "notes": {
-    "ar": "أداء أخف: أجزاء السلاح الثابتة بقت قطعة واحدة بدل عشرات القطع، فالهاتف بيرسمها بخطوات أقل. الشكل زي ما هو بالحرف، والذهب زي ما هو، واليد والمخزن والفلاش ما تغيروش.",
-    "en": "Lighter frame: the weapon's fixed parts are now one piece per material instead of dozens, so the phone draws them in fewer steps. The look is unchanged to the pixel, the gold is exact, and the hands, the magazine and the muzzle flash are untouched."
+    "ar": "أداء أخف تاني: الخريطة بقت بتترسم بخطوات أقل بكتير، حوالي 300 خطوة رسم أقل كل إطار. الشكل زي ما هو، مفيش أي فرق في الصورة.",
+    "en": "Lighter again: the map is drawn in far fewer steps, about 300 fewer draw calls every frame. The look is unchanged; the frame is identical to the previous build."
   }
 }
