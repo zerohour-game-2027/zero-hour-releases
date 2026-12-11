@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.15",
-  "version_code": 715,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.15.apk",
-  "sha256": "aaa244a368a01c90c04c23ac8f32a141d0ec17a3beb94c51a83905ee5026be46",
+  "version_name": "v7.16",
+  "version_code": 716,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.16.apk",
+  "sha256": "ed4dc5cbd7efd95228dbfca30b068f88dddba9c0bcd27161e56824d6c4ac6ff5",
   "size_bytes": 36791064,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.15.apk",
-  "notes_ar": "الحارة اتولدت. الأرض اللي كانت متعلّمة بالردام في التحديث اللي فات بقى عليها حيطة وفناء وبير، وحوالينها خمس بيوت صغيرة بسقوف غامقة وبيبان واضحة، وبينهم حواري تمشي فيها. الصناديق والشكاير والقلل اللي كانت مركونة على الأرض بقت جوه الفناء حوالين البير.",
-  "notes_en": "The village is built. The ground the rubble marked last build now has its walls, a courtyard with a well in the middle, and five small huts around it with dark roofs and doorways you can read from twenty metres, with lanes between them you can walk down. The crates, sacks and jars that were set down on the bare ground are now inside the courtyard round the well.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.16.apk",
+  "notes_ar": "الحارة بقى ليها اسم. الاسم بيظهر لما تدخلها، وليها نقطة على الخريطة الصغيرة زي الأهرامات والسوق والآبار والكثبان وجرن النخل، والسوق والآبار مش هتتبني فوقها حصن تاني.",
+  "notes_en": "The village has a name. «الحارة / The Village» shows when you walk into it, and it has its own dot on the minimap beside the Pyramids, the Palm Grove, the Market, the Dunes and the Wells. Nothing else was built on top of it.",
   "notes": {
-    "ar": "الحارة اتولدت. الأرض اللي كانت متعلّمة بالردام في التحديث اللي فات بقى عليها حيطة وفناء وبير، وحوالينها خمس بيوت صغيرة بسقوف غامقة وبيبان واضحة، وبينهم حواري تمشي فيها. الصناديق والشكاير والقلل اللي كانت مركونة على الأرض بقت جوه الفناء حوالين البير.",
-    "en": "The village is built. The ground the rubble marked last build now has its walls, a courtyard with a well in the middle, and five small huts around it with dark roofs and doorways you can read from twenty metres, with lanes between them you can walk down. The crates, sacks and jars that were set down on the bare ground are now inside the courtyard round the well."
+    "ar": "الحارة بقى ليها اسم. الاسم بيظهر لما تدخلها، وليها نقطة على الخريطة الصغيرة زي الأهرامات والسوق والآبار والكثبان وجرن النخل، والسوق والآبار مش هتتبني فوقها حصن تاني.",
+    "en": "The village has a name. «الحارة / The Village» shows when you walk into it, and it has its own dot on the minimap beside the Pyramids, the Palm Grove, the Market, the Dunes and the Wells. Nothing else was built on top of it."
   }
 }
