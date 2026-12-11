@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.41",
-  "version_code": 741,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.41.apk",
-  "sha256": "a1d4e8533298214fad0c35c6539af2a7f51bab853ab3c70172eca8e241354e33",
+  "version_name": "v7.42",
+  "version_code": 742,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.42.apk",
+  "sha256": "7f32ffd379eb6957ac074fd4b933ebeba8574cacdea9ef508467cedcaf852ed0",
   "size_bytes": 36999617,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.41.apk",
-  "notes_ar": "علامة زر التصويب اتغيرت: بقت صورة منظار (أنبوبة بعين وشقب) بدل الدايرة اللي كانت بتشبه النشان، فبقى في الشاشة نشان واحد بس. زر الضرب زي ما هو، رصاصة بلهب دهبي.",
-  "notes_en": "The aim button's mark changed: it is an optic tube now instead of the ring that looked like a reticle, so there is only one crosshair on the screen. The fire button is unchanged, a bullet with a gold flame.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.42.apk",
+  "notes_ar": "علامة زر التصويب بقت شكل منظار من الجنب: الأنبوبة بتبقى أوسع عند العين الأمامية وبتضيق للخلف، فبقت تتقري كمنظار مش كصندوق على قاعدة.",
+  "notes_en": "The aim button's mark reads as a scope from the side now: the tube widens toward the objective end and tapers to the rear, so it reads as an optic rather than a box on a stand.",
   "notes": {
-    "ar": "علامة زر التصويب اتغيرت: بقت صورة منظار (أنبوبة بعين وشقب) بدل الدايرة اللي كانت بتشبه النشان، فبقى في الشاشة نشان واحد بس. زر الضرب زي ما هو، رصاصة بلهب دهبي.",
-    "en": "The aim button's mark changed: it is an optic tube now instead of the ring that looked like a reticle, so there is only one crosshair on the screen. The fire button is unchanged, a bullet with a gold flame."
+    "ar": "علامة زر التصويب بقت شكل منظار من الجنب: الأنبوبة بتبقى أوسع عند العين الأمامية وبتضيق للخلف، فبقت تتقري كمنظار مش كصندوق على قاعدة.",
+    "en": "The aim button's mark reads as a scope from the side now: the tube widens toward the objective end and tapers to the rear, so it reads as an optic rather than a box on a stand."
   }
 }
