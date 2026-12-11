@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.53",
-  "version_code": 753,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.53.apk",
-  "sha256": "b576c383d20c919629663e0ef7bcceff371965aa1a89c8b5158d11b7eab93fda",
-  "size_bytes": 37039245,
+  "version_name": "v7.54",
+  "version_code": 754,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.54.apk",
+  "sha256": "ade640fd379db245b50ee7c37bd34d9aa5f32380b74e22cef3c04b6e195608f2",
+  "size_bytes": 37056699,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.53.apk",
-  "notes_ar": "الشيب اللي جنب زرار القنبلة مبقى فيه قنبلة تانية زيها، بقى فيه سهم دائري دهبي معناه اضغط تغيّر. زرار القنبلة نفسه هو اللي بيعرض نوع القنبلة اللي معاك، والشيب بيقول بس إن فيه تغيير.",
-  "notes_en": "The chip beside the grenade button no longer draws a second grenade. It carries a gold circular arrow that means tap to change. The grenade button itself shows the type you are holding, so the disc says what you have and the chip says tap to change.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.54.apk",
+  "notes_ar": "شرطة الاتجاهات بقت بعيدة عن الوقت وعن رقم الدرجة، فمفيش شرطات بتقطع الكلام. والرملة اللي تحت، اللي كانت لون واحد مفيش فيها أي تفاصيل، بقى فيها شكل وتدرج على قد المسافة اللي العين بتشوفها.",
+  "notes_en": "The compass ticks now start clear of the match clock and sit below the degree figure, so no tick runs through either of them. The near sand, which was a single flat value with no form at all, now has tonal structure at the distance the eye actually reads.",
   "notes": {
-    "ar": "الشيب اللي جنب زرار القنبلة مبقى فيه قنبلة تانية زيها، بقى فيه سهم دائري دهبي معناه اضغط تغيّر. زرار القنبلة نفسه هو اللي بيعرض نوع القنبلة اللي معاك، والشيب بيقول بس إن فيه تغيير.",
-    "en": "The chip beside the grenade button no longer draws a second grenade. It carries a gold circular arrow that means tap to change. The grenade button itself shows the type you are holding, so the disc says what you have and the chip says tap to change."
+    "ar": "شرطة الاتجاهات بقت بعيدة عن الوقت وعن رقم الدرجة، فمفيش شرطات بتقطع الكلام. والرملة اللي تحت، اللي كانت لون واحد مفيش فيها أي تفاصيل، بقى فيها شكل وتدرج على قد المسافة اللي العين بتشوفها.",
+    "en": "The compass ticks now start clear of the match clock and sit below the degree figure, so no tick runs through either of them. The near sand, which was a single flat value with no form at all, now has tonal structure at the distance the eye actually reads."
   }
 }
