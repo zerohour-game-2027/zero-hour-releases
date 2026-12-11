@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.81",
-  "version_code": 781,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.81.apk",
-  "sha256": "0fd124ce01c5d00b1fea75903728666366b40cbd90f7d92d790f96b016d704ce",
-  "size_bytes": 37151112,
+  "version_name": "v7.82",
+  "version_code": 782,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.82.apk",
+  "sha256": "8d99f01835be30012699bdc50a93b422e9da2448f22c3671d5041eabac7bbbb7",
+  "size_bytes": 37155558,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.81.apk",
-  "notes_ar": "كل حواجز الحجر في الخريطة بقى لها كورنيش على القمة: الحرف اللي كان مقطوع على المكنة بقى حجر مترصّ بخطين ظل، فالجدار بيبان مبني مش بلوك.",
-  "notes_en": "Every stone wall on the map has a coping course on top: the machine-cut edge is now laid stones with two shadow lines, so a wall reads as built rather than as a block.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.82.apk",
+  "notes_ar": "الحارة بقى فيها بيتين بدور تاني: السقف مش مستوى واحد زي الأول، وفيه شبابيك، فالبنا بيبان مبني على مراحل مش بلوك واحد.",
+  "notes_en": "Two houses in the village now have a second storey: the roofline is no longer one flat level, and there are windows, so a building reads as built up in stages rather than as one block.",
   "notes": {
-    "ar": "كل حواجز الحجر في الخريطة بقى لها كورنيش على القمة: الحرف اللي كان مقطوع على المكنة بقى حجر مترصّ بخطين ظل، فالجدار بيبان مبني مش بلوك.",
-    "en": "Every stone wall on the map has a coping course on top: the machine-cut edge is now laid stones with two shadow lines, so a wall reads as built rather than as a block."
+    "ar": "الحارة بقى فيها بيتين بدور تاني: السقف مش مستوى واحد زي الأول، وفيه شبابيك، فالبنا بيبان مبني على مراحل مش بلوك واحد.",
+    "en": "Two houses in the village now have a second storey: the roofline is no longer one flat level, and there are windows, so a building reads as built up in stages rather than as one block."
   }
 }
