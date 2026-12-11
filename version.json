@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.84",
-  "version_code": 784,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.84.apk",
-  "sha256": "d9a1c85e09b41c9b863c6c4672cc2072e822c38a29c4283cacec4d5c6911cbad",
+  "version_name": "v7.85",
+  "version_code": 785,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.85.apk",
+  "sha256": "0dd0054ddbe6d9854ea33957073d0e7df0b936bf3fdd430b916f8b6821d059ca",
   "size_bytes": 37155558,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.84.apk",
-  "notes_ar": "حيطان الحوش بقت مدرّجة بحجر: تلات مدّات أفقية بين القاعدة والكرنيش، فوش الحيطة مش سطح واحد مقطوع من بلوكة واحدة.",
-  "notes_en": "The compound walls are coursed now: three horizontal courses between the plinth and the cornice, so a wall face is no longer one surface cut from a single block.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.85.apk",
+  "notes_ar": "حيطان البيوت في الحارة بقت مدرّجة كمان: مدّتين أفقيّة على الوش، والمدّة بتقف عند الباب مش بتعدّي عليه، فوش البيت مش سطح واحد.",
+  "notes_en": "The village house walls are coursed too: two horizontal courses on the face, stopping at the doorway instead of crossing it, so a house wall is no longer one flat surface.",
   "notes": {
-    "ar": "حيطان الحوش بقت مدرّجة بحجر: تلات مدّات أفقية بين القاعدة والكرنيش، فوش الحيطة مش سطح واحد مقطوع من بلوكة واحدة.",
-    "en": "The compound walls are coursed now: three horizontal courses between the plinth and the cornice, so a wall face is no longer one surface cut from a single block."
+    "ar": "حيطان البيوت في الحارة بقت مدرّجة كمان: مدّتين أفقيّة على الوش، والمدّة بتقف عند الباب مش بتعدّي عليه، فوش البيت مش سطح واحد.",
+    "en": "The village house walls are coursed too: two horizontal courses on the face, stopping at the doorway instead of crossing it, so a house wall is no longer one flat surface."
   }
 }
