@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.88",
-  "version_code": 788,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.88.apk",
-  "sha256": "def6a41a7ad2a157c7b14e28adf57e1c8e24d7a73c19b07232396b482987f3d1",
+  "version_name": "v7.89",
+  "version_code": 789,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.89.apk",
+  "sha256": "362d29df1c0c3177e9dce2d25cbdfb39aa5e96c14d7d9a582a6cc96f363aa687",
   "size_bytes": 37164116,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.88.apk",
-  "notes_ar": "الرمل بقى ذهبي صحراوي بدل الكريمي الفاتح، والأرض البعيدة بقت محتفظة بلونها بدل ما تبيضّ عند الأفق. الأرض القريبة والوسطى مابقتش توصل لأقصى سطوع، فالأغطية بقت تبان على الأرض اللي هي واقفة عليها.",
-  "notes_en": "Sand now reads as desert gold instead of pale cream, and the far ground keeps its tone instead of washing out to white at the horizon. The near and mid ground no longer clip to the ceiling, so cover stands out against the ground it sits on.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.89.apk",
+  "notes_ar": "بقى فيه طريق فاضي في نص الخريطة: شلنا الأغطية المتفرقة من وسطه وحطينا الكتلة على الجانبين، فبقى فيه خط تمشي فيه بدل ما يكون حقل صناديق متساوي.",
+  "notes_en": "A clear lane now runs down the middle of the map: the scattered cover is gone from it and the mass sits on both edges, so there is a route to fight along instead of an even field of boxes.",
   "notes": {
-    "ar": "الرمل بقى ذهبي صحراوي بدل الكريمي الفاتح، والأرض البعيدة بقت محتفظة بلونها بدل ما تبيضّ عند الأفق. الأرض القريبة والوسطى مابقتش توصل لأقصى سطوع، فالأغطية بقت تبان على الأرض اللي هي واقفة عليها.",
-    "en": "Sand now reads as desert gold instead of pale cream, and the far ground keeps its tone instead of washing out to white at the horizon. The near and mid ground no longer clip to the ceiling, so cover stands out against the ground it sits on."
+    "ar": "بقى فيه طريق فاضي في نص الخريطة: شلنا الأغطية المتفرقة من وسطه وحطينا الكتلة على الجانبين، فبقى فيه خط تمشي فيه بدل ما يكون حقل صناديق متساوي.",
+    "en": "A clear lane now runs down the middle of the map: the scattered cover is gone from it and the mass sits on both edges, so there is a route to fight along instead of an even field of boxes."
   }
 }
