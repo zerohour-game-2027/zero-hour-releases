@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.80",
-  "version_code": 780,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.80.apk",
-  "sha256": "2fc149964ddef528a819537f6aad8b2d9d827b5ebcd6fe05c6247c8c5b25177a",
-  "size_bytes": 37146662,
+  "version_name": "v7.81",
+  "version_code": 781,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.81.apk",
+  "sha256": "0fd124ce01c5d00b1fea75903728666366b40cbd90f7d92d790f96b016d704ce",
+  "size_bytes": 37151112,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.80.apk",
-  "notes_ar": "صفوف الإعدادات رجّعنا لها الحد، بس بلون دافي غامق مش دهبي، فبقت تبان أزرار تتدوس من غير ما كل صف يزعّق. الدهبي بقى على الإطار والبروز بس.",
-  "notes_en": "The settings rows have their edge back, in a warm dark tone rather than gold, so they read as buttons again without every row shouting. The gold stays on the frame and the hover.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.81.apk",
+  "notes_ar": "كل حواجز الحجر في الخريطة بقى لها كورنيش على القمة: الحرف اللي كان مقطوع على المكنة بقى حجر مترصّ بخطين ظل، فالجدار بيبان مبني مش بلوك.",
+  "notes_en": "Every stone wall on the map has a coping course on top: the machine-cut edge is now laid stones with two shadow lines, so a wall reads as built rather than as a block.",
   "notes": {
-    "ar": "صفوف الإعدادات رجّعنا لها الحد، بس بلون دافي غامق مش دهبي، فبقت تبان أزرار تتدوس من غير ما كل صف يزعّق. الدهبي بقى على الإطار والبروز بس.",
-    "en": "The settings rows have their edge back, in a warm dark tone rather than gold, so they read as buttons again without every row shouting. The gold stays on the frame and the hover."
+    "ar": "كل حواجز الحجر في الخريطة بقى لها كورنيش على القمة: الحرف اللي كان مقطوع على المكنة بقى حجر مترصّ بخطين ظل، فالجدار بيبان مبني مش بلوك.",
+    "en": "Every stone wall on the map has a coping course on top: the machine-cut edge is now laid stones with two shadow lines, so a wall reads as built rather than as a block."
   }
 }
