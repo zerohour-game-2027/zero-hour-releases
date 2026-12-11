@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.18",
-  "version_code": 718,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.18.apk",
-  "sha256": "0c2bb35f2665cd69c31aeef67a9b8720b0ef61ed5f8efd5714573fd124e3c9a4",
-  "size_bytes": 36795160,
+  "version_name": "v7.19",
+  "version_code": 719,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.19.apk",
+  "sha256": "3b317a7c258a3c0aa05632d0e723fafccab2175d477b7ef68844bef0f903f1cb",
+  "size_bytes": 36799256,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.18.apk",
-  "notes_ar": "تغطية الميدان: الصناديق الشاحبة اللي كانت واقفة في الفراغ بقت بتاخد إضاءة الأدوات نفسها، فصارت على قيمة الرمل بدل ما تكون أفتح من السما. والعربية المحطّمة اتبنت من جديد: مقدمة مطبوقة وكابينة مزحلقة وعجلات مكشوفة، بقت تتقري كعربية مش كصندوق.",
-  "notes_en": "Field cover: the pale blank blocks standing in the open now take the map's own prop lighting, so they sit at the sand's value instead of reading brighter than the sky. The wrecked vehicle was rebuilt - bent nose, shifted cabin, exposed wheels - and reads as a wreck rather than a cube.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.19.apk",
+  "notes_ar": "أرض ساحات الحصون: الساحة جوه الحصن بقت أرض مدعوكة أغمق من الرمل، ومعاها خط تراب أغمق عند قاعدة الحيطة، فالساحة بقت تتقري كساحة مبنية مش رمل اتحطّت عليه حوائط. مفيش أي حاجة جديدة اتحرّك فيها، ولا تصادم اتغيّر.",
+  "notes_en": "Compound courtyards: the yard inside a compound is now trodden earth, a step darker than the sand outside, with a darker drift band where it meets the wall foot, so the yard reads as a built courtyard instead of sand with walls dropped on it. Nothing new blocks movement and no collision changed.",
   "notes": {
-    "ar": "تغطية الميدان: الصناديق الشاحبة اللي كانت واقفة في الفراغ بقت بتاخد إضاءة الأدوات نفسها، فصارت على قيمة الرمل بدل ما تكون أفتح من السما. والعربية المحطّمة اتبنت من جديد: مقدمة مطبوقة وكابينة مزحلقة وعجلات مكشوفة، بقت تتقري كعربية مش كصندوق.",
-    "en": "Field cover: the pale blank blocks standing in the open now take the map's own prop lighting, so they sit at the sand's value instead of reading brighter than the sky. The wrecked vehicle was rebuilt - bent nose, shifted cabin, exposed wheels - and reads as a wreck rather than a cube."
+    "ar": "أرض ساحات الحصون: الساحة جوه الحصن بقت أرض مدعوكة أغمق من الرمل، ومعاها خط تراب أغمق عند قاعدة الحيطة، فالساحة بقت تتقري كساحة مبنية مش رمل اتحطّت عليه حوائط. مفيش أي حاجة جديدة اتحرّك فيها، ولا تصادم اتغيّر.",
+    "en": "Compound courtyards: the yard inside a compound is now trodden earth, a step darker than the sand outside, with a darker drift band where it meets the wall foot, so the yard reads as a built courtyard instead of sand with walls dropped on it. Nothing new blocks movement and no collision changed."
   }
 }
