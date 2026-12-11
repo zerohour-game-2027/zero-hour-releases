@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.87",
-  "version_code": 787,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.87.apk",
-  "sha256": "b522c2fb4714831d97260a10e568733d4ae0cc8df611d346c6dce65ce93ca300",
-  "size_bytes": 37155558,
+  "version_name": "v7.88",
+  "version_code": 788,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.88.apk",
+  "sha256": "def6a41a7ad2a157c7b14e28adf57e1c8e24d7a73c19b07232396b482987f3d1",
+  "size_bytes": 37164116,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.87.apk",
-  "notes_ar": "الفواصل الرأسية في حيطان الحوش بقت أرفع وأقرب للون الحجر، فبقت تبان فواصل بين بلوكات مش خروق في الحيطة.",
-  "notes_en": "The vertical joints in the compound walls are narrower and closer to the stone's own tone, so they read as joints between blocks rather than as slots in the wall.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.88.apk",
+  "notes_ar": "الرمل بقى ذهبي صحراوي بدل الكريمي الفاتح، والأرض البعيدة بقت محتفظة بلونها بدل ما تبيضّ عند الأفق. الأرض القريبة والوسطى مابقتش توصل لأقصى سطوع، فالأغطية بقت تبان على الأرض اللي هي واقفة عليها.",
+  "notes_en": "Sand now reads as desert gold instead of pale cream, and the far ground keeps its tone instead of washing out to white at the horizon. The near and mid ground no longer clip to the ceiling, so cover stands out against the ground it sits on.",
   "notes": {
-    "ar": "الفواصل الرأسية في حيطان الحوش بقت أرفع وأقرب للون الحجر، فبقت تبان فواصل بين بلوكات مش خروق في الحيطة.",
-    "en": "The vertical joints in the compound walls are narrower and closer to the stone's own tone, so they read as joints between blocks rather than as slots in the wall."
+    "ar": "الرمل بقى ذهبي صحراوي بدل الكريمي الفاتح، والأرض البعيدة بقت محتفظة بلونها بدل ما تبيضّ عند الأفق. الأرض القريبة والوسطى مابقتش توصل لأقصى سطوع، فالأغطية بقت تبان على الأرض اللي هي واقفة عليها.",
+    "en": "Sand now reads as desert gold instead of pale cream, and the far ground keeps its tone instead of washing out to white at the horizon. The near and mid ground no longer clip to the ceiling, so cover stands out against the ground it sits on."
   }
 }
