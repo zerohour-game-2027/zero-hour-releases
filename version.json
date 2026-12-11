@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.42",
-  "version_code": 742,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.42.apk",
-  "sha256": "7f32ffd379eb6957ac074fd4b933ebeba8574cacdea9ef508467cedcaf852ed0",
-  "size_bytes": 36999617,
+  "version_name": "v7.43",
+  "version_code": 743,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.43.apk",
+  "sha256": "895cad695a641a87e254f397ef083f509f2fea9d5c7aa86cfff37f44a531f373",
+  "size_bytes": 37017397,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.42.apk",
-  "notes_ar": "علامة زر التصويب بقت شكل منظار من الجنب: الأنبوبة بتبقى أوسع عند العين الأمامية وبتضيق للخلف، فبقت تتقري كمنظار مش كصندوق على قاعدة.",
-  "notes_en": "The aim button's mark reads as a scope from the side now: the tube widens toward the objective end and tapers to the rear, so it reads as an optic rather than a box on a stand.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.43.apk",
+  "notes_ar": "علامة التصويب بقت باينة على أي خلفية فاتحة: الحد الغامق تحت كل شرطة بقى أوسع، والشرطات أطول، والمركز بقى دايرة غامقة فيها النقطة الدهبي بدل حلقة رقيقة. اتقاس على نفس الكادر قبل وبعد: أغمق بكسل جوه العلامة 1.4 والخلفية اللي وراه 118.5، يعني الحد بيفصل 117 درجة عن أفتح حاجة وراه.",
+  "notes_en": "The aiming mark holds against a bright background now: the dark edge under each arm is wider, the arms are longer, and the centre is a dark disc with the gold dot in it instead of a thin ring. Measured on the same frame before and after: the darkest pixel inside the mark is 1.4 against a background of 118.5, so the edge separates 117 luminance from the brightest thing behind it.",
   "notes": {
-    "ar": "علامة زر التصويب بقت شكل منظار من الجنب: الأنبوبة بتبقى أوسع عند العين الأمامية وبتضيق للخلف، فبقت تتقري كمنظار مش كصندوق على قاعدة.",
-    "en": "The aim button's mark reads as a scope from the side now: the tube widens toward the objective end and tapers to the rear, so it reads as an optic rather than a box on a stand."
+    "ar": "علامة التصويب بقت باينة على أي خلفية فاتحة: الحد الغامق تحت كل شرطة بقى أوسع، والشرطات أطول، والمركز بقى دايرة غامقة فيها النقطة الدهبي بدل حلقة رقيقة. اتقاس على نفس الكادر قبل وبعد: أغمق بكسل جوه العلامة 1.4 والخلفية اللي وراه 118.5، يعني الحد بيفصل 117 درجة عن أفتح حاجة وراه.",
+    "en": "The aiming mark holds against a bright background now: the dark edge under each arm is wider, the arms are longer, and the centre is a dark disc with the gold dot in it instead of a thin ring. Measured on the same frame before and after: the darkest pixel inside the mark is 1.4 against a background of 118.5, so the edge separates 117 luminance from the brightest thing behind it."
   }
 }
