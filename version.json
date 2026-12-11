@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.48",
-  "version_code": 748,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.48.apk",
-  "sha256": "b2377aaa04349fcbb905684f885a202bf3e05da51c3b9549adda21827ce8bbd6",
+  "version_name": "v7.49",
+  "version_code": 749,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.49.apk",
+  "sha256": "60fb60f65068cbbc3d7198a9a551dc77f7d35efdd166a60fbeaa4db61f71b4da",
   "size_bytes": 37034803,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.48.apk",
-  "notes_ar": "حيطان الحوطة بقى ليها قاعدة حجرية غامقة حوالين كل ضلع، ٥٢ سم وبارزة ١١ سم عن الوشين، فالوش مبقاش درجة واحدة من الأرض للسقف. القياس: على الوش اللي في الضل كان ٤٣ لـ٤٥ وبقى ١٦ عند القاعدة، وعلى الوش اللي في الشمس ١٤٥ بقى ١٠٠.",
-  "notes_en": "Every compound wall has a dark stone plinth course at its foot now: 52 cm tall and 11 cm proud of both faces, so the wall is no longer one value from the ground to the cap. Measured: the shadowed face went from 43 to 45 down to 16 at the base, and the sunlit face from 145 to 100.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.49.apk",
+  "notes_ar": "الخريطة الصغيرة بقت تتقري من نظرة: الخلفية بقت لوح غامق دافي مش مربع أسود شفاف، الإطار أبيض واضح، وخطوط التقسيم بانت، وكل نقطة من نقط الأماكن بقى ليها حلقة غامقة حواليها وبقت أكبر شوية، ومثلث اللاعب بقى عليه حد غامق.",
+  "notes_en": "The minimap reads at a glance now: the panel is a warm dark surface instead of a translucent near-black square, the frame is a crisp white line, the grid shows, every place dot has a dark ring under it and is bigger, and the player's mark has a dark outline.",
   "notes": {
-    "ar": "حيطان الحوطة بقى ليها قاعدة حجرية غامقة حوالين كل ضلع، ٥٢ سم وبارزة ١١ سم عن الوشين، فالوش مبقاش درجة واحدة من الأرض للسقف. القياس: على الوش اللي في الضل كان ٤٣ لـ٤٥ وبقى ١٦ عند القاعدة، وعلى الوش اللي في الشمس ١٤٥ بقى ١٠٠.",
-    "en": "Every compound wall has a dark stone plinth course at its foot now: 52 cm tall and 11 cm proud of both faces, so the wall is no longer one value from the ground to the cap. Measured: the shadowed face went from 43 to 45 down to 16 at the base, and the sunlit face from 145 to 100."
+    "ar": "الخريطة الصغيرة بقت تتقري من نظرة: الخلفية بقت لوح غامق دافي مش مربع أسود شفاف، الإطار أبيض واضح، وخطوط التقسيم بانت، وكل نقطة من نقط الأماكن بقى ليها حلقة غامقة حواليها وبقت أكبر شوية، ومثلث اللاعب بقى عليه حد غامق.",
+    "en": "The minimap reads at a glance now: the panel is a warm dark surface instead of a translucent near-black square, the frame is a crisp white line, the grid shows, every place dot has a dark ring under it and is bigger, and the player's mark has a dark outline."
   }
 }
