@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.63",
-  "version_code": 763,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.63.apk",
-  "sha256": "c2a41b4c1357c61da4682a92ab8166e0db25e54a3ccbddc476c3d6c1f7d417ab",
+  "version_name": "v7.64",
+  "version_code": 764,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.64.apk",
+  "sha256": "a5f45c5a4e97845e0201c42d580cf88fc8708c3b5c49f73b1914c504e168ace7",
   "size_bytes": 37098665,
   "size": "35.4 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.63.apk",
-  "notes_ar": "أداء أخف كمان: الظلال بقت على الأشكال الكبيرة بس، الحيطة والأعمدة والصخر، فالهاتف بيرسم أقل بكتير. الأرض والجدران زي ما هي، اللي اتغير ظل الصناديق الصغيرة.",
-  "notes_en": "Lighter again: shadows now come from the big forms only, walls, columns and rock, so the phone draws far less. The ground and walls look the same; what changed is the shadow of small crates.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.64.apk",
+  "notes_ar": "مفيش أي تغيير في الشكل أو اللعب. النسخة دي فيها عدادات أداء مخفية بنستخدمها لو اللعبة حسيت إنها بطيئة على تليفونك: اضغط أربع ضغطات سريعة في الركن الشمال فوق، وهتظهر أرقام صغيرة، وأربع ضغطات تاني تخفيها.",
+  "notes_en": "No change to the look or the play. This build carries hidden performance counters for when a device feels slow: four quick taps in the top-left corner show a few numbers, four more hide them.",
   "notes": {
-    "ar": "أداء أخف كمان: الظلال بقت على الأشكال الكبيرة بس، الحيطة والأعمدة والصخر، فالهاتف بيرسم أقل بكتير. الأرض والجدران زي ما هي، اللي اتغير ظل الصناديق الصغيرة.",
-    "en": "Lighter again: shadows now come from the big forms only, walls, columns and rock, so the phone draws far less. The ground and walls look the same; what changed is the shadow of small crates."
+    "ar": "مفيش أي تغيير في الشكل أو اللعب. النسخة دي فيها عدادات أداء مخفية بنستخدمها لو اللعبة حسيت إنها بطيئة على تليفونك: اضغط أربع ضغطات سريعة في الركن الشمال فوق، وهتظهر أرقام صغيرة، وأربع ضغطات تاني تخفيها.",
+    "en": "No change to the look or the play. This build carries hidden performance counters for when a device feels slow: four quick taps in the top-left corner show a few numbers, four more hide them."
   }
 }
