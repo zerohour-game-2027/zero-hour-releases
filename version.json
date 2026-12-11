@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.39",
-  "version_code": 739,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.39.apk",
-  "sha256": "c1dbb5a4e48a6636abc04ab9b6a7e9518d98391460d97221481af8ad541c8c3a",
+  "version_name": "v7.40",
+  "version_code": 740,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.40.apk",
+  "sha256": "0a51dbca6ab43b9c70fee9ecf3a8ef44c011efb7975111e7cd72fb4007a54070",
   "size_bytes": 36995175,
   "size": "35.3 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.39.apk",
-  "notes_ar": "اليد بقت تبان أحسن: النور اللي بيضوي السلاح بقى من ورا الكاميرا وفوقها، فالوشوش اللي إنت شايفها هي اللي بتنوّر، والصوابع بانت على القبضة. وجسم السلاح في وضع التصويب بقى له لون متوسط بدل ما كان كتل سودة، فشكله بان والحلقات الدهبي لسه زي ما هي.",
-  "notes_en": "The hand reads better now: the weapon's own fill comes from behind and above the camera, so the faces you actually look at are the lit ones, and the fingers show on the grip. The receiver body at the sights has a mid-tone instead of being a stack of black blocks, so its form reads, and the gold rails are untouched.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.40.apk",
+  "notes_ar": "الإيد بقت باينة على القبضة: الكف والزند بقوا كتلة واحدة متوصلة، والصوابع بتلف على القبضة بدل ما كانت ألواح منفصلة، والإبهام على الناحية اللي إنت شايفها. الإيد نزلت لتحت وجوه شوية فالمفاصل وبقت تحت خط جسم السلاح زي ما المفروض.",
+  "notes_en": "The hand shows on the grip now: palm and forearm are one continuous form, the fingers wrap the grip instead of sitting as separate plates, and the thumb is on the side you can see. The grip hand moved down and out so the knuckles sit below the receiver's line.",
   "notes": {
-    "ar": "اليد بقت تبان أحسن: النور اللي بيضوي السلاح بقى من ورا الكاميرا وفوقها، فالوشوش اللي إنت شايفها هي اللي بتنوّر، والصوابع بانت على القبضة. وجسم السلاح في وضع التصويب بقى له لون متوسط بدل ما كان كتل سودة، فشكله بان والحلقات الدهبي لسه زي ما هي.",
-    "en": "The hand reads better now: the weapon's own fill comes from behind and above the camera, so the faces you actually look at are the lit ones, and the fingers show on the grip. The receiver body at the sights has a mid-tone instead of being a stack of black blocks, so its form reads, and the gold rails are untouched."
+    "ar": "الإيد بقت باينة على القبضة: الكف والزند بقوا كتلة واحدة متوصلة، والصوابع بتلف على القبضة بدل ما كانت ألواح منفصلة، والإبهام على الناحية اللي إنت شايفها. الإيد نزلت لتحت وجوه شوية فالمفاصل وبقت تحت خط جسم السلاح زي ما المفروض.",
+    "en": "The hand shows on the grip now: palm and forearm are one continuous form, the fingers wrap the grip instead of sitting as separate plates, and the thumb is on the side you can see. The grip hand moved down and out so the knuckles sit below the receiver's line."
   }
 }
