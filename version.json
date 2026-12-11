@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.23",
-  "version_code": 723,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.23.apk",
-  "sha256": "70f6d6c8a5dcf313a54fb9f7d9777e6123ca49d1567cc9fcc40ff6c5b2b94284",
-  "size_bytes": 36816682,
+  "version_name": "v7.24",
+  "version_code": 724,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.24.apk",
+  "sha256": "5873e539aaba50da95333a43464426a6995c2e4ff7c88bb17cb08c89bd86d191",
+  "size_bytes": 36821128,
   "size": "35.1 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.23.apk",
-  "notes_ar": "إيد الشمال بقت بتلف حوالين واقي الإيد: الرسغ بقى ورا النقطة اللي بيمسكها والكف بيتقفل عليها، فالصوابع بقت بتعدي فوق الماسورة وتنزل الناحية التانية بدل ما كانت بتلف في الهوا تحتها. اللفة دي هي اللي بتخلي البندقية تعدي جوّه إيدك مش إن إيدك تتحط جنبها.",
-  "notes_en": "The support hand now wraps the handguard: the wrist stays behind the point it holds and the palm closes on it, so the fingers pass over the tube and come down the far side instead of curling in the air under it. That roll is what puts the weapon through the hand rather than the hand beside it.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.24.apk",
+  "notes_ar": "إيدين البوتات: البوتات بقت بتمسك السلاح بإيديها الاتنين زي اللاعب بالظبط، مش بإيد واحدة والثانية مرمية جنبها. كان الحل بتاع الإيد الشمال متوصل بجسم اللاعب بس، فكل بوت في الملعب كان ماشي بالأنيميشن اللي مفيهاش قفل للصوابع - والإيد كانت بتنزل جنب البطن. دلوقتي كل شخصية في الملعب ليها حسابها الخاص.",
+  "notes_en": "Bots' hands: bots now hold their weapon with both hands, the same way the player does, instead of one hand with the other hanging at their side. The support-hand solve was only ever wired to the player's own body, so every bot in a match ran on the animation alone, which carries no finger pose, and the free hand dropped to the belly. Every character on the field now gets its own solve.",
   "notes": {
-    "ar": "إيد الشمال بقت بتلف حوالين واقي الإيد: الرسغ بقى ورا النقطة اللي بيمسكها والكف بيتقفل عليها، فالصوابع بقت بتعدي فوق الماسورة وتنزل الناحية التانية بدل ما كانت بتلف في الهوا تحتها. اللفة دي هي اللي بتخلي البندقية تعدي جوّه إيدك مش إن إيدك تتحط جنبها.",
-    "en": "The support hand now wraps the handguard: the wrist stays behind the point it holds and the palm closes on it, so the fingers pass over the tube and come down the far side instead of curling in the air under it. That roll is what puts the weapon through the hand rather than the hand beside it."
+    "ar": "إيدين البوتات: البوتات بقت بتمسك السلاح بإيديها الاتنين زي اللاعب بالظبط، مش بإيد واحدة والثانية مرمية جنبها. كان الحل بتاع الإيد الشمال متوصل بجسم اللاعب بس، فكل بوت في الملعب كان ماشي بالأنيميشن اللي مفيهاش قفل للصوابع - والإيد كانت بتنزل جنب البطن. دلوقتي كل شخصية في الملعب ليها حسابها الخاص.",
+    "en": "Bots' hands: bots now hold their weapon with both hands, the same way the player does, instead of one hand with the other hanging at their side. The support-hand solve was only ever wired to the player's own body, so every bot in a match ran on the animation alone, which carries no finger pose, and the free hand dropped to the belly. Every character on the field now gets its own solve."
   }
 }
