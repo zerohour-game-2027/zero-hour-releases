@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.96",
-  "version_code": 796,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.96.apk",
-  "sha256": "2aa2c446a4c81e8581f591d3a43863bec69a66f26750e25351bed934cb92ccdf",
+  "version_name": "v7.97",
+  "version_code": 797,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.97.apk",
+  "sha256": "9a05c013b64ae0020e12bc9e223bcc917eecb822b1faf04cc4b73d927399ccba",
   "size_bytes": 37190760,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.96.apk",
-  "notes_ar": "منظار السلاح بقى أسود. البدن كان بيطلع عملة رمادية مطفية مهما غيّرنا لونه، لأن السطح اللي بيقابل الكاميرا مش واخد شمس ولا سما. دلوقتي بياخد نفس إضاءة السلاح على لون أغمق، فالمنظار أسود وباين شكله، والحلية الذهبية زي ما هي.",
-  "notes_en": "The optic housing is black now. It kept coming out as a flat grey coin whatever colour we gave it, because the face turned at the camera takes neither the sun nor the sky. It takes the gun's own lighting on a darker colour now, so the housing reads black with its shape, and the gold collar is unchanged.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.97.apk",
+  "notes_ar": "القاعدة اللي تحت المنظار بقت غامقة زي البدن. كانت أفتح حاجة في السلاح لأن وشها flat وبينعكس عليها لون الأفق، فخدت خامة مطفية بدل المعدن.",
+  "notes_en": "The mount under the optic is dark now, matching the housing. It was the lightest thing on the gun because its face is flat and mirrored the horizon, so it takes a matte finish instead of a metal one.",
   "notes": {
-    "ar": "منظار السلاح بقى أسود. البدن كان بيطلع عملة رمادية مطفية مهما غيّرنا لونه، لأن السطح اللي بيقابل الكاميرا مش واخد شمس ولا سما. دلوقتي بياخد نفس إضاءة السلاح على لون أغمق، فالمنظار أسود وباين شكله، والحلية الذهبية زي ما هي.",
-    "en": "The optic housing is black now. It kept coming out as a flat grey coin whatever colour we gave it, because the face turned at the camera takes neither the sun nor the sky. It takes the gun's own lighting on a darker colour now, so the housing reads black with its shape, and the gold collar is unchanged."
+    "ar": "القاعدة اللي تحت المنظار بقت غامقة زي البدن. كانت أفتح حاجة في السلاح لأن وشها flat وبينعكس عليها لون الأفق، فخدت خامة مطفية بدل المعدن.",
+    "en": "The mount under the optic is dark now, matching the housing. It was the lightest thing on the gun because its face is flat and mirrored the horizon, so it takes a matte finish instead of a metal one."
   }
 }
