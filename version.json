@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.23",
-  "version_code": 823,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.23.apk",
-  "sha256": "70b8b4b380c0fcc420daaab41577ce7a890d51ec1cc5554cbb19e1c49ea63d7c",
+  "version_name": "v8.24",
+  "version_code": 824,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.24.apk",
+  "sha256": "b3d2b0f079273d6951a1d13c89ecd7572fd42f7f4b70c7d71ad7fc2757c8c5f0",
   "size_bytes": 37250838,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.23.apk",
-  "notes_ar": "القلاع بقت ليها سلم يطلعك على السطح، فالسطح بقى مكان تقاتل منه مش مجرد شكل.",
-  "notes_en": "The compounds have a stair up to the roof now, so the roof is a position to fight from instead of just a shape.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.24.apk",
+  "notes_ar": "حيطان القلاع والحيطان الطويلة بقى فيها حبيبة رمل، مش لون سادة.",
+  "notes_en": "The compound and ring walls carry sand grain now instead of one flat colour.",
   "notes": {
-    "ar": "القلاع بقت ليها سلم يطلعك على السطح، فالسطح بقى مكان تقاتل منه مش مجرد شكل.",
-    "en": "The compounds have a stair up to the roof now, so the roof is a position to fight from instead of just a shape."
+    "ar": "حيطان القلاع والحيطان الطويلة بقى فيها حبيبة رمل، مش لون سادة.",
+    "en": "The compound and ring walls carry sand grain now instead of one flat colour."
   }
 }
