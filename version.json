@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.09",
-  "version_code": 809,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.09.apk",
-  "sha256": "2a4dcdf68a9dd0d0e8638eb5decd1cc0f2638090bb414ab5fe6347e869c5bbbd",
-  "size_bytes": 37203543,
+  "version_name": "v8.10",
+  "version_code": 810,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.10.apk",
+  "sha256": "8f80871243ffcd3fd99e374e379b8add93dd94608361121a880e3ce92a805c86",
+  "size_bytes": 37207985,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.09.apk",
-  "notes_ar": "المكان بقى فيه سيلويت: برج مدرّج أعلى من الأعمدة، حيطة مكسورة بأربع ارتفاعات، وشكل واطي بيكسر خط السطح، عشان العين تلاقي حاجة تروحلها.",
-  "notes_en": "The place has a silhouette now: a stepped tower that clears the colonnade, a wall run broken into four heights, and a low form that breaks the roofline, so the eye has somewhere to go.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.10.apk",
+  "notes_ar": "الطلقة بقت ليها رد: فشكة بتطلع من فتحة القذف مع كل ضربة، والعسكري اللي بتضربه بيتزقّ قبل ما يقع.",
+  "notes_en": "A shot answers back now: a case leaves the ejection port with every round, and a soldier you hit takes a shove before he falls.",
   "notes": {
-    "ar": "المكان بقى فيه سيلويت: برج مدرّج أعلى من الأعمدة، حيطة مكسورة بأربع ارتفاعات، وشكل واطي بيكسر خط السطح، عشان العين تلاقي حاجة تروحلها.",
-    "en": "The place has a silhouette now: a stepped tower that clears the colonnade, a wall run broken into four heights, and a low form that breaks the roofline, so the eye has somewhere to go."
+    "ar": "الطلقة بقت ليها رد: فشكة بتطلع من فتحة القذف مع كل ضربة، والعسكري اللي بتضربه بيتزقّ قبل ما يقع.",
+    "en": "A shot answers back now: a case leaves the ejection port with every round, and a soldier you hit takes a shove before he falls."
   }
 }
