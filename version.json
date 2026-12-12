@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.17",
-  "version_code": 817,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.17.apk",
-  "sha256": "c801d81d70af869c63ec549280f88b2f4fa4e3bae99f5dc112083b0577d81436",
+  "version_name": "v8.18",
+  "version_code": 818,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.18.apk",
+  "sha256": "f1427cd27b75a9b9dee09e5356722b2f1ed21e9448043a1e0c70cbd56d23739f",
   "size_bytes": 37242503,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.17.apk",
-  "notes_ar": "حيطان طويلة مهدومة على أطراف الخريطة بدل الكراتين المتفرقة، عشان الجندي يلاقي حاجة يتخبى وراها في أول دقيقة.",
-  "notes_en": "Long ruined walls around the edge of the map instead of scattered crates, so a soldier has something to get behind in the first minute.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.18.apk",
+  "notes_ar": "الدائرة بتبدأ أصغر، فالمواجهة تبدأ في وسط الخريطة اللي فيه غطا، مش في الرملة الفاضية.",
+  "notes_en": "The zone starts smaller, so the fight opens in the covered middle of the map instead of on empty sand.",
   "notes": {
-    "ar": "حيطان طويلة مهدومة على أطراف الخريطة بدل الكراتين المتفرقة، عشان الجندي يلاقي حاجة يتخبى وراها في أول دقيقة.",
-    "en": "Long ruined walls around the edge of the map instead of scattered crates, so a soldier has something to get behind in the first minute."
+    "ar": "الدائرة بتبدأ أصغر، فالمواجهة تبدأ في وسط الخريطة اللي فيه غطا، مش في الرملة الفاضية.",
+    "en": "The zone starts smaller, so the fight opens in the covered middle of the map instead of on empty sand."
   }
 }
