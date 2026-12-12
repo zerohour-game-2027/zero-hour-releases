@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.16",
-  "version_code": 816,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.16.apk",
-  "sha256": "fc3cf4c95f8fe450e130c34d56b7582be7d04de4b8a539210f17002e86c2f542",
-  "size_bytes": 37229161,
+  "version_name": "v8.17",
+  "version_code": 817,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.17.apk",
+  "sha256": "c801d81d70af869c63ec549280f88b2f4fa4e3bae99f5dc112083b0577d81436",
+  "size_bytes": 37242503,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.16.apk",
-  "notes_ar": "لون البدلة بقى أفتح درجة، عشان البندقية الغامقة تبان على صدر الجندي من بعيد.",
-  "notes_en": "Uniform cloth lifted one step so the dark rifle separates against the soldier's chest at distance.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.17.apk",
+  "notes_ar": "حيطان طويلة مهدومة على أطراف الخريطة بدل الكراتين المتفرقة، عشان الجندي يلاقي حاجة يتخبى وراها في أول دقيقة.",
+  "notes_en": "Long ruined walls around the edge of the map instead of scattered crates, so a soldier has something to get behind in the first minute.",
   "notes": {
-    "ar": "لون البدلة بقى أفتح درجة، عشان البندقية الغامقة تبان على صدر الجندي من بعيد.",
-    "en": "Uniform cloth lifted one step so the dark rifle separates against the soldier's chest at distance."
+    "ar": "حيطان طويلة مهدومة على أطراف الخريطة بدل الكراتين المتفرقة، عشان الجندي يلاقي حاجة يتخبى وراها في أول دقيقة.",
+    "en": "Long ruined walls around the edge of the map instead of scattered crates, so a soldier has something to get behind in the first minute."
   }
 }
