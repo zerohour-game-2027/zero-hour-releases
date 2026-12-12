@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.04",
-  "version_code": 804,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.04.apk",
-  "sha256": "af6be9842c65d374ed07f9afd5a00d4d6a4c7feed1610257a7b79aaff084d390",
-  "size_bytes": 37191106,
+  "version_name": "v8.05",
+  "version_code": 805,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.05.apk",
+  "sha256": "9515fe51d623e48d832fa9312a49cb8df1e2f00f2a4c62490cf4acf8d1d5c177",
+  "size_bytes": 37199447,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.04.apk",
-  "notes_ar": "سطر «بصّ» في شاشة أول مرة اتحرّك على النص اليمين، بقى فوق المكان اللي بيوصفه بدل ما كان في نص الشاشة.",
-  "notes_en": "The look line on the first-minute screen sits on the right half now, over the surface it describes instead of near the middle.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.05.apk",
+  "notes_ar": "اللعبة بقت تقيس نفسها: بتقيس سرعة الرسم على جهازك أول ما تدخل الماتش، وتظبط مسافة الظلال عشان تحافظ على السلاسة، وبتفتكر النتيجة عشان المرة الجاية تبدأ من مكانها.",
+  "notes_en": "The game now measures itself: it times its own frames as a match starts, adjusts shadow distance to hold the frame rate, and remembers what it settled on so the next session opens there.",
   "notes": {
-    "ar": "سطر «بصّ» في شاشة أول مرة اتحرّك على النص اليمين، بقى فوق المكان اللي بيوصفه بدل ما كان في نص الشاشة.",
-    "en": "The look line on the first-minute screen sits on the right half now, over the surface it describes instead of near the middle."
+    "ar": "اللعبة بقت تقيس نفسها: بتقيس سرعة الرسم على جهازك أول ما تدخل الماتش، وتظبط مسافة الظلال عشان تحافظ على السلاسة، وبتفتكر النتيجة عشان المرة الجاية تبدأ من مكانها.",
+    "en": "The game now measures itself: it times its own frames as a match starts, adjusts shadow distance to hold the frame rate, and remembers what it settled on so the next session opens there."
   }
 }
