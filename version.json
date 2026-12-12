@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.98",
-  "version_code": 798,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.98.apk",
-  "sha256": "cc5d9961f562ef2646db7f4c5d05556718a6478cab09bead5dabc89c5646a313",
+  "version_name": "v7.99",
+  "version_code": 799,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.99.apk",
+  "sha256": "c159f55233ff69f701ca8788415fc5ca7a2b61ff033ab9b4f1c6f472d130a12a",
   "size_bytes": 37190760,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.98.apk",
-  "notes_ar": "قاعدة المنظار بقت بحرف مش بلوك أسطح: وشها غامق وحرفها بيلقط السما، فبتتقري كقطعة ليها حدود. والمنظار نفسه خد هود قصير وحلقتين تثبيت على الماسورة.",
-  "notes_en": "The mount under the optic is chamfered now, so the face stays dark and its edge catches the sky instead of reading as a flat block. The optic also got a short hood and two mount rings on the tube.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.99.apk",
+  "notes_ar": "حلقة زر الإطلاق بقت بيضا بدل الذهبي، فالذهبي اللي على السلاح بقى هو الحاجة الذهبية الوحيدة في الكادر.",
+  "notes_en": "The fire button's ring is white now instead of gold, so the gold on the rifle is the only gold in the frame.",
   "notes": {
-    "ar": "قاعدة المنظار بقت بحرف مش بلوك أسطح: وشها غامق وحرفها بيلقط السما، فبتتقري كقطعة ليها حدود. والمنظار نفسه خد هود قصير وحلقتين تثبيت على الماسورة.",
-    "en": "The mount under the optic is chamfered now, so the face stays dark and its edge catches the sky instead of reading as a flat block. The optic also got a short hood and two mount rings on the tube."
+    "ar": "حلقة زر الإطلاق بقت بيضا بدل الذهبي، فالذهبي اللي على السلاح بقى هو الحاجة الذهبية الوحيدة في الكادر.",
+    "en": "The fire button's ring is white now instead of gold, so the gold on the rifle is the only gold in the frame."
   }
 }
