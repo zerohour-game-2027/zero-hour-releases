@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.21",
-  "version_code": 821,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.21.apk",
-  "sha256": "78f5305324be8a84b3e554a14a838b3cdbab5434e0d72a99ce22ebb930c10dc1",
-  "size_bytes": 37246742,
+  "version_name": "v8.22",
+  "version_code": 822,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.22.apk",
+  "sha256": "26f92e455ba4163440a303e0d1a55419af3a73dc19d4e818903f3057bdc205c3",
+  "size_bytes": 37250838,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.21.apk",
-  "notes_ar": "حيطان القلاع بقت حجر بجد: نفس خامة باقي الخريطة، ودرجات مختلفة، وقاعدة غامقة تحت.",
-  "notes_en": "Compound walls are real stone now: the map's own material, varied tones, and a scoured dark base.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.22.apk",
+  "notes_ar": "بندقية العدو بقت بلون الزيتون المستعمل، وبتفصل عن البدلة الغامقة في الضلمة.",
+  "notes_en": "The enemy's rifle now carries the worn olive finish, so it separates from the dark uniform at range.",
   "notes": {
-    "ar": "حيطان القلاع بقت حجر بجد: نفس خامة باقي الخريطة، ودرجات مختلفة، وقاعدة غامقة تحت.",
-    "en": "Compound walls are real stone now: the map's own material, varied tones, and a scoured dark base."
+    "ar": "بندقية العدو بقت بلون الزيتون المستعمل، وبتفصل عن البدلة الغامقة في الضلمة.",
+    "en": "The enemy's rifle now carries the worn olive finish, so it separates from the dark uniform at range."
   }
 }
