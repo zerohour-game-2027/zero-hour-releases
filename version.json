@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.07",
-  "version_code": 807,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.07.apk",
-  "sha256": "14718067c5b9a84d87d3df5784fc18e7000e0913e30d23c67a4f0cc09559f132",
+  "version_name": "v8.08",
+  "version_code": 808,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.08.apk",
+  "sha256": "8df60eadcea3cb35353c81b2d9636b466a0844e461aff0e33aa0e4d0a4d8274f",
   "size_bytes": 37203543,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.07.apk",
-  "notes_ar": "الحجر والأرض بقى فيهم تفاصيل: كل حيطة ليها ظلمة عند الأرض وشوية غبار وتغيّر في الدرجة بين كتلة وكتلة، والأرض بقى فيها بقع وحصى بدل ما تكون لون واحد.",
-  "notes_en": "Stone and ground now carry detail: a darker foot and grime on walls with a tonal shift between blocks, and the sand has patches and gravel instead of one flat colour.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.08.apk",
+  "notes_ar": "التفاصيل بقت من غير ما الصورة تعتم: الغبار والحصى بقوا يزوّدوا الاختلاف حوالين نفس الدرجة، وظل الحجر بقى أدفأ شوية فبقى شبه الطوب في الضل مش أسمنت.",
+  "notes_en": "Detail without the frame going dark: grime and gravel now add contrast around the same value instead of lowering it, and shaded stone keeps a little of the sand's warmth instead of reading grey.",
   "notes": {
-    "ar": "الحجر والأرض بقى فيهم تفاصيل: كل حيطة ليها ظلمة عند الأرض وشوية غبار وتغيّر في الدرجة بين كتلة وكتلة، والأرض بقى فيها بقع وحصى بدل ما تكون لون واحد.",
-    "en": "Stone and ground now carry detail: a darker foot and grime on walls with a tonal shift between blocks, and the sand has patches and gravel instead of one flat colour."
+    "ar": "التفاصيل بقت من غير ما الصورة تعتم: الغبار والحصى بقوا يزوّدوا الاختلاف حوالين نفس الدرجة، وظل الحجر بقى أدفأ شوية فبقى شبه الطوب في الضل مش أسمنت.",
+    "en": "Detail without the frame going dark: grime and gravel now add contrast around the same value instead of lowering it, and shaded stone keeps a little of the sand's warmth instead of reading grey."
   }
 }
