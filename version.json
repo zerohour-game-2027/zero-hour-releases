@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.19",
-  "version_code": 819,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.19.apk",
-  "sha256": "c2d5dc45244d88ee92df29f2f4cae19cd8cbc81d91c5273bed94fe86f42dee76",
+  "version_name": "v8.20",
+  "version_code": 820,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.20.apk",
+  "sha256": "27be2507eb8355442bf7c40081c11e1c139c16d1561b87d12a27abad76eb2307",
   "size_bytes": 37246742,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.19.apk",
-  "notes_ar": "تلات قلاع على أطراف الخريطة: حيطة عالية وبوابة وسطح تتخبى وراه، بدل الكراتين.",
-  "notes_en": "Three walled compounds around the edge of the map: tall walls, one gate, and a roof line to fight from, instead of scattered crates.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.20.apk",
+  "notes_ar": "القلاع بقت بتتغير مكانها كل ماتش، مش نفس التلاتة في نفس المكان.",
+  "notes_en": "The compounds move every match now instead of the same three in the same places.",
   "notes": {
-    "ar": "تلات قلاع على أطراف الخريطة: حيطة عالية وبوابة وسطح تتخبى وراه، بدل الكراتين.",
-    "en": "Three walled compounds around the edge of the map: tall walls, one gate, and a roof line to fight from, instead of scattered crates."
+    "ar": "القلاع بقت بتتغير مكانها كل ماتش، مش نفس التلاتة في نفس المكان.",
+    "en": "The compounds move every match now instead of the same three in the same places."
   }
 }
