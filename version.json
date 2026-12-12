@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.25",
-  "version_code": 825,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.25.apk",
-  "sha256": "dbd0c49d1e2f94b1b2346f6704c3e446101ffe6dc232ce875b3266154397fc0b",
-  "size_bytes": 37255284,
-  "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.25.apk",
-  "notes_ar": "الحيطان الطويلة بقى ليها قاعدة غامقة عند الرمل، زي القلاع، مش خط فاتح مستقيم.",
-  "notes_en": "The long walls have the same scoured dark base as the compounds now, instead of a bright line where they meet the sand.",
+  "version_name": "v8.26",
+  "version_code": 826,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.26.apk",
+  "sha256": "b593d1a0e88b95325b2408fb68444891dca1573a3375644bd893356e1ad29c3b",
+  "size_bytes": 37281944,
+  "size": "35.6 MB",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.26.apk",
+  "notes_ar": "مخزن البندقية بقى جسم واحد صلب: الفتحات اللي كان الرمل بيبان منها بين أجزائه اتقفلت، وشكله المنحني زي ما هو.",
+  "notes_en": "The rifle's magazine is one solid body now. The joints between its sections are closed, so the sand no longer shows through it, and its curved outline is unchanged.",
   "notes": {
-    "ar": "الحيطان الطويلة بقى ليها قاعدة غامقة عند الرمل، زي القلاع، مش خط فاتح مستقيم.",
-    "en": "The long walls have the same scoured dark base as the compounds now, instead of a bright line where they meet the sand."
+    "ar": "مخزن البندقية بقى جسم واحد صلب: الفتحات اللي كان الرمل بيبان منها بين أجزائه اتقفلت، وشكله المنحني زي ما هو.",
+    "en": "The rifle's magazine is one solid body now. The joints between its sections are closed, so the sand no longer shows through it, and its curved outline is unchanged."
   }
 }
