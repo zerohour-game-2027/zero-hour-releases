@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.27",
-  "version_code": 827,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.27.apk",
-  "sha256": "1b8c58a02ce29c708398617b135db7e1df83512e4accd726387127c1ffae4e3b",
-  "size_bytes": 37286744,
+  "version_name": "v8.28",
+  "version_code": 828,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.28.apk",
+  "sha256": "8b2a4a9372b273aa4e61c66d00b462ba4727d1409a57082c3f3743bfcbfddc16",
+  "size_bytes": 37290840,
   "size": "35.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.27.apk",
-  "notes_ar": "التغطية في الخريطة بقت من تلات خامات مختلفة: خشب غامق، حجر فاتح، وطوب طيني أحمر، فالميدان مبقاش نفس الصندوق متكرر.",
-  "notes_en": "Cover across the map now comes in three materials instead of one: charred dark timber, pale stone, and red clay brick, so the field no longer reads as the same crate repeated.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.28.apk",
+  "notes_ar": "بقى في الميدان مباني مهدومة كبيرة بين الصناديق، فالمساحة بقى ليها حجم وأماكن تستخبى وراها.",
+  "notes_en": "Large ruined structures now stand among the cover, so the field has scale and real masses to fight behind instead of crates alone.",
   "notes": {
-    "ar": "التغطية في الخريطة بقت من تلات خامات مختلفة: خشب غامق، حجر فاتح، وطوب طيني أحمر، فالميدان مبقاش نفس الصندوق متكرر.",
-    "en": "Cover across the map now comes in three materials instead of one: charred dark timber, pale stone, and red clay brick, so the field no longer reads as the same crate repeated."
+    "ar": "بقى في الميدان مباني مهدومة كبيرة بين الصناديق، فالمساحة بقى ليها حجم وأماكن تستخبى وراها.",
+    "en": "Large ruined structures now stand among the cover, so the field has scale and real masses to fight behind instead of crates alone."
   }
 }
