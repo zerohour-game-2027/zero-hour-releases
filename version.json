@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.01",
-  "version_code": 801,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.01.apk",
-  "sha256": "07a7c171d7f89c63a67ebcf3b8d48b53db246d846ccedabd1568e598525de69c",
-  "size_bytes": 37190760,
+  "version_name": "v8.02",
+  "version_code": 802,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.02.apk",
+  "sha256": "67baaec144d48f0805c60ca6b8bce2e9a05bb2397e576065711398556e94f4eb",
+  "size_bytes": 37195202,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.01.apk",
-  "notes_ar": "حدود السلاح بقت مشطوفة على كل الأجزاء المخروطة، فالحرف بيلقط نور بدل ما يبقى خط حاد مش باين.",
-  "notes_en": "Every tapered part of the rifle has chamfered edges now, so the corners catch light instead of ending in a sharp line you cannot see.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.02.apk",
+  "notes_ar": "شاشة النتيجة: أسماء الفريقين تحت النتيجة بقت أكبر ومقروءة، ومش متقطعة بالنتيجة اللي فوقها.",
+  "notes_en": "Results card: the team names under the score are bigger and readable now, no longer clipped by the score above them.",
   "notes": {
-    "ar": "حدود السلاح بقت مشطوفة على كل الأجزاء المخروطة، فالحرف بيلقط نور بدل ما يبقى خط حاد مش باين.",
-    "en": "Every tapered part of the rifle has chamfered edges now, so the corners catch light instead of ending in a sharp line you cannot see."
+    "ar": "شاشة النتيجة: أسماء الفريقين تحت النتيجة بقت أكبر ومقروءة، ومش متقطعة بالنتيجة اللي فوقها.",
+    "en": "Results card: the team names under the score are bigger and readable now, no longer clipped by the score above them."
   }
 }
