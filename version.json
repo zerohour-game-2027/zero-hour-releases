@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.03",
-  "version_code": 803,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.03.apk",
-  "sha256": "5795e521f9161d188ea221a7e85de31db7b8e1552ec07d437bdbcf8ede82f2c6",
-  "size_bytes": 37199298,
+  "version_name": "v8.04",
+  "version_code": 804,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.04.apk",
+  "sha256": "af6be9842c65d374ed07f9afd5a00d4d6a4c7feed1610257a7b79aaff084d390",
+  "size_bytes": 37191106,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.03.apk",
-  "notes_ar": "أول مرة تفتح اللعبة: سطر بيقولك العصاية الشمال للحركة واليمين للنظر وزر الإطلاق، وبيروح لوحدو أول ما تلمس الشاشة، ومش بيرجع تاني.",
-  "notes_en": "The first time you open the game, one line tells you the left side moves, the right side looks and the button fires. It goes away as soon as you touch the screen and never comes back.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.04.apk",
+  "notes_ar": "سطر «بصّ» في شاشة أول مرة اتحرّك على النص اليمين، بقى فوق المكان اللي بيوصفه بدل ما كان في نص الشاشة.",
+  "notes_en": "The look line on the first-minute screen sits on the right half now, over the surface it describes instead of near the middle.",
   "notes": {
-    "ar": "أول مرة تفتح اللعبة: سطر بيقولك العصاية الشمال للحركة واليمين للنظر وزر الإطلاق، وبيروح لوحدو أول ما تلمس الشاشة، ومش بيرجع تاني.",
-    "en": "The first time you open the game, one line tells you the left side moves, the right side looks and the button fires. It goes away as soon as you touch the screen and never comes back."
+    "ar": "سطر «بصّ» في شاشة أول مرة اتحرّك على النص اليمين، بقى فوق المكان اللي بيوصفه بدل ما كان في نص الشاشة.",
+    "en": "The look line on the first-minute screen sits on the right half now, over the surface it describes instead of near the middle."
   }
 }
