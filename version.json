@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.18",
-  "version_code": 818,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.18.apk",
-  "sha256": "f1427cd27b75a9b9dee09e5356722b2f1ed21e9448043a1e0c70cbd56d23739f",
-  "size_bytes": 37242503,
+  "version_name": "v8.19",
+  "version_code": 819,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.19.apk",
+  "sha256": "c2d5dc45244d88ee92df29f2f4cae19cd8cbc81d91c5273bed94fe86f42dee76",
+  "size_bytes": 37246742,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.18.apk",
-  "notes_ar": "الدائرة بتبدأ أصغر، فالمواجهة تبدأ في وسط الخريطة اللي فيه غطا، مش في الرملة الفاضية.",
-  "notes_en": "The zone starts smaller, so the fight opens in the covered middle of the map instead of on empty sand.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.19.apk",
+  "notes_ar": "تلات قلاع على أطراف الخريطة: حيطة عالية وبوابة وسطح تتخبى وراه، بدل الكراتين.",
+  "notes_en": "Three walled compounds around the edge of the map: tall walls, one gate, and a roof line to fight from, instead of scattered crates.",
   "notes": {
-    "ar": "الدائرة بتبدأ أصغر، فالمواجهة تبدأ في وسط الخريطة اللي فيه غطا، مش في الرملة الفاضية.",
-    "en": "The zone starts smaller, so the fight opens in the covered middle of the map instead of on empty sand."
+    "ar": "تلات قلاع على أطراف الخريطة: حيطة عالية وبوابة وسطح تتخبى وراه، بدل الكراتين.",
+    "en": "Three walled compounds around the edge of the map: tall walls, one gate, and a roof line to fight from, instead of scattered crates."
   }
 }
