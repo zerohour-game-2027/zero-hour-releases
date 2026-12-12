@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.11",
-  "version_code": 811,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.11.apk",
-  "sha256": "a87ce085c95f0ca5d1b3b703e955f1e3e230c13313873dd17f60caceaf7db153",
-  "size_bytes": 37212431,
+  "version_name": "v8.12",
+  "version_code": 812,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.12.apk",
+  "sha256": "4ef2c2379b6402d716504b484a4e4a8089fbe805aa9f0953f14dc60c2ef3b4ce",
+  "size_bytes": 37216527,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.11.apk",
-  "notes_ar": "الجندي بقى بلون الصحرا بدل اللون الأخضر: يونيفورم كاكي، سترة وويبر غامقين، بيادة غامقة، ولون الفريق بقى على لوحة صغيرة في السترة.",
-  "notes_en": "The soldier wears the desert now instead of team green: khaki uniform, darker vest and webbing, dark boots, and the team colour carried on one small vest panel.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.12.apk",
+  "notes_ar": "العسكري بقى لابس عدّة: خوذة، سترة بجيوب وأحزمة، واقيات ركب، وبيادة، وشريط الفريق على دراعه.",
+  "notes_en": "The soldier wears kit now: a helmet, a vest with pouches and straps, knee pads, boots, and the team band on his arm.",
   "notes": {
-    "ar": "الجندي بقى بلون الصحرا بدل اللون الأخضر: يونيفورم كاكي، سترة وويبر غامقين، بيادة غامقة، ولون الفريق بقى على لوحة صغيرة في السترة.",
-    "en": "The soldier wears the desert now instead of team green: khaki uniform, darker vest and webbing, dark boots, and the team colour carried on one small vest panel."
+    "ar": "العسكري بقى لابس عدّة: خوذة، سترة بجيوب وأحزمة، واقيات ركب، وبيادة، وشريط الفريق على دراعه.",
+    "en": "The soldier wears kit now: a helmet, a vest with pouches and straps, knee pads, boots, and the team band on his arm."
   }
 }
