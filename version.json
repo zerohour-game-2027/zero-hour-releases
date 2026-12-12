@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.05",
-  "version_code": 805,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.05.apk",
-  "sha256": "9515fe51d623e48d832fa9312a49cb8df1e2f00f2a4c62490cf4acf8d1d5c177",
+  "version_name": "v8.06",
+  "version_code": 806,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.06.apk",
+  "sha256": "f6b62069bc4e8392d49fddbd00ec289ed5b0c23b6b390972fb83b3b344362df5",
   "size_bytes": 37199447,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.05.apk",
-  "notes_ar": "اللعبة بقت تقيس نفسها: بتقيس سرعة الرسم على جهازك أول ما تدخل الماتش، وتظبط مسافة الظلال عشان تحافظ على السلاسة، وبتفتكر النتيجة عشان المرة الجاية تبدأ من مكانها.",
-  "notes_en": "The game now measures itself: it times its own frames as a match starts, adjusts shadow distance to hold the frame rate, and remembers what it settled on so the next session opens there.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.06.apk",
+  "notes_ar": "الإضاءة بقت ليها اتجاه: شمس أدفأ وأوطى شوية، وظل مايل للبرودة، فكل حيطة بقى ليها ناحية منوّرة وناحية في الضل، والكتل بقت باينة بدل ما تكون كلها نفس الدرجة.",
+  "notes_en": "The light now has a direction: a warmer, lower sun and a cooler shade side, so every wall has a lit face and a shaded one and the blocks read as shapes instead of one flat value.",
   "notes": {
-    "ar": "اللعبة بقت تقيس نفسها: بتقيس سرعة الرسم على جهازك أول ما تدخل الماتش، وتظبط مسافة الظلال عشان تحافظ على السلاسة، وبتفتكر النتيجة عشان المرة الجاية تبدأ من مكانها.",
-    "en": "The game now measures itself: it times its own frames as a match starts, adjusts shadow distance to hold the frame rate, and remembers what it settled on so the next session opens there."
+    "ar": "الإضاءة بقت ليها اتجاه: شمس أدفأ وأوطى شوية، وظل مايل للبرودة، فكل حيطة بقى ليها ناحية منوّرة وناحية في الضل، والكتل بقت باينة بدل ما تكون كلها نفس الدرجة.",
+    "en": "The light now has a direction: a warmer, lower sun and a cooler shade side, so every wall has a lit face and a shaded one and the blocks read as shapes instead of one flat value."
   }
 }
