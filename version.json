@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.02",
-  "version_code": 802,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.02.apk",
-  "sha256": "67baaec144d48f0805c60ca6b8bce2e9a05bb2397e576065711398556e94f4eb",
-  "size_bytes": 37195202,
+  "version_name": "v8.03",
+  "version_code": 803,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.03.apk",
+  "sha256": "5795e521f9161d188ea221a7e85de31db7b8e1552ec07d437bdbcf8ede82f2c6",
+  "size_bytes": 37199298,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.02.apk",
-  "notes_ar": "شاشة النتيجة: أسماء الفريقين تحت النتيجة بقت أكبر ومقروءة، ومش متقطعة بالنتيجة اللي فوقها.",
-  "notes_en": "Results card: the team names under the score are bigger and readable now, no longer clipped by the score above them.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.03.apk",
+  "notes_ar": "أول مرة تفتح اللعبة: سطر بيقولك العصاية الشمال للحركة واليمين للنظر وزر الإطلاق، وبيروح لوحدو أول ما تلمس الشاشة، ومش بيرجع تاني.",
+  "notes_en": "The first time you open the game, one line tells you the left side moves, the right side looks and the button fires. It goes away as soon as you touch the screen and never comes back.",
   "notes": {
-    "ar": "شاشة النتيجة: أسماء الفريقين تحت النتيجة بقت أكبر ومقروءة، ومش متقطعة بالنتيجة اللي فوقها.",
-    "en": "Results card: the team names under the score are bigger and readable now, no longer clipped by the score above them."
+    "ar": "أول مرة تفتح اللعبة: سطر بيقولك العصاية الشمال للحركة واليمين للنظر وزر الإطلاق، وبيروح لوحدو أول ما تلمس الشاشة، ومش بيرجع تاني.",
+    "en": "The first time you open the game, one line tells you the left side moves, the right side looks and the button fires. It goes away as soon as you touch the screen and never comes back."
   }
 }
