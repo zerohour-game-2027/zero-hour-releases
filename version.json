@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.26",
-  "version_code": 826,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.26.apk",
-  "sha256": "b593d1a0e88b95325b2408fb68444891dca1573a3375644bd893356e1ad29c3b",
-  "size_bytes": 37281944,
+  "version_name": "v8.27",
+  "version_code": 827,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.27.apk",
+  "sha256": "1b8c58a02ce29c708398617b135db7e1df83512e4accd726387127c1ffae4e3b",
+  "size_bytes": 37286744,
   "size": "35.6 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.26.apk",
-  "notes_ar": "مخزن البندقية بقى جسم واحد صلب: الفتحات اللي كان الرمل بيبان منها بين أجزائه اتقفلت، وشكله المنحني زي ما هو.",
-  "notes_en": "The rifle's magazine is one solid body now. The joints between its sections are closed, so the sand no longer shows through it, and its curved outline is unchanged.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.27.apk",
+  "notes_ar": "التغطية في الخريطة بقت من تلات خامات مختلفة: خشب غامق، حجر فاتح، وطوب طيني أحمر، فالميدان مبقاش نفس الصندوق متكرر.",
+  "notes_en": "Cover across the map now comes in three materials instead of one: charred dark timber, pale stone, and red clay brick, so the field no longer reads as the same crate repeated.",
   "notes": {
-    "ar": "مخزن البندقية بقى جسم واحد صلب: الفتحات اللي كان الرمل بيبان منها بين أجزائه اتقفلت، وشكله المنحني زي ما هو.",
-    "en": "The rifle's magazine is one solid body now. The joints between its sections are closed, so the sand no longer shows through it, and its curved outline is unchanged."
+    "ar": "التغطية في الخريطة بقت من تلات خامات مختلفة: خشب غامق، حجر فاتح، وطوب طيني أحمر، فالميدان مبقاش نفس الصندوق متكرر.",
+    "en": "Cover across the map now comes in three materials instead of one: charred dark timber, pale stone, and red clay brick, so the field no longer reads as the same crate repeated."
   }
 }
