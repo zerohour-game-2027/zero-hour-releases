@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.22",
-  "version_code": 822,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.22.apk",
-  "sha256": "26f92e455ba4163440a303e0d1a55419af3a73dc19d4e818903f3057bdc205c3",
+  "version_name": "v8.23",
+  "version_code": 823,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.23.apk",
+  "sha256": "70b8b4b380c0fcc420daaab41577ce7a890d51ec1cc5554cbb19e1c49ea63d7c",
   "size_bytes": 37250838,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.22.apk",
-  "notes_ar": "بندقية العدو بقت بلون الزيتون المستعمل، وبتفصل عن البدلة الغامقة في الضلمة.",
-  "notes_en": "The enemy's rifle now carries the worn olive finish, so it separates from the dark uniform at range.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.23.apk",
+  "notes_ar": "القلاع بقت ليها سلم يطلعك على السطح، فالسطح بقى مكان تقاتل منه مش مجرد شكل.",
+  "notes_en": "The compounds have a stair up to the roof now, so the roof is a position to fight from instead of just a shape.",
   "notes": {
-    "ar": "بندقية العدو بقت بلون الزيتون المستعمل، وبتفصل عن البدلة الغامقة في الضلمة.",
-    "en": "The enemy's rifle now carries the worn olive finish, so it separates from the dark uniform at range."
+    "ar": "القلاع بقت ليها سلم يطلعك على السطح، فالسطح بقى مكان تقاتل منه مش مجرد شكل.",
+    "en": "The compounds have a stair up to the roof now, so the roof is a position to fight from instead of just a shape."
   }
 }
