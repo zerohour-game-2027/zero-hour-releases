@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.00",
-  "version_code": 800,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.00.apk",
-  "sha256": "6ab743e847695cccf32647a765a13d31e456aaf18059defc1b6eb7deab8608b7",
+  "version_name": "v8.01",
+  "version_code": 801,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.01.apk",
+  "sha256": "07a7c171d7f89c63a67ebcf3b8d48b53db246d846ccedabd1568e598525de69c",
   "size_bytes": 37190760,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.00.apk",
-  "notes_ar": "دراع الإيد بقى أرفع عند الكوع، فالإيد بقت هي اللي باينة في مقدمة الدراع بدل ما الدراع يبقى أتخن منها.",
-  "notes_en": "The forearm is slimmer at the elbow now, so the hand reads as the front of the arm instead of a blob on a thicker tube.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.01.apk",
+  "notes_ar": "حدود السلاح بقت مشطوفة على كل الأجزاء المخروطة، فالحرف بيلقط نور بدل ما يبقى خط حاد مش باين.",
+  "notes_en": "Every tapered part of the rifle has chamfered edges now, so the corners catch light instead of ending in a sharp line you cannot see.",
   "notes": {
-    "ar": "دراع الإيد بقى أرفع عند الكوع، فالإيد بقت هي اللي باينة في مقدمة الدراع بدل ما الدراع يبقى أتخن منها.",
-    "en": "The forearm is slimmer at the elbow now, so the hand reads as the front of the arm instead of a blob on a thicker tube."
+    "ar": "حدود السلاح بقت مشطوفة على كل الأجزاء المخروطة، فالحرف بيلقط نور بدل ما يبقى خط حاد مش باين.",
+    "en": "Every tapered part of the rifle has chamfered edges now, so the corners catch light instead of ending in a sharp line you cannot see."
   }
 }
