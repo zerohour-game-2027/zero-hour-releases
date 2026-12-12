@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.10",
-  "version_code": 810,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.10.apk",
-  "sha256": "8f80871243ffcd3fd99e374e379b8add93dd94608361121a880e3ce92a805c86",
-  "size_bytes": 37207985,
+  "version_name": "v8.11",
+  "version_code": 811,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.11.apk",
+  "sha256": "a87ce085c95f0ca5d1b3b703e955f1e3e230c13313873dd17f60caceaf7db153",
+  "size_bytes": 37212431,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.10.apk",
-  "notes_ar": "الطلقة بقت ليها رد: فشكة بتطلع من فتحة القذف مع كل ضربة، والعسكري اللي بتضربه بيتزقّ قبل ما يقع.",
-  "notes_en": "A shot answers back now: a case leaves the ejection port with every round, and a soldier you hit takes a shove before he falls.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.11.apk",
+  "notes_ar": "الجندي بقى بلون الصحرا بدل اللون الأخضر: يونيفورم كاكي، سترة وويبر غامقين، بيادة غامقة، ولون الفريق بقى على لوحة صغيرة في السترة.",
+  "notes_en": "The soldier wears the desert now instead of team green: khaki uniform, darker vest and webbing, dark boots, and the team colour carried on one small vest panel.",
   "notes": {
-    "ar": "الطلقة بقت ليها رد: فشكة بتطلع من فتحة القذف مع كل ضربة، والعسكري اللي بتضربه بيتزقّ قبل ما يقع.",
-    "en": "A shot answers back now: a case leaves the ejection port with every round, and a soldier you hit takes a shove before he falls."
+    "ar": "الجندي بقى بلون الصحرا بدل اللون الأخضر: يونيفورم كاكي، سترة وويبر غامقين، بيادة غامقة، ولون الفريق بقى على لوحة صغيرة في السترة.",
+    "en": "The soldier wears the desert now instead of team green: khaki uniform, darker vest and webbing, dark boots, and the team colour carried on one small vest panel."
   }
 }
