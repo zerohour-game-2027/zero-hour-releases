@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.12",
-  "version_code": 812,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.12.apk",
-  "sha256": "4ef2c2379b6402d716504b484a4e4a8089fbe805aa9f0953f14dc60c2ef3b4ce",
-  "size_bytes": 37216527,
+  "version_name": "v8.13",
+  "version_code": 813,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.13.apk",
+  "sha256": "f740b4534ecdb1aced89df9c694d76783a0725b3b32b05ee5cc8549123f39bee",
+  "size_bytes": 37225065,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.12.apk",
-  "notes_ar": "العسكري بقى لابس عدّة: خوذة، سترة بجيوب وأحزمة، واقيات ركب، وبيادة، وشريط الفريق على دراعه.",
-  "notes_en": "The soldier wears kit now: a helmet, a vest with pouches and straps, knee pads, boots, and the team band on his arm.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.13.apk",
+  "notes_ar": "العسكري بقى شايل السلاح صح: على صدره والفتحة لقدّام بدل ما كان واقف جنب دراعه.",
+  "notes_en": "The soldier carries his weapon properly now: across the body with the muzzle forward, instead of standing up along his arm.",
   "notes": {
-    "ar": "العسكري بقى لابس عدّة: خوذة، سترة بجيوب وأحزمة، واقيات ركب، وبيادة، وشريط الفريق على دراعه.",
-    "en": "The soldier wears kit now: a helmet, a vest with pouches and straps, knee pads, boots, and the team band on his arm."
+    "ar": "العسكري بقى شايل السلاح صح: على صدره والفتحة لقدّام بدل ما كان واقف جنب دراعه.",
+    "en": "The soldier carries his weapon properly now: across the body with the muzzle forward, instead of standing up along his arm."
   }
 }
