@@ -1,15 +1,15 @@
 {
-  "version_name": "v7.97",
-  "version_code": 797,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.97.apk",
-  "sha256": "9a05c013b64ae0020e12bc9e223bcc917eecb822b1faf04cc4b73d927399ccba",
+  "version_name": "v7.98",
+  "version_code": 798,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.98.apk",
+  "sha256": "cc5d9961f562ef2646db7f4c5d05556718a6478cab09bead5dabc89c5646a313",
   "size_bytes": 37190760,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.97.apk",
-  "notes_ar": "القاعدة اللي تحت المنظار بقت غامقة زي البدن. كانت أفتح حاجة في السلاح لأن وشها flat وبينعكس عليها لون الأفق، فخدت خامة مطفية بدل المعدن.",
-  "notes_en": "The mount under the optic is dark now, matching the housing. It was the lightest thing on the gun because its face is flat and mirrored the horizon, so it takes a matte finish instead of a metal one.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v7.98.apk",
+  "notes_ar": "قاعدة المنظار بقت بحرف مش بلوك أسطح: وشها غامق وحرفها بيلقط السما، فبتتقري كقطعة ليها حدود. والمنظار نفسه خد هود قصير وحلقتين تثبيت على الماسورة.",
+  "notes_en": "The mount under the optic is chamfered now, so the face stays dark and its edge catches the sky instead of reading as a flat block. The optic also got a short hood and two mount rings on the tube.",
   "notes": {
-    "ar": "القاعدة اللي تحت المنظار بقت غامقة زي البدن. كانت أفتح حاجة في السلاح لأن وشها flat وبينعكس عليها لون الأفق، فخدت خامة مطفية بدل المعدن.",
-    "en": "The mount under the optic is dark now, matching the housing. It was the lightest thing on the gun because its face is flat and mirrored the horizon, so it takes a matte finish instead of a metal one."
+    "ar": "قاعدة المنظار بقت بحرف مش بلوك أسطح: وشها غامق وحرفها بيلقط السما، فبتتقري كقطعة ليها حدود. والمنظار نفسه خد هود قصير وحلقتين تثبيت على الماسورة.",
+    "en": "The mount under the optic is chamfered now, so the face stays dark and its edge catches the sky instead of reading as a flat block. The optic also got a short hood and two mount rings on the tube."
   }
 }
