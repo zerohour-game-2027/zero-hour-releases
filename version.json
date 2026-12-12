@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.06",
-  "version_code": 806,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.06.apk",
-  "sha256": "f6b62069bc4e8392d49fddbd00ec289ed5b0c23b6b390972fb83b3b344362df5",
-  "size_bytes": 37199447,
+  "version_name": "v8.07",
+  "version_code": 807,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.07.apk",
+  "sha256": "14718067c5b9a84d87d3df5784fc18e7000e0913e30d23c67a4f0cc09559f132",
+  "size_bytes": 37203543,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.06.apk",
-  "notes_ar": "الإضاءة بقت ليها اتجاه: شمس أدفأ وأوطى شوية، وظل مايل للبرودة، فكل حيطة بقى ليها ناحية منوّرة وناحية في الضل، والكتل بقت باينة بدل ما تكون كلها نفس الدرجة.",
-  "notes_en": "The light now has a direction: a warmer, lower sun and a cooler shade side, so every wall has a lit face and a shaded one and the blocks read as shapes instead of one flat value.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.07.apk",
+  "notes_ar": "الحجر والأرض بقى فيهم تفاصيل: كل حيطة ليها ظلمة عند الأرض وشوية غبار وتغيّر في الدرجة بين كتلة وكتلة، والأرض بقى فيها بقع وحصى بدل ما تكون لون واحد.",
+  "notes_en": "Stone and ground now carry detail: a darker foot and grime on walls with a tonal shift between blocks, and the sand has patches and gravel instead of one flat colour.",
   "notes": {
-    "ar": "الإضاءة بقت ليها اتجاه: شمس أدفأ وأوطى شوية، وظل مايل للبرودة، فكل حيطة بقى ليها ناحية منوّرة وناحية في الضل، والكتل بقت باينة بدل ما تكون كلها نفس الدرجة.",
-    "en": "The light now has a direction: a warmer, lower sun and a cooler shade side, so every wall has a lit face and a shaded one and the blocks read as shapes instead of one flat value."
+    "ar": "الحجر والأرض بقى فيهم تفاصيل: كل حيطة ليها ظلمة عند الأرض وشوية غبار وتغيّر في الدرجة بين كتلة وكتلة، والأرض بقى فيها بقع وحصى بدل ما تكون لون واحد.",
+    "en": "Stone and ground now carry detail: a darker foot and grime on walls with a tonal shift between blocks, and the sand has patches and gravel instead of one flat colour."
   }
 }
