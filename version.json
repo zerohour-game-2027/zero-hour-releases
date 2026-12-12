@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.15",
-  "version_code": 815,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.15.apk",
-  "sha256": "2b34419e9f4e5bb2ae7c9e967adb7bc2f8d46ac7e8ce34ebd59a7ceed4499dc5",
-  "size_bytes": 37225065,
+  "version_name": "v8.16",
+  "version_code": 816,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.16.apk",
+  "sha256": "fc3cf4c95f8fe450e130c34d56b7582be7d04de4b8a539210f17002e86c2f542",
+  "size_bytes": 37229161,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.15.apk",
-  "notes_ar": "علامة الفريق بقت على خوذة الجندي وشريحة على صدره، والظل بقى أنعم مش بقعة سودة.",
-  "notes_en": "Team mark on the soldier's helmet and a chest panel, and softer shadows.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.16.apk",
+  "notes_ar": "لون البدلة بقى أفتح درجة، عشان البندقية الغامقة تبان على صدر الجندي من بعيد.",
+  "notes_en": "Uniform cloth lifted one step so the dark rifle separates against the soldier's chest at distance.",
   "notes": {
-    "ar": "علامة الفريق بقت على خوذة الجندي وشريحة على صدره، والظل بقى أنعم مش بقعة سودة.",
-    "en": "Team mark on the soldier's helmet and a chest panel, and softer shadows."
+    "ar": "لون البدلة بقى أفتح درجة، عشان البندقية الغامقة تبان على صدر الجندي من بعيد.",
+    "en": "Uniform cloth lifted one step so the dark rifle separates against the soldier's chest at distance."
   }
 }
