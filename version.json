@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.20",
-  "version_code": 820,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.20.apk",
-  "sha256": "27be2507eb8355442bf7c40081c11e1c139c16d1561b87d12a27abad76eb2307",
+  "version_name": "v8.21",
+  "version_code": 821,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.21.apk",
+  "sha256": "78f5305324be8a84b3e554a14a838b3cdbab5434e0d72a99ce22ebb930c10dc1",
   "size_bytes": 37246742,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.20.apk",
-  "notes_ar": "القلاع بقت بتتغير مكانها كل ماتش، مش نفس التلاتة في نفس المكان.",
-  "notes_en": "The compounds move every match now instead of the same three in the same places.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.21.apk",
+  "notes_ar": "حيطان القلاع بقت حجر بجد: نفس خامة باقي الخريطة، ودرجات مختلفة، وقاعدة غامقة تحت.",
+  "notes_en": "Compound walls are real stone now: the map's own material, varied tones, and a scoured dark base.",
   "notes": {
-    "ar": "القلاع بقت بتتغير مكانها كل ماتش، مش نفس التلاتة في نفس المكان.",
-    "en": "The compounds move every match now instead of the same three in the same places."
+    "ar": "حيطان القلاع بقت حجر بجد: نفس خامة باقي الخريطة، ودرجات مختلفة، وقاعدة غامقة تحت.",
+    "en": "Compound walls are real stone now: the map's own material, varied tones, and a scoured dark base."
   }
 }
