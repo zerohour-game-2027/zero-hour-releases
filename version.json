@@ -1,15 +1,15 @@
 {
-  "version_name": "v8.24",
-  "version_code": 824,
-  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.24.apk",
-  "sha256": "b3d2b0f079273d6951a1d13c89ecd7572fd42f7f4b70c7d71ad7fc2757c8c5f0",
-  "size_bytes": 37250838,
+  "version_name": "v8.25",
+  "version_code": 825,
+  "apk_url": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.25.apk",
+  "sha256": "dbd0c49d1e2f94b1b2346f6704c3e446101ffe6dc232ce875b3266154397fc0b",
+  "size_bytes": 37255284,
   "size": "35.5 MB",
-  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.24.apk",
-  "notes_ar": "حيطان القلاع والحيطان الطويلة بقى فيها حبيبة رمل، مش لون سادة.",
-  "notes_en": "The compound and ring walls carry sand grain now instead of one flat colour.",
+  "apk_url_github": "https://raw.githubusercontent.com/zerohour-game-2027/zero-hour-releases/main/apk/ZeroHour-v8.25.apk",
+  "notes_ar": "الحيطان الطويلة بقى ليها قاعدة غامقة عند الرمل، زي القلاع، مش خط فاتح مستقيم.",
+  "notes_en": "The long walls have the same scoured dark base as the compounds now, instead of a bright line where they meet the sand.",
   "notes": {
-    "ar": "حيطان القلاع والحيطان الطويلة بقى فيها حبيبة رمل، مش لون سادة.",
-    "en": "The compound and ring walls carry sand grain now instead of one flat colour."
+    "ar": "الحيطان الطويلة بقى ليها قاعدة غامقة عند الرمل، زي القلاع، مش خط فاتح مستقيم.",
+    "en": "The long walls have the same scoured dark base as the compounds now, instead of a bright line where they meet the sand."
   }
 }
